@@ -681,6 +681,9 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 </div>
 
 <script src="i18n.js"></script>
+<script src="lang/pt.js"></script>
+<script src="lang/it.js"></script>
+<script src="lang/tr.js"></script>
 <script src="courses.js"></script>
 <script src="python.js"></script>
 <script src="avatar.js"></script>
@@ -1176,7 +1179,7 @@ function profile(){
  $('mtProfile').hidden=mt!=='profile';$('mtColl').hidden=mt!=='coll';
  if(mt==='coll')return collection();
  const v=lvl(S.xp),ri=rankOf(v.L),stg=myStage();
- $('hiName').textContent=t('hi',{n:S.name||'Kommandant'});const un=(window.Acct&&Acct.user&&Acct.username)||'';$('hiUser').hidden=!un;$('hiUser').textContent='@'+un;
+ $('hiName').textContent=t('hi',{n:S.name||t('cmdr')});const un=(window.Acct&&Acct.user&&Acct.username)||'';$('hiUser').hidden=!un;$('hiUser').textContent='@'+un;
  $('avCard').innerHTML=`<div class="avstage"><div class="avbig">${A.svg(S.av,stg)}</div>${S.pet?`<span class="pet">${G.sprite(...G.PETS[S.pet])}</span>`:''}<span class="pship">${shipSvg(S.ship)}</span></div><div><p class="kind">&gt; ${esc(t('stages')[stg])}</p><h2>${esc(t('ranks')[ri])} · ${esc(t('level',{n:v.L}))}</h2><div class="thin" style="--c:var(--gold)"><b style="width:${v.into/v.need*100}%"></b></div><p class="note" style="margin:4px 0 0">${esc(t('toNext',{a:v.into,b:v.need,n:v.L+1}))}</p><p class="gemline">${spr('gem')}<b>${S.stones}</b> ${esc(t('stones'))} · ${spr('cup')}<b>${S.trophies||0}</b> ${esc(t('trophies'))}</p><div class="btns"><button class="btn" data-av="look">${esc(t('avEdit'))}</button><button class="ghost px" data-av="locker">${esc(t('tabLocker'))}</button><button class="ghost px" data-av="shop">${esc(t('avShop'))}</button><button class="ghost px" data-mtgo="coll">${esc(t('collT'))}</button></div></div>`;
  $('evo').innerHTML=A.STAGES.map((lv,i)=>`<div class="estep px ${i>stg?'off':''} ${i===stg?'now':''}"><span class="ava">${A.svg(S.av,i)}</span><b>${esc(t('stages')[i])}</b><small>${esc(t('rankLv',{n:lv}))}</small></div>`).join('');
  const n=missionsDone();

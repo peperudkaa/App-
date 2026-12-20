@@ -56,6 +56,7 @@ fr:{invT:"Première leçon terminée ! 🎉",invD:"Avec un compte gratuit, ta pr
  logoutT:'Se déconnecter ?',logoutD:'Ta progression reste dans ton compte. Sur cet appareil, tu continueras en invité.',
  e_cred:'E-mail ou mot de passe incorrect.',e_conf:'Confirme d’abord ton e-mail (lien dans ta boîte).',e_exists:'Un compte existe déjà avec cet e-mail. Connecte-toi.',e_rate:'Trop de tentatives. Patiente un instant.',e_pw:'Le mot de passe doit faire au moins 8 caractères.',e_mail:'Entre un e-mail valide.',e_net:'Pas de connexion. Réessaie.'}
 };
+for(const c in (window.LANG_PACKS||{}))if(window.LANG_PACKS[c].acct)L[c]=window.LANG_PACKS[c].acct;
 let H={};          // Hooks aus der App: getState, setState, lang, rerender
 let uname=null,unOk=null,unT=null,prov=[],sb=null,user=null,status='',pushT=null,busy=false,mode='signup',intro=false,mail='',syncing=false;
 const $=id=>document.getElementById(id);

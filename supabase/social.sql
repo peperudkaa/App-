@@ -129,8 +129,8 @@ grant update (read) on public.messages to authenticated;
 create or replace function public.censor(t text)
 returns text language plpgsql immutable set search_path = '' as $$
 declare
-  stems text[] := array['fick','fuck','fck','scheiss','scheiß','shit','arschl','wichs','hurens','huren','fotze','schlampe','nutte','missgeburt','spast','bitch','cunt','asshole','bastard','motherf','retard','fagg','nigg','whore','slut','puta','mierd','gilipoll','putain','salop','encul','connard','connass','merde'];
-  words text[] := array['arsch','dick','pussy','wtf','stfu','kys','depp','idiot','penner','hure','cock','twat','fag','coño','pute','conne'];
+  stems text[] := array['fick','fuck','fck','scheiss','scheiß','shit','arschl','wichs','hurens','huren','fotze','schlampe','nutte','missgeburt','spast','bitch','cunt','asshole','bastard','motherf','retard','fagg','nigg','whore','slut','puta','mierd','gilipoll','putain','salop','encul','connard','connass','merde','caralh','porra','merda','vaffanc','cazzo','cazzi','stronz','troia','siktir','orospu','yarrak','amına'];
+  words text[] := array['arsch','dick','pussy','wtf','stfu','kys','depp','idiot','penner','hure','cock','twat','fag','coño','pute','conne','piç','fdp','vsf'];
   w text;
 begin
   foreach w in array stems loop

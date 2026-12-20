@@ -9,8 +9,8 @@ const sb=()=>window.Acct&&Acct.sb;
 const me=()=>window.Acct&&Acct.user;
 
 /* ---------- Wortfilter (wie in der Datenbank, zusätzlich beim Anzeigen) ---------- */
-const STEMS=['fick','fuck','fck','fack','scheiss','scheiß','shit','arschl','wichs','hurens','huren','fotze','schlampe','nutte','missgeburt','spast','bitch','cunt','asshole','bastard','motherf','retard','fagg','nigg','whore','slut','puta','mierd','gilipoll','putain','salop','encul','connard','connass','merde'];
-const WORDS=['arsch','dick','pussy','wtf','stfu','kys','depp','idiot','penner','hure','cock','twat','fag','coño','pute','conne'];
+const STEMS=['fick','fuck','fck','fack','scheiss','scheiß','shit','arschl','wichs','hurens','huren','fotze','schlampe','nutte','missgeburt','spast','bitch','cunt','asshole','bastard','motherf','retard','fagg','nigg','whore','slut','puta','mierd','gilipoll','putain','salop','encul','connard','connass','merde','caralh','porra','merda','vaffanc','cazzo','cazzi','stronz','troia','siktir','orospu','yarrak','amına'];
+const WORDS=['arsch','dick','pussy','wtf','stfu','kys','depp','idiot','penner','hure','cock','twat','fag','coño','pute','conne','piç','fdp','vsf'];
 const B='(?<![\\p{L}\\p{N}_])',E='(?![\\p{L}\\p{N}_])';
 const RX=[new RegExp(B+'(?:'+STEMS.join('|')+')[\\p{L}\\p{N}_]*','giu'),new RegExp(B+'(?:'+WORDS.join('|')+')'+E,'giu')];
 const LEET={'0':'o','1':'i','3':'e','4':'a','5':'s','7':'t','@':'a','$':'s'};

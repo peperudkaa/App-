@@ -28,18 +28,25 @@ fr:{title:'Notes',sub:'Ton carnet de code. Écris du code, exécute-le et garde 
  hint:'Astuce : Ctrl/Cmd + Entrée exécute le code.',offline:'Impossible de charger Python. Vérifie ta connexion.',noOut:'(aucune sortie)',max:'{n} notes au maximum.',htmlHint:'Le HTML s’affiche en aperçu et se met à jour à l’exécution.',
  welcome:'Bienvenue'}
 };
+for(const c in (window.LANG_PACKS||{}))if(window.LANG_PACKS[c].notes)L[c]=window.LANG_PACKS[c].notes;
 const LANGS={py:{n:'Python',file:'main.py',cmd:'python main.py',c:'#ffd166'},js:{n:'JavaScript',file:'main.js',cmd:'node main.js',c:'#5ef2c1'},html:{n:'HTML',file:'index.html',cmd:'open index.html',c:'#ff8f6b'}};
 const TPL={
  py:'# Python-Notiz\nname = input("Wie heißt du? ")\nprint("Hallo,", name + "!")\n\nfor i in range(3):\n    print("Countdown:", 3 - i)\nprint("Start! 🚀")\n',
  js:'// JavaScript-Notiz\nconst planeten = ["Merkur", "Venus", "Erde"];\nfor (const p of planeten) {\n  console.log("Anflug auf", p);\n}\nconsole.log("Anzahl:", planeten.length);\n',
  html:'<!doctype html>\n<html>\n<body style="background:#0b1030;color:#eaf3ff;font-family:sans-serif">\n  <h1>Hallo Weltall!</h1>\n  <p>Das ist meine erste Webseite.</p>\n  <button onclick="this.textContent=\'🚀 Gestartet\'">Start</button>\n</body>\n</html>\n'
 };
+const TPL_EN={
+ py:'# Python note\nname = input("What is your name? ")\nprint("Hello,", name + "!")\n\nfor i in range(3):\n    print("Countdown:", 3 - i)\nprint("Liftoff! 🚀")\n',
+ js:'// JavaScript note\nconst planets = ["Mercury", "Venus", "Earth"];\nfor (const p of planets) {\n  console.log("Approaching", p);\n}\nconsole.log("Count:", planets.length);\n',
+ html:'<!doctype html>\n<html>\n<body style="background:#0b1030;color:#eaf3ff;font-family:sans-serif">\n  <h1>Hello, space!</h1>\n  <p>This is my first web page.</p>\n  <button onclick="this.textContent=\'🚀 Launched\'">Start</button>\n</body>\n</html>\n'
+};
+const tpl=l=>((H.lang&&H.lang())==='de'?TPL:TPL_EN)[l];
 let H={},sel=null,runner=null,pyW=null,pyReady=false,runId=0,inputs=[],lastPrompt=null,saveT=null,modal=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tx=(k,v={})=>{const lg=(H.lang&&H.lang())||'de';let s=(L[lg]||L.en)[k]??L.de[k]??k;for(const x in v)s=s.replace('{'+x+'}',v[x]);return s};
 const st=()=>H.getState();
-function notes(){const S=st();if(!Array.isArray(S.notes)){S.notes=[{id:'n'+Date.now(),name:tx('welcome'),lang:'py',code:TPL.py,upd:Date.now()}];S.noteSel=S.notes[0].id;H.save()}return S.notes}
+function notes(){const S=st();if(!Array.isArray(S.notes)){S.notes=[{id:'n'+Date.now(),name:tx('welcome'),lang:'py',code:tpl('py'),upd:Date.now()}];S.noteSel=S.notes[0].id;H.save()}return S.notes}
 const cur=()=>notes().find(n=>n.id===st().noteSel)||notes()[0];
 
 /* ---------- Syntax-Hervorhebung (leichtgewichtig) ---------- */
@@ -251,7 +258,7 @@ function mount(hooks){
  });
  document.addEventListener('submit',e=>{if(e.target.id!=='nbForm')return;e.preventDefault();
   const lang=(document.querySelector('[data-nlang][aria-pressed="true"]')||{}).dataset?.nlang||'py';
-  const n={id:'n'+Date.now(),name:($('nbNewName').value.trim()||tx('untitled')).slice(0,40),lang,code:TPL[lang],upd:Date.now()};
+  const n={id:'n'+Date.now(),name:($('nbNewName').value.trim()||tx('untitled')).slice(0,40),lang,code:tpl(lang),upd:Date.now()};
   const S=st();notes().unshift(n);S.noteSel=n.id;H.save();closeM();render();setTimeout(()=>$('nbTa').focus(),50)});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal){e.stopPropagation();closeM()}},true);
  addEventListener('beforeunload',()=>{if(saveT)flush()});
