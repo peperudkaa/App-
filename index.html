@@ -152,7 +152,7 @@ main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:8px 16px
    <div class="hero px" id="hero"></div>
    <div class="strip" id="strip"></div>
    <div class="two">
-    <div><h2 class="sh" id="pathH"></h2><div class="path" id="path"></div></div>
+    <div><h2 class="sh" id="pathH"></h2><div class="chbar" id="chBar"></div><div class="path" id="path"></div></div>
     <aside><div class="card px" id="skillsCard"></div><div class="card px" id="nextCard"></div></aside>
    </div>
   </div>
@@ -446,6 +446,23 @@ body.calm *,body.calm *::before,body.calm *::after{animation:none!important;tran
 .nbpick{grid-template-columns:repeat(3,1fr)!important}.nbpick button[aria-pressed="true"]{border-color:var(--c)!important;background:color-mix(in srgb,var(--c) 18%,transparent)!important}
 @media(max-width:860px){.nb{grid-template-columns:minmax(0,1fr)}.nblist ul{display:flex;overflow-x:auto;max-height:none;padding-bottom:4px}.nblist li{flex:none;width:170px}.nbacts .nbhint{display:none}}
 @media(max-width:520px){.dk{font-size:12px}.dk .sp{height:20px}.nbcode{font-size:14px;height:clamp(220px,42vh,420px)}.nbgut{width:34px}.nbh .btn{width:100%}}
+/* Kapitel & Code-Übungen */
+.chbar{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.chbar[hidden]{display:none}
+.chb{position:relative;width:44px;height:40px;border:2px solid var(--line);background:rgba(3,6,20,.6);font:700 16px "VT323",monospace;color:var(--dim);overflow:hidden;cursor:pointer}
+.chb b{position:relative;z-index:1;font-size:20px}.chb i{position:absolute;left:0;bottom:0;height:4px;background:var(--c)}
+.chb.on{border-color:var(--c);color:var(--ice);box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 40%,transparent)}.chb.ok{color:var(--c)}.chb.lock{opacity:.55}
+.lcode{height:auto!important;min-height:160px;max-height:360px;border:2px solid var(--line);margin:10px 0 0}
+.lcode .nbwrap{min-height:156px}
+#wEd.lcode{height:clamp(170px,30vh,300px)!important}
+.wbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:8px 0}
+.wout{border:2px solid var(--line);background:#03050f;padding:10px 12px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#d9ffe9}
+.wout pre{margin:0;white-space:pre-wrap;word-break:break-word;font:inherit}.wout .err,.wout pre.err{color:#ff8fa8}.wout .dim{color:#5b6a9e;margin:0}.wout p{margin:0 0 6px}
+.wout.ok{border-color:var(--ok)}.wout.bad{border-color:var(--bad)}
+.wcmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}.wcmp span{display:block;font:12px "Atkinson Hyperlegible",sans-serif;color:var(--dim);margin-bottom:2px}.wcmp pre{background:#0b1030;padding:6px 8px;min-height:28px}
+.whint{color:var(--gold)!important;font-family:"Atkinson Hyperlegible",sans-serif;margin-top:8px!important}
+.wexp{margin:6px 0 0}
+.tin{width:100%;min-height:54px;margin-top:12px;padding:8px 14px;background:#060a1f;border:2px solid var(--line);color:#eaf3ff;font:20px/1.3 ui-monospace,Menlo,Consolas,monospace}.tin:focus{outline:none;border-color:var(--ok)}
+@media(max-width:520px){.wcmp{grid-template-columns:1fr}.chb{width:38px;height:36px}}
 nav.dock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10;display:flex;gap:6px;padding:6px;width:min(640px,calc(100% - 24px))}
 .dk{flex:1;min-height:58px;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:14px;font-weight:600;color:var(--dim)}
 .dk .sp{height:22px}
@@ -587,6 +604,7 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 
 <script src="i18n.js"></script>
 <script src="courses.js"></script>
+<script src="python.js"></script>
 <script src="avatar.js"></script>
 <script src="game.js"></script>
 <script src="config.js"></script>
@@ -695,7 +713,11 @@ const tierOf=id=>{const i=TIERS.findIndex(x=>x.includes(id));if(i>=0)return i+1;
 const KNOWN=()=>[...TIERS.flat().filter(id=>id!=='hw').map(id=>[id,tr(byId(id).name)]),...EXTRA.map(e=>[e[0],e[1]])];
 const knownName=id=>C.find(c=>c.id===id)?tr(byId(id).name):(EXTRA.find(e=>e[0]===id)||[0,id])[1];
 const complete=id=>(S.done[id]||[]).length>=byId(id).L.length;
-function maxTier(known=S.known){let m=1;for(const c of C)if(complete(c.id))m=Math.max(m,tierOf(c.id)+1);for(const id in known)m=Math.max(m,known[id]>=2?tierOf(id)+1:tierOf(id));return Math.min(TIERS.length,m)}
+const chDone=(c,ch)=>{const d=S.done[c.id]||[];return c.L.every((l,i)=>l.ch!==ch||d.includes(i))};
+const chLessons=(c,ch)=>c.L.map((l,i)=>({l,i})).filter(x=>x.l.ch===ch);
+const basics=id=>{const c=byId(id);if(!c.CH)return complete(id);let n=0;c.CH.forEach((_,k)=>{if(chDone(c,k))n++});return n>=Math.ceil(c.CH.length/2)};
+const lvStart=(c,k)=>{const i=c.L.findIndex(l=>l.lv>k);return i<0?c.L.length:i};
+function maxTier(known=S.known){let m=1;for(const c of C)if(basics(c.id))m=Math.max(m,tierOf(c.id)+1);for(const id in known)m=Math.max(m,known[id]>=2?tierOf(id)+1:tierOf(id));return Math.min(TIERS.length,m)}
 const isOpen=id=>tierOf(id)<=maxTier()||S.courses.includes(id);
 function recommend(){const m=maxTier();for(let n=m;n>=1;n--){const id=TIERS[n-1].find(id=>id!=='hw'&&!S.courses.includes(id)&&!(S.known[id]>=3));if(id)return id}return C.find(c=>!S.courses.includes(c.id))?.id||'py'}
 const tierName=n=>t('tier',{n})+' · '+t('tierN')[n-1];
@@ -827,8 +849,9 @@ function mission(){
  const rw=G.PLANET_REWARD[c.id],rwIt=rw&&G.COLLECT.find(x=>x.id===rw);
  $('crumb').innerHTML=`<button class="lnk" data-gal="1">${spr('planet')}${esc(t('galaxyT'))}</button><span>›</span><span>${esc(tierName(tn))}</span><span>›</span><b>${esc(tr(c.name))}</b>${cur>=0?`<span>›</span><span>${esc(t('missionN',{i:cur+1,n}))}</span>`:''}`;
  $('hero').style.setProperty('--c',c.c);
+ const vch=c.CH?(S.chViewC===c.id&&S.chView!=null&&S.chView<c.CH.length?S.chView:(cur>=0?c.L[cur].ch:c.CH.length-1)):null;
  if(cur>=0){const l=c.L[cur],last=cur===n-1;
-  $('hero').innerHTML=`<div class="hvis">${img(cPlanet(c))}<span class="hship">${shipSvg(S.ship)}</span></div><div class="hinfo"><p class="kind">&gt; ${esc(t('nextMission'))}</p><h1>${esc(tr(l.t))}</h1><p class="hsub">${esc(tr(c.name))} · ${esc(t('missionN',{i:cur+1,n}))} <em class="lvtag">${esc(t('lv'+l.lv))}</em></p><p class="hlearn">${esc(t('youLearn'))}: <b>${esc(tr(l.d))}</b></p><div class="hrew"><span>${spr('star')}~${18+l.Q.length*2} XP</span><span class="g">${spr('gem')}5–8</span>${last?`<span class="m">${spr('flag')}${esc(t('masteryRew'))}${rwIt?': '+esc(nm(rwIt)):''}</span>`:''}</div></div><div class="hgo"><button class="btn big" id="startBtn" data-l="${cur}">▶ ${esc(t('startMission'))}</button></div>`;
+  $('hero').innerHTML=`<div class="hvis">${img(cPlanet(c))}<span class="hship">${shipSvg(S.ship)}</span></div><div class="hinfo"><p class="kind">&gt; ${esc(t('nextMission'))}</p><h1>${esc(tr(l.t))}</h1><p class="hsub">${esc(tr(c.name))} · ${c.CH?esc(t('chapter',{n:l.ch+1})+': '+tr(c.CH[l.ch].t))+' · ':''}${esc(t('missionN',{i:cur+1,n}))} <em class="lvtag">${esc(t('lv'+l.lv))}</em></p><p class="hlearn">${esc(t('youLearn'))}: <b>${esc(tr(l.d))}</b></p><div class="hrew"><span>${spr('star')}~${18+l.Q.length*2} XP</span><span class="g">${spr('gem')}5–8</span>${last?`<span class="m">${spr('flag')}${esc(t('masteryRew'))}${rwIt?': '+esc(nm(rwIt)):''}</span>`:''}</div></div><div class="hgo"><button class="btn big" id="startBtn" data-l="${cur}">▶ ${esc(t('startMission'))}</button></div>`;
  }else{
   $('hero').innerHTML=`<div class="hvis">${img(cPlanet(c))}<span class="hcheck">${spr('check')}</span></div><div class="hinfo"><p class="kind">&gt; ${esc(t('mastered'))}</p><h1>${esc(tr(c.name))}</h1><p class="hlearn">${esc(t('masteredD'))}</p></div><div class="hgo"><button class="btn big" id="startBtn" data-gal="1">${esc(t('toGalaxy'))}</button></div>`;
  }
@@ -839,14 +862,16 @@ function mission(){
   +cell(t('goal'),`${dg}<small>/50 XP</small>`,dg>=50?t('goalDone'):t('goalLeft',{n:50-dg}),dg/50*100,'var(--sun)')
   +cell(t('streakL'),`${spr('flame')}${S.streak}`,t('streakSub'),null,'var(--sun)',`<div class="wk">${w}</div>`)
   +cell(t('planetProg'),`${done.length}<small>/${n}</small>`,tr(c.name),done.length/n*100,c.c);
- $('pathH').textContent=t('missionsOn',{p:tr(c.name)});
- drawPath(c,done,cur,rwIt);
- $('skillsCard').innerHTML=`<h2>${esc(t('skillsT'))}</h2><ul class="skills">${c.L.map((l,i)=>`<li class="${done.includes(i)?'ok':''}">${spr(done.includes(i)?'check':'lock')}<span>${esc(tr(l.d))}</span></li>`).join('')}</ul><p class="note">${esc(t('skillsAll',{n:allSkills().length}))}</p>`;
+ $('pathH').textContent=c.CH?t('chOf',{i:vch+1,n:c.CH.length})+': '+tr(c.CH[vch].t):t('missionsOn',{p:tr(c.name)});
+ $('chBar').hidden=!c.CH;
+ if(c.CH)$('chBar').innerHTML=c.CH.map((ch,k)=>{const ls=chLessons(c,k),dn=ls.filter(x=>done.includes(x.i)).length,lock=!dn&&!ls.some(x=>x.i===cur);return `<button class="chb px ${k===vch?'on':''} ${dn===ls.length?'ok':''} ${lock?'lock':''}" data-ch="${k}" style="--c:${c.c}" title="${esc(tr(ch.t))}"><b>${k+1}</b><i style="width:${dn/ls.length*100}%"></i></button>`}).join('');
+ drawPath(c,done,cur,rwIt,vch);
+ $('skillsCard').innerHTML=`<h2>${esc(t('skillsT'))}</h2><ul class="skills">${c.CH?c.CH.map((ch,k)=>{const ls=chLessons(c,k),dn=ls.filter(x=>done.includes(x.i)).length;return `<li class="${dn===ls.length?'ok':''}">${spr(dn===ls.length?'check':dn?'star':'lock')}<span>${esc(tr(ch.t))} <small class="muted">${dn}/${ls.length}</small></span></li>`}).join(''):c.L.map((l,i)=>`<li class="${done.includes(i)?'ok':''}">${spr(done.includes(i)?'check':'lock')}<span>${esc(tr(l.d))}</span></li>`).join('')}</ul><p class="note">${esc(t('skillsAll',{n:allSkills().length}))}</p>`;
  const nx=G.COLLECT.filter(x=>!has(x)).map(x=>({x,p:reqVal(x.req)/reqGoal(x.req)})).sort((a,b)=>b.p-a.p)[0];
  $('nextCard').innerHTML=nx?`<h2>${esc(t('nextUnlock'))}</h2><div class="nu"><span class="nuart k-${nx.x.kind}">${itemArt(nx.x,true)}</span><div><b>${esc(nm(nx.x))}</b><p class="muted">${esc(reqTxt(nx.x.req))}</p><div class="thin" style="--c:var(--gold)"><b style="width:${Math.min(100,nx.p*100)}%"></b></div></div></div><button class="lnk" data-col="1">${esc(t('toCollection'))} ›</button>`:'';
 }
-function drawPath(c,done,cur,rwIt){
- const items=[...c.L.map((l,i)=>({...l,i})),{mastery:1}],H=170,W=320,pts=items.map((_,i)=>[W/2+Math.sin(i*1.25)*90,70+i*H]);
+function drawPath(c,done,cur,rwIt,vch=null){
+ const all=c.L.map((l,i)=>({...l,i})),items=vch==null?[...all,{mastery:1}]:[...all.filter(x=>x.ch===vch),...(vch===c.CH.length-1?[{mastery:1}]:[])],H=170,W=320,pts=items.map((_,i)=>[W/2+Math.sin(i*1.25)*90,70+i*H]);
  let h=`<svg class="trail" viewBox="0 0 ${W} ${pts.length*H}" preserveAspectRatio="none" shape-rendering="crispEdges">`;
  for(let i=0;i<pts.length-1;i++){const[a,b]=pts[i],[e,f]=pts[i+1];for(let s=3;s<10;s++){const k=s/12;h+=`<rect x="${Math.round(a+(e-a)*k-3)}" y="${Math.round(b+(f-b)*k-3)}" width="6" height="6" fill="${i<cur||cur<0?c.c:'rgba(207,230,255,.7)'}"/>`}}
  h+='</svg>';
@@ -882,7 +907,7 @@ function galaxy(){
   p=`<div class="gph" style="--c:${sel.c}">${img(cPlanet(sel,!o))}<div><p class="kind">&gt; ${esc(tierName(tn))}</p><h2>${esc(tr(sel.name))}</h2><p class="muted">${esc(tr(sel.sub))}</p></div></div>
   <div class="gmeta"><span class="st ${status[0]}">${esc(status[1])}</span><span class="diff" title="${esc(t('diffL'))}">${esc(t('diffL'))} ${[1,2,3,4].map(k=>`<i class="${k<=tn?'on':''}"></i>`).join('')}</span></div>
   <div class="thin" style="--c:${sel.c}"><b style="width:${dn.length/n*100}%"></b></div><p class="note" style="margin:4px 0 12px">${esc(t('progressOf',{d:dn.length,n}))}</p>
-  <ol class="mlist">${sel.L.map((l,i)=>`<li class="${dn.includes(i)?'ok':''}">${spr(dn.includes(i)?'check':o?'star':'lock')}<span><b>${esc(tr(l.t))}</b><small>${esc(tr(l.d))}</small></span><em class="lvtag">${esc(t('lv'+l.lv))}</em></li>`).join('')}<li class="mrow ${ms?'ok':''}"><span class="mart k-${rwIt?rwIt.kind:'badge'}">${rwIt?itemArt(rwIt,!ms):badgeSvg('master',!ms)}</span><span><b>${esc(t('masteryT'))}</b><small>${esc(rwIt?nm(rwIt):t('masteryD'))}</small></span></li></ol>`;
+  <ol class="mlist">${sel.CH?sel.CH.map((ch,k)=>{const ls=chLessons(sel,k),d2=ls.filter(x=>dn.includes(x.i)).length,ok=d2===ls.length;return `<li class="${ok?'ok':''}">${spr(ok?'check':o?'star':'lock')}<span><b>${esc(t('chapter',{n:k+1}))}: ${esc(tr(ch.t))}</b><small>${esc(tr(ch.d))} · ${d2}/${ls.length}</small></span><em class="lvtag">${esc(t('lv'+ls[0].l.lv))}</em></li>`}).join(''):sel.L.map((l,i)=>`<li class="${dn.includes(i)?'ok':''}">${spr(dn.includes(i)?'check':o?'star':'lock')}<span><b>${esc(tr(l.t))}</b><small>${esc(tr(l.d))}</small></span><em class="lvtag">${esc(t('lv'+l.lv))}</em></li>`).join('')}<li class="mrow ${ms?'ok':''}"><span class="mart k-${rwIt?rwIt.kind:'badge'}">${rwIt?itemArt(rwIt,!ms):badgeSvg('master',!ms)}</span><span><b>${esc(t('masteryT'))}</b><small>${esc(rwIt?nm(rwIt):t('masteryD'))}</small></span></li></ol>`;
   if(!o)p+=`<p class="lockmsg">${spr('lock')} ${esc(t('tierLock',{n:tn-1}))}</p>`;
   else if(id===S.course)p+=`<button class="btn big" data-gm="1">▶ ${esc(ms?t('toTraining'):t('startMission'))}</button>`;
   else if(S.courses.includes(id))p+=`<button class="btn big" data-fly="${id}">${esc(t('flyTo'))}</button>`;
@@ -891,6 +916,7 @@ function galaxy(){
  $('gpanel').innerHTML=p;
 }
 $('v-learn').addEventListener('click',e=>{
+ const chb=e.target.closest('[data-ch]');if(chb){S.chView=+chb.dataset.ch;S.chViewC=S.course;save();mission();SND.card();return}
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.lt){S.lt=b.dataset.lt;save();return learn()}
  if(b.dataset.gal){S.lt='galaxy';S.gsel=S.course;save();return learn()}
@@ -1125,7 +1151,7 @@ function obNext(){
  if(ob.step<5){ob.step++;if(ob.step===5)ob.lvl=S.known[ob.course]?Math.min(2,S.known[ob.course]):undefined;return obDraw()}
  S.course=ob.course;S.name=S.name.trim();if(!S.courses.includes(ob.course))S.courses.push(ob.course);save();
  if(ob.lvl==='test'){$('ob').classList.remove('open');placement(ob.course,true);return}
- skipTo(ob.course,ob.lvl);finishOb();
+ skipTo(ob.course,lvStart(byId(ob.course),ob.lvl));finishOb();
 }
 function finishOb(){S.onboarded=true;S.view='learn';S.lt='mission';save();$('ob').classList.remove('open');show('learn');rain([course().c,'#ffffff','#ffd166','#8fc2ff'],80);SND.win();if(!S.toured)setTimeout(tourStart,1400)}
 function skipTo(cid,k){const d=S.done[cid]||(S.done[cid]=[]);for(let i=0;i<k;i++)if(!d.includes(i))d.push(i);save()}
@@ -1151,7 +1177,8 @@ function start(keys,color,meta){
 }
 function placement(cid,fromOb){
  const c=byId(cid),keys=[];
- c.L.forEach((l,li)=>shuf(l.Q.map((_,i)=>i)).slice(0,2).forEach(i=>keys.push(cid+':'+li+':'+i)));
+ if(c.CH){[1,2,3].forEach(lv=>{const pool=[];c.L.forEach((l,li)=>{if(l.lv===lv)l.Q.forEach((q,i)=>{if('cfo'.includes(q.k))pool.push(cid+':'+li+':'+i)})});shuf(pool).slice(0,3).forEach(k=>keys.push(k))})}
+ else c.L.forEach((l,li)=>shuf(l.Q.map((_,i)=>i)).slice(0,2).forEach(i=>keys.push(cid+':'+li+':'+i)));
  start(keys,c.c,{place:1,c:cid,fromOb,title:t('placeBtn')});
 }
 const q=()=>getQ(L.keys[L.queue[0]]);
@@ -1170,15 +1197,42 @@ function ask(){
  const Q=q(),key=L.keys[L.queue[0]];L.pick=null;L.built=[];L.state='ask';
  if(Q.k==='o')L.sh=shuf(Q.t);
  $('prog').style.width=(L.right/L.n*100)+'%';$('hp').textContent=L.hp;
- const kind=L.meta.place?t('placeK',{i:L.n-L.queue.length+1,n:L.n}):t({c:'kC',f:'kF',o:'kO'}[Q.k]);
- let h=`${tipBanner()}<p class="kind">${esc(kind)}</p><h3>${esc(tr(Q.q))}</h3>${L.meta.place?'':`<p class="how">${esc(t('how'+Q.k,{b:t('check')}))}</p>`}`;
+ const kk=Q.k==='w'&&Q.fix?'x':Q.k;
+ const kind=L.meta.place?t('placeK',{i:L.n-L.queue.length+1,n:L.n}):t({c:'kC',f:'kF',o:'kO',w:'kW',x:'kX',t:'kT'}[kk]);
+ let h=`${tipBanner()}<p class="kind">${esc(kind)}</p><h3>${esc(tr(Q.q))}</h3>${L.meta.place?'':`<p class="how">${esc(t('how'+kk,{b:t('check')}))}</p>`}`;
  if(Q.code){let s=esc(Q.code);if(Q.k==='f')s=s.replace('___','<span class="gap" id="gap">&nbsp;</span>');h+=`<pre class="code">${s}</pre>`}
- if(Q.k==='o')h+=`<div class="slot" id="slot"></div><div class="bank">${L.sh.map((x,i)=>`<button class="tok px" data-t="${i}">${esc(x)}</button>`).join('')}</div>`;
+ if(Q.k==='w'){L.wf=0;L.wShown=false;L.wBusy=false;
+  if(Q.out!=null&&Q.show!==false)h+=`<div class="out wexp"><span>${esc(t('wExp'))}</span>${esc(Q.out)}</div>`;
+  h+=`<div id="wEd"></div><div class="wbar"><button class="ghost px sm" id="wRun">▶ ${esc(t('wRun'))}</button><button class="lnk" id="wSave">${esc(t('wSave'))}</button><button class="lnk" id="wSol" hidden>${esc(t('wSol'))}</button></div><div class="wout" id="wOut" hidden></div>`}
+ else if(Q.k==='t')h+=`<input id="tIn" class="tin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${esc(t('tPh'))}" aria-label="${esc(t('tPh'))}">`;
+ else if(Q.k==='o')h+=`<div class="slot" id="slot"></div><div class="bank">${L.sh.map((x,i)=>`<button class="tok px" data-t="${i}">${esc(x)}</button>`).join('')}</div>`;
  else h+=`<div class="opts">${Q.o.map((o,i)=>`<button class="opt px" data-o="${i}" aria-pressed="false"><kbd>${i+1}</kbd><code>${esc(tr(o))}</code></button>`).join('')}</div>`;
  const XS=byId(key.split(':')[0]).L[+key.split(':')[1]].X;
  if(XS&&!L.meta.place)h+=`<details class="tip"><summary>${esc(t('tip'))}</summary>${XS.map(xHtml).join('')}</details>`;
  $('lbody').innerHTML=h;$('lfoot').className='lfoot';$('fb').innerHTML='';$('go').textContent=t('check');$('go').disabled=true;
  $('skip').hidden=!L.meta.place;$('skip').textContent=t('dunno');
+ if(Q.k==='w'&&window.Notes){Notes.warm();L.ed=Notes.attachEditor($('wEd'),{code:Q.start||'',lang:Q.lang||'py',onInput:v=>{if(!L.wBusy)$('go').disabled=!v.trim()},onRun:()=>{if(!$('go').disabled)$('go').click()}});$('go').disabled=!(Q.start||'').trim();setTimeout(()=>L.ed&&L.ed.focus(),60)}
+ if(Q.k==='t'){const i=$('tIn');i.addEventListener('input',()=>{$('go').disabled=!i.value.trim()});setTimeout(()=>i.focus({preventScroll:true}),60)}
+}
+const norm=s=>String(s).replace(/\r/g,'').split('\n').map(l=>l.trimEnd()).join('\n').trim();
+const normT=s=>norm(s).replace(/\s+/g,' ').replace(/^["']|["']$/g,'');
+async function wRun(test){
+ const Q=q(),code=L.ed.value,box=$('wOut');L.wBusy=true;$('go').disabled=true;$('wRun').disabled=true;
+ box.hidden=false;box.className='wout';box.innerHTML=`<p class="dim">${esc(t('wChecking'))}</p>`;
+ const res=await Notes.exec(Q.lang||'py',code+(test&&Q.test?'\n\n'+Q.test:''),Q.inputs||[]);
+ L.wBusy=false;$('wRun').disabled=false;$('go').disabled=!code.trim();if(L.state!=='ask')return null;
+ const outHtml=`${res.out?`<pre>${esc(res.out)}</pre>`:''}${res.err?`<pre class="err">${esc(res.err)}</pre>`:''}`;
+ if(!test){box.innerHTML=(outHtml||`<p class="dim">${esc(t('noOut'))}</p>`)+(res.timeout?`<p class="err">${esc(t('wTime'))}</p>`:'')+(res.need?`<p class="err">${esc(t('wNeed'))}</p>`:'');return null}
+ let why='';
+ if(res.timeout)why=t('wTime');else if(res.need)why=t('wNeed');
+ else if(res.err)why=(Q.test&&/AssertionError/.test(res.err)?t('wTest'):t('wErr'));
+ else if(Q.out!=null&&norm(res.out)!==norm(Q.out))why=t('wNo');
+ else{const miss=(Q.has||[]).find(x=>!code.includes(x));if(miss)why=t('wHas',{x:miss})}
+ if(!why){box.className='wout ok';box.innerHTML=outHtml;return true}
+ L.wf++;box.className='wout bad';
+ box.innerHTML=`<p class="err"><b>${esc(why)}</b></p>${Q.out!=null&&!res.err&&!res.timeout?`<div class="wcmp"><div><span>${esc(t('wExp'))}</span><pre>${esc(Q.out)}</pre></div><div><span>${esc(t('wGot'))}</span><pre>${esc(res.out||' ')}</pre></div></div>`:outHtml}${Q.hint?`<p class="whint">💡 ${esc(tr(Q.hint))}</p>`:''}`;
+ if(L.wf>=2&&Q.sol)$('wSol').hidden=false;
+ replay($('lbody'),'shake');SND.bad();return false;
 }
 function choose(i){
  if(L.state!=='ask')return;const Q=q();L.pick=i;
@@ -1194,15 +1248,19 @@ function tok(i,fromSlot){
  $('go').disabled=!L.built.length;
 }
 function check(skipped){
- const Q=q(),key=L.keys[L.queue[0]];L.tries++;
- const ok=!skipped&&(Q.k==='o'?L.built.map(x=>L.sh[x]).join(' ')===Q.a:L.pick===Q.a);
- L.state='fb';$('skip').hidden=true;document.querySelectorAll('.opt,.tok').forEach(b=>b.disabled=true);
- const right=Q.k==='o'?Q.a:tr(Q.o[Q.a]);
- const picked=Q.k==='o'?$('slot'):document.querySelector(`.opt[data-o="${L.pick}"]`);
- const correctEl=Q.k==='o'?null:document.querySelector(`.opt[data-o="${Q.a}"]`);
+ const Q=q(),key=L.keys[L.queue[0]];
+ if(Q.k==='w'&&!skipped&&!L.wPassed){if(L.wBusy)return;return wRun(true).then(r=>{if(r){L.wPassed=true;check()}})}
+ L.tries++;
+ const acc=Q.k==='t'?[].concat(Q.a).map(normT):null;
+ const ok=!skipped&&(Q.k==='w'?!!L.wPassed:Q.k==='t'?acc.includes(normT($('tIn').value)):Q.k==='o'?L.built.map(x=>L.sh[x]).join(' ')===Q.a:L.pick===Q.a);
+ L.wPassed=false;
+ L.state='fb';$('skip').hidden=true;document.querySelectorAll('.opt,.tok,#tIn,#wEd textarea,#wRun,#wSol').forEach(b=>b.disabled=true);
+ const right=Q.k==='o'?Q.a:Q.k==='t'?[].concat(Q.a)[0]:Q.k==='w'?'':tr(Q.o[Q.a]);
+ const picked=Q.k==='o'?$('slot'):Q.k==='t'?$('tIn'):Q.k==='w'?$('wEd'):document.querySelector(`.opt[data-o="${L.pick}"]`);
+ const correctEl=Q.k==='o'||Q.k==='t'||Q.k==='w'?null:document.querySelector(`.opt[data-o="${Q.a}"]`);
  if(ok){
-  L.right++;L.queue.shift();if(S.miss[key])S.fixed=(S.fixed||0)+1;delete S.miss[key];L.streak++;L.best=Math.max(L.best,L.streak);
-  let gain=0;if(!L.meta.place){gain=2+(L.streak>=3?1:0);L.xp+=gain}
+  L.right++;L.queue.shift();if(L.wShown){S.miss[key]=1}else{if(S.miss[key])S.fixed=(S.fixed||0)+1;delete S.miss[key]}L.streak++;L.best=Math.max(L.best,L.streak);
+  let gain=0;if(!L.meta.place&&!L.wShown){gain=(Q.k==='w'?4:2)+(L.streak>=3?1:0);L.xp+=gain}
   picked&&replay(picked,'good');
   const[x,y]=center(picked||$('go'));burst(x,y,GOOD,46);flash('green');SND.ok();
   if(gain)floatTxt(x,y,'+'+gain+' XP');
@@ -1216,7 +1274,7 @@ function check(skipped){
   if(picked)burst(...center(picked),BAD,18,.6);
  }
  const art=ok?`<span style="color:var(--ok)">${spr('check')}</span>`:`<span style="color:#ff9cbc">${spr('cross')}</span>`;
- const msg=ok?`<strong>${esc(L.meta.place?t('cheers')[3]:shuf(t('cheers'))[0])}</strong>${L.meta.place?'':`<p>${esc(tr(Q.e))}</p>`}`:`<strong>${esc(t('wrong'))}</strong><p>${esc(t('rightIs'))} <code>${esc(right)}</code>${L.meta.place?'':' · '+esc(tr(Q.e))}</p>`;
+ const msg=ok?`<strong>${esc(L.meta.place?t('cheers')[3]:L.wShown?t('wOkSol'):shuf(t('cheers'))[0])}</strong>${L.meta.place?'':`<p>${esc(tr(Q.e))}</p>`}`:`<strong>${esc(t('wrong'))}</strong><p>${esc(t('rightIs'))} <code>${esc(right)}</code>${L.meta.place?'':' · '+esc(tr(Q.e))}</p>`;
  $('fb').innerHTML=art+`<div>${msg}</div>`;$('lfoot').className='lfoot '+(ok?'ok':'bad');
  save();
  $('prog').style.width=((L.meta.place?L.n-L.queue.length:L.right)/L.n*100)+'%';
@@ -1224,8 +1282,8 @@ function check(skipped){
 }
 function next(){if(!L.meta.place&&L.hp<=0)return end(false);if(!L.queue.length)return L.meta.place?placeEnd():end(true);ask()}
 function placeEnd(){
- L.state='end';const c=byId(L.meta.c),s=L.right,k=s>=5?2:s>=3?1:0;
- skipTo(c.id,k);const l=c.L[k];
+ L.state='end';const c=byId(L.meta.c),s=L.right,k=s>=Math.ceil(L.n*5/6)?2:s>=Math.ceil(L.n/2)?1:0;
+ const si=lvStart(c,k);skipTo(c.id,si);const l=c.L[Math.min(si,c.L.length-1)];
  $('lbody').innerHTML=`<div class="end">${img(cPlanet(c))}<h3>${esc(t('placeT'))}</h3><p class="muted">${esc(t('placeD',{s,n:L.n}))}</p><div class="chips"><div class="chip px" style="color:${c.c}">${esc(tr(c.name))}<b>${esc(tr(l.t))}</b><span class="muted">${esc(t('lv'+l.lv))}</span></div></div></div>`;
  $('lfoot').className='lfoot';$('fb').innerHTML='';$('skip').hidden=true;$('go').textContent=t('go');$('go').disabled=false;$('prog').style.width='100%';
  rain([c.c,'#ffffff','#ffd166'],70);SND.win();
@@ -1334,7 +1392,11 @@ function tourDraw(){
 }
 $('ttip').addEventListener('click',e=>{if(e.target.id==='tSkip')return tourEnd();if(e.target.id==='tNext'){tStep++;tStep<TOUR.length?tourDraw():tourEnd()}});
 $('bReset').addEventListener('click',()=>{const l=S.lang,f=S.font,bg=S.big,cm=S.calm;S=fresh();S.lang=l;S.known={};S.owned=[];S.av=A.random((Math.random()*1e9)|0);S.got=G.COLLECT.filter(x=>x.req.k==='free').map(x=>x.id);S.stage=0;S.seenTier=1;S.font=f;S.big=bg;S.calm=cm;save();show('learn');obOpen()});
-$('lbody').addEventListener('click',e=>{const o=e.target.closest('[data-o]'),x=e.target.closest('[data-t]'),s=e.target.closest('[data-s]');if(o)choose(+o.dataset.o);else if(x)tok(+x.dataset.t);else if(s)tok(+s.dataset.s,true)});
+$('lbody').addEventListener('click',e=>{
+ if(e.target.closest('#wRun')&&L&&L.state==='ask'&&!L.wBusy)return wRun(false);
+ if(e.target.closest('#wSol')&&L&&L.state==='ask'){const Q=q();L.wShown=true;L.ed.value=Q.sol;$('go').disabled=false;$('wSol').hidden=true;return}
+ if(e.target.closest('#wSave')&&L&&L.ed&&window.Notes){const Q=q();Notes.saveCode(tr(L.meta.title||'Code'),Q.lang||'py',L.ed.value);const b=$('wSave');b.textContent='✓ '+t('wSaved');b.disabled=true;return}
+ const o=e.target.closest('[data-o]'),x=e.target.closest('[data-t]'),s=e.target.closest('[data-s]');if(o)choose(+o.dataset.o);else if(x)tok(+x.dataset.t);else if(s)tok(+s.dataset.s,true)});
 $('skip').addEventListener('click',()=>{if(L&&L.state==='ask')check(true)});
 $('go').addEventListener('click',()=>{if(!L)return;
  if(L.state==='ask')check();
@@ -1352,11 +1414,12 @@ addEventListener('keydown',e=>{
  if($('tour').classList.contains('on')){if(e.key==='Escape')tourEnd();return}
  if($('qconf').classList.contains('open')){if(e.key==='Escape')$('qconf').classList.remove('open');return}
  if(!L)return;if(e.key==='Escape')return askQuit();
- if(L.state==='ask'&&/^[1-4]$/.test(e.key)&&q().k!=='o')choose(+e.key-1);
- if(e.key==='Enter'&&!$('go').disabled&&document.activeElement!==$('go')){e.preventDefault();$('go').click()}
+ const ae=document.activeElement,typing=ae&&/^(TEXTAREA|INPUT)$/.test(ae.tagName);
+ if(L.state==='ask'&&!typing&&/^[1-4]$/.test(e.key)&&'cf'.includes(q().k))choose(+e.key-1);
+ if(e.key==='Enter'&&!$('go').disabled&&ae!==$('go')&&!(ae&&ae.tagName==='TEXTAREA')){e.preventDefault();$('go').click()}
 });
 
-i18n();show(['learn','train','rank','me'].includes(S.view)?S.view:'learn');
+i18n();show(['learn','train','notes','rank','me'].includes(S.view)?S.view:'learn');
 if(!S.onboarded)obOpen();
 
 /* ---------- Pixel-Weltall ---------- */

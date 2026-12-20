@@ -85,17 +85,48 @@ function render(){
 function paint(){const ta=$('nbTa');if(!ta)return;const n=cur();$('nbHl').innerHTML=hl(ta.value,n.lang);const lines=ta.value.split('\n').length;$('nbGut').innerHTML=Array.from({length:lines},(_,i)=>`<span>${i+1}</span>`).join('');$('nbHl').scrollTop=ta.scrollTop;$('nbGut').scrollTop=ta.scrollTop}
 function queueSave(){const s=$('nbSave');if(s)s.textContent=tx('saving');clearTimeout(saveT);saveT=setTimeout(flush,500)}
 function flush(){clearTimeout(saveT);saveT=null;const ta=$('nbTa');if(!ta)return;const n=cur();const v=ta.value.slice(0,MAX_CODE);if(n.code!==v||true){n.code=v;n.upd=Date.now()}H.save();const s=$('nbSave');if(s)s.textContent='✓ '+tx('saved')}
-function keys(e){
- const ta=e.target,n=cur(),ind=n.lang==='py'?'    ':'  ';
- if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();return run()}
- if(e.key==='Tab'){e.preventDefault();const s=ta.selectionStart,en=ta.selectionEnd,v=ta.value;
-  if(s===en&&!e.shiftKey){ins(ta,ind);return}
+function keys(e){edKeys(e,cur().lang,()=>{paint();queueSave()},run)}
+function edKeys(e,lang,changed,onRun){
+ const ta=e.target,ind=lang==='py'?'    ':'  ';
+ if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();e.stopPropagation();return onRun&&onRun()}
+ if(e.key==='Tab'){const s=ta.selectionStart,en=ta.selectionEnd,v=ta.value;
+  if(e.shiftKey&&s===en&&!/^\s/.test(v.slice(v.lastIndexOf('\n',s-1)+1)))return;
+  e.preventDefault();
+  if(s===en&&!e.shiftKey){ta.setRangeText(ind,s,en,'end');return changed()}
   const a=v.lastIndexOf('\n',s-1)+1,block=v.slice(a,en),nb=e.shiftKey?block.replace(new RegExp('^'+ind,'gm'),''):block.replace(/^/gm,ind);
-  ta.setRangeText(nb,a,en,'select');paint();queueSave();return}
- if(e.key==='Enter'&&!e.shiftKey){const s=ta.selectionStart,v=ta.value,a=v.lastIndexOf('\n',s-1)+1,line=v.slice(a,s),lead=line.match(/^\s*/)[0];
-  const more=n.lang==='py'?/:\s*$/.test(line):/[{(\[]\s*$/.test(line);e.preventDefault();ins(ta,'\n'+lead+(more?ind:''))}
+  ta.setRangeText(nb,a,en,'select');return changed()}
+ if(e.key==='Enter'&&!e.shiftKey&&!e.ctrlKey&&!e.metaKey){const s=ta.selectionStart,v=ta.value,a=v.lastIndexOf('\n',s-1)+1,line=v.slice(a,s),lead=line.match(/^\s*/)[0];
+  const more=lang==='py'?/:\s*$/.test(line):/[{(\[]\s*$/.test(line);e.preventDefault();e.stopPropagation();ta.setRangeText('\n'+lead+(more?ind:''),s,ta.selectionEnd,'end');changed()}
 }
-function ins(ta,s){ta.setRangeText(s,ta.selectionStart,ta.selectionEnd,'end');paint();queueSave()}
+/* Editor für Lektionen */
+function attachEditor(el,{code='',lang='py',onInput,onRun}){
+ el.classList.add('nbcode','lcode');
+ el.innerHTML=`<div class="nbgut" aria-hidden="true"></div><div class="nbwrap"><pre class="nbhl" aria-hidden="true"></pre><textarea spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off" aria-label="Code"></textarea></div>`;
+ const ta=el.querySelector('textarea'),pre=el.querySelector('.nbhl'),gut=el.querySelector('.nbgut');ta.value=code;
+ const pt=()=>{pre.innerHTML=hl(ta.value,lang);gut.innerHTML=Array.from({length:ta.value.split('\n').length},(_,i)=>`<span>${i+1}</span>`).join('');pre.scrollTop=ta.scrollTop;pre.scrollLeft=ta.scrollLeft;gut.scrollTop=ta.scrollTop};
+ const ch=()=>{pt();onInput&&onInput(ta.value)};
+ ta.addEventListener('input',ch);ta.addEventListener('scroll',()=>{pre.scrollTop=ta.scrollTop;pre.scrollLeft=ta.scrollLeft;gut.scrollTop=ta.scrollTop});
+ ta.addEventListener('keydown',e=>edKeys(e,lang,ch,onRun));pt();
+ return{get value(){return ta.value},set value(v){ta.value=v;ch()},focus:()=>ta.focus({preventScroll:true}),ta};
+}
+/* Code ausführen und Ergebnis zurückgeben (für Lektionen) */
+let exId=1e6;
+function exec(lang,code,inp=[]){
+ return new Promise(resolve=>{
+  const id=++exId,res={out:'',err:'',need:false,timeout:false};let fin=false,timer;
+  const done=()=>{if(fin)return;fin=true;clearTimeout(timer);resolve(res)};
+  const onMsg=d=>{if(d.id!==id)return;if(d.t==='out')res.out+=d.s;else if(d.t==='err')res.err+=d.s;else if(d.t==='need'){res.need=true;res.prompt=d.p;done()}else if(d.t==='done')done()};
+  if(lang==='js'){
+   const src=jsSrc(code,id,inp);const w=new Worker(URL.createObjectURL(new Blob([src],{type:'text/javascript'})));
+   w.onmessage=e=>{onMsg(e.data);if(fin)w.terminate()};w.onerror=e=>{e.preventDefault();res.err+=(e.message||'SyntaxError')+'\n';done();w.terminate()};
+   timer=setTimeout(()=>{res.timeout=true;w.terminate();done()},LIMIT_MS);return}
+  const w=pyWorker();const h=e=>{onMsg(e.data);if(fin)w.removeEventListener('message',h)};w.addEventListener('message',h);
+  const arm=()=>{timer=setTimeout(()=>{res.timeout=true;w.removeEventListener('message',h);w.terminate();pyW=null;done()},LIMIT_MS)};
+  if(pyReady)arm();else{const r=e=>{if(e.data.t==='ready'){w.removeEventListener('message',r);arm()}if(e.data.t==='fail'){res.err=tx('offline');done()}};w.addEventListener('message',r)}
+  w.postMessage({id,code,inputs:inp.slice()});
+ });
+}
+function warm(){try{pyWorker()}catch(e){}}
 
 /* ---------- Terminal ---------- */
 function term(){return $('nbOut')}
@@ -178,14 +209,7 @@ function runPy(code,id,onMsg,finish){
 }
 /* JavaScript im Worker */
 function runJs(code,id,onMsg,finish){
- const src=`const _in=${JSON.stringify(inputs)};let _i=0;const _id=${id};
-const fmt=v=>{if(typeof v==='string')return v;try{return JSON.stringify(v)??String(v)}catch(e){return String(v)}};
-const out=(t,a)=>postMessage({id:_id,t,s:a.map(fmt).join(' ')+'\\n'});
-console.log=(...a)=>out('out',a);console.info=console.log;console.warn=(...a)=>out('err',a);console.error=(...a)=>out('err',a);
-class NeedInput{constructor(p){this.p=p}}
-self.prompt=(q='')=>{postMessage({id:_id,t:'out',s:String(q)});if(_i<_in.length){const v=_in[_i++];postMessage({id:_id,t:'out',s:v+'\\n'});return v}throw new NeedInput(String(q))};
-self.alert=m=>out('out',[m]);
-(async()=>{try{await (async()=>{${'\n'}${code}${'\n'}})();postMessage({id:_id,t:'done'})}catch(e){if(e instanceof NeedInput)postMessage({id:_id,t:'need',p:e.p});else{postMessage({id:_id,t:'err',s:(e&&e.name?e.name+': '+e.message:String(e))+'\\n'});postMessage({id:_id,t:'done'})}}})();`;
+ const src=jsSrc(code,id,inputs);
  const url=URL.createObjectURL(new Blob([src],{type:'text/javascript'}));const w=new Worker(url);
  let ended=false;
  w.onmessage=e=>{const d=e.data;if(d.t==='done'||d.t==='need'){if(ended)return;ended=true;setTimeout(()=>w.terminate(),1500)}onMsg(d)};
@@ -193,6 +217,14 @@ self.alert=m=>out('out',[m]);
  runner={kill:()=>w.terminate()};
  runner.timer=setTimeout(()=>{if(runner&&!ended){const r=runner;runner=null;r.kill();finish('timeout')}},LIMIT_MS);
 }
+function jsSrc(code,id,inputs){return `const _in=${JSON.stringify(inputs)};let _i=0;const _id=${id};
+const fmt=v=>{if(typeof v==='string')return v;try{return JSON.stringify(v)??String(v)}catch(e){return String(v)}};
+const out=(t,a)=>postMessage({id:_id,t,s:a.map(fmt).join(' ')+'\\n'});
+console.log=(...a)=>out('out',a);console.info=console.log;console.warn=(...a)=>out('err',a);console.error=(...a)=>out('err',a);
+class NeedInput{constructor(p){this.p=p}}
+self.prompt=(q='')=>{postMessage({id:_id,t:'out',s:String(q)});if(_i<_in.length){const v=_in[_i++];postMessage({id:_id,t:'out',s:v+'\\n'});return v}throw new NeedInput(String(q))};
+self.alert=m=>out('out',[m]);
+(async()=>{try{await (async()=>{${'\n'}${code}${'\n'}})();postMessage({id:_id,t:'done'})}catch(e){if(e instanceof NeedInput)postMessage({id:_id,t:'need',p:e.p});else{postMessage({id:_id,t:'err',s:(e&&e.name?e.name+': '+e.message:String(e))+'\\n'});postMessage({id:_id,t:'done'})}}})();`}
 function preview(){const f=$('nbFrame');if(f)f.srcdoc=cur().code}
 
 /* ---------- Neue Notiz / Löschen ---------- */
@@ -225,6 +257,7 @@ function mount(hooks){
  addEventListener('beforeunload',()=>{if(saveT)flush()});
 }
 /* Für Lektionen: Code direkt als Notiz öffnen */
+function saveCode(name,lang,code){const S=st();const n={id:'n'+Date.now(),name:String(name).slice(0,40),lang,code,upd:Date.now()};notes().unshift(n);S.noteSel=n.id;H.save();return n}
 function openCode(name,lang,code){const S=st();const n={id:'n'+Date.now(),name:String(name).slice(0,40),lang,code,upd:Date.now()};notes().unshift(n);S.noteSel=n.id;H.save();H.go&&H.go()}
-window.Notes={mount,render,flush,openCode,leave:()=>{flush();}};
+window.Notes={mount,render,flush,openCode,saveCode,attachEditor,exec,warm,hl,leave:()=>{flush();}};
 })();
