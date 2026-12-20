@@ -38,3 +38,7 @@ Object.assign(window.T.de,{localNote:'Du kannst später ein kostenloses Konto er
 Object.assign(window.T.en,{localNote:'You can create a free account later to save your progress online.'});
 Object.assign(window.T.es,{localNote:'Más tarde puedes crear una cuenta gratis para guardar tu progreso en línea.'});
 Object.assign(window.T.fr,{localNote:'Tu pourras créer un compte gratuit plus tard pour sauvegarder ta progression en ligne.'});
+Object.assign(window.T.de,{notes:'Notizen'});
+Object.assign(window.T.en,{notes:'Notes'});
+Object.assign(window.T.es,{notes:'Notas'});
+Object.assign(window.T.fr,{notes:'Notes'});
