@@ -228,5 +228,5 @@ function mount(hooks){
  });
  render();loadProv();
 }
-window.Acct={get enabled(){return enabled},get user(){return user},get username(){return uname},mount,push,nudge,open,render};
+window.Acct={get sb(){return sb},get enabled(){return enabled},get user(){return user},get username(){return uname},mount,push,nudge,open,render};
 })();
