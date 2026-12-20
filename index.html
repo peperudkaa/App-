@@ -79,7 +79,7 @@ header{position:sticky;top:0;z-index:5;padding:12px 16px}
   <button class="acct px" id="acctBtn" hidden></button>
   <button class="help gearb" id="setBtn" aria-haspopup="dialog"></button>
   <button class="help" id="helpBtn" aria-label="?">?</button>
-  <select class="lang" id="langSel" aria-label="Sprache / Language"><option value="de">DE</option><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option></select>
+  <select class="lang" id="langSel" aria-label="Sprache / Language"></select>
  </div>
 </header>
 
@@ -247,7 +247,9 @@ body.calm *,body.calm *::before,body.calm *::after{animation:none!important;tran
 .tabs button[aria-pressed=true]{--hl:var(--gold);border-color:var(--gold);color:var(--gold)}
 .avsec{margin:0 0 16px}.avsec>p{margin:0 0 8px;color:var(--dim);font-size:15px;font-weight:700}
 .avrow{display:flex;flex-wrap:wrap;gap:8px}
-.sw{width:44px;height:44px;border:3px solid rgba(255,255,255,.25);padding:0;border-radius:0}.sw[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 3px var(--gold)}
+.sw{width:44px;height:44px;border:3px solid rgba(255,255,255,.25);padding:0;border-radius:0;position:relative}.sw.galaxy{background:linear-gradient(135deg,#6a4cff,#2a1a7a 50%,#ff7eb6)!important}
+.avopt{position:relative}.locked{opacity:.55}.locked svg{filter:grayscale(.7)}.avlk{position:absolute;right:2px;bottom:2px;width:18px;height:18px;background:#0b1030;display:grid;place-items:center}.avlk svg{width:12px!important;height:12px!important}
+.lktabs{margin:0 0 14px}@media(max-width:640px){.lktabs{flex-wrap:nowrap}.lktabs button{flex:1;padding:6px 4px;min-width:0;font-size:14px}}.sw[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 3px var(--gold)}
 .avopt{width:72px;height:72px;padding:4px}.avopt svg{width:100%;height:100%;display:block}.avopt[aria-pressed=true],.tog[aria-pressed=true]{--hl:var(--gold);border-color:var(--gold);--panel:rgba(255,209,102,.16)}
 .tog{min-height:44px;padding:6px 14px;font-weight:700}
 .shop{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
@@ -691,7 +693,7 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 <script>
 {
 const T=window.T,C=window.COURSES;
-const LANGS=[['de','Deutsch'],['en','English'],['es','Español'],['fr','Français']];
+const LANGS=window.UI_LANGS.map(l=>[l.code,l.name]);
 const STY={py:'bands',js:'craters',ts:'ring',java:'bands',go:'craters',rs:'ring',c:'craters',sql:'ring',hw:'bands',html:'ring',cs:'bands',scala:'ring',cpp:'craters'};
 const LEAGUE=[['Nova',142,'#ffd166'],['Kepler',118,'#5ef2c1'],['Vega',96,'#ff8fc8'],['Orion',71,'#9fb0ff'],['Lyra',48,'#ff9a4d'],['Sirius',33,'#c3a6ff'],['Atlas',19,'#7fe3ff'],['Juno',8,'#ffd166']];
 const BCOL=['#ffd166','#ff9a4d','#5ef2c1','#ff8fc8','#9fb0ff','#c3a6ff'];
@@ -779,8 +781,10 @@ const ava=(a,cls='ava')=>`<span class="${cls}">${A.svg(a)}</span>`;
 function applyUi(){document.body.classList.toggle('easy',S.font!=='pixel');document.body.classList.toggle('big',!!S.big);document.body.classList.toggle('calm',!!S.calm);still=sysStill||!!S.calm}
 applyUi();
 const save=()=>{S._ts=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(window.Acct)Acct.push()};
-const t=(k,v={})=>{let s=T[S.lang][k]??T.en[k]??k;if(typeof s==='string')for(const x in v)s=s.replace('{'+x+'}',v[x]);return s};
+const t=(k,v={})=>{let s=(T[S.lang]||T.en)[k]??T.en[k]??k;if(typeof s==='string')for(const x in v)s=s.replace('{'+x+'}',v[x]);return s};
 const tr=x=>Array.isArray(x)?x[S.lang==='de'?0:1]:x;
+/* Index der UI-Sprache für mehrsprachige Namenslisten (Reihenfolge wie window.UI_LANGS, fehlt ein Eintrag: Englisch) */
+const LN=()=>Math.max(0,window.UI_LANGS.findIndex(l=>l.code===S.lang));
 const byId=id=>C.find(c=>c.id===id)||C[0];
 const course=()=>byId(S.course);
 const getQ=k=>{const[c,l,i]=k.split(':');return byId(c).L[+l].Q[+i]};
@@ -856,6 +860,7 @@ $('stGem').insertAdjacentHTML('afterbegin',spr('gem'));
 $('hearts').insertAdjacentHTML('afterbegin',spr('heart'));
 $('dock').innerHTML=[['learn','planet'],['train','bolt'],['notes','note'],['rank','cup'],['me','astro']].map(([v,s])=>`<button class="dk" data-v="${v}">${spr(s,{Y:'rgba(0,0,0,.45)'})}<span data-i="${v}"></span></button>`).join('');
 
+$('langSel').innerHTML=window.UI_LANGS.map(l=>`<option value="${l.code}">${l.code.toUpperCase()}</option>`).join('');
 function i18n(){document.documentElement.lang=S.lang;$('langSel').value=S.lang;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t(e.dataset.i))}
 function setLang(l){S.lang=l;save();i18n();show(S.view);if(window.Acct)Acct.render();if($('ob').classList.contains('open'))obDraw();if($('sheet').classList.contains('open'))sheetDraw()}
 function head(){
@@ -874,7 +879,7 @@ const botLv=n=>1+hashStr(n+'lv')%8;
 const botAva=(n,Lv,cls='ava')=>`<span class="${cls}">${A.svg(A.random(hashStr(n),true),stageOf(Lv||botLv(n)))}</span>`;
 const missionsDone=()=>C.reduce((s,c)=>s+(S.done[c.id]||[]).length,0);
 const masteredN=()=>C.filter(c=>complete(c.id)).length;
-const nm=it=>it.n[S.lang==='de'?0:1];
+const nm=it=>{const A2=it.kind==='acc'&&A.ITEMS.find(x=>x.id===it.id);return A2?A.name(A2,LN()):it.n[LN()]||it.n[1]};
 function reqVal(r){return({free:1,missions:missionsDone(),perfect:S.perfect||0,streak:S.streak||0,level:lvl(S.xp).L,tier:maxTier(),planet:r.k==='planet'&&complete(r.v)?1:0,mastered:masteredN(),courses:S.courses.length,duels:S.duels||0,duelsWon:S.duelsWon||0,tourWins:S.tourWins||0,rivalWins:S.rivalWins||0,fixed:S.fixed||0,xp:S.xp})[r.k]||0}
 const reqGoal=r=>r.k==='planet'||r.k==='free'?1:r.v;
 const has=it=>reqVal(it.req)>=reqGoal(it.req);
@@ -897,6 +902,8 @@ function collectRewards(){
  const st=myStage();if(S.stage==null)S.stage=st;if(st>S.stage){out.push({k:'evo',s:st});S.stage=st}
  const mt=maxTier();if(S.seenTier==null)S.seenTier=mt;if(mt>S.seenTier){for(let n=S.seenTier+1;n<=mt;n++)out.push({k:'tier',n});S.seenTier=mt}
  for(const it of G.COLLECT)if(has(it)&&!S.got.includes(it.id)){S.got.push(it.id);if(it.req.k!=='free')out.push({k:'item',id:it.id})}
+ if(!Array.isArray(S.gotLooks))S.gotLooks=Object.keys(A.LOCKS).filter(k=>has({req:A.LOCKS[k]}));
+ else for(const k of Object.keys(A.LOCKS))if(!S.gotLooks.includes(k)&&has({req:A.LOCKS[k]})){S.gotLooks.push(k);out.push({k:'look',key:k})}
  save();return out;
 }
 let rewFx=0;
@@ -908,11 +915,13 @@ function rewNext(){
  if(r.k==='evo'){kind=t('evoT');art=`<span class="rbig">${A.svg(S.av,r.s)}</span>`;title=t('stages')[r.s];sub=t('evoD');cols=['#c3a6ff','#ffd166','#ffffff'];SND.lv()}
  if(r.k==='tier'){kind=t('tierFound');art=`<span class="rplanets">${TIERS[r.n-1].map(id=>img(cPlanet(byId(id)))).join('')}</span>`;title=tierName(r.n);sub=TIERS[r.n-1].map(id=>tr(byId(id).name)).join(' · ');SND.win()}
  if(r.k==='item'){const it=G.COLLECT.find(c=>c.id===r.id);kind=t('newItem');art=`<span class="rbig k-${it.kind}">${itemArt(it)}</span>`;title=nm(it);sub=t('kind_'+it.kind)+' · '+reqTxt(it.req);if(it.kind==='ship'||it.kind==='pet')act=`<button class="ghost px" id="rewEq" data-k="${it.kind}" data-id="${it.id}">${esc(t('equip'))}</button>`;SND.win()}
+ if(r.k==='look'){const[lk,lv]=r.key.split(':'),nv=['col','hcol','ecol'].includes(lk)?+lv:lv,pre={...S.av,[lk]:nv};if(lk==='hcol'&&(!S.av.hair||S.av.hair==='none'))pre.hair='short';kind=t('newLook');art=`<span class="rbig">${A.svg(pre)}</span>`;title=t({col:'pColor',hcol:'pHcol',ecol:'pEcol',hair:'pHair',pat:'pPat'}[lk]);sub=reqTxt(A.LOCKS[r.key]);act=`<button class="ghost px" id="rewLook" data-look="${r.key}">${esc(t('tryIt'))}</button>`;SND.win()}
  $('rewIn').innerHTML=`<p class="kind" style="--c:var(--gold)">&gt; ${esc(kind)}</p><div class="rcard">${art}</div><h2>${esc(title)}</h2><p class="big">${esc(sub)}</p><div class="btns">${act}<button class="btn" id="rewGo">${esc(RQ.length?t('next'):t('close'))}</button></div>${RQ.length?`<p class="note">${esc(t('moreRew',{n:RQ.length}))}</p>`:''}`;
  $('rew').classList.add('open');replay($('rewIn').querySelector('.rcard'),'flip');$('rewGo').focus();
  if(!rewFx){rewFx=1;rain(cols,90);setTimeout(()=>rewFx=0,2500)}setTimeout(()=>burst(innerWidth/2,innerHeight*.4,cols,40,1.2),150);
 }
-$('rewIn').addEventListener('click',e=>{if(e.target.closest('#rewGo'))return rewNext();const b=e.target.closest('#rewEq');if(b){S[b.dataset.k]=b.dataset.id;save();b.textContent=t('equipped');b.disabled=true;SND.card()}});
+$('rewIn').addEventListener('click',e=>{if(e.target.closest('#rewGo'))return rewNext();const b=e.target.closest('#rewEq');if(b){S[b.dataset.k]=b.dataset.id;save();b.textContent=t('equipped');b.disabled=true;SND.card()}
+ const lb=e.target.closest('#rewLook');if(lb){const[lk,lv]=lb.dataset.look.split(':');S.av={...A.base(),...S.av};S.av[lk]=['col','hcol','ecol'].includes(lk)?+lv:lv;if(lk==='hcol'&&S.av.hair==='none')S.av.hair='short';save();lb.textContent=t('equipped');lb.disabled=true;SND.card()}});
 
 /* ---------- Lernen: Mission & Galaxie ---------- */
 function stats(){head()}
@@ -1229,7 +1238,7 @@ function collection(){
  $('collN').textContent=t('collCount',{a:S.got.length,b:G.COLLECT.length});
  $('collTabs').innerHTML=[['ship','kinds_ship'],['pet','kinds_pet'],['badge','kinds_badge'],['acc','kinds_acc']].map(([k,l])=>{const all=G.COLLECT.filter(x=>x.kind===k),got=all.filter(has).length;return `<button class="px" data-ct="${k}" aria-pressed="${ct===k}">${esc(t(l))} <small>${k==='acc'?'':got+'/'+all.length}</small></button>`}).join('');
  let h='';
- if(ct==='acc'){h=A.ITEMS.map(it=>{const ea=G.COLLECT.find(c=>c.id===it.id),own=ea?has(ea):S.owned.includes(it.id);return `<div class="ctile px ${own?'':'off'}"><span class="cart k-acc">${A.svg({...S.av,wear:{cloth:null,head:null,face:null,ride:null,[it.slot]:it.id}},0)}</span><b>${esc(it.n[LN()])}</b><small>${esc(own?t('owned'):ea?reqTxt(ea.req):t('priceL',{n:it.p}))}</small>${own?'':ea?`<div class="thin" style="--c:var(--gold)"><b style="width:${Math.min(100,reqVal(ea.req)/reqGoal(ea.req)*100)}%"></b></div>`:`<button class="ghost px" data-av="shop">${esc(t('avShop'))}</button>`}</div>`}).join('')}
+ if(ct==='acc'){h=A.ITEMS.map(it=>{const ea=G.COLLECT.find(c=>c.id===it.id),own=ea?has(ea):S.owned.includes(it.id);return `<div class="ctile px ${own?'':'off'}"><span class="cart k-acc">${A.svg({...S.av,wear:{cloth:null,head:null,face:null,ride:null,[it.slot]:it.id}},0)}</span><b>${esc(A.name(it,LN()))}</b><small>${esc(own?t('owned'):ea?reqTxt(ea.req):t('priceL',{n:it.p}))}</small>${own?'':ea?`<div class="thin" style="--c:var(--gold)"><b style="width:${Math.min(100,reqVal(ea.req)/reqGoal(ea.req)*100)}%"></b></div>`:`<button class="ghost px" data-av="shop">${esc(t('avShop'))}</button>`}</div>`}).join('')}
  else h=G.COLLECT.filter(x=>x.kind===ct).map(it=>{const ok=has(it),eq=(ct==='ship'&&S.ship===it.id)||(ct==='pet'&&S.pet===it.id);return `<div class="ctile px ${ok?'':'off'} ${eq?'eq':''}"><span class="cart k-${ct}">${itemArt(it,!ok)}</span><b>${esc(ok?nm(it):'???')}</b><small>${esc(reqTxt(it.req))}</small>${ok?(ct==='ship'||ct==='pet'?`<button class="${eq?'ghost':'btn'} px" data-eq="${ct}:${it.id}" ${eq?'disabled':''}>${esc(eq?t('equipped'):t('equip'))}</button>`:''):`<div class="thin" style="--c:var(--gold)"><b style="width:${Math.min(100,reqVal(it.req)/reqGoal(it.req)*100)}%"></b></div><small class="pg">${Math.min(reqVal(it.req),reqGoal(it.req))} / ${reqGoal(it.req)}</small>`}</div>`}).join('');
  $('cgrid').innerHTML=h;
 }
@@ -1486,17 +1495,32 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-plus]');if
 $('helpBtn').addEventListener('click',()=>{if(L)return;sheetClose();show('learn');tourStart()});
 
 /* ---------- Alien-Avatar & Shop ---------- */
-const LN=()=>({de:0,en:1,es:2,fr:3})[S.lang]||0;
+let lookTab='body';
+const avLock=(k,v)=>{const r=A.LOCKS[k+':'+v];return r&&!has({req:r})?r:null};
 function looksHtml(d){
- const opt=(k,v,lbl)=>`<button class="px avopt" data-av="${k}:${v}" aria-pressed="${d[k]===v}" aria-label="${esc(lbl+' '+v)}">${A.svg({...d,[k]:v,wear:{...d.wear,ride:null}})}</button>`;
- const sw=(k,cols)=>cols.map((c,i)=>`<button class="sw" style="background:${c}" data-av="${k}:${i}" aria-pressed="${d[k]===i}" aria-label="${esc(t(k==='col'?'pColor':'pAcc'))} ${i+1}"></button>`).join('');
+ d={...A.base(),...d,wear:{...A.base().wear,...d.wear}};
+ const lockB=r=>r?`<span class="avlk">${spr('lock')}</span>`:'';
+ const crop={hair:'3 -3 32 32',brows:'8 4 22 18',eyes:'8 4 22 18',mouth:'8 6 22 18',beard:'6 6 26 20'};
+ const opt=(k,v,lbl,i)=>{const r=avLock(k,v);let g=A.svg({...d,[k]:v,wear:{...d.wear,ride:null,...(k==='hair'?{head:null}:{})}});if(crop[k])g=g.replace(/viewBox="[^"]*"/,`viewBox="${crop[k]}"`);return `<button class="px avopt ${r?'locked':''}" data-av="${k}:${v}" aria-pressed="${d[k]===v}" ${r?`aria-disabled="true" title="${esc(reqTxt(r))}"`:''} aria-label="${esc(lbl+' '+(i+1)+(r?' · '+reqTxt(r):''))}">${g}${lockB(r)}</button>`};
+ const sw=(k,cols,lbl)=>cols.map((c,i)=>{const r=avLock(k,i);return `<button class="sw ${r?'locked':''} ${k==='hcol'&&i===13?'galaxy':''}" style="background:${c}" data-av="${k}:${i}" aria-pressed="${d[k]===i}" ${r?`aria-disabled="true" title="${esc(reqTxt(r))}"`:''} aria-label="${esc(lbl+' '+(i+1)+(r?' · '+reqTxt(r):''))}">${lockB(r)}</button>`}).join('');
  const sec=(lbl,inner)=>`<div class="avsec"><p>${esc(lbl)}</p><div class="avrow">${inner}</div></div>`;
- return sec(t('pColor'),sw('col',A.COLS))+sec(t('pHead'),A.PARTS.head.map(v=>opt('head',v,t('pHead'))).join(''))+sec(t('pEyes'),A.PARTS.eyes.map(v=>opt('eyes',v,t('pEyes'))).join(''))+sec(t('pMouth'),A.PARTS.mouth.map(v=>opt('mouth',v,t('pMouth'))).join(''))+sec(t('pAnt'),A.PARTS.ant.map(v=>opt('ant',v,t('pAnt'))).join(''))+sec(t('pAcc'),sw('acc',A.ACC))+sec(t('pExtra'),[['cheeks','cheeks'],['spots','spots']].map(([k,l])=>`<button class="px tog" data-av="${k}:t" aria-pressed="${!!d[k]}">${esc(t(l))}</button>`).join(''));
+ const opts=(k,lbl)=>sec(t(lbl),A.PARTS[k].map((v,i)=>opt(k,v,t(lbl),i)).join(''));
+ const tog=list=>list.map(([k,l])=>`<button class="px tog" data-av="${k}:t" aria-pressed="${!!d[k]}">${esc(t(l))}</button>`).join('');
+ const tabs=[['body','lkBody'],['face','lkFace'],['hair','lkHair'],['out','lkOut']].map(([k,l])=>`<button class="px" data-lk="${k}" aria-pressed="${lookTab===k}">${esc(t(l))}</button>`).join('');
+ let h='';
+ if(lookTab==='body')h=sec(t('pColor'),sw('col',A.COLS,t('pColor')))+opts('head','pHead')+opts('ant','pAnt')+sec(t('pAcc'),sw('acc',A.ACC,t('pAcc')))+opts('pat','pPat')+sec(t('pExtra'),tog([['spots','spots']]));
+ if(lookTab==='face')h=opts('eyes','pEyes')+sec(t('pEcol'),sw('ecol',A.ECOLS,t('pEcol')))+opts('brows','pBrows')+opts('mouth','pMouth')+opts('beard','pBeard')+sec(t('pExtra'),tog([['cheeks','cheeks'],['freckles','freckles']]));
+ if(lookTab==='hair')h=opts('hair','pHair')+sec(t('pHcol'),sw('hcol',A.HAIR,t('pHcol')));
+ if(lookTab==='out')h=opts('top','pTop')+sec(t('pTcol'),sw('tcol',A.TCOLS,t('pTcol')))+`<p class="note">${esc(t('outHint'))}</p>`;
+ return `<div class="tabs lktabs" role="tablist">${tabs}</div>`+h;
 }
 function applyAv(d,b){
+ if(b.dataset.lk){lookTab=b.dataset.lk;return true}
  if(b.dataset.rand){const w=d.wear;Object.assign(d,A.random((Math.random()*1e9)|0));d.wear=w;return true}
- if(!b.dataset.av)return false;const[k,v]=b.dataset.av.split(':');
- if(v==='t')d[k]=!d[k];else if(k==='col'||k==='acc')d[k]=+v;else d[k]=v;return true;
+ if(!b.dataset.av||!b.dataset.av.includes(':'))return false;const[k,v]=b.dataset.av.split(':');
+ const nv=['col','acc','hcol','ecol','tcol'].includes(k)?+v:v;
+ if(v!=='t'&&avLock(k,nv)){const[x,y]=center(b);floatTxt(x,y,t('lockedBy',{r:reqTxt(A.LOCKS[k+':'+nv])}),'#ffd166');return false}
+ if(v==='t')d[k]=!d[k];else d[k]=nv;return true;
 }
 let draft=null,avTab='look',dShip=null,dPet=null;
 function avOpen(tab){draft=JSON.parse(JSON.stringify(S.av));dShip=S.ship;dPet=S.pet||null;avTab=tab;$('avm').classList.add('open');avDraw()}
@@ -1506,12 +1530,12 @@ function avDraw(){
  let body='';
  if(avTab==='look')body=looksHtml(draft);
  const owns=it=>{const ea=G.COLLECT.find(c=>c.id===it.id);return ea?has(ea):S.owned.includes(it.id)};
- if(avTab==='locker'){const secs=['cloth','head','face','ride'].map(slot=>{const its=A.ITEMS.filter(i=>i.slot===slot&&owns(i));if(!its.length)return'';return `<div class="avsec"><p>${esc(t('slot_'+slot))}</p><div class="shop">${its.map(it=>{const worn=draft.wear[slot]===it.id;return `<div class="item px ${worn?'worn':''}">${ava({...draft,wear:{...draft.wear,[slot]:it.id}})}<b>${esc(it.n[LN()])}</b>${worn?`<button class="ghost px" data-off="${slot}">${esc(t('takeOff'))}</button>`:`<button class="btn" data-on="${slot}:${it.id}">${esc(t('wear'))}</button>`}</div>`}).join('')}</div></div>`}).join('');
+ if(avTab==='locker'){const secs=['cloth','head','face','ride'].map(slot=>{const its=A.ITEMS.filter(i=>i.slot===slot&&owns(i));if(!its.length)return'';return `<div class="avsec"><p>${esc(t('slot_'+slot))}</p><div class="shop">${its.map(it=>{const worn=draft.wear[slot]===it.id;return `<div class="item px ${worn?'worn':''}">${ava({...draft,wear:{...draft.wear,[slot]:it.id}})}<b>${esc(A.name(it,LN()))}</b>${worn?`<button class="ghost px" data-off="${slot}">${esc(t('takeOff'))}</button>`:`<button class="btn" data-on="${slot}:${it.id}">${esc(t('wear'))}</button>`}</div>`}).join('')}</div></div>`}).join('');
   const gear=['ship','pet'].map(k=>{const its=G.COLLECT.filter(x=>x.kind===k&&has(x));if(!its.length)return'';return `<div class="avsec"><p>${esc(t('kinds_'+k))}</p><div class="shop">${its.map(it=>{const eq=(k==='ship'?dShip:dPet)===it.id;return `<div class="item px ${eq?'worn':''}"><span class="cart k-${k}">${itemArt(it,false)}</span><b>${esc(nm(it))}</b>${eq?(k==='pet'?`<button class="ghost px" data-gear="pet:">${esc(t('takeOff'))}</button>`:`<button class="ghost px" disabled>${esc(t('equipped'))}</button>`):`<button class="btn" data-gear="${k}:${it.id}">${esc(t('equip'))}</button>`}</div>`}).join('')}</div></div>`}).join('');
   body=`<p class="muted" style="margin:0 0 12px">${esc(t('lockerHint'))}</p>`+(secs+gear||`<p class="muted">${esc(t('lockerEmpty'))}</p><button class="btn" data-tab="shop">${esc(t('avShop'))}</button>`)}
  if(avTab==='shop'){const secs=['cloth','head','face','ride'].map(slot=>{const its=A.ITEMS.filter(i=>i.slot===slot&&!owns(i));if(!its.length)return'';return `<div class="avsec"><p>${esc(t('slot_'+slot))}</p><div class="shop">${its.map(it=>{const ea=G.COLLECT.find(c=>c.id===it.id);
    const btn=ea?`<button class="btn" disabled>${spr('lock')} ${esc(reqTxt(ea.req))}</button>`:(S.stones>=it.p?`<button class="btn gembtn" data-buy="${it.id}">${spr('gem')} ${it.p} · ${esc(t('buy'))}</button>`:`<button class="btn" disabled>${spr('gem')} ${esc(t('needMore',{n:it.p-S.stones}))}</button>`);
-   return `<div class="item px">${ava({...draft,wear:{...draft.wear,[slot]:it.id}})}<b>${esc(it.n[LN()])}</b>${btn}</div>`}).join('')}</div></div>`}).join('');
+   return `<div class="item px">${ava({...draft,wear:{...draft.wear,[slot]:it.id}})}<b>${esc(A.name(it,LN()))}</b>${btn}</div>`}).join('')}</div></div>`}).join('');
   body=`<p class="muted" style="margin:0 0 12px">${esc(t('shopHint'))}</p>`+(secs||`<p class="muted">${esc(t('shopAllOwned'))}</p>`)}
  if(avTab==='stones')body=`<div class="avsec"><p>${esc(t('earnT'))}</p><ul class="earn">${t('earnL').map(x=>`<li>${spr('gem')} ${esc(x)}</li>`).join('')}</ul></div><div class="avsec"><p>${esc(t('packT'))}</p><p class="note" style="margin:0 0 10px">${esc(t('packD'))}</p><div class="shop">${[[100,'0,99 €'],[550,'4,99 €'],[1200,'9,99 €']].map(([n,pr])=>`<div class="item px"><span class="gembig">${spr('gem')}</span><b>${n} ${esc(t('tabStones'))}</b><button class="ghost px" disabled>${pr} · ${esc(t('soon'))}</button></div>`).join('')}</div></div>`;
  const sc=$('avm').scrollTop;
@@ -1527,7 +1551,7 @@ $('avIn').addEventListener('click',e=>{
  if(b.dataset.on){const[sl,id]=b.dataset.on.split(':');draft.wear[sl]=id;SND.card();return avDraw()}
  if(b.dataset.off){draft.wear[b.dataset.off]=null;return avDraw()}
  if(b.dataset.gear){const[k,id]=b.dataset.gear.split(':');if(k==='ship')dShip=id;else dPet=id||null;SND.card();return avDraw()}
- if(b.dataset.buy){const it=A.ITEMS.find(i=>i.id===b.dataset.buy);if(S.stones<it.p)return;const[x,y]=center(b);S.stones-=it.p;S.owned.push(it.id);draft.wear[it.slot]=it.id;save();head();burst(x,y,['#5ddcff','#ffd166','#ffffff'],40);floatTxt(x,y,t('bought',{x:it.n[LN()]}),'#5ddcff');SND.win();return avDraw()}
+ if(b.dataset.buy){const it=A.ITEMS.find(i=>i.id===b.dataset.buy);if(S.stones<it.p)return;const[x,y]=center(b);S.stones-=it.p;S.owned.push(it.id);draft.wear[it.slot]=it.id;save();head();burst(x,y,['#5ddcff','#ffd166','#ffffff'],40);floatTxt(x,y,t('bought',{x:A.name(it,LN())}),'#5ddcff');SND.win();return avDraw()}
 });
 $('avX').addEventListener('click',avClose);
 

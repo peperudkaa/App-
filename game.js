@@ -70,7 +70,13 @@ const COLLECT=[
  {id:'rival',kind:'badge',req:{k:'rivalWins',v:1},n:['Rivale besiegt','Rival beaten']},
  {id:'champ',kind:'badge',req:{k:'tourWins',v:1},n:['Turniersieger','Tournament champion']},
  {id:'crown',kind:'acc',req:{k:'tourWins',v:1},n:['Krone','Crown']},
- {id:'cape',kind:'acc',req:{k:'mastered',v:2},n:['Heldenumhang','Hero cape']}
+ {id:'cape',kind:'acc',req:{k:'mastered',v:2},n:['Heldenumhang','Hero cape']},
+ {id:'headphones',kind:'acc',req:{k:'missions',v:5},n:['Kopfhörer','Headphones']},
+ {id:'labcoat',kind:'acc',req:{k:'planet',v:'hw'},n:['Laborkittel','Lab coat']},
+ {id:'wizard',kind:'acc',req:{k:'planet',v:'py'},n:['Zauberhut','Wizard hat']},
+ {id:'halo',kind:'acc',req:{k:'perfect',v:10},n:['Heiligenschein','Halo']},
+ {id:'visor',kind:'acc',req:{k:'fixed',v:10},n:['Cyber-Visier','Cyber visor']},
+ {id:'rocket',kind:'acc',req:{k:'tier',v:3},n:['Rakete','Rocket']}
 ];
 /* Exploration: Belohnung für das Meistern eines Planeten */
 const PLANET_REWARD={py:'pyth',html:'arrow',hw:'robo',js:'nebula'};

@@ -153,6 +153,7 @@ function render(){
 
 function mount(hooks){
  H=hooks;
+ try{render()}catch(e){}
  document.addEventListener('submit',e=>{if(e.target.id!=='frF')return;e.preventDefault();add($('frIn').value)});
  document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||!b.closest('[data-social]'))return;
