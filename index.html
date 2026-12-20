@@ -54,7 +54,7 @@ h1,h2,h3{text-shadow:0 0 12px rgba(127,182,255,.55)}
 <style>
 header{position:sticky;top:0;z-index:5;padding:12px 16px}
 .hbar{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:8px 10px 8px 14px}
-.logo{font-weight:700;font-size:24px;display:flex;align-items:center;gap:10px;text-shadow:0 0 12px rgba(127,182,255,.6)}
+.logo{color:inherit;text-decoration:none;cursor:pointer;font-weight:700;font-size:24px;display:flex;align-items:center;gap:10px;text-shadow:0 0 12px rgba(127,182,255,.6)}
 .logo .sp{height:28px}
 .logo b{color:var(--sun)}
 .cur{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 12px 4px 6px;margin-right:auto;border:2px solid var(--line);background:rgba(10,16,46,.6);font-weight:700}
@@ -71,7 +71,7 @@ header{position:sticky;top:0;z-index:5;padding:12px 16px}
 </style>
 <header>
  <div class="hbar px">
-  <div class="logo" id="logo"><span>Orbit<b>code</b></span></div>
+  <a class="logo" id="logo" href="./" aria-label="Orbitcode"><span>Orbit<b>code</b></span></a>
   <button class="cur" id="curBtn" aria-haspopup="dialog"></button>
   <div class="stat fire" id="stFire" title="Streak"><span id="sStreak">0</span></div>
   <div class="stat gem" id="stGem"><span id="sGem">0</span></div>
@@ -857,6 +857,7 @@ function replay(el,cls){el.classList.remove(cls);void el.offsetWidth;el.classLis
 
 /* ---------- Grundgerüst ---------- */
 $('logo').insertAdjacentHTML('afterbegin',spr('rocket'));
+$('logo').addEventListener('click',e=>{e.preventDefault();if(typeof L!=='undefined'&&L)return;if(typeof D!=='undefined'&&D)return;if(!S.onboarded)return show('home');S.lt='mission';save();show('learn');scrollTo({top:0,behavior:'auto'})});
 $('stFire').insertAdjacentHTML('afterbegin',spr('flame'));
 $('stXp').insertAdjacentHTML('afterbegin',spr('star'));
 $('stGem').insertAdjacentHTML('afterbegin',spr('gem'));
