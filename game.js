@@ -34,7 +34,7 @@ const PETS={
  jelly:[['...BBBBBB...','..BLLBBBBB..','.BBLBBBBBBB.','.BBKBBBBKBB.','.BBBBBBBBBB.','.B.B.B.B.B..','.B..B.B..B..','..B.B..B.B..'],P('#c3a6ff','#8467c9','#f0e8ff')],
  bugsy:[['....KK......','...K..K.....','..KKKKKK....','.RRKRRKRR...','RRKRRKRRRR..','RKRRKRRKRR..','.RRRKRRRR...','..K.K..K....'],P('#ff5c8a','#b83a5c','#ffb3c6')]
 };
-const BADGE_ART={first:['#5ef2c1','check'],streak3:['#ff9a4d','flame'],flawless:['#ffd166','star'],polyglot:['#ff8fc8','planet'],hwbuff:['#9fb0ff','bolt'],xp100:['#ffd166','star'],explorer:['#8fc2ff','flag'],pioneer:['#c3a6ff','flag'],legend:['#ffd166','rocket'],duel:['#5ef2c1','cup'],champ:['#ffb347','cup'],rival:['#ff5c8a','bolt'],master:['#7ee081','check'],polymath:['#c3a6ff','planet']};
+const BADGE_ART={skill1:['#5ef2c1','gear'],skill5:['#8fc2ff','gear'],sure3:['#ffd166','check'],review10:['#5ddcff','bolt'],chal1:['#ff9a4d','cup'],first:['#5ef2c1','check'],streak3:['#ff9a4d','flame'],flawless:['#ffd166','star'],polyglot:['#ff8fc8','planet'],hwbuff:['#9fb0ff','bolt'],xp100:['#ffd166','star'],explorer:['#8fc2ff','flag'],pioneer:['#c3a6ff','flag'],legend:['#ffd166','rocket'],duel:['#5ef2c1','cup'],champ:['#ffb347','cup'],rival:['#ff5c8a','bolt'],master:['#7ee081','check'],polymath:['#c3a6ff','planet']};
 
 /* ---------- Sammlung ----------
    req: k = missions | perfect | streak | level | tier | planet | mastered | courses | duels | duelsWon | tourWins | rivalWins | fixed | xp | free */
@@ -69,6 +69,11 @@ const COLLECT=[
  {id:'duel',kind:'badge',req:{k:'duels',v:1},n:['Erstes Duell','First duel','Primer duelo','Premier duel','Primeiro duelo','Primo duello','İlk düello']},
  {id:'rival',kind:'badge',req:{k:'rivalWins',v:1},n:['Rivale besiegt','Rival beaten','Rival vencido','Rival battu','Rival derrotado','Rivale battuto','Rakip yenildi']},
  {id:'champ',kind:'badge',req:{k:'tourWins',v:1},n:['Turniersieger','Tournament champion','Campeón del torneo','Champion du tournoi','Campeão do torneio','Campione del torneo','Turnuva şampiyonu']},
+ {id:'skill1',kind:'badge',req:{k:'skBasic',v:1},n:['Erste Fähigkeit','First skill','Primera habilidad','Première compétence','Primeira habilidade','Prima abilità','İlk beceri']},
+ {id:'skill5',kind:'badge',req:{k:'skBasic',v:5},n:['Vielseitig','All-rounder','Polivalente','Polyvalent','Versátil','Versatile','Çok yönlü']},
+ {id:'sure3',kind:'badge',req:{k:'skMaster',v:3},n:['Sattelfest','Rock solid','A prueba de todo','Solide comme un roc','Firme como rocha','Solido come una roccia','Kaya gibi sağlam']},
+ {id:'review10',kind:'badge',req:{k:'reviews',v:10},n:['Gedächtnisprofi','Memory pro','Memoria de acero','Pro de la mémoire','Memória de aço','Memoria di ferro','Hafıza ustası']},
+ {id:'chal1',kind:'badge',req:{k:'chal',v:1},n:['Herausforderer','Challenger','Retador','Challenger','Desafiante','Sfidante','Meydan okuyan']},
  {id:'crown',kind:'acc',req:{k:'tourWins',v:1},n:['Krone','Crown']},
  {id:'cape',kind:'acc',req:{k:'mastered',v:2},n:['Heldenumhang','Hero cape']},
  {id:'headphones',kind:'acc',req:{k:'missions',v:5},n:['Kopfhörer','Headphones']},
