@@ -279,6 +279,23 @@ const L=[
   {k:'w',q:['Baue die Klasse Logbuch fertig: notiere(text) speichert Einträge, anzahl() gibt die Anzahl zurück, ausgeben() gibt jeden Eintrag als „Tag N: TEXT“ aus (N ab 1).','Finish the class Logbuch: notiere(text) stores entries, anzahl() returns the count, ausgeben() prints every entry as “Tag N: TEXT” (N from 1).'],start:'class Logbuch:\n    def __init__(self):\n        self.eintraege = []\n\n    def notiere(self, text):\n        self.eintraege.append(text)\n\n    def anzahl(self):\n        pass\n\n    def ausgeben(self):\n        pass\n\n\nlog = Logbuch()\nlog.notiere("Start von der Erde")\nlog.notiere("Landung auf dem Mond")\nlog.notiere("Rückflug")\nprint(log.anzahl())\nlog.ausgeben()\n',out:'3\nTag 1: Start von der Erde\nTag 2: Landung auf dem Mond\nTag 3: Rückflug',test:'l2 = Logbuch()\nassert l2.anzahl() == 0',has:['def anzahl','def ausgeben'],sol:'class Logbuch:\n    def __init__(self):\n        self.eintraege = []\n\n    def notiere(self, text):\n        self.eintraege.append(text)\n\n    def anzahl(self):\n        return len(self.eintraege)\n\n    def ausgeben(self):\n        for i, text in enumerate(self.eintraege, start=1):\n            print(f"Tag {i}: {text}")\n\n\nlog = Logbuch()\nlog.notiere("Start von der Erde")\nlog.notiere("Landung auf dem Mond")\nlog.notiere("Rückflug")\nprint(log.anzahl())\nlog.ausgeben()',hint:['enumerate(self.eintraege, start=1) liefert Nummer und Text.','enumerate(self.eintraege, start=1) gives number and text.'],e:['Du hast ein komplettes kleines Programm gebaut! 🚀','You built a complete little program! 🚀']},
   {k:'w',q:['Bonus: Schreib suche(woerter, buchstabe), die alle Wörter zurückgibt, die mit dem Buchstaben beginnen (Groß/klein egal).','Bonus: write suche(woerter, buchstabe) that returns all words starting with the letter (case-insensitive).'],start:'def suche(woerter, buchstabe):\n    \n\nprint(suche(["Mars", "Merkur", "Venus", "mond"], "m"))\n',out:"['Mars', 'Merkur', 'mond']",test:'assert suche(["Io"], "x") == []\nassert suche(["Erde"], "E") == ["Erde"]',has:['return'],sol:'def suche(woerter, buchstabe):\n    return [w for w in woerter if w.lower().startswith(buchstabe.lower())]\n\nprint(suche(["Mars", "Merkur", "Venus", "mond"], "m"))',hint:['w.lower().startswith(buchstabe.lower())','w.lower().startswith(buchstabe.lower())'],e:['startswith() prüft den Anfang eines Textes. Gratulation, du hast den Python-Planeten gemeistert!','startswith() checks how a string begins. Congratulations, you have mastered planet Python!']}]}
 ];
+/* Lernziele der Code-Aufgaben ("lektion:frage"). Geprüft per Syntaxbaum (codecheck.js), nicht per Textsuche.
+   Variablen- und Funktionsnamen werden nur verlangt, wenn die Aufgabe sie nennt. */
+const NEED={
+ '1:4':['var:name+use:name'],'2:4':['use:speed+use:stunden'],'2:5':['op:FloorDiv+op:Mod|call:divmod'],
+ '3:4':['call:input'],'3:5':['call:input','call:int|call:float'],'4:4':['var:ok+use:ok','compare'],
+ '5:4':['if','else'],'6:3':['elif'],'7:3':['and'],'8:3':['while'],'9:3':['for'],'9:4':['loop'],
+ '10:3':['loop'],'10:4':['loop','if|comp_if'],'11:3':['break'],'12:3':['var:planeten+use:planeten','list'],
+ '13:3':['loop','meth:append|meth:extend|meth:insert|op:Add'],'14:3':['loop'],'15:4':['in'],
+ '16:3':['meth:strip|meth:lstrip+meth:rstrip','meth:lower|meth:casefold'],'17:3':['meth:split'],
+ '17:4':['meth:split','meth:join|star_print'],'18:3':['revslice|loop'],'18:4':['loop'],'19:3':['loop'],
+ '20:3':['func:trennlinie','call2:trennlinie'],'21:3':['func:flaeche','return'],'21:4':['func:ist_gerade','return'],
+ '22:3':['func:begruessung','return'],'23:2':['func:maximum','loop','return','!call:max'],
+ '23:3':['func:zaehle_vokale','return'],'24:3':['var:planet+use:planet','dict'],
+ '25:3':['loop|call:Counter|meth:Counter','dict|call:Counter|meth:Counter'],'25:4':['loop'],'26:3':['set'],'27:3':['comp_if'],
+ '28:3':['func:sicher_teilen','try'],'29:3':['class:Planet'],'30:2':['func:einzahlen','func:abheben'],
+ '31:1':['func:anzahl','func:ausgeben'],'31:2':['func:suche','return']};
+L.forEach((l,li)=>l.Q.forEach((Q,qi)=>{if(Q.k!=='w')return;const n=NEED[li+':'+qi];if(n)Q.need=n;delete Q.has}));
 const py=window.COURSES.find(c=>c.id==='py');
 if(py){py.L=L;py.CH=CH;py.sub=['Der freundliche Einstiegsplanet · 8 Kapitel','The friendly starter planet · 8 chapters']}
 })();

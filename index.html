@@ -475,6 +475,7 @@ body.calm *,body.calm *::before,body.calm *::after{animation:none!important;tran
 .wout pre{margin:0;white-space:pre-wrap;word-break:break-word;font:inherit}.wout .err,.wout pre.err{color:#ff8fa8}.wout .dim{color:#5b6a9e;margin:0}.wout p{margin:0 0 6px}
 .wout.ok{border-color:var(--ok)}.wout.bad{border-color:var(--bad)}
 .wcmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}.wcmp span{display:block;font:12px "Atkinson Hyperlegible",sans-serif;color:var(--dim);margin-bottom:2px}.wcmp pre{background:#0b1030;padding:6px 8px;min-height:28px}
+.wreq{font-size:.9em;margin:6px 0 10px;color:var(--ink)}.wreq span{color:var(--dim)}.wout .wok{color:var(--ok);font-family:"Atkinson Hyperlegible",sans-serif;margin-top:8px}.wsolc summary{cursor:pointer;color:var(--dim);font-family:"Atkinson Hyperlegible",sans-serif}.wsolc pre{background:#0b1030;padding:6px 8px;margin-top:4px}
 .whint{color:var(--gold)!important;font-family:"Atkinson Hyperlegible",sans-serif;margin-top:8px!important}
 .wexp{margin:6px 0 0}
 .tin{width:100%;min-height:54px;margin-top:12px;padding:8px 14px;background:#060a1f;border:2px solid var(--line);color:#eaf3ff;font:20px/1.3 ui-monospace,Menlo,Consolas,monospace}.tin:focus{outline:none;border-color:var(--ok)}
@@ -720,6 +721,7 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 <script src="account.js"></script>
 <script src="social.js"></script>
 <script src="notes.js"></script>
+<script src="codecheck.js"></script>
 <script>
 {
 const T=window.T,C=window.COURSES;
@@ -1470,6 +1472,7 @@ function ask(){
  if(Q.k==='w'){L.wf=0;L.wShown=false;L.wBusy=false;
   if(Q.out!=null&&Q.show!==false)h+=`<div class="out wexp"><span>${esc(t('wExp'))}</span>${esc(Q.out)}</div>`;
   const sst=skOf(key)?skillInfo(skOf(key)).st:0;L.wSolAfter=L.meta.chal?99:sst>=2?3:sst===0?1:2;L.wHintFirst=sst>=2?2:1;
+  h+=reqLine(Q);
   if(Q.hint&&sst===0&&!L.meta.chal&&!L.meta.review)h+=`<p class="whint">💡 ${esc(tr(Q.hint))}</p>`;
   h+=`<div id="wEd"></div><div class="wbar"><button class="ghost px sm" id="wRun">▶ ${esc(t('wRun'))}</button><button class="lnk" id="wSave">${esc(t('wSave'))}</button><button class="lnk" id="wSol" hidden>${esc(t('wSol'))}</button></div><div class="wout" id="wOut" hidden></div>`}
  else if(Q.k==='t')h+=`<input id="tIn" class="tin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${esc(t('tPh'))}" aria-label="${esc(t('tPh'))}">`;
@@ -1483,22 +1486,45 @@ function ask(){
  if(Q.k==='t'){const i=$('tIn');i.addEventListener('input',()=>{$('go').disabled=!i.value.trim()});setTimeout(()=>i.focus({preventScroll:true}),60)}
 }
 const norm=s=>String(s).replace(/\r/g,'').split('\n').map(l=>l.trimEnd()).join('\n').trim();
-const normT=s=>norm(s).replace(/\s+/g,' ').replace(/^["']|["']$/g,'');
+const normT=s=>norm(s).replace(/\s+/g,' ').replace(/^["']|["']$/g,'').replace(/"/g,"'");
+/* Lernziele lesbar machen: "loop", "func:flaeche", "a|b" (oder), "a+b" (und), "!x" (ohne) */
+const OPS={FloorDiv:'//',Mod:'%',Add:'+',Sub:'-',Mult:'*',Div:'/',Pow:'**',Gt:'>',Lt:'<',GtE:'>=',LtE:'<=',Eq:'==',NotEq:'!='};
+function reqTok(x){if(x.startsWith('!'))return t('req_no',{x:reqTok(x.slice(1))});const i=x.indexOf(':');if(i<0)return t('req_'+x);const k=x.slice(0,i),n=x.slice(i+1);return t('req_'+k,{x:k==='op'?(OPS[n]||n):n})}
+const reqLabel=r=>r.split('|').map(a=>{const ts=a.split('+');return ts.filter(x=>!(x.startsWith('use:')&&ts.includes('var:'+x.slice(4)))).map(reqTok).join(t('reqAnd'))}).join(t('reqOr'));
+function reqLine(Q){
+ const it=[...(Q.out!=null?[t('req_out')]:[]),...(Q.test?[t('req_test')]:[]),...(Q.need||[]).map(reqLabel)];
+ return it.length?`<p class="wreq">🎯 <b>${esc(t('reqT'))}:</b> ${it.map(esc).join(' · ')}<br><span>${esc(t('reqFree'))}</span></p>`:'';
+}
+const SOLF=new Map();
+async function solFacts(Q){if(!SOLF.has(Q))SOLF.set(Q,await CodeCheck.facts(Q.sol));return SOLF.get(Q)}
 async function wRun(test){
  const Q=q(),code=L.ed.value,box=$('wOut');L.wBusy=true;$('go').disabled=true;$('wRun').disabled=true;
  box.hidden=false;box.className='wout';box.innerHTML=`<p class="dim">${esc(t('wChecking'))}</p>`;
+ const done=()=>{L.wBusy=false;$('wRun').disabled=false;$('go').disabled=!code.trim()};
  const res=await Notes.exec(Q.lang||'py',code+(test&&Q.test?'\n\n'+Q.test:''),Q.inputs||[]);
- L.wBusy=false;$('wRun').disabled=false;$('go').disabled=!code.trim();if(L.state!=='ask')return null;
+ if(L.state!=='ask'){L.wBusy=false;return null}
  const outHtml=`${res.out?`<pre>${esc(res.out)}</pre>`:''}${res.err?`<pre class="err">${esc(res.err)}</pre>`:''}`;
- if(!test){box.innerHTML=(outHtml||`<p class="dim">${esc(t('noOut'))}</p>`)+(res.timeout?`<p class="err">${esc(t('wTime'))}</p>`:'')+(res.need?`<p class="err">${esc(t('wNeed'))}</p>`:'');return null}
- let why='';
+ if(!test){done();box.innerHTML=(outHtml||`<p class="dim">${esc(t('noOut'))}</p>`)+(res.timeout?`<p class="err">${esc(t('wTime'))}</p>`:'')+(res.need?`<p class="err">${esc(t('wNeed'))}</p>`:'');return null}
+ /* 1) läuft der Code?  2) stimmt die Ausgabe (tolerant)?  3) laufen die Tests?  4) ist das Lernziel im Syntaxbaum erkennbar? */
+ let why='',reqMiss=false,F=null;
  if(res.timeout)why=t('wTime');else if(res.need)why=t('wNeed');
  else if(res.err)why=(Q.test&&/AssertionError/.test(res.err)?t('wTest'):t('wErr'));
- else if(Q.out!=null&&norm(res.out)!==norm(Q.out))why=t('wNo');
- else{const miss=(Q.has||[]).find(x=>!code.includes(x));if(miss)why=t('wHas',{x:miss})}
- if(!why){box.className='wout ok';box.innerHTML=outHtml;return true}
- L.wf++;box.className='wout bad';
- box.innerHTML=`<p class="err"><b>${esc(why)}</b></p>${Q.out!=null&&!res.err&&!res.timeout?`<div class="wcmp"><div><span>${esc(t('wExp'))}</span><pre>${esc(Q.out)}</pre></div><div><span>${esc(t('wGot'))}</span><pre>${esc(res.out||' ')}</pre></div></div>`:outHtml}${friendlyErr(res.err)?`<p class="whint">🛈 <b>${esc(t('exWhat'))}</b> ${esc(friendlyErr(res.err))}</p>`:''}${Q.hint&&!L.meta.chal&&L.wf>=L.wHintFirst?`<p class="whint">💡 ${esc(tr(Q.hint))}</p>`:''}`;
+ else if(Q.out!=null&&!CodeCheck.outEq(res.out,Q.out))why=t('wNo');
+ else if(Q.need&&Q.need.length){
+  const ck=await CodeCheck.checkNeed(Q,code);if(L.state!=='ask'){L.wBusy=false;return null}
+  F=ck.F;if(ck.miss){reqMiss=true;why=ck.miss.startsWith('!')?t('wReqNot',{x:reqTok(ck.miss.slice(1))}):t('wReqMiss',{x:reqLabel(ck.miss)})}
+ }
+ if(!why){
+  let extra='';
+  if(Q.sol&&!L.wShown&&(Q.lang||'py')==='py'&&CodeCheck.normCode(code)!==CodeCheck.normCode(Q.sol)){
+   const[F1,F2]=await Promise.all([F||CodeCheck.facts(code),solFacts(Q)]);
+   const alt=Array.isArray(F1)&&Array.isArray(F2)&&!CodeCheck.sameApproach(F1,F2);
+   extra=`<p class="wok">✓ ${esc(t(alt?'wAlt':'wOwn'))}</p><details class="wsolc"><summary>${esc(t('wSolCmp'))}</summary><pre>${esc(Q.sol)}</pre></details>`;
+  }
+  if(L.state!=='ask'){L.wBusy=false;return null}
+  done();box.className='wout ok';box.innerHTML=outHtml+extra;return true}
+ done();L.wf++;box.className='wout bad';
+ box.innerHTML=`<p class="err"><b>${esc(why)}</b></p>${Q.out!=null&&!res.err&&!res.timeout&&!reqMiss?`<div class="wcmp"><div><span>${esc(t('wExp'))}</span><pre>${esc(Q.out)}</pre></div><div><span>${esc(t('wGot'))}</span><pre>${esc(res.out||' ')}</pre></div></div>`:outHtml}${friendlyErr(res.err)?`<p class="whint">🛈 <b>${esc(t('exWhat'))}</b> ${esc(friendlyErr(res.err))}</p>`:''}${Q.hint&&!L.meta.chal&&L.wf>=L.wHintFirst?`<p class="whint">💡 ${esc(tr(Q.hint))}</p>`:''}`;
  if(L.wf>=L.wSolAfter&&Q.sol)$('wSol').hidden=false;
  replay($('lbody'),'shake');SND.bad();return false;
 }
