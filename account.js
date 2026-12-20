@@ -3,7 +3,7 @@
 const CFG=window.ORBIT_CONFIG||{};
 const enabled=!!(CFG.supabaseUrl&&CFG.supabaseKey&&window.supabase);
 const L={
-de:{acct:'Konto',login:'Anmelden',signup:'Konto erstellen',logout:'Abmelden',email:'E-Mail',pw:'Passwort',pw2:'Neues Passwort',pwHint:'Mindestens 8 Zeichen',
+de:{orL:'oder',withP:'Weiter mit {p}',acct:'Konto',login:'Anmelden',signup:'Konto erstellen',logout:'Abmelden',email:'E-Mail',pw:'Passwort',pw2:'Neues Passwort',pwHint:'Mindestens 8 Zeichen',
  haveAcc:'Du hast schon ein Konto?',noAcc:'Noch kein Konto?',forgot:'Passwort vergessen?',sendLink:'Link senden',back:'Zurück',
  signupD:'Mit einem Konto wird dein Fortschritt online gespeichert. So hast du ihn auf jedem Gerät.',loginD:'Melde dich an, um deinen gespeicherten Fortschritt zu laden.',
  nudgeT:'Sichere deinen Fortschritt',nudgeD:'Erstelle ein kostenloses Konto. Dann geht nichts verloren und du kannst auf jedem Gerät weiterlernen.',later:'Später',
@@ -16,7 +16,7 @@ de:{acct:'Konto',login:'Anmelden',signup:'Konto erstellen',logout:'Abmelden',ema
  delT:'Konto wirklich löschen?',delD:'Dein Konto und dein gesamter Fortschritt werden endgültig gelöscht. Das kann nicht rückgängig gemacht werden.',delType:'Tippe LÖSCHEN zur Bestätigung',delWord:'LÖSCHEN',delGo:'Endgültig löschen',cancel:'Abbrechen',
  logoutT:'Abmelden?',logoutD:'Dein Fortschritt bleibt in deinem Konto gespeichert. Auf diesem Gerät startest du danach als Gast.',
  e_cred:'E-Mail oder Passwort stimmt nicht.',e_conf:'Bitte bestätige zuerst deine E-Mail-Adresse (Link im Postfach).',e_exists:'Zu dieser E-Mail gibt es schon ein Konto. Melde dich an.',e_rate:'Zu viele Versuche. Bitte warte kurz.',e_pw:'Das Passwort braucht mindestens 8 Zeichen.',e_mail:'Bitte gib eine gültige E-Mail ein.',e_net:'Keine Verbindung. Bitte versuch es noch einmal.'},
-en:{acct:'Account',login:'Log in',signup:'Create account',logout:'Log out',email:'Email',pw:'Password',pw2:'New password',pwHint:'At least 8 characters',
+en:{orL:'or',withP:'Continue with {p}',acct:'Account',login:'Log in',signup:'Create account',logout:'Log out',email:'Email',pw:'Password',pw2:'New password',pwHint:'At least 8 characters',
  haveAcc:'Already have an account?',noAcc:'No account yet?',forgot:'Forgot password?',sendLink:'Send link',back:'Back',
  signupD:'With an account your progress is saved online, so you have it on every device.',loginD:'Log in to load your saved progress.',
  nudgeT:'Save your progress',nudgeD:'Create a free account so nothing gets lost and you can keep learning on any device.',later:'Later',
@@ -29,7 +29,7 @@ en:{acct:'Account',login:'Log in',signup:'Create account',logout:'Log out',email
  delT:'Really delete your account?',delD:'Your account and all your progress will be permanently deleted. This cannot be undone.',delType:'Type DELETE to confirm',delWord:'DELETE',delGo:'Delete forever',cancel:'Cancel',
  logoutT:'Log out?',logoutD:'Your progress stays saved in your account. On this device you will continue as a guest.',
  e_cred:'Email or password is wrong.',e_conf:'Please confirm your email first (link in your inbox).',e_exists:'An account with this email already exists. Please log in.',e_rate:'Too many attempts. Please wait a moment.',e_pw:'The password needs at least 8 characters.',e_mail:'Please enter a valid email.',e_net:'No connection. Please try again.'},
-es:{acct:'Cuenta',login:'Iniciar sesión',signup:'Crear cuenta',logout:'Cerrar sesión',email:'Correo',pw:'Contraseña',pw2:'Nueva contraseña',pwHint:'Mínimo 8 caracteres',
+es:{orL:'o',withP:'Continuar con {p}',acct:'Cuenta',login:'Iniciar sesión',signup:'Crear cuenta',logout:'Cerrar sesión',email:'Correo',pw:'Contraseña',pw2:'Nueva contraseña',pwHint:'Mínimo 8 caracteres',
  haveAcc:'¿Ya tienes cuenta?',noAcc:'¿Aún no tienes cuenta?',forgot:'¿Olvidaste la contraseña?',sendLink:'Enviar enlace',back:'Atrás',
  signupD:'Con una cuenta tu progreso se guarda en línea y lo tienes en todos tus dispositivos.',loginD:'Inicia sesión para cargar tu progreso guardado.',
  nudgeT:'Guarda tu progreso',nudgeD:'Crea una cuenta gratis para no perder nada y seguir aprendiendo en cualquier dispositivo.',later:'Más tarde',
@@ -42,7 +42,7 @@ es:{acct:'Cuenta',login:'Iniciar sesión',signup:'Crear cuenta',logout:'Cerrar s
  delT:'¿Eliminar tu cuenta?',delD:'Tu cuenta y todo tu progreso se borrarán para siempre. No se puede deshacer.',delType:'Escribe ELIMINAR para confirmar',delWord:'ELIMINAR',delGo:'Eliminar para siempre',cancel:'Cancelar',
  logoutT:'¿Cerrar sesión?',logoutD:'Tu progreso queda guardado en tu cuenta. En este dispositivo seguirás como invitado.',
  e_cred:'Correo o contraseña incorrectos.',e_conf:'Confirma primero tu correo (enlace en tu bandeja).',e_exists:'Ya existe una cuenta con este correo. Inicia sesión.',e_rate:'Demasiados intentos. Espera un momento.',e_pw:'La contraseña necesita al menos 8 caracteres.',e_mail:'Escribe un correo válido.',e_net:'Sin conexión. Inténtalo de nuevo.'},
-fr:{acct:'Compte',login:'Se connecter',signup:'Créer un compte',logout:'Se déconnecter',email:'E-mail',pw:'Mot de passe',pw2:'Nouveau mot de passe',pwHint:'Au moins 8 caractères',
+fr:{orL:'ou',withP:'Continuer avec {p}',acct:'Compte',login:'Se connecter',signup:'Créer un compte',logout:'Se déconnecter',email:'E-mail',pw:'Mot de passe',pw2:'Nouveau mot de passe',pwHint:'Au moins 8 caractères',
  haveAcc:'Tu as déjà un compte ?',noAcc:'Pas encore de compte ?',forgot:'Mot de passe oublié ?',sendLink:'Envoyer le lien',back:'Retour',
  signupD:'Avec un compte, ta progression est sauvegardée en ligne et disponible sur tous tes appareils.',loginD:'Connecte-toi pour charger ta progression.',
  nudgeT:'Sauvegarde ta progression',nudgeD:'Crée un compte gratuit pour ne rien perdre et continuer sur n’importe quel appareil.',later:'Plus tard',
@@ -57,7 +57,7 @@ fr:{acct:'Compte',login:'Se connecter',signup:'Créer un compte',logout:'Se déc
  e_cred:'E-mail ou mot de passe incorrect.',e_conf:'Confirme d’abord ton e-mail (lien dans ta boîte).',e_exists:'Un compte existe déjà avec cet e-mail. Connecte-toi.',e_rate:'Trop de tentatives. Patiente un instant.',e_pw:'Le mot de passe doit faire au moins 8 caractères.',e_mail:'Entre un e-mail valide.',e_net:'Pas de connexion. Réessaie.'}
 };
 let H={};          // Hooks aus der App: getState, setState, lang, rerender
-let sb=null,user=null,status='',pushT=null,busy=false,mode='signup',intro=false,mail='',syncing=false;
+let prov=[],sb=null,user=null,status='',pushT=null,busy=false,mode='signup',intro=false,mail='',syncing=false;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tx=(k,v={})=>{const lg=(H.lang&&H.lang())||'de';let s=(L[lg]||L.en)[k]??L.de[k]??k;for(const x in v)s=s.replace('{'+x+'}',v[x]);return s};
@@ -120,14 +120,20 @@ function card(){
 }
 function render(){headBtn();card()}
 
+const OAUTH={github:['GitHub','<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.5 15.6c.4 0 .5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.4.7 0-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.6 7.6 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.8-3.6 4 .3.3.6.8.6 1.5v2.2c0 .2.1.5.6.4A8 8 0 0 0 8 0z"/></svg>'],
+ google:['Google','<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A11.9 11.9 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>'],
+ apple:['Apple','<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M11.2 8.5c0-1.6 1.3-2.4 1.4-2.5-.8-1.1-2-1.3-2.4-1.3-1-.1-2 .6-2.5.6s-1.3-.6-2.2-.6c-1.1 0-2.2.7-2.8 1.7-1.2 2.1-.3 5.2.9 6.9.6.8 1.2 1.7 2.1 1.7.8 0 1.2-.5 2.2-.5s1.3.5 2.2.5c.9 0 1.5-.9 2-1.7.6-.9.9-1.8.9-1.9 0 0-1.8-.7-1.8-2.9zM9.6 3.6c.5-.6.8-1.4.7-2.2-.7 0-1.5.5-2 1.1-.4.5-.8 1.3-.7 2.1.8.1 1.5-.4 2-1z"/></svg>']};
+function soc(){if(!prov.length)return'';return `<div class="acor"><span>${esc(tx('orL'))}</span></div><div class="acsoc">${prov.map(p=>`<button class="ghost px" type="button" data-oauth="${p}">${OAUTH[p][1]}<span>${esc(tx('withP').replace('{p}',OAUTH[p][0]))}</span></button>`).join('')}</div>`}
+async function oauth(p){if(!sb)return;try{const {error}=await sb.auth.signInWithOAuth({provider:p,options:{redirectTo:location.origin+location.pathname}});if(error)throw error}catch(e){draw(String(e.message||e))}}
+async function loadProv(){try{const r=await fetch(CFG.supabaseUrl+'/auth/v1/settings',{headers:{apikey:CFG.supabaseKey}});const j=await r.json();prov=['google','apple','github'].filter(p=>j.external&&j.external[p]);if($('acm')&&$('acm').classList.contains('open')&&(mode==='login'||mode==='signup'))draw()}catch(e){}}
 function open(m,opts={}){if(!enabled)return;mode=m;intro=!!opts.intro;draw();$('acm').classList.add('open');setTimeout(()=>{const i=$('acm').querySelector('input');i&&i.focus()},60)}
 function closeM(){$('acm').classList.remove('open');busy=false}
 function draw(msg='',ok=false){
  const f=(id,type,lbl,ac,extra='')=>`<label class="acf"><span>${esc(lbl)}</span><input id="${id}" type="${type}" autocomplete="${ac}" ${extra}></label>`;
  const m=msg?`<p class="acmsg ${ok?'ok':''}" role="alert">${esc(msg)}</p>`:'';
  let h='';
- if(mode==='signup')h=`<h2>${esc(intro?tx('nudgeT'):tx('signup'))}</h2><p class="sub">${esc(intro?tx('nudgeD'):tx('signupD'))}</p><form id="acForm">${f('acE','email',tx('email'),'email','required value="'+esc(mail)+'"')}${f('acP','password',tx('pw'),'new-password','required minlength="8" placeholder="'+esc(tx('pwHint'))+'"')}${m}<div class="acbtns"><button class="btn" type="submit">${esc(tx('signup'))}</button>${intro?`<button class="ghost px" type="button" data-acct="close">${esc(tx('later'))}</button>`:''}</div></form><p class="acalt">${esc(tx('haveAcc'))} <button class="lnk" data-acct="login">${esc(tx('login'))}</button></p>`;
- if(mode==='login')h=`<h2>${esc(tx('login'))}</h2><p class="sub">${esc(tx('loginD'))}</p><form id="acForm">${f('acE','email',tx('email'),'email','required value="'+esc(mail)+'"')}${f('acP','password',tx('pw'),'current-password','required')}${m}<div class="acbtns"><button class="btn" type="submit">${esc(tx('login'))}</button></div></form><p class="acalt"><button class="lnk" data-acct="forgot">${esc(tx('forgot'))}</button></p><p class="acalt">${esc(tx('noAcc'))} <button class="lnk" data-acct="signup">${esc(tx('signup'))}</button></p>`;
+ if(mode==='signup')h=`<h2>${esc(intro?tx('nudgeT'):tx('signup'))}</h2><p class="sub">${esc(intro?tx('nudgeD'):tx('signupD'))}</p><form id="acForm">${f('acE','email',tx('email'),'email','required value="'+esc(mail)+'"')}${f('acP','password',tx('pw'),'new-password','required minlength="8" placeholder="'+esc(tx('pwHint'))+'"')}${m}<div class="acbtns"><button class="btn" type="submit">${esc(tx('signup'))}</button>${intro?`<button class="ghost px" type="button" data-acct="close">${esc(tx('later'))}</button>`:''}</div></form>${soc()}<p class="acalt">${esc(tx('haveAcc'))} <button class="lnk" data-acct="login">${esc(tx('login'))}</button></p>`;
+ if(mode==='login')h=`<h2>${esc(tx('login'))}</h2><p class="sub">${esc(tx('loginD'))}</p><form id="acForm">${f('acE','email',tx('email'),'email','required value="'+esc(mail)+'"')}${f('acP','password',tx('pw'),'current-password','required')}${m}<div class="acbtns"><button class="btn" type="submit">${esc(tx('login'))}</button></div></form>${soc()}<p class="acalt"><button class="lnk" data-acct="forgot">${esc(tx('forgot'))}</button></p><p class="acalt">${esc(tx('noAcc'))} <button class="lnk" data-acct="signup">${esc(tx('signup'))}</button></p>`;
  if(mode==='forgot')h=`<h2>${esc(tx('forgot'))}</h2><p class="sub">${esc(tx('forgotD'))}</p><form id="acForm">${f('acE','email',tx('email'),'email','required value="'+esc(mail)+'"')}${m}<div class="acbtns"><button class="btn" type="submit">${esc(tx('sendLink'))}</button><button class="ghost px" type="button" data-acct="login">${esc(tx('back'))}</button></div></form>`;
  if(mode==='sent')h=`<h2>${esc(tx('sentT'))}</h2><p class="sub">${esc(tx('sentD',{e:mail}))}</p><div class="acbtns"><button class="btn" data-acct="close">OK</button></div>`;
  if(mode==='newpw')h=`<h2>${esc(tx('newpwT'))}</h2><p class="sub">${esc(tx('newpwD'))}</p><form id="acForm">${f('acP','password',tx('pw2'),'new-password','required minlength="8" placeholder="'+esc(tx('pwHint'))+'"')}${m}<div class="acbtns"><button class="btn" type="submit" ${ok?'hidden':''}>${esc(tx('save'))}</button><button class="ghost px" type="button" data-acct="close">${esc(ok?'OK':tx('cancel'))}</button></div></form>`;
@@ -172,6 +178,7 @@ function mount(hooks){
  $('acX').onclick=closeM;
  $('acm').addEventListener('submit',e=>{e.preventDefault();submit()});
  document.addEventListener('click',e=>{
+  const o=e.target.closest('[data-oauth]');if(o)return oauth(o.dataset.oauth);
   const b=e.target.closest('[data-acct]');if(!b)return;const a=b.dataset.acct;
   if(a==='close')return closeM();
   if(a==='subs'){b.querySelector('.soon')&&b.querySelector('.soon').animate([{transform:'scale(1)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],{duration:300});return}
@@ -191,7 +198,7 @@ function mount(hooks){
   if(ev==='SIGNED_OUT')user=null;
   render();
  });
- render();
+ render();loadProv();
 }
 window.Acct={get enabled(){return enabled},get user(){return user},mount,push,nudge,open,render};
 })();
