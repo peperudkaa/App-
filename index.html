@@ -77,6 +77,7 @@ header{position:sticky;top:0;z-index:5;padding:12px 16px}
   <div class="stat gem" id="stGem"><span id="sGem">0</span></div>
   <div class="stat xp" id="stXp"><span id="sLv">Lv 1</span><i class="mini"><b id="sLvBar" style="width:0"></b></i></div>
   <button class="acct px" id="acctBtn" hidden></button>
+  <button class="help gearb" id="setBtn" aria-haspopup="dialog"></button>
   <button class="help" id="helpBtn" aria-label="?">?</button>
   <select class="lang" id="langSel" aria-label="Sprache / Language"><option value="de">DE</option><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option></select>
  </div>
@@ -188,29 +189,12 @@ main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:8px 16px
   <div class="card px avcard" id="avCard"></div>
   <div class="card px"><h2 data-i="evoTrack"></h2><p class="muted" data-i="evoTrackD"></p><div class="evo" id="evo"></div></div>
   <div class="grid pstats" id="pStats" style="margin-bottom:24px"></div>
+  <div class="card px perf" id="pPerf"></div>
   <div class="card px"><h2 data-i="skillsAllT"></h2><div id="pSkills"></div></div>
   <div class="card px"><div class="rowh"><h2 data-i="myLangs"></h2><button class="ghost px" id="bKnown" data-i="edit"></button></div><div class="kchips" id="pKnown"></div></div>
   <div class="card px">
    <h2 data-i="rankT"></h2>
    <div class="ladder" id="ladder"></div>
-  </div>
-  <div class="card px" id="acctCard" hidden></div>
-  <div class="card px">
-   <h2 data-i="settings"></h2>
-   <p class="muted" data-i="uiLang"></p>
-   <div class="seg" id="langSeg"></div>
-   <p class="muted" data-i="sound"></p>
-   <div class="seg" id="soundSeg"></div>
-   <h2 style="margin-top:18px" data-i="easyT"></h2>
-   <p class="muted" data-i="fontL"></p>
-   <div class="seg" id="fontSeg"></div>
-   <p class="muted" data-i="sizeL"></p>
-   <div class="seg" id="sizeSeg"></div>
-   <p class="muted" data-i="motionL"></p>
-   <div class="seg" id="motionSeg"></div>
-   <p style="margin:0 0 16px"><button class="ghost px" id="bTour" data-i="tourAgain"></button></p>
-   <p class="muted" data-i="resetD"></p>
-   <p style="margin:12px 0 0"><button class="btn red" id="bReset" data-i="reset"></button></p>
   </div>
   </div>
   <div id="mtColl" hidden><div class="card px"><div class="rowh"><h2 data-i="collT"></h2><p class="muted" id="collN" style="margin:0"></p></div><p class="muted" data-i="collD"></p><div class="tabs" id="collTabs"></div><div class="cgrid" id="cgrid"></div></div></div>
@@ -473,6 +457,34 @@ nav.dock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));tr
 <nav class="dock px" id="dock"></nav>
 
 <style>
+.gearb svg{width:20px;height:20px}
+.setwin{width:min(760px,100%)}.setwin .card h2{font-size:22px;margin:0 0 8px}.setwin .card h2[style]{margin-top:24px!important}.setwin .seg{margin-bottom:14px}
+.btn .soon{background:rgba(7,16,48,.18);padding:2px 6px;color:inherit;opacity:1}.setwin .card{margin:0 0 16px}.seth{margin:0 0 16px}
+.perf .rowh{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.plus{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:2px solid var(--gold);color:var(--gold);font-weight:700;font-size:14px}.plus svg{width:14px;height:14px}
+.ptiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.ptile{padding:12px 14px;margin:0}.ptile p{margin:0}.ptile .num{font-size:28px;font-weight:800;color:var(--ice);margin:4px 0}.ptile small{color:var(--dim);font-size:13px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:760px){.pgrid{grid-template-columns:1fr}}
+.pbox{padding:14px 16px;margin:0}.pbox h3{margin:0 0 12px;font-size:17px}
+.pbars{display:grid;grid-template-columns:repeat(14,1fr);gap:4px;height:150px;align-items:end}
+.pbc{display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;position:relative;outline:none}
+.pbt{flex:1;width:100%;display:flex;align-items:flex-end;border-bottom:1px solid rgba(255,255,255,.18)}
+.pbt b{display:block;width:100%;max-width:18px;margin:0 auto;background:var(--gold);border-radius:4px 4px 0 0}
+.pbc span{font-size:11px;color:var(--dim)}.pax{margin:6px 0 0;font-size:12px}
+[data-tip]{position:relative}
+[data-tip]:hover::after,[data-tip]:focus-visible::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);white-space:nowrap;background:#0b1233;border:2px solid var(--line);color:var(--txt,#fff);padding:4px 8px;font-size:13px;z-index:5;pointer-events:none}
+.hrow{display:grid;grid-template-columns:minmax(90px,38%) 1fr 48px;align-items:center;gap:10px;margin:8px 0;outline:none}
+.hl{font-size:14px;line-height:1.2}.hl small{display:block;color:var(--dim);font-size:12px}
+.htr{height:10px;background:rgba(255,255,255,.08);border-radius:2px}.htr b{display:block;height:100%;background:var(--ice);border-radius:0 4px 4px 0}
+.hv{text-align:right;font-weight:700;font-size:14px}
+.heat{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;grid-auto-columns:1fr;gap:3px;max-width:340px}
+.heat i,.hleg i{display:block;aspect-ratio:1;border-radius:2px;min-width:10px}
+.hm0{background:rgba(255,255,255,.07)}.hm0.fut{background:transparent}.hm1{background:color-mix(in srgb,var(--gold) 30%,#0b1233)}.hm2{background:color-mix(in srgb,var(--gold) 55%,#0b1233)}.hm3{background:color-mix(in srgb,var(--gold) 78%,#0b1233)}.hm4{background:var(--gold)}
+.hleg{display:flex;align-items:center;gap:4px;margin-top:10px;font-size:12px;color:var(--dim)}.hleg i{width:12px}.hleg span{margin:0 4px}
+.plock{position:relative;margin-top:6px}.pblur{filter:blur(7px);opacity:.55;pointer-events:none;user-select:none}
+.pover{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(420px,92%);padding:22px;text-align:center;background:rgba(10,16,46,.94);border-color:var(--gold)}
+.pover h3{margin:8px 0}.pover p{color:var(--dim);margin:0 0 14px}.plk svg{width:34px;height:34px;color:var(--gold)}
+.soon{font-size:12px;opacity:.8;margin-left:6px}
 .modal{position:fixed;inset:0;z-index:30;display:none;overflow-y:auto;padding:24px 16px;background:rgba(4,6,20,.8)}
 .modal.open{display:grid;place-items:center}
 .win{width:min(700px,100%);padding:0;animation:winIn .3s steps(3)}
@@ -518,6 +530,27 @@ nav.dock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));tr
 <div class="modal" id="ob" role="dialog" aria-modal="true"><div class="win px"><div class="tbar"><span>orbitcode://setup</span><i></i><i></i><i></i></div><div class="obin" id="obc"></div></div></div>
 <div class="modal" id="sheet" role="dialog" aria-modal="true"><div class="win px"><div class="tbar"><span>orbitcode://kurse</span><button id="sheetX" aria-label="×">×</button></div><div class="obin" id="sheetIn"></div></div></div>
 <div class="modal" id="avm" role="dialog" aria-modal="true"><div class="win px avwin"><div class="tbar"><span>orbitcode://alien</span><button id="avX" aria-label="×">×</button></div><div class="obin" id="avIn"></div></div></div>
+<div class="modal" id="setm" role="dialog" aria-modal="true" aria-labelledby="setH"><div class="win px setwin"><div class="tbar"><span>orbitcode://settings</span><button id="setX" aria-label="×">×</button></div><div class="obin">
+   <h2 id="setH" class="seth" data-i="settings"></h2>
+   <div class="card px" id="acctCard" hidden></div>
+   <div class="card px">
+   <h2 data-i="settingsApp"></h2>
+   <p class="muted" data-i="uiLang"></p>
+   <div class="seg" id="langSeg"></div>
+   <p class="muted" data-i="sound"></p>
+   <div class="seg" id="soundSeg"></div>
+   <h2 style="margin-top:18px" data-i="easyT"></h2>
+   <p class="muted" data-i="fontL"></p>
+   <div class="seg" id="fontSeg"></div>
+   <p class="muted" data-i="sizeL"></p>
+   <div class="seg" id="sizeSeg"></div>
+   <p class="muted" data-i="motionL"></p>
+   <div class="seg" id="motionSeg"></div>
+   <p style="margin:0 0 16px"><button class="ghost px" id="bTour" data-i="tourAgain"></button></p>
+   <p class="muted" data-i="resetD"></p>
+   <p style="margin:12px 0 0"><button class="btn red" id="bReset" data-i="reset"></button></p>
+   </div>
+</div></div></div>
 <div class="modal" id="qconf" role="alertdialog" aria-modal="true" aria-labelledby="qT"><div class="win px" style="width:min(460px,100%)"><div class="tbar"><span>orbitcode://pause</span><i></i><i></i><i></i></div><div class="obin"><h2 id="qT" data-i="quitT"></h2><p class="sub" data-i="quitD"></p><div class="obf" style="justify-content:flex-end"><div class="btns"><button class="ghost px" id="qGo" data-i="quitGo"></button><button class="btn" id="qStay" data-i="quitStay"></button></div></div></div></div></div>
 <div id="tour" role="dialog" aria-modal="true" aria-live="polite"><div class="spot" id="spot"></div><div class="ttip px" id="ttip"></div></div>
 <div class="modal" id="rew" role="dialog" aria-modal="true"><div class="win px rwin"><div class="tbar"><span>orbitcode://unlock</span><i></i><i></i><i></i></div><div class="obin" id="rewIn"></div></div></div>
@@ -636,6 +669,7 @@ const SP={
  flame:['...X...','..XX...','..XXX..','.XXXX.X','.XXYXXX','XXYYYXX','XXYYYXX','.XXXXX.'],
  check:['......X','.....XX','X...XX.','XX.XX..','.XXX...','..X....'],
  cross:['X.....X','XX...XX','.XX.XX.','..XXX..','.XX.XX.','XX...XX','X.....X'],
+ gear:['..X.X..','.XXXXX.','XX...XX','.X...X.','XX...XX','.XXXXX.','..X.X..'],
  lock:['..XXX..','.X...X.','.X...X.','XXXXXXX','XXX.XXX','XXX.XXX','XXXXXXX'],
  flag:['XX.....','XXXXXX.','XXXXXXX','XXXXXX.','X......','X......','X......'],
  planet:['...XXX...','..XXXXX..','XXXXXXXXX','.........','XXXXXXXXX','..XXXXX..','...XXX...'],
@@ -785,7 +819,7 @@ function setLang(l){S.lang=l;save();i18n();show(S.view);if(window.Acct)Acct.rend
 function head(){
  const c=course();$('curBtn').innerHTML=`${img(cPlanet(c))}<span>${esc(tr(c.name))}</span><i>▾</i>`;$('curBtn').setAttribute('aria-label',t('myCourses')+': '+tr(c.name));
  $('sStreak').textContent=S.streak;const v=lvl(S.xp);$('sLv').textContent='Lv '+v.L;$('sLvBar').style.width=(v.into/v.need*100)+'%';
- $('stXp').title=t('toNext',{a:v.into,b:v.need,n:v.L+1});$('stFire').title=t('streakTip')+': '+S.streak;$('sGem').textContent=S.stones;$('stGem').title=t('stones');$('helpBtn').title=t('help');$('helpBtn').setAttribute('aria-label',t('help'));$('hearts').title=t('hearts');
+ $('stXp').title=t('toNext',{a:v.into,b:v.need,n:v.L+1});$('stFire').title=t('streakTip')+': '+S.streak;$('sGem').textContent=S.stones;$('stGem').title=t('stones');$('setBtn').innerHTML=spr('gear');$('setBtn').title=t('settings');$('setBtn').setAttribute('aria-label',t('settings'));$('helpBtn').title=t('help');$('helpBtn').setAttribute('aria-label',t('help'));$('hearts').title=t('hearts');
 }
 /* ---------- Fortschritt, Sammlung & Belohnungen ---------- */
 const G=window.GAME;
@@ -1072,12 +1106,51 @@ function profile(){
  const kids=Object.keys(S.known);
  $('pKnown').innerHTML=kids.length?kids.map(id=>{const c=C.find(c=>c.id===id);return `<div class="kchip px">${img(c?cPlanet(c):planet(BCOL[hashStr(id)%BCOL.length],'craters',hashStr(id)))}<span><b>${esc(knownName(id))}</b><small>${esc(t('kLv'+S.known[id]))}</small></span></div>`}).join(''):`<p class="muted" style="margin:0">${esc(t('kEmpty'))}</p>`;
  $('ladder').innerHTML=t('ranks').map((r,i)=>`<div class="step px ${i>ri?'off':''} ${i===ri?'now':''}">${img(rPlanet(i,i>ri))}<b>${esc(r)}</b><small>${esc(t('rankLv',{n:rankStart(i)}))}</small></div>`).join('');
+ perf();
+}
+function setDraw(){
  $('langSeg').innerHTML=LANGS.map(([k,v])=>`<button class="px" data-lang="${k}" aria-pressed="${k===S.lang}">${v}</button>`).join('');
  const seg=(arr,key,cur)=>arr.map(([v,k])=>`<button class="px" data-${key}="${v}" aria-pressed="${cur===v}">${esc(t(k))}</button>`).join('');
  $('fontSeg').innerHTML=seg([['easy','fontEasy'],['pixel','fontPx']],'font',S.font==='pixel'?'pixel':'easy');
  $('sizeSeg').innerHTML=seg([['n','sizeN'],['b','sizeB']],'size',S.big?'b':'n');
  $('motionSeg').innerHTML=seg([['all','motionOn'],['less','motionLess']],'motion',S.calm?'less':'all');
  $('soundSeg').innerHTML=[[true,'on'],[false,'off']].map(([v,k])=>`<button class="px" data-snd="${v}" aria-pressed="${S.sound===v}">${esc(t(k))}</button>`).join('');
+}
+function setOpen(){setDraw();if(window.Acct)Acct.render();$('setm').classList.add('open');setTimeout(()=>$('setX').focus(),50)}
+function setClose(){$('setm').classList.remove('open')}
+function stat(){const d=S.stat||(S.stat={});d.k=d.k||{};d.cr=d.cr||{};d.ch=d.ch||{};d.les=d.les||[];d.code=d.code||[0,0];return d}
+const bump=(o,k,ok)=>{const a=o[k]||(o[k]=[0,0]);a[1]++;if(ok)a[0]++};
+function track(key,Q,ok){const st=stat(),[cid,li]=key.split(':'),c=byId(cid),l=c&&c.L[+li];
+ bump(st.k,Q.k==='w'&&Q.fix?'x':Q.k,ok);bump(st.cr,cid,ok);if(l&&l.ch!=null)bump(st.ch,cid+':'+l.ch,ok);
+ if(Q.k==='w'&&ok&&!L.wShown){st.code[0]++;if(!L.wf)st.code[1]++}}
+function logLesson(win){if(L.meta.place)return;const st=stat();st.les.push({d:day(),c:L.meta.c||'',s:Math.round((Date.now()-L.t0)/1000),w:win?1:0});if(st.les.length>300)st.les=st.les.slice(-300);S.bestStreak=Math.max(S.bestStreak||0,S.streak||0)}
+const isPlus=()=>!!(window.Acct&&Acct.plus)||!!(window.ORBIT_CONFIG||{}).plusPreview;
+const pct=a=>a&&a[1]?Math.round(a[0]/a[1]*100):null;
+function perf(){
+ const st=stat(),el=$('pPerf'),plus=isPlus();
+ const tot=Object.values(st.k).reduce((s,a)=>[s[0]+a[0],s[1]+a[1]],[0,0]),acc=pct(tot);
+ const wins=st.les.filter(x=>x.w&&x.s>0&&x.s<3600),avg=wins.length?Math.round(wins.slice(-30).reduce((s,x)=>s+x.s,0)/Math.min(30,wins.length)):null;
+ const wk7=new Set(Array.from({length:7},(_,i)=>day(-i))),week=st.les.filter(x=>x.w&&wk7.has(x.d)).length;
+ const mmss=s=>s==null?'–':Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+ const tiles=[[t('pfAcc'),acc==null?'–':acc+' %',t('pfAccD',{n:tot[1]})],[t('pfTime'),mmss(avg),t('pfTimeD')],[t('pfWeek'),week,t('pfWeekD')],[t('pfBest'),Math.max(S.bestStreak||0,S.streak||0),t('pfBestD')],[t('pfCode'),st.code[0],st.code[0]?t('pfCodeD',{p:Math.round(st.code[1]/st.code[0]*100)}):t('pfCodeD0')]];
+ const fd=new Intl.DateTimeFormat(S.lang,{weekday:'short',day:'numeric',month:'numeric'}),fn=new Intl.DateTimeFormat(S.lang,{weekday:'narrow'});
+ const xs=Array.from({length:14},(_,i)=>{const o=i-13,d=new Date();d.setDate(d.getDate()+o);return{v:S.days[day(o)]||0,d}}),mx=Math.max(10,...xs.map(x=>x.v));
+ const bars=`<div class="pbars" role="img" aria-label="${esc(t('pfXp14'))}">${xs.map(x=>`<div class="pbc" tabindex="0" data-tip="${esc(fd.format(x.d))}: ${x.v} XP"><div class="pbt"><b style="height:${x.v?Math.max(4,x.v/mx*100):0}%"></b></div><span>${esc(fn.format(x.d))}</span></div>`).join('')}</div><p class="note pax">${esc(t('pfMax',{n:mx}))}</p>`;
+ const KL={c:'pkC',f:'pkF',o:'pkO',t:'kT',w:'kW',x:'kX'};
+ const kr=Object.keys(KL).filter(k=>st.k[k]&&st.k[k][1]);
+ const hrow=(lbl,a,sub)=>`<div class="hrow" tabindex="0" data-tip="${esc(lbl)}: ${a[0]} / ${a[1]}"><span class="hl">${esc(lbl)}${sub?`<small>${esc(sub)}</small>`:''}</span><span class="htr"><b style="width:${pct(a)}%"></b></span><span class="hv">${pct(a)} %</span></div>`;
+ const kinds=kr.length?kr.map(k=>hrow(t(KL[k]).replace(/^>\s*/,''),st.k[k])).join(''):`<p class="muted">${esc(t('pfNone'))}</p>`;
+ const items=[];Object.entries(st.ch).forEach(([k,a])=>{const[cid,ch]=k.split(':'),c=byId(cid);if(c&&c.CH&&c.CH[+ch]&&a[1]>=3)items.push({l:tr(c.CH[+ch].t),s:tr(c.name),a})});
+ Object.entries(st.cr).forEach(([cid,a])=>{const c=byId(cid);if(c&&!c.CH&&a[1]>=3)items.push({l:tr(c.name),s:'',a})});
+ items.sort((x,y)=>pct(y.a)-pct(x.a)||y.a[1]-x.a[1]);
+ const strong=items.slice(0,3),weak=items.length>3?items.slice(-Math.min(3,items.length-3)).reverse():[];
+ const sw=items.length?`<p class="kind" style="--c:var(--ok)">&gt; ${esc(t('pfStrong'))}</p>${strong.map(x=>hrow(x.l,x.a,x.s)).join('')}${weak.length?`<p class="kind" style="--c:var(--sun);margin-top:14px">&gt; ${esc(t('pfWeak'))}</p>${weak.map(x=>hrow(x.l,x.a,x.s)).join('')}`:''}`:`<p class="muted">${esc(t('pfNone'))}</p>`;
+ const today=new Date(),dow=(today.getDay()+6)%7,cells=[];
+ for(let w=11;w>=0;w--)for(let d=0;d<7;d++){const o=-(w*7+dow-d);if(o>0){cells.push('<i class="hm0 fut"></i>');continue}const v=S.days[day(o)]||0,dd=new Date();dd.setDate(dd.getDate()+o);const lv=v<=0?0:v<20?1:v<50?2:v<100?3:4;cells.push(`<i class="hm${lv}" tabindex="-1" data-tip="${esc(fd.format(dd))}: ${v} XP"></i>`)}
+ const heat=`<div class="heat" role="img" aria-label="${esc(t('pfCal'))}">${cells.join('')}</div><div class="hleg"><span>${esc(t('pfLess'))}</span>${[0,1,2,3,4].map(i=>`<i class="hm${i}"></i>`).join('')}<span>${esc(t('pfMore'))}</span></div>`;
+ const body=`<div class="ptiles">${tiles.map(([l,v,d])=>`<div class="ptile px"><p class="muted">${esc(l)}</p><p class="num">${esc(v)}</p><small>${esc(d)}</small></div>`).join('')}</div>
+ <div class="pgrid"><div class="pbox px"><h3>${esc(t('pfXp14'))}</h3>${bars}</div><div class="pbox px"><h3>${esc(t('pfKinds'))}</h3>${kinds}</div><div class="pbox px"><h3>${esc(t('pfSW'))}</h3>${sw}</div><div class="pbox px"><h3>${esc(t('pfCal'))}</h3>${heat}</div></div>`;
+ el.innerHTML=`<div class="rowh"><h2>${esc(t('pfT'))}</h2><span class="plus">${spr('star')} Plus</span></div><p class="muted">${esc(t('pfD'))}</p>`+(plus?body:`<div class="plock"><div class="pblur" aria-hidden="true" inert>${body}</div><div class="pover px"><span class="plk">${spr('lock')}</span><h3>${esc(t('pfLockT'))}</h3><p>${esc(t('pfLockD'))}</p><button class="btn" data-plus>${esc(t('pfLockB'))} <span class="soon">${esc(t('soon'))}</span></button></div></div>`);
 }
 function collection(){
  const ct=S.ct||'ship';
@@ -1174,7 +1247,7 @@ $('obc').addEventListener('click',e=>{
 let L=null;
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 function start(keys,color,meta){
- L={keys,nq:keys.filter(k=>!k.startsWith('x:')).length,queue:keys.map((_,i)=>i),n:keys.length,right:0,tries:0,hp:5,pick:null,built:[],state:'ask',wrong:0,meta,color,xp:0,streak:0,best:0};
+ L={t0:Date.now(),keys,nq:keys.filter(k=>!k.startsWith('x:')).length,queue:keys.map((_,i)=>i),n:keys.length,right:0,tries:0,hp:5,pick:null,built:[],state:'ask',wrong:0,meta,color,xp:0,streak:0,best:0};
  $('lesson').style.setProperty('--c',color);$('lesson').classList.add('open');$('hearts').hidden=!!meta.place;ask();
 }
 function placement(cid,fromOb){
@@ -1256,6 +1329,7 @@ function check(skipped){
  const acc=Q.k==='t'?[].concat(Q.a).map(normT):null;
  const ok=!skipped&&(Q.k==='w'?!!L.wPassed:Q.k==='t'?acc.includes(normT($('tIn').value)):Q.k==='o'?L.built.map(x=>L.sh[x]).join(' ')===Q.a:L.pick===Q.a);
  L.wPassed=false;
+ if(!L.meta.place&&!skipped)track(key,Q,ok);
  L.state='fb';$('skip').hidden=true;document.querySelectorAll('.opt,.tok,#tIn,#wEd textarea,#wRun,#wSol').forEach(b=>b.disabled=true);
  const right=Q.k==='o'?Q.a:Q.k==='t'?[].concat(Q.a)[0]:Q.k==='w'?'':tr(Q.o[Q.a]);
  const picked=Q.k==='o'?$('slot'):Q.k==='t'?$('tIn'):Q.k==='w'?$('wEd'):document.querySelector(`.opt[data-o="${L.pick}"]`);
@@ -1291,7 +1365,7 @@ function placeEnd(){
  rain([c.c,'#ffffff','#ffd166'],70);SND.win();
 }
 function end(win){
- S.lessonTip=true;
+ S.lessonTip=true;logLesson(win);
  L.state='end';const acc=Math.round(L.nq/Math.max(1,L.tries)*100),m=L.meta;
  if(win){
   const before=lvl(S.xp).L,bonus=10+(L.wrong?0:5),gain=L.xp+bonus;if(!L.wrong)S.perfect=(S.perfect||0)+1;
@@ -1330,7 +1404,11 @@ $('bMiss').addEventListener('click',()=>start(shuf(myMiss()).slice(0,8),'#ff8fc8
 $('bMix').addEventListener('click',()=>start(shuf(doneKeys()).slice(0,6),'#9fb0ff',{title:t('mixTitle')}));
 $('bKnown').addEventListener('click',obEdit);
 ['font','size','motion'].forEach(k=>$(k+'Seg').addEventListener('click',e=>{const b=e.target.closest('[data-'+k+']');if(!b)return;const v=b.dataset[k];if(k==='font')S.font=v;if(k==='size')S.big=v==='b';if(k==='motion')S.calm=v==='less';save();applyUi();profile()}));
-$('bTour').addEventListener('click',()=>{show('learn');tourStart()});
+$('bTour').addEventListener('click',()=>{setClose();show('learn');tourStart()});
+$('setBtn').addEventListener('click',setOpen);$('setX').addEventListener('click',setClose);
+$('setm').addEventListener('click',e=>{if(e.target.id==='setm')return setClose();setTimeout(setDraw,0)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('setm').classList.contains('open')&&!document.querySelector('#acm.open')){e.stopPropagation();setClose()}},true);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-plus]');if(b){const s=b.querySelector('.soon');s&&s.animate([{transform:'scale(1)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],{duration:300})}});
 $('helpBtn').addEventListener('click',()=>{if(L)return;sheetClose();show('learn');tourStart()});
 
 /* ---------- Alien-Avatar & Shop ---------- */
@@ -1393,7 +1471,7 @@ function tourDraw(){
  },still?30:380);
 }
 $('ttip').addEventListener('click',e=>{if(e.target.id==='tSkip')return tourEnd();if(e.target.id==='tNext'){tStep++;tStep<TOUR.length?tourDraw():tourEnd()}});
-$('bReset').addEventListener('click',()=>{const l=S.lang,f=S.font,bg=S.big,cm=S.calm;S=fresh();S.lang=l;S.known={};S.owned=[];S.av=A.random((Math.random()*1e9)|0);S.got=G.COLLECT.filter(x=>x.req.k==='free').map(x=>x.id);S.stage=0;S.seenTier=1;S.font=f;S.big=bg;S.calm=cm;save();show('learn');obOpen()});
+$('bReset').addEventListener('click',()=>{setClose();const l=S.lang,f=S.font,bg=S.big,cm=S.calm;S=fresh();S.lang=l;S.known={};S.owned=[];S.av=A.random((Math.random()*1e9)|0);S.got=G.COLLECT.filter(x=>x.req.k==='free').map(x=>x.id);S.stage=0;S.seenTier=1;S.font=f;S.big=bg;S.calm=cm;save();show('learn');obOpen()});
 $('lbody').addEventListener('click',e=>{
  if(e.target.closest('#wRun')&&L&&L.state==='ask'&&!L.wBusy)return wRun(false);
  if(e.target.closest('#wSol')&&L&&L.state==='ask'){const Q=q();L.wShown=true;L.ed.value=Q.sol;$('go').disabled=false;$('wSol').hidden=true;return}
@@ -1481,7 +1559,7 @@ let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{build(
 build();fxSize();draw(0);requestAnimationFrame(loop);
 /* ---------- Konto ---------- */
 if(window.Notes)Notes.mount({getState:()=>S,lang:()=>S.lang,save,go:()=>show('notes')});
-if(window.Acct)Acct.mount({goProfile:()=>{S.mt='profile';show('me');const c=$('acctCard');c&&c.scrollIntoView({block:'center',behavior:still?'auto':'smooth'})},getState:()=>S,lang:()=>S.lang,save,setState:o=>{try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}location.reload()},wipe:()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()}});
+if(window.Acct)Acct.mount({goProfile:()=>{setOpen();const c=$('acctCard');c&&c.scrollIntoView({block:'start',behavior:'auto'})},getState:()=>S,lang:()=>S.lang,save,setState:o=>{try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}location.reload()},wipe:()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()}});
 }
 </script>
 </body>
