@@ -715,6 +715,9 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 <script src="python.js"></script>
 <script src="avatar.js"></script>
 <script src="game.js"></script>
+<script src="content/l10n.js"></script>
+<script src="content/en.js"></script>
+<script>try{(function(){var l=JSON.parse(localStorage.getItem('orbitcode-v2')||'{}').lang||(navigator.language||'de').slice(0,2);if(window.UI_LANGS.some(function(x){return x.code===l})&&ContentL10n.need(l))document.write('<script src="content/'+l+'.js"><\/script>')})()}catch(e){}</script>
 <script src="skills.js"></script>
 <script src="config.js"></script>
 <script src="vendor/supabase.js"></script>
@@ -803,6 +806,7 @@ const fresh=()=>({lang:(navigator.language||'de').slice(0,2),name:'',onboarded:f
 let S=fresh();
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 if(!T[S.lang])S.lang='de';
+ContentL10n.apply(S.lang);
 if(!Array.isArray(S.courses)||!S.courses.length)S.courses=[...new Set([S.course,...Object.keys(S.done).filter(k=>(S.done[k]||[]).length)])];
 if(!S.known||typeof S.known!=='object')S.known={};
 if(!S.font)S.font='easy';if(!S.ship)S.ship='scout';
@@ -938,7 +942,7 @@ $('dock').innerHTML=[['learn','planet'],['train','bolt'],['notes','note'],['rank
 
 $('langSel').innerHTML=window.UI_LANGS.map(l=>`<option value="${l.code}">${l.code.toUpperCase()}</option>`).join('');
 function i18n(){document.documentElement.lang=S.lang;$('langSel').value=S.lang;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t(e.dataset.i))}
-function setLang(l){S.lang=l;save();i18n();show(S.view);if(window.Acct)Acct.render();if($('ob').classList.contains('open'))obDraw();if($('sheet').classList.contains('open'))sheetDraw()}
+function setLang(l){S.lang=l;save();ContentL10n.load(l).then(()=>{if(S.lang!==l)return;ContentL10n.apply(l);i18n();show(S.view);if(window.Acct)Acct.render();if($('ob').classList.contains('open'))obDraw();if($('sheet').classList.contains('open'))sheetDraw()})}
 function head(){
  const c=course();$('curBtn').innerHTML=`${img(cPlanet(c))}<span>${esc(tr(c.name))}</span><i>▾</i>`;$('curBtn').setAttribute('aria-label',t('myCourses')+': '+tr(c.name));
  $('sStreak').textContent=S.streak;const v=lvl(S.xp);$('sLv').textContent='Lv '+v.L;$('sLvBar').style.width=(v.into/v.need*100)+'%';

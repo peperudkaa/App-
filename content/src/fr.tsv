@@ -1,0 +1,1262 @@
+142c93b	La planète accueillante pour débuter · 8 chapitres
+4knqgu	Bonjour, l’espace !
+1zrlkw	Ton premier programme
+5decyl	Ta première commande
+4swb4q	print() affiche quelque chose à l’écran. Le texte se met entre guillemets.
+1nvtbnr	Lignes et nombres
+fg8lny	Chaque print() écrit une nouvelle ligne. Les nombres n’ont pas besoin de guillemets, et Python sait calculer.
+15hy2sn	Quelle ligne affiche Hallo ?
+1a88720	Le texte a besoin de guillemets, print() de parenthèses.
+x5f0ve	À toi : fais dire Hallo à l’ordinateur.
+1jtx5d3	Écris Hallo entre les guillemets.
+tf6e6p	C’est fait ! C’était ton premier programme.
+a0kmm3	Qu’affiche ce code ?
+16voknd	Sans guillemets, Python calcule : 2 + 3 = 5.
+1p7hczy	Qu’affiche print("2 + 3") ?
+ghhswl	Entre guillemets, c’est du texte. Python l’affiche tel quel.
+1t1j8l4	Il manque quelque chose. Corrige le code.
+6o1oqy	Chaque guillemet a besoin de son partenaire.
+awhyrr	Le texte se termine par le même guillemet qu’au début.
+qprayy	Mini-projet : lance la fusée ! Affiche 3, 2, 1 puis Start!, chacun sur sa propre ligne.
+tbagyw	Quatre commandes print(), une par ligne.
+n64dwa	Super ! Tu as construit ton premier petit projet.
+10fd2u0	Soute
+xqivz6	Variables
+1er7hpu	Les variables sont des boîtes étiquetées
+1lkoosi	Une variable range une valeur sous un nom. Avec = tu y mets quelque chose. Ensuite tu peux utiliser le nom à la place de la valeur.
+1dand0l	Changer les valeurs et règles de nommage
+t9x3g6	Tu peux réaffecter une variable à tout moment. Les noms peuvent contenir lettres, chiffres et _ mais ne doivent pas commencer par un chiffre. La casse compte : crew et Crew sont deux variables différentes.
+if7kd3	Qu’affiche ce code ?
+jgyqz8	5 et 7
+1k16c5r	La deuxième valeur remplace la première.
+13sckaj	Quel nom de variable n’est PAS autorisé ?
+tfgcs1	Les noms ne doivent pas commencer par un chiffre.
+aqk360	Range le texte "Mars" dans ziel.
+4t5o7b	= place une valeur dans la variable.
+f9264g	Qu’est-ce qui s’affiche ?
+pjytu1	b a reçu "Venus" avant que a ne change.
+1ud15oy	Crée la variable name avec la valeur "Nova" et affiche-la.
+m5i84h	D’abord name = "Nova", puis print(name).
+wmoqii	Crée la variable, puis passe son nom à print().
+1spsvry	Ordinateur de bord
+162pmg4	Nombres et calculs
+j9cao	Calculer comme une calculatrice
+1wpppft	+ - * / fonctionnent comme d’habitude. Les entiers sont des int, les décimaux des float (avec un point : 3.5). Diviser avec / donne toujours un float.
+pt65l5	//, % et **
+1jjluw0	// divise et laisse tomber le reste, % donne le reste, ** est la puissance. L’ordre habituel des opérations s’applique, les parenthèses d’abord.
+13r2ik0	Quel est le résultat ?
+2sxvrs	// ne donne que la partie entière.
+197y5m2	Combien fait 10 % 4 ?
+1o1beo3	10 = 2·4 + 2, le reste est 2.
+122aq9w	De quel type est le résultat de 6 / 2 ?
+1sf3dnt	/ donne toujours un float, ici 3.0.
+le1lwz	D’abord la multiplication : 3·4 = 12, puis + 2.
+1jw0t8i	Un vaisseau vole 3 heures à 250 km/h. Range les valeurs dans speed et stunden et affiche la distance.
+ifc3gn	Distance = speed * stunden
+odzcqu	Calculer avec des variables marche comme avec des nombres.
+1n0jxr6	Combien de caisses pleines de 6 remplis-tu avec 45 pièces, et combien en reste-t-il ? Affiche les deux nombres sur deux lignes.
+1ty4ze3	// pour les caisses pleines, % pour le reste.
+1368hi1	45 // 6 = 7 caisses pleines, 45 % 6 = 3 restantes.
+vkdhpc	Contact radio
+a6c4u6	input() et conversion de types
+sfbkqo	input() interroge l’utilisateur
+vxyo7o	input("question") affiche une question et attend une réponse. Le résultat est toujours du texte (str), même si on tape un nombre.
+104oug6	int(), float(), str() et f-strings
+o4hfn9	int() transforme du texte en nombre entier, str() transforme un nombre en texte. Une f-string insère des valeurs directement dans le texte : f"Salut {name}".
+tvpup	Quel type input() renvoie-t-il toujours ?
+1sv4bsp	ça dépend de la saisie
+1nyxpk9	input() renvoie toujours du texte, c’est à toi de le convertir.
+1id0c38	Que donne "3" + "4" ?
+1vks92p	Erreur
+wg0kjd	Les textes sont collés avec +.
+tzkw0x	Convertis la saisie en nombre entier.
+8j1v9n	int() transforme du texte en nombre entier.
+17gq3fl	Dans la f-string, {planet} et {monde} sont remplacés.
+8td47t	Demande un nom et salue-le avec “Hallo, NAME!”. (La vérification tape “Ada”.)
+1jtkv15	print(f"Hallo, {name}!")
+fdqv0y	Une f-string place le nom directement dans le texte.
+t4wzl2	Lis un nombre et affiche son double. (Vérifié avec 21.)
+hg1smg	Sans int(), "21" * 2 répète le texte : 2121.
+14dh2tr	Convertis d’abord avec int(), puis calcule.
+kcuw77	Contrôle des capteurs
+17apzjd	Comparaisons et True/False
+1rg01io	Les comparaisons donnent True ou False
+1e0pu8y	== teste l’égalité, != la différence, plus < > <= >=. Le résultat est un booléen : True ou False.
+1ilq81h	= n’est pas ==
+1mh0zs3	Un seul = affecte (« ranger »). == compare (« est-ce égal ? »). Les confondre est l’une des erreurs de débutant les plus courantes.
+7c6bcx	7 est inférieur ou égal à 7, donc True.
+9fj55x	Quel opérateur teste si deux valeurs sont égales ?
+cdlyuc	== compare, = affecte.
+m7m2zz	Le texte "10" et le nombre 10 sont de types différents, donc pas égaux.
+d756a5	30 n’est pas supérieur à 50.
+h9lbgn	Range dans ok si alter vaut au moins 12, et affiche ok.
+18jedr4	ok = alter >= 12
+jrbpod	Une comparaison donne directement True ou False.
+auet7x	Aiguillage
+10gy4d	if et else
+btfg5j	if n’exécute du code que parfois
+1xroccv	Après if viennent une condition et deux-points. Les lignes indentées en dessous ne s’exécutent que si la condition est True. L’indentation (4 espaces) est obligatoire en Python.
+1el03ee	else : l’autre chemin
+ezuhw0	else attrape tous les cas où la condition était False. Il a la même indentation que if.
+1t85vfg	3 > 5 est False, donc la branche else s’exécute.
+1tu8cmy	Que manque-t-il à la fin de la ligne if ?
+y9p0b6	Les lignes if se terminent par deux-points.
+1qpn9cl	Construis la condition : if hp vaut 0
+1e7nng5	Compare avec ==, puis deux-points.
+qh23uc	Le code plante. Trouve l’erreur.
+1ik5yyi	Le code sous if doit être indenté (touche Tab).
+1oh74p6	Sans indentation, Python ne sait pas ce qui appartient au if.
+23ew8j	Affiche “gerade” si zahl est pair, sinon “ungerade”.
+10v7x88	Un nombre est pair si zahl % 2 == 0.
+h5441j	% 2 donne 0 pour les nombres pairs.
+ln4ckm	Choix du cap
+1n5matb	elif : plusieurs cas
+ei1688	elif = « sinon, si … »
+s5j3z5	Avec elif tu testes d’autres conditions. Python va de haut en bas et n’exécute que la PREMIÈRE branche qui correspond.
+1dflbbq	15 > 30 est False, 15 > 10 est True.
+ic6o94	Combien de branches s’exécutent au maximum avec if/elif/else ?
+aewvu3	toutes celles qui correspondent
+89gevf	Seule la première branche qui correspond s’exécute.
+wrcktj	A et B
+mvz8ui	rien
+1yqgvcq	La première condition correspond déjà, elif est ignoré.
+1d3gkbm	Affiche selon note : 1–2 → “super”, 3–4 → “ok”, sinon “üben”.
+6mb4e9	if note <= 2: … elif note <= 4: … else: …
+177ge0c	L’ordre des conditions compte.
+iw9c68	Double vérification
+uivglw	and, or, not
+1oeogxl	Combiner des conditions
+74kzv3	and : les deux doivent être True. or : au moins une. not : inverse. Ainsi tu combines plusieurs tests en une ligne.
+t3cpgy	and a besoin que les deux soient True.
+pu5p9r	or n’a besoin que d’un True.
+1xgdxss	Quand (a or b) est-il False ?
+1248x29	Quand a est False
+1a9d80t	Quand les deux sont False
+1r6x5yi	Quand les deux sont True
+1dny5gp	Jamais
+49i4l3	or n’est False que si les deux côtés sont False.
+wdind0	Affiche “Start!” si treibstoff dépasse 50 ET crew vaut au moins 2, sinon “Warten”.
+1r4fzqo	if treibstoff > 50 and crew >= 2:
+1hp8cux	and relie deux conditions.
+1481zan	Orbite
+iwpdht	Boucles while
+11xfaua	while répète tant que …
+uxc0y7	Une boucle while répète son bloc indenté tant que la condition est True. Important : quelque chose doit changer à l’intérieur, sinon elle tourne à l’infini.
+w7hbtt	Raccourci +=
+1b9g2gw	n = n - 1 peut s’écrire n -= 1. Il existe aussi +=, *= et /=.
+idlh1a	Qu’est-ce qui s’affiche ? (sépare les valeurs par des espaces)
+16nomzu	i va de 1 à 3, à 4 la boucle s’arrête.
+131svs	Pourquoi cette boucle ne s’arrête-t-elle jamais ?
+eoqd8p	x ne grandit jamais
+1photr9	print est faux
+1pl8370	< est faux
+uct7to	Elle se termine
+uc1tba	x reste à 0, la condition est toujours True.
+cxyrya	Augmente zähler de 1.
+izbst3	+= ajoute et range en une seule étape.
+39m9oi	Compte à rebours avec while de 5 à 1 (un nombre par ligne), puis “Zündung!”.
+2omjrx	while n >= 1: … n -= 1
+zc5s7c	La condition est testée avant chaque tour.
+c00dqa	Comptage d’étoiles
+ycx5a0	for et range()
+cbosc8	for compte pour toi
+14fhqv5	range(5) donne 0, 1, 2, 3, 4. La boucle for donne tour à tour chaque valeur à la variable. range(début, fin) commence à début et s’arrête AVANT fin.
+1fwiq50	Pas
+fv8tmp	Une troisième valeur fixe le pas. range(10, 0, -2) compte à rebours de deux en deux.
+1g68ei5	Quels nombres donne range(4) ?
+1hsp0ur	range commence à 0 et s’arrête avant 4.
+3uppb8	Qu’est-ce qui s’affiche ? (valeurs séparées par des espaces)
+1vz4wtz	i vaut 1, 2, 3, fois 10.
+qtpndq	Construis une boucle de 0 à 9.
+1wz7rt0	range(10) donne 0 à 9.
+13qiykn	Utilise une boucle for pour afficher les nombres de 1 à 5, un par ligne.
+sdp0t9	range(1, 6) donne 1 à 5.
+1svejbo	La valeur de fin n’est pas incluse.
+1e573mz	Affiche la table de 7 : 7, 14, … 70 (un par ligne).
+12o741h	for i in range(1, 11): print(i * 7)
+1269mrf	La boucle calcule une fois pour chaque i.
+1k05eff	Bilan de cargaison
+di1uww	Compter et additionner
+utkhc5	L’astuce de l’accumulateur
+siq3ro	Avant la boucle, crée une variable à 0. À chaque tour, ajoute quelque chose. À la fin, elle contient le total. Tu comptes de la même façon combien de fois quelque chose arrive.
+zmjodj	Quatre tours, + 2 à chaque fois.
+1q4v3ns	Où doit se trouver summe = 0 ?
+1ucqxix	Avant la boucle
+1jbube4	Dans la boucle
+lpt3s	Après la boucle
+jcmva8	N’importe où
+1vrdvly	Dans la boucle, elle serait remise à 0 à chaque tour.
+2baatz	0, 3, 6 et 9 sont divisibles par 3.
+utedvh	Calcule la somme de tous les nombres de 1 à 100 et affiche-la.
+gegv9d	range(1, 101) et summe += i
+rtt42x	Le jeune Gauss l’aurait calculé de tête.
+113lwu9	Compte combien de nombres de 1 à 50 sont divisibles par 7 et affiche le résultat.
+i8ev5n	if n % 7 == 0: anzahl += 1
+ddme3k	7, 14, 21, 28, 35, 42, 49 : sept résultats.
+8ry4xt	Frein d’urgence
+16utxmf	break et continue
+14ft7p1	break termine la boucle tout de suite. continue saute le reste du tour actuel et passe au suivant.
+znklw1	while True avec break
+1sliodw	Parfois, tu ne sais pas à l’avance combien de fois quelque chose tourne. Utilise alors while True et break dès que le but est atteint.
+1w1ixem	À 3, la boucle s’arrête avant d’afficher 3.
+ih0ale	Les nombres pairs sont sautés avec continue.
+1y96cfl	Que fait break ?
+1w6hppp	Fait une courte pause
+4eeqim	Termine la boucle
+17ucq2v	Saute un tour
+1rlqsyk	Termine le programme
+1g2dtng	break quitte la boucle la plus intérieure.
+qgm9kl	Trouve le plus petit nombre à partir de 1 dont le carré dépasse 200 et affiche-le. Utilise break.
+v1wd0z	Teste n * n > 200, sinon n += 1. Après la boucle, print(n).
+b24zzj	14² = 196, 15² = 225.
+uamugg	Liste d’équipage
+fgu5ls	Listes et index
+80eqil	Une liste contient plusieurs valeurs
+1r390a7	Les listes utilisent des crochets et des virgules. [index] récupère un élément. On compte à partir de 0 ! [-1] donne le dernier.
+7ipxsn	Index 0 = Merkur, 1 = Venus, 2 = Erde.
+fn55ex	Que se passe-t-il ici ?
+1h5ha31	La liste n’a que les index 0 à 2.
+144epbd	-1 est le dernier, -2 l’avant-dernier.
+mcm9l8	Crée une liste planeten avec "Merkur", "Venus", "Erde" et affiche le premier et le dernier élément (deux lignes).
+5z6u5i	planeten[0] et planeten[-1]
+pqmtdb	Avec -1, pas besoin de connaître la longueur.
+tiw4fn	Réaménager la soute
+1gk3obz	append, insert, remove, pop
+16yq9h3	Modifier des listes
+g9fk8v	append(x) ajoute à la fin, insert(i, x) insère à la position i, remove(x) retire la première valeur correspondante, pop() retire le dernier élément et le renvoie. liste[i] = x remplace.
+qkzhtf	Ajoute "Titan" à la fin de la liste.
+1cuc371	append() ajoute à la fin.
+1i11oie	L’index 1 est remplacé.
+omext8	pop() renvoie le dernier élément, ensuite il en reste 2.
+gm4ims	Commence avec une liste vide, ajoute les nombres de 1 à 5 dans une boucle et affiche la liste.
+crz4q1	for i in range(1, 6): zahlen.append(i)
+1turgj0	C’est ainsi qu’on construit une liste pas à pas.
+1ph6c6a	Le code devrait retirer "Pluto" mais plante. Corrige-le.
+6q6jnk	remove() veut la valeur, pas l’index. Ou utilise pop(1).
+1dccvun	remove("Pluto") cherche la valeur.
+15saju9	Passage de scan
+14u35dn	Parcourir des listes et découper
+hxlqnn	for … in liste
+1ssu6ia	Une boucle for peut parcourir directement une liste. La variable devient tour à tour chaque élément. Si tu as aussi besoin de la position, utilise enumerate().
+1uujkda	Découpage : extraits
+1d4ve0y	liste[a:b] donne les éléments de l’index a jusqu’AVANT b. Omets a pour partir du début, omets b pour aller jusqu’à la fin.
+1qck0ez	De l’index 1 jusqu’avant 4.
+sbet5b	Que donne z[:2] pour z = [3, 1, 4, 1] ?
+euwr7d	Les deux premiers éléments.
+qqc6kl	Parcours la liste werte.
+8a1lqx	for variable in liste:
+pp5j3o	Affiche chaque planète de la liste en majuscules, une par ligne.
+1fqb6bi	.upper() met en majuscules.
+1v6sri9	La boucle récupère chaque élément à son tour.
+1umr35z	Calcule la moyenne des mesures et affiche-la.
+1vz2hc8	Somme divisée par le nombre : summe / len(werte)
+19ku28w	Moyenne = somme / nombre.
+1i5w5ak	Classement
+1huc85k	sorted, in, min, max, sum
+ej0jnq	Aides pratiques
+2sh1cg	sum(), min() et max() fonctionnent sur toute une liste. sorted() renvoie une copie triée, .sort() trie la liste elle-même. in teste si quelque chose est contenu.
+fusguf	max() renvoie la plus grande valeur.
+9krov0	reverse=True trie par ordre décroissant.
+1lqehl1	Que vaut "Mars" in ["Erde", "Mars"] ?
+1fbm82a	in teste si la valeur est présente.
+1n2arkl	Affiche les trois meilleurs scores sous forme de liste, par ordre décroissant.
+py7phd	Trie d’abord par ordre décroissant, puis [:3].
+oyjvbg	sorted(…, reverse=True)[:3] combine les deux.
+15z5alf	Vérifie si "Titan" est dans la liste. Affiche “gefunden” ou “fehlt”.
+137a5sc	if "Titan" in monde:
+14my220	in t’évite une boucle de recherche.
+15ttakb	Message radio
+vxz40u	Méthodes de texte
+6tsps	Des méthodes pour les textes
+5vdrti	Les textes ont des méthodes intégrées : upper() et lower() changent la casse, strip() enlève les espaces aux bords, replace(a, b) remplace. L’original reste inchangé, tu en obtiens un nouveau.
+130sdyo	lower() met tout en minuscules.
+1tndvlq	Chaque - est remplacé par +.
+obcjzy	upper() renvoie un nouveau texte. s reste pareil car le résultat n’a pas été rangé.
+1opkvex	Transforme la saisie en commande propre : enlève les espaces et mets tout en minuscules. Affiche-la.
+1unders	Tu peux enchaîner les méthodes : .strip().lower()
+or8vhh	D’abord strip(), puis lower(), les deux sur une ligne.
+2joykb	Paquet de données
+5uxfdj	split et join
+3515jc	Découper et assembler des textes
+1y2nfbm	split() découpe un texte aux espaces (ou à un séparateur) en une liste. "-".join(liste) rassemble une liste en un texte avec un séparateur.
+1xq419z	split() donne trois mots.
+190d6i7	join place le séparateur entre les éléments.
+1xyofjv	Découpe l’heure aux deux-points.
+1co3cxc	split(":") découpe à chaque deux-points.
+1fpb2z3	Compte les mots de la phrase et affiche le nombre.
+1iyh06m	len(satz.split())
+1p7reyk	split() + len() compte les mots.
+3f9cd7	Inverse l’ordre des mots et affiche la nouvelle phrase.
+1b1awx1	split(), puis .reverse() ou [::-1], puis " ".join()
+1to8roz	Découper, inverser, rassembler.
+17tudta	Caractère par caractère
+xx4s0y	Index, découpage et len sur les textes
+jrhl3c	Les textes sont comme des listes de caractères
+1cs3y8a	Les textes acceptent aussi [index], [a:b], len() et les boucles for. [::-1] inverse un texte. in teste si un morceau de texte apparaît.
+11vqgma	De l’index 2 jusqu’avant 5 : l, a, x.
+bxdesz	Quatre caractères.
+18mk6ec	Que donne "abc"[::-1] ?
+116ggk6	Le pas -1 lit à l’envers.
+1rsoblx	Vérifie si wort est un palindrome (pareil dans les deux sens). Affiche True ou False.
+10ccni5	wort == wort[::-1]
+1jvwtgi	Il suffit de comparer avec la version inversée.
+13r8uxm	Compte combien de fois la lettre "a" apparaît (avec une boucle) et affiche le nombre.
+thpqfd	Le A majuscule ne compte pas, seulement le "a" minuscule.
+a56xty	for z in text passe sur chaque caractère.
+18rn4f8	Journal de bord
+11e4fer	f-strings et mise en forme
+6z1201	Les f-strings savent calculer et arrondir
+1kh8gtf	Dans {} tu peux mettre une expression entière. :.2f arrondit à deux décimales, :>5 aligne à droite sur 5 caractères.
+1504t9g	2.5 * 2 = 5.0 (un float).
+15b6atf	:.2f arrondit à deux décimales.
+lwx2ch	Que manque-t-il pour que {name} soit remplacé ?
+1lo9931	un f devant le texte
+11l3wca	un $ devant name
+1e1wi8r	des crochets
+10bx90e	Seul f"…" remplace les expressions dans {}.
+1ui5qpy	Affiche une ligne “NAME: X Monde” pour chaque planète.
+s7zavo	for i in range(len(planeten)), puis planeten[i], monde[i]
+3fsc9m	Le même index atteint les deux listes. zip() est encore plus élégant.
+18s8q2o	Plan de construction
+cfgw36	Définir et appeler des fonctions
+1ifs9zm	def crée tes propres commandes
+15syrsi	def définit une fonction : un bloc de code nommé que tu peux appeler autant de fois que tu veux. Le code ne s’exécute que quand tu appelles la fonction avec son nom et ().
+1r0lfd7	Combien de fois "Hi" s’affiche-t-il ?
+1pzp2s5	La fonction est appelée deux fois.
+mkxmo7	La définir seule n’exécute rien.
+p7zv9l	Définis une fonction start sans paramètres.
+1262wtm	def nom():
+9a2nc9	Écris une fonction trennlinie() qui affiche 20 tirets, et appelle-la deux fois.
+rqa5dm	"-" * 20 répète le texte 20 fois.
+1umcqfu	Défini une fois, utilisé autant que tu veux.
+1ej6umq	Entrée et sortie
+142hqsf	Paramètres et return
+1bj59cs	Les paramètres apportent des valeurs
+tr8sxf	Les paramètres vont entre les parenthèses : des emplacements pour les valeurs que tu passes à l’appel.
+1y8179e	return renvoie un résultat
+1mskpxy	return renvoie une valeur que tu peux ranger ou réutiliser. print() ne fait qu’afficher, return rend la valeur. Après return, la fonction se termine aussitôt.
+impbew	D’abord plus(3, 4) = 7, puis plus(2, 7) = 9.
+1qi91xt	Qu’affiche print(f()) ici ?
+1ipjmjq	A puis None
+1isw4xn	f affiche A et, sans return, renvoie None.
+1hqqbq9	Renvoie le résultat.
+yp6yvi	return passe la valeur à l’appelant.
+75kzku	Écris une fonction flaeche(breite, hoehe) qui renvoie l’aire.
+15onm6h	return breite * hoehe
+1uo7mt2	La fonction est aussi testée avec d’autres valeurs.
+7wnmni	Écris ist_gerade(n) qui renvoie True ou False.
+1e447u2	return n % 2 == 0
+1ou6mne	Une comparaison est déjà un bool, tu peux la renvoyer directement.
+1glalv4	Équipement standard
+1qz482q	Valeurs par défaut et portée
+hj5bbk	Valeurs par défaut
+17gxi1z	Les paramètres peuvent avoir une valeur par défaut, utilisée si tu ne passes rien. Tu peux aussi passer les arguments par leur nom.
+1yezm9d	Variables locales
+bzae3h	Les variables créées dans une fonction n’existent que là. Dehors, Python ne les connaît pas. C’est pour ça que tu rends les résultats avec return.
+it3xkv	n vaut 2 par défaut : 3² = 9.
+g8w4ze	2⁵ = 32.
+i29qo2	geheim n’existe que dans f.
+slz71n	Écris begruessung(name, gruss="Hallo") qui renvoie “SALUT, NAME!”.
+1uixzip	return f"{gruss}, {name}!"
+1v0nq8n	La valeur par défaut prend le relais quand gruss manque.
+9vmxbs	Boîte à outils
+1hm8tv0	Combiner des fonctions
+fl74z1	Petites fonctions, grand effet
+af14wz	Les bons programmes sont faits de petites fonctions qui font chacune une tâche et s’appellent entre elles. Une fonction peut aussi renvoyer une liste.
+1we6pwn	a(3) = 4, puis 4 * 2 = 8.
+1rdnqz	Quand la fonction se termine-t-elle ?
+1fadi5r	Au premier return atteint
+i1ytem	Seulement à la fin
+1o60trj	Après les deux return
+1l6i1fc	return termine la fonction immédiatement.
+1n9dx6x	Écris maximum(liste) qui renvoie la plus grande valeur SANS utiliser max().
+1tt104d	Parcours la liste et retiens le plus grand jusqu’ici.
+4hms00	C’est ainsi que max() fonctionne à l’intérieur.
+1k87zyo	Écris zaehle_vokale(text) qui renvoie le nombre de voyelles (a, e, i, o, u, minuscules).
+2542v3	if z in "aeiou": anzahl += 1
+5ydo5q	in marche aussi avec les textes.
+8249bg	Catalogue d’étoiles
+155rq2x	Dictionnaires
+fnc1s7	Clé → valeur
+1c2p0oh	Un dict range des paires clé-valeur entre accolades. Au lieu d’une position, tu accèdes par la clé. d[clé] = valeur ajoute ou modifie.
+1sya5zj	La clé "Mars" correspond à la valeur 2.
+b1yemf	Que se passe-t-il avec une clé absente ?
+1yz14zp	""
+1fbebe3	Une clé inconnue provoque KeyError.
+1hj144t	Deux clés, x a été écrasé.
+hthn88	Crée un dict planet avec name "Saturn" et ringe True. Puis affiche seulement le nom.
+1vnsp4v	planet = {"name": "Saturn", "ringe": True}
+nh0kef	Les clés vont entre guillemets, puis : et la valeur.
+1jpyzfj	Inventaire
+1mmeh75	Parcourir des dicts et get()
+u2e3k6	items(), keys(), values()
+3qsfvz	for k, v in d.items() donne la clé et la valeur ensemble. d.get(k, défaut) renvoie une valeur par défaut au lieu d’une erreur si la clé manque.
+1hash2h	Compter avec un dict
+tlfzgy	Un motif très courant : pour chaque élément, un compteur augmente dans le dict. get(…, 0) fait démarrer les nouvelles clés à 0.
+fl2eu5	"b" manque, donc la valeur par défaut 10 est utilisée.
+1wa6cd4	values() donne 1, 2, 3.
+d1q0zs	Parcours les clés et les valeurs de d.
+3bwo7v	items() donne des paires.
+1tora0k	Compte combien de fois chaque mot apparaît dans la liste et affiche le dict.
+puafo3	zaehler[w] = zaehler.get(w, 0) + 1
+1qrop6a	Tu auras tout le temps besoin de ce motif de comptage.
+18qtnlq	Affiche une ligne “ARTICLE: QUANTITÉ” pour chaque article, mais seulement si la quantité est inférieure à 20.
+1mfvkwj	for ware, menge in lager.items(): if menge < 20: …
+2cvp2e	items() + if filtre le dict.
+1tz6954	Coordonnées
+1thmh5p	Tuples et ensembles
+1a7ap06	Tuples : des listes non modifiables
+1t0xlwq	Les tuples utilisent des parenthèses et ne peuvent plus être modifiés une fois créés. Ils conviennent aux paires fixes comme les coordonnées. Tu peux les déballer directement dans des variables.
+bcfs2l	Ensembles : pas de doublons
+1lo3fps	Un set ne stocke chaque valeur qu’une fois et n’a pas d’ordre. Parfait pour enlever les doublons ou trouver les points communs : & est l’intersection, | l’union.
+2iy4ci	Les tuples ne sont pas modifiables.
+md0km7	Le set ne contient que 1, 2, 3.
+t8c2r5	En déballant, la deuxième valeur va dans b.
+17rc3vu	Retire tous les doublons de la liste et affiche les planètes triées par ordre alphabétique sous forme de liste.
+m468zr	sorted(set(besuche))
+r0pm38	set() enlève les doublons, sorted() en fait une liste triée.
+6nhygb	Hyperpropulsion
+xvv9ve	Compréhensions de listes
+121unsb	Créer des listes en une ligne
+120dqwj	[expression for x in liste] crée une nouvelle liste. Un if à la fin filtre. Ça remplace le motif « liste vide + boucle + append ».
+16jzxkp	range(3) = 0, 1, 2, chacun + 1.
+1hw55z0	La longueur de chaque mot.
+wq6mpb	Quelle liste est créée ?
+12n2z5a	0 est aussi divisible par 3.
+19giaqc	Utilise une compréhension pour créer une liste de tous les mots de plus de 4 caractères, en majuscules. Affiche-la.
+1y6vtb0	[w.upper() for w in woerter if len(w) > 4]
+19cxieo	L’expression devant, le filtre à la fin.
+xq0xcg	Bouclier
+1dc8w7p	try et except
+kqgcxf	Attraper les erreurs
+efo9dm	Le code dans try s’exécute normalement. Si une erreur survient, Python saute au bloc except correspondant au lieu de planter. Nomme le type d’erreur si tu peux, par ex. ValueError ou ZeroDivisionError.
+xsoxj	Lire les messages d’erreur
+w742c	La dernière ligne d’un message d’erreur est la plus importante : elle donne le type (NameError, TypeError, …) et la raison. Au-dessus, tu vois à quelle ligne c’est arrivé.
+1gg2cly	Quelle erreur provoque int("douze") ?
+16jezc7	Le type est bon (texte), mais la valeur ne peut pas être convertie.
+1tyoa02	Diviser par 0 provoque ZeroDivisionError.
+14pwmu1	Quelle erreur est-ce ?
+eelzak	Texte et nombre ne peuvent pas être collés avec +.
+xl56xb	Écris sicher_teilen(a, b) : renvoie a / b, mais None en cas de division par 0.
+1ugft56	try: return a / b … except ZeroDivisionError: return None
+1rbsdvv	Ainsi ton programme ne plante pas si quelqu’un saisit 0.
+bepxbh	Le code plante. Corrige-le pour qu’il affiche “Alter: 12”.
+2xukdd	str(alter) ou une f-string.
+177641h	Les nombres doivent devenir du texte avant d’être collés à du texte avec +.
+1bg1p27	Chantier naval
+17ivoft	Classes et objets
+1pkvtoo	Une classe est un plan de construction
+1cncjmz	class décrit les propriétés et capacités de quelque chose. À partir d’une classe, tu crées autant d’objets que tu veux. __init__ s’exécute à la création d’un objet, self est l’objet lui-même.
+1rvkqpg	Comment s’appelle la méthode exécutée à la création ?
+5mfk6c	__init__ avec deux tirets bas de chaque côté.
+1e9mq6c	m.name accède à l’attribut.
+x256ci	Qu’est-ce que self ?
+1e9i6t8	La classe
+1gjs3q0	L’objet actuel
+iecoft	Une variable globale
+ee885a	Un mot-clé pour return
+1cixe8u	self désigne l’objet sur lequel la méthode travaille.
+cj2zly	Écris une classe Planet avec les attributs name et monde. Crée Mars avec 2 lunes et affiche “Mars hat 2 Monde”.
+1qijl1e	self.name = name et self.monde = monde
+ccdhni	Les attributs sont attachés à self dans __init__.
+66n3m0	Pupitre de commande
+4ym2pi	Méthodes et état
+12438tf	Les méthodes modifient les objets
+1b6bczh	Les fonctions à l’intérieur d’une classe s’appellent des méthodes. Elles reçoivent self comme premier paramètre et peuvent lire et modifier les attributs de l’objet. C’est ainsi qu’un objet se souvient de son état.
+ttccpz	Chaque clic augmente n de 1.
+1l2mpcl	Que manque-t-il dans la méthode ?
+1aznkvu	Les méthodes ont besoin de self comme premier paramètre.
+9gasvt	Ajoute à Konto les méthodes einzahlen(betrag) et abheben(betrag). Un retrait ne doit pas faire passer le solde sous 0 (dans ce cas, ne fais rien).
+mugd8l	def abheben(self, betrag): if betrag <= self.stand: self.stand -= betrag
+r3vvhh	Les méthodes protègent l’état de l’objet.
+12cl8rt	Mission finale
+1frt9b5	Projet : journal de mission
+11n9hci	Tout ensemble
+1pscpku	Dans cette mission, tu combines tout : une classe, une liste, des boucles, des conditions et des f-strings. Lis bien la consigne, essaie avec “Essai”, puis vérifie. Tu vas y arriver !
+alppdq	Quelle structure de données convient à des entrées dans un ordre fixe ?
+1360n8h	Liste
+1gey3ja	Tuple de 2 valeurs
+1gt1tk7	Les listes gardent leur ordre et peuvent grandir.
+1gjv7mh	Termine la classe Logbuch : notiere(text) range les entrées, anzahl() renvoie leur nombre, ausgeben() affiche chaque entrée sous la forme “Tag N: TEXT” (N à partir de 1).
+91e9sr	enumerate(self.eintraege, start=1) donne le numéro et le texte.
+xzupi2	Tu as construit un petit programme complet ! 🚀
+74bre1	Bonus : écris suche(woerter, buchstabe) qui renvoie tous les mots commençant par la lettre (sans tenir compte de la casse).
+1yhtuir	w.lower().startswith(buchstabe.lower())
+mr388k	startswith() vérifie comment un texte commence. Bravo, tu maîtrises la planète Python !
+4wxsrq	Premiers pas
+hroe9s	print, variables, calculs, saisies
+vwifyo	Décisions
+11qxwrl	Comparaisons, if, elif, else
+155n54	Boucles
+1ma0ff9	while, for, range, break
+2qr0ye	Listes
+pknhb	Rassembler, modifier, parcourir
+1jftewh	Textes
+7ujeuw	Méthodes, split, f-strings
+td873i	Fonctions
+1ubf2ni	def, paramètres, return
+o0fouo	Dictionnaires et plus
+1xcfily	dict, tuples, ensembles, compréhensions
+qvm5q0	Erreurs et classes
+1w1g83	try/except, classes, projet final
+tq5pou	Le monde sur lequel tourne le web
+1gtw93a	Amarrage
+1dlvk3q	let, const et types
+1rfknz4	Quelle variable ne peut pas être réaffectée ?
+5b8o90	toutes
+j08za8	const lie le nom pour de bon.
+v3yxdq	Tous les nombres sont de type number.
+1g57ox1	Le plus avec une chaîne concatène.
+a1kd6p	Crée la constante fuel avec 100.
+1ybl7hg	Les valeurs fixes prennent const.
+1n2veej	let et const
+h4tmgt	Utilise const pour les valeurs jamais réaffectées et let pour tout ce qui change. var est l’ancienne façon.
+60uznw	Types en JavaScript
+1k9mgb5	Tous les nombres sont des number, typeof te donne le type. Attention : + avec une chaîne concatène au lieu d’additionner.
+1i4jtbl	Ceinture d’astéroïdes
+npak03	Tableaux et map
+9ttyi9	Que donne cette expression ?
+1fw6iex	map() renvoie un nouveau tableau.
+sz0q2q	Garde seulement les nombres pairs.
+7v2f91	filter() garde ce qui renvoie true.
+479cwi	Qu’est-ce que ...rest ici ?
+zsbkmt	Rest rassemble les éléments restants.
+tpwzku	En quoi === diffère-t-il de == ?
+booqu0	C’est une affectation
+ht24rq	Il compare aussi le type
+1akzy43	Il est juste plus rapide
+r6k0nx	Aucune différence
+7pvwhj	1 === "1" vaut false.
+o70anz	map et filter
+d48nnn	map() transforme chaque élément, filter() ne garde que ceux qui correspondent. Les deux renvoient un nouveau tableau.
+17tbb1j	Déstructuration et ===
+1m4wl0p	La déstructuration déballe les tableaux, ...rest rassemble le reste. === compare la valeur et le type, == convertit d’abord.
+j0ihm2	Délai du signal
+sx3n29	Async et boucle d’événements
+1cwp10k	Que renvoie fetch() ?
+17g3r32	Les données directement
+3ynqbx	Une Promise
+qqplj9	Une chaîne
+cgn86i	Rien
+4mmmiq	fetch() est asynchrone.
+mgwtlb	Attends la réponse.
+1iliuc6	await met en pause jusqu’au résultat.
+1szg88t	Dans quel ordre est-ce affiché ?
+1a229fq	Le callback s’exécute après le code en cours.
+354e8m	Que fait Promise.all ?
+89r5jt	Attend toutes les promesses
+189sgvu	Prend la plus rapide
+1fkfbf	Les annule toutes
+1q1r9i0	Les exécute une par une
+nr1qfo	Si une échoue, tout échoue.
+1tx8zg7	Promises et await
+fw9fjq	Les fonctions asynchrones comme fetch() renvoient une Promise : la promesse d’un résultat futur. Dans une fonction async, await l’attend.
+12bn3a2	La boucle d’événements
+1dheqcq	JavaScript termine d’abord le code en cours. Les callbacks comme setTimeout s’exécutent après, même à 0 ms. Promise.all attend plusieurs promesses à la fois.
+1taaegm	JavaScript avec un bouclier
+1j00bix	Capteur de types
+wcp24k	Types de base
+1ezouf	Erreur de type
+alhr9x	Erreur à l’exécution
+1glpigq	speed devient 0
+6brf44	Une chaîne n’est pas un number.
+y177g4	Rends name facultatif.
+1udi6hl	?: rend un paramètre facultatif.
+1z0q97t	Que deviennent les types à la compilation ?
+yyuebt	Ils restent à l’exécution
+1rcpgf9	Ils sont supprimés
+1tkrmqa	Ils deviennent des commentaires
+vhto8p	Ils sont vérifiés à l’exécution
+1s3iwqv	Il reste du JavaScript simple.
+1t30pcl	Déclare une liste de chaînes.
+1o462t9	string[] est un tableau de chaînes.
+1k1j8nr	Annotations de type
+gjgeaz	Le type se place après deux-points. TypeScript le vérifie à la compilation puis le supprime. Le navigateur exécute du JavaScript simple.
+1v4saeb	Paramètres facultatifs
+3kd08o	?: rend un paramètre facultatif. Son type peut alors aussi être undefined.
+1pqkkzp	Interfaces et unions
+1x0s9jr	Quel mot manque ?
+9f8t0v	interface décrit la forme d’un objet.
+1bn3nnm	Quelle valeur est autorisée ?
+81q1ue	Seuls les littéraux listés conviennent.
+1clrekg	Que signifie readonly ?
+kxvc11	Non modifiable après la création
+1lqvc18	Privé
+1yfbac9	Facultatif
+6u4y8r	Statique
+4t51gy	Les affectations ultérieures sont des erreurs.
+2zbwf3	En quoi unknown diffère-t-il de any ?
+dvbuhk	En rien
+e1pbx0	unknown oblige à vérifier avant d’utiliser
+4k4v4o	unknown seulement pour les nombres
+1tewbzr	any est plus strict
+9k9ars	unknown est l’option sûre.
+tfn449	Interfaces
+13rf37n	Une interface décrit la forme d’un objet. Les champs readonly ne peuvent pas changer après la création.
+1cu1931	Types union et unknown
+1h6wlyw	| autorise plusieurs types ou valeurs fixes. unknown est comme any mais t’oblige à vérifier le type avant de l’utiliser.
+14x31ia	Générateur
+1pk7mec	Génériques et types utilitaires
+imols4	Quel est le type de x ?
+lsji4h	T est déduit comme number.
+14cxltz	Rends tous les champs facultatifs.
+3lbcwe	Partial<T> rend chaque champ facultatif.
+18aec3q	Que donne keyof Ship ?
+1oe4n4q	Les valeurs
+1gl6da5	Une union des noms de propriétés
+r54w4q	Une map
+1dbik7f	Ici : "name" | "crew".
+nle16l	Que fait as const ?
+29ysmu	Le transforme en chaîne
+aawmjs	Types readonly et littéraux
+8ags0c	Une constante à l’exécution
+1re4kwq	Les valeurs reçoivent les types les plus étroits.
+k3k34b	Génériques
+vozkbr	Un générique comme <T> est un emplacement pour un type. TypeScript déduit T à l’appel.
+101sj42	Types utilitaires
+3e74a9	Partial<T> rend tous les champs facultatifs, keyof T donne les noms de champs sous forme d’union. as const rend les valeurs readonly et aussi étroites que possible.
+1hv3sga	Le cargo robuste de l’industrie
+renuzk	Ordinateur du vaisseau
+ugswyy	Les bases
+mox9mm	Comment s’appelle le point d’entrée ?
+1lavjtc	La JVM démarre dans main.
+1rcu1f3	La division entière tronque.
+1988y88	Quel type stocke du texte ?
+11szzdg	String avec un S majuscule.
+1wfc80l	Affiche "Hi".
+s1afpq	Chaque instruction se termine par ;
+16oarj2	Le point d’entrée
+xj9osn	Tout programme Java commence dans main. System.out.println affiche une ligne, et chaque instruction se termine par un point-virgule.
+1350pib	Types et division
+fznvwr	Java est strictement typé : int pour les entiers, double pour les décimaux, String pour le texte. Diviser deux int supprime le reste.
+p16r7j	Crée un objet.
+u99id4	new alloue la mémoire et appelle le constructeur.
+y2mn25	Que signifie private ?
+blfxsv	Visible seulement dans la classe
+ifwre1	Seulement dans le package
+e07k33	Partout
+1y83k38	Seulement dans les sous-classes
+u76c2p	Ainsi l’état reste encapsulé.
+yv0thj	Comment une classe hérite-t-elle ?
+9yo3ss	implements sert pour les interfaces.
+em3dv3	Que vaut a == b ?
+1msjgw8	== compare les références, equals() le contenu.
+85xfjf	Classes et new
+dqk5y	Une classe décrit des objets, new en crée un. private cache des champs aux autres classes, extends hérite d’une autre classe.
+yacv76	== ou equals()
+1u7u5dh	Pour les objets, == vérifie si c’est exactement le même objet. Pour le contenu, utilise equals().
+146p7sg	Logistique
+syhap9	Collections et streams
+188y6ng	Quelle collection n’autorise pas les doublons ?
+1soglj2	Un Set contient chaque élément une seule fois.
+tvcrzf	Quelle classe manque ?
+13hg991	List est une interface, ArrayList une implémentation.
+4qdpi6	Que donne ce stream ?
+13zcohz	map transforme chaque élément.
+1nk6984	Appeler une méthode sur une référence null ?
+12qejd5	Renvoie null
+1sihyu4	Erreur de compilation
+f4rg6w	L’erreur d’exécution classique.
+16z9h0m	Collections
+1sxsmxd	List est une interface, ArrayList une de ses implémentations. Un Set comme HashSet ne stocke chaque élément qu’une fois.
+18gn2x9	Streams et null
+ml8q3q	Les streams traitent les données par étapes comme map et filter. Appeler une méthode sur null lève une NullPointerException.
+c067u1	Léger et rapide à travers le cloud
+16nxc0b	Construction légère
+1hppvkx	Variables et types
+h9vvdl	Déclaration courte :
+ylmz5u	:= déclare et affecte.
+2nz0wp	Que se passe-t-il avec une variable inutilisée ?
+rrobq0	Un avertissement
+i0vqrx	Elle est supprimée
+tw8kli	Go est strict là-dessus.
+xx6uh	Quelle est la valeur zéro d’un int ?
+1n7wbf4	Chaque type a une valeur zéro.
+192qbu7	Déclare le package main.
+1gqp17e	Les exécutables vivent dans package main.
+g3jbwx	Variables en Go
+vzzfli	:= déclare une variable et déduit son type. En Go, les variables inutilisées sont une erreur de compilation.
+syog0q	Packages et valeurs zéro
+e12j55	Les exécutables vivent dans package main. Chaque type a une valeur zéro : 0 pour les nombres, "" pour les chaînes, nil pour les pointeurs.
+lyc6zz	Plan d’urgence
+1ekfqsr	Fonctions et erreurs
+p1qgx0	Que renvoie div ?
+1c1586m	Seulement un int
+4tqyw	Un int et une erreur
+18uuq8r	Une exception
+vbd3ut	Go a plusieurs valeurs de retour.
+jq4cfx	Vérifie s’il y a une erreur.
+5saa5z	Erreur différente de nil = quelque chose a mal tourné.
+13433ni	Que fait defer ?
+17pit2l	S’exécute immédiatement
+caw2ap	S’exécute quand la fonction se termine
+u39oll	Démarre une goroutine
+1vxrjtr	Ignore les erreurs
+yrbycz	Idéal pour le nettoyage comme file.Close().
+ojhb96	Go a-t-il try/catch ?
+1dudzcg	Oui
+1bdxw7j	Non, les erreurs sont des valeurs de retour
+1hctt8j	Seulement dans main
+157bfw0	Seulement avec des erreurs
+1hltre8	panic/recover ne sert qu’aux vraies exceptions.
+2dml3d	Plusieurs valeurs de retour
+ovnm8r	Les fonctions Go renvoient souvent un résultat et une erreur. Au lieu de try/catch, tu vérifies si err n’est pas nil.
+77s857	defer
+1rserow	defer programme un appel pour la fin de la fonction. C’est idéal pour le nettoyage.
+1a8h35r	Essaim
+3ecd44	Goroutines et canaux
+khnmfj	Lance-le en concurrence.
+k5tcrd	go démarre une goroutine.
+clmz48	Comment les goroutines communiquent-elles de façon idiomatique ?
+1qfjux3	Variables globales
+1s4j38w	Fichiers
+vnaub4	Partage la mémoire en communiquant.
+onoq87	Pas de récepteur : que se passe-t-il ?
+kwmig2	Continue de tourner
+19ognr5	Se bloque (deadlock)
+184w2w6	Affiche 1
+1j5l8ti	Un canal sans tampon attend un récepteur.
+1ex6t6y	À quoi sert sync.WaitGroup ?
+sbg0dy	Attendre plusieurs goroutines
+zagst8	Add, Done et Wait.
+1sybg66	Goroutines
+py7v6e	go devant un appel de fonction l’exécute en concurrence. Les goroutines sont très légères, tu peux en lancer des milliers.
+dybexb	Canaux et WaitGroup
+12t5yyw	Les goroutines s’envoient des valeurs par des canaux. Un canal sans tampon bloque jusqu’à ce que quelqu’un reçoive. sync.WaitGroup attend que toutes aient fini.
+xp318w	Sûr, rapide, strict : la géante gazeuse
+1bbwq82	Contrôle de poussée
+11ze8ye	Variables et mut
+1s0c0s7	x vaut maintenant 6
+u2fnds	Juste un avertissement
+1pewiwu	Les variables sont immuables par défaut.
+a4mt5w	Rends speed modifiable.
+10lsca	mut autorise les modifications.
+x3jeif	Entier signé sur 32 bits ?
+d6gcdx	i = signé, u = non signé, f = float.
+1y0r5zj	Commence la fonction main.
+11hx730	Les fonctions commencent par fn.
+1plmoop	Immuable par défaut
+snwyem	let crée une variable qui ne peut pas changer. Seul mut la rend modifiable.
+9j0z6l	Types numériques et fn
+gbgl77	i32 est un entier signé sur 32 bits, u32 un non signé, f64 un float. Les fonctions commencent par fn.
+piw0wu	Possession
+1lw3or	Possession et emprunt
+pomxi6	Affiche "hi"
+1in68mr	Erreur de compilation : a a été déplacé
+1goc98j	Chaîne vide
+1mytry6	La String appartient maintenant à b.
+anmb0z	Que fait &a ?
+7wqdmr	Copie a
+1nimjy6	Emprunte a
+1d8hf9e	Libère a
+1nfwx0p	Rend a modifiable
+axwl46	Une référence sans déplacer la possession.
+1c6s04z	Combien de &mut à la fois ?
+ynloxi	Autant qu’on veut
+10wdqv7	Exactement un
+92gzwp	Deux
+deku7v	Aucun
+1j3imd3	C’est ainsi que Rust évite les courses de données.
+lj1u8v	Fais une copie profonde.
+186riit	clone() copie explicitement.
+3xdn0i	Chaque valeur a exactement un propriétaire. Avec let b = a, une String passe à b et a devient invalide. clone() fait une vraie copie.
+1eq2nc8	Emprunt
+vg58fg	&a emprunte une valeur sans la posséder. Tu peux avoir plusieurs & ou exactement un &mut, mais jamais les deux en même temps.
+1rxo1pp	match et Option
+7x7api	match compare à des motifs.
+1mu8ygi	Que peut contenir Option<T> ?
+8n2voz	Ok ou Err
+1rj3wy5	Some(T) ou None
+v49s59	T ou null
+1kftyhf	Seulement T
+1g8u8hb	Rust n’a pas de null.
+1j56bzs	Que fait l’opérateur ? ?
+1a8vn3f	Renvoie tôt une erreur à l’appelant
+s48qx2	Rend les valeurs facultatives
+2tjqqt	Provoque un panic
+1d15gwj	Avec Ok ça continue, avec Err ça retourne.
+1kubpwg	match oublie des cas ?
+1i323w0	Panic à l’exécution
+1tn0l04	Renvoie 0
+1o9dole	match doit être exhaustif.
+yzu1sm	match
+1yoqgk8	match compare une valeur à des motifs et doit couvrir tous les cas. _ attrape tout le reste.
+1eetc33	Option et ?
+fnlhp2	Rust n’a pas de null. Option<T> est soit Some(valeur) soit None. L’opérateur ? renvoie une erreur directement à l’appelant.
+ruc3r0	Tout près du matériel
+mt0xid	Premier contact
+1689qra	Bonjour C
+xmghxm	Quelle fonction affiche du texte ?
+1kn5p14	printf vient de stdio.h.
+1wrfqiw	Que signifie return 0 dans main ?
+1j0u1oh	Sortie réussie
+1xjk119	Boucle infinie
+10b9fnr	0 signale la réussite au système.
+zrey3u	Division entière.
+3we6ov	Quelle taille fait un char ?
+1yltj98	Ça dépend du texte
+1y77ioj	char fait toujours exactement 1 octet.
+qxp5kx	#include importe des bibliothèques, printf affiche du texte formaté. return 0 dans main signale la réussite au système.
+vm16ao	Types et spécificateurs de format
+1iv8mdz	char fait 1 octet, int souvent 4. %d affiche un entier. Diviser deux int tronque.
+1nscke3	Pointeurs
+1t1ftzy	Qu’est-ce que p ?
+1jm7l7x	L’adresse de x
+j2gkm	Une copie de x
+1erdzqq	& donne l’adresse.
+vbtyuf	Lis la valeur derrière le pointeur.
+z1t03k	* déréférence.
+hp8cbi	Qu’est-ce qu’un nom de tableau dans la plupart des expressions ?
+9otll5	Une copie
+s5bf6z	Un pointeur vers le premier élément
+gn97il	La taille
+oq6ki	C’est pourquoi a[i] == *(a + i).
+89ty0x	Comment se termine une chaîne en C ?
+li4zjp	Par l’octet nul \0
+11n2pb4	Elle ne se termine pas
+13y2y11	Les chaînes sont des tableaux de char terminés par \0.
+kgh3ec	Un pointeur stocke une adresse. & donne l’adresse d’une variable, * lit la valeur à cette adresse.
+1ah6vxb	Tableaux et chaînes
+1kyoe0i	Un nom de tableau pointe vers son premier élément, donc a[i] équivaut à *(a + i). Les chaînes sont des tableaux de char qui se terminent par un octet nul \0.
+1bf3ot	Cœur de mémoire
+15bk7k7	malloc et free
+1fgk4hv	Réserve de la place pour 10 int.
+1217fzp	malloc alloue sur le tas.
+iwelg0	Que doit-il suivre malloc ?
+1m5dk2o	free()
+fibziq	Sinon, tu as une fuite de mémoire.
+pfo4jf	Qu’est-ce qu’un dépassement de tampon ?
+11ficaz	Écrire au-delà de la fin d’un tampon
+sbfw62	Trop de RAM
+d9cvdw	Un cache rapide
+chn991	Une option du compilateur
+1vosjie	Une faille de sécurité classique.
+c3801j	Accéder à de la mémoire libérée ?
+1ted922	Donne toujours 0
+1428ckz	Comportement indéfini
+7i0lle	Elle est réallouée
+3jtwcn	Un use-after-free peut faire n’importe quoi.
+2vpany	malloc réserve de la mémoire sur le tas. Tout ce que tu réserves doit être libéré avec free, sinon tu as une fuite de mémoire.
+1ba3om1	Bugs de mémoire
+16u1ogp	C ne vérifie pas les limites. Écrire au-delà d’un tampon ou utiliser de la mémoire libérée est un comportement indéfini et souvent une faille de sécurité.
+1j1y1k4	L’archive de données de la galaxie
+g403wt	Accès aux archives
+1vopldo	SELECT et WHERE
+xi3fo2	SELECT choisit des colonnes.
+16q5iz5	Que renvoie SELECT * ?
+yagmb6	La première ligne
+1phaalw	Toutes les colonnes de toutes les lignes
+1g57p8k	Seulement les noms
+efnjkb	Le nombre
+4by8ef	* signifie toutes les colonnes.
+1kdyftx	Filtre les lignes.
+680cs	WHERE filtre les lignes une par une.
+md1lmr	Trie l’équipage par nom.
+yy94ht	ORDER BY se place à la fin.
+1dzktrh	SELECT
+zmbrwj	SELECT récupère des colonnes d’une table. * représente toutes les colonnes.
+1uefauz	WHERE et ORDER BY
+1ja9dz7	WHERE filtre les lignes selon une condition. ORDER BY trie le résultat et se place à la fin.
+1pfbni2	Cartes stellaires
+ssbnc1	GROUP BY et JOIN
+kfyvtz	Que renvoie COUNT(*) ?
+1bfgc7w	Tous les noms
+1k92eqz	Le nombre de lignes
+lgdzjk	La somme des âges
+p7gyfl	COUNT compte les lignes.
+1ul6evu	Que renvoie un INNER JOIN ?
+cfj1fu	Toutes les lignes des deux tables
+vc3qn5	Seulement les lignes qui correspondent dans les deux
+1542ff5	Seulement la table de gauche
+1bza8vc	Toujours le produit cartésien
+6nbct5	Pour toutes les lignes de gauche, utilise LEFT JOIN.
+15zpua3	Compte par planète.
+oopjic	GROUP BY forme des groupes.
+1gf0cef	WHERE ou HAVING ?
+1it4k46	HAVING filtre après le regroupement
+145nnef	WHERE seulement pour les nombres
+mq03gl	HAVING est plus rapide
+1yfmjj0	Par exemple HAVING COUNT(*) > 3.
+55qtpv	Compter et regrouper
+1ieyuis	COUNT(*) compte les lignes. GROUP BY forme des groupes, et HAVING filtre ensuite ces groupes.
+wdws1l	JOIN
+1hyibag	Un INNER JOIN combine deux tables et ne garde que les lignes qui correspondent dans les deux. LEFT JOIN garde toutes les lignes de la table de gauche.
+1mvky8f	Coffre-fort
+bg9sye	Index et transactions
+1ppm17c	À quoi sert un index ?
+13efq96	Chiffrer les données
+1i4gfe6	Accélérer les recherches
+c65xlw	Sauvegardes
+1s8sc94	Autoriser les doublons
+yw2m68	En échange, les écritures sont un peu plus lentes.
+11kw7g8	Que signifie le A de ACID ?
+m3z6gu	Tout ou rien.
+1hx81vf	Comment éviter l’injection SQL ?
+69ow1l	En collant des chaînes
+gz6gs6	Requêtes préparées avec paramètres
+192gilt	Majuscules
+muijuf	Commentaires
+18au3b0	La saisie n’est jamais exécutée comme du SQL.
+1ccpg37	Annule toutes les modifications.
+1vwj0hw	ROLLBACK annule la transaction.
+4fmyro	Index et injection
+1r4fy36	Un index accélère les recherches, comme l’index d’un livre. La saisie de l’utilisateur ne va jamais directement dans le SQL, elle passe en paramètre d’une requête préparée.
+14dfqxc	Transactions
+lmo5zl	Une transaction regroupe des modifications en tout ou rien (atomicité). COMMIT enregistre, ROLLBACK annule.
+1sc8pqg	Comment fonctionnent les ordinateurs
+zpkb2j	Sous la surface de la machine
+10i0gwk	Signal reçu
+ig7l97	Binaire et hexadécimal
+1mrbzpe	Que vaut 0b101 en décimal ?
+imydst	1·4 + 0·2 + 1·1 = 5
+4u96cj	Combien de bits dans un octet ?
+16xlt9o	Un octet fait 8 bits.
+qzurn6	Le plus grand nombre non signé sur 8 bits ?
+gtbck7	256 valeurs : de 0 à 255.
+1ff1vky	Que vaut 0xFF en décimal ?
+ut4dz7	15·16 + 15 = 255
+ol1ici	Nombres binaires
+6xy92c	Les ordinateurs travaillent avec 0 et 1. Chaque chiffre est une puissance de deux, lue depuis la droite 1, 2, 4, 8 et ainsi de suite. 8 bits font un octet.
+15crs4g	Hexadécimal
+11dabt	L’hexadécimal utilise 16 chiffres : 0 à 9 et A à F (A = 10, F = 15). Deux chiffres hex décrivent exactement un octet.
+y7yzlq	Salle des machines
+1pqfe1q	CPU et mémoire
+s6qkdn	Que fait d’abord le CPU dans le cycle ?
+ar367s	Exécuter
+1fat6x4	Chercher l’instruction
+1simmhu	Ranger le résultat
+1997zov	Décoder
+g3pw0i	Chercher, décoder, exécuter.
+1szyevm	Quelle mémoire est la plus rapide ?
+n0rii1	Registres
+e6qnzc	Les registres sont dans le CPU.
+1usqcha	Que devient la RAM à l’extinction ?
+1xm05vg	Le contenu reste
+191kooh	Le contenu est perdu
+3o8bxv	Il passe sur le SSD
+r6zu0p	Il est compressé
+1gkydkn	La RAM est volatile.
+17d9ouv	Classe du plus rapide au plus lent.
+7cypaw	Plus c’est proche du CPU, plus c’est rapide.
+1n0t0oq	Le cycle d’instruction
+1hl69g	Le CPU répète la même boucle : chercher une instruction en mémoire, la décoder, l’exécuter. Des milliards de fois par seconde.
+339fw8	La hiérarchie mémoire
+1hftjm2	Plus c’est proche du CPU, plus c’est rapide et petit : registres, cache, RAM, SSD. La RAM est volatile et perd tout sans courant.
+yirkg6	Du code à la machine
+1fjs6e4	Compilateur, pile et tas
+dyfb6q	Que fait un compilateur ?
+1ay648f	Exécute le code ligne par ligne
+1crevq1	Traduit le code source en code machine à l’avance
+18abl4j	Trouve tous les bugs
+4zvn17	Télécharge des programmes
+9060f4	Le résultat est un exécutable.
+1cz66dp	Où vivent généralement les variables locales ?
+1chaz0k	Disque
+ushlfj	Chaque appel reçoit un cadre de pile.
+hqdb05	Qu’est-ce qu’un dépassement de pile ?
+1tk6f15	Juste un site web
+15r5mx5	La pile se remplit, par ex. récursion infinie
+xbnhog	Trop de RAM libre
+jhhbcb	Un défaut du CPU
+3heb7w	Chaque appel prend de la place.
+1rknfdy	Que fait le noyau ?
+1cnn3kt	Dessine des fenêtres
+15ci2dg	Gère le CPU, la mémoire et les périphériques pour les programmes
+1oazeqs	Compile du code
+1xn4ahd	Stocke les mots de passe
+nns739	Les programmes le sollicitent par des appels système.
+1eesrsm	Compilateurs et interpréteurs
+1mnkwzk	Un compilateur traduit le code source en code machine à l’avance. Un interpréteur l’exécute au moment de l’exécution, Python par exemple via du bytecode.
+13xwp9o	Pile, tas et noyau
+sh3ezc	Les variables locales vivent sur la pile, et chaque appel reçoit son propre cadre. Une récursion infinie la fait déborder. Le noyau distribue CPU, mémoire et périphériques aux programmes.
+1b6gkgg	Le squelette de toute page web
+4nq0fz	Échafaudage
+hfwucv	Balises et structure
+pf75e7	Quelle balise est le plus grand titre ?
+1btswkg	h1 est le titre principal, h6 le plus petit.
+17c0y6l	Quelle balise manque pour un paragraphe ?
+ns5fnn	<p> signifie paragraphe.
+1esnm5y	Où va le contenu visible ?
+1o032o8	head contient les métadonnées, body le contenu visible.
+uxg17f	Construis un élément de liste avec “Mars”.
+1brma7f	Un élément s’ouvre et se ferme avec le même nom de balise.
+wy2g8w	Balises
+h5fyr	Le HTML décrit la structure d’une page avec des balises. La plupart ont une balise ouvrante et une fermante, la fermante avec une barre oblique.
+thlkqu	Le squelette de la page
+dw22jh	Chaque page a un <head> pour les métadonnées comme le titre et un <body> pour tout ce que tu vois. Les listes utilisent <ul> avec des éléments dans <li>.
+qkj8z0	Liaison radio
+g5cbd3	Liens, images et listes
+1691chj	Quel attribut manque dans le lien ?
+3l3eu1	Les liens utilisent href, les images src.
+6qar6r	Décris l’image pour les lecteurs d’écran.
+p2g5jf	alt est le texte de secours quand l’image ne peut pas être vue.
+1cd87pn	Quelle balise crée une liste numérotée ?
+jun53j	ol = liste ordonnée (numérotée), ul = liste non ordonnée (puces).
+tafj7e	Quelle balise n’a pas besoin de fermeture ?
+kxmtzt	<img> est un élément vide sans contenu.
+1kqnbn8	Attributs
+qvy78d	Les attributs se placent dans la balise ouvrante et ajoutent des informations. Les liens ont besoin de href, les images de src et d’alt comme description.
+75oci3	Listes et éléments vides
+6xt6ht	<ol> numérote les éléments, <ul> utilise des puces. Des éléments comme <img> ou <br> n’ont pas de contenu et donc pas de balise fermante.
+1tf5f7z	Centre de contrôle
+dcbk03	Formulaires et sémantique
+vowkls	Quel attribut fixe le type de saisie ?
+1c5hjon	type décide si on attend du texte, un e-mail, un nombre, etc.
+1429vs9	Quelle balise sert à la navigation principale ?
+f7cqgz	Les balises sémantiques comme <nav> aident les lecteurs d’écran et les moteurs de recherche.
+156pxs9	À quoi renvoie for ici ?
+1hca1u6	L’élément avec id="pilot"
+1nyut	name="pilot"
+1j0cjki	La classe pilot
+1p74okh	for relie le label à l’id du champ. Cliquer sur le label met le focus sur le champ.
+17kzfw0	Construis un bouton d’envoi qui affiche “Start”.
+1bxr5ez	Un bouton avec type="submit" envoie le formulaire.
+aeglto	Formulaires
+8v60nq	<form> rassemble les saisies. type fixe le genre de champ, et un <label> avec for appartient au champ de même id.
+etqq4m	Balises sémantiques
+1dbc7ag	Des balises comme <header>, <nav>, <main> et <footer> indiquent le rôle d’une section. Ça aide les lecteurs d’écran et les moteurs de recherche.
+v5dkqw	Le polyvalent des apps et des jeux
+1nswp5a	Hangar
+1fr5aq5	Variables et sortie
+110en21	Quelle méthode affiche une ligne ?
+1ipfius	Console.WriteLine affiche du texte avec un retour à la ligne.
+l5w4tt	7 et 2 sont des int, donc le reste disparaît.
+6swm21	string stocke du texte, char un seul caractère.
+15njmmz	Déclare l’entier fuel avec 100.
+1og5lwy	Type, nom, = et valeur, puis un point-virgule.
+cicl1r	Bonjour C#
+ouwyu0	Console.WriteLine affiche une ligne. Chaque instruction se termine par un point-virgule.
+1ug28g9	Types et var
+e7p7fa	int pour les entiers, double pour les décimaux, string pour le texte. Avec var, le compilateur déduit le type. Diviser deux int supprime le reste.
+1akm54t	Module de cargaison
+1cgyn3k	Classes et listes
+2p9nqd	Comment crées-tu la liste ?
+1fqcbly	new crée un nouvel objet.
+1swpfvv	Add ajoute à la fin, Count compte les éléments.
+tidvt4	Qu’est-ce que c’est ?
+ub7hvx	Une méthode
+bak2v2	Une propriété avec getter et setter
+mman34	Un constructeur
+hsteh7	Un namespace
+1jfkqm4	Les propriétés enveloppent des champs avec get et set.
+b0zf6s	Que fait ?? ici ?
+8gdnpt	Compare deux chaînes
+1coj7jb	Utilise "Pilot" si input est null
+1uwuw8l	Lève une erreur
+tu6q00	Colle des chaînes
+1p6wvaa	?? donne la valeur de droite quand celle de gauche est null.
+5zocnm	Classes et propriétés
+1hgnx76	Une classe décrit des objets, new en crée un. Les propriétés avec get et set sont la façon habituelle d’exposer des données.
+6djsq9	Listes et null
+1wl1o46	List<T> grandit avec Add, Count donne la longueur. ?? donne une valeur de secours quand quelque chose est null.
+wnzybq	Cœur de distorsion
+18ldrkx	LINQ et async
+1f9q21m	Where garde 2 et 4, Sum donne 6.
+m3znjl	Attends le résultat.
+1fr81bu	await attend une Task sans bloquer le thread.
+1tsgnrc	Comment doit-on marquer une méthode qui utilise await ?
+1wefral	Seules les méthodes async peuvent utiliser await.
+fs06oq	Que fait using ici ?
+10vxwsd	Importe un namespace
+15x8k2i	Libère le fichier automatiquement à la fin
+1j4cjcz	Rend la variable constante
+1ar1s1t	Démarre un thread
+7g6zms	using appelle Dispose() à la fin du bloc.
+bsp9n	LINQ
+132b5xc	LINQ traite les données par étapes : Where filtre, Select transforme, Sum, Count ou First produisent un résultat.
+1fo3b45	async et using
+13qdu45	Les méthodes async renvoient une Task. await l’attend sans figer l’app. using libère automatiquement à la fin des ressources comme les fichiers.
+l3qw7a	Objets et fonctions réunis
+lgkdo9	Balise
+127vlak	val, var et sortie
+lndsyv	Quelle variable est immuable ?
+136g3qe	val ne peut pas être réaffecté, var oui.
+zq0g2n	Quelle fonction manque ?
+1rj84et	println affiche du texte avec un retour à la ligne.
+mihjbk	En Scala, if est une expression qui renvoie une valeur.
+1c2uyyo	Crée la valeur fixe fuel avec 100.
+1wdjn0k	Les valeurs fixes prennent val, pas besoin de points-virgules.
+15wauof	val et var
+1a3w1he	val crée une valeur fixe, var une variable qui peut changer. En Scala, on utilise presque toujours val.
+10schqb	Tout est une expression
+hya55m	Même if renvoie une valeur. println l’affiche. Pas besoin de points-virgules ni de return.
+1mj82gr	Amas d’étoiles
+qkgqnx	Collections et fonctions
+199lpc2	_ représente chaque élément, map renvoie une nouvelle liste.
+38vzi0	filter garde ce qui renvoie true.
+nmyaia	La dernière expression est la valeur de retour, pas besoin de return.
+1g4qgtc	Que donne foldLeft ici ?
+1ntpyr6	foldLeft commence à 0 et ajoute chaque élément.
+18vp60l	Les listes sont immuables. map et filter renvoient de nouvelles listes. _ est le raccourci pour « l’élément courant ».
+1ovvyea	Fonctions et foldLeft
+1g7xu9g	def définit une fonction, la dernière expression est le résultat. foldLeft combine une liste en une seule valeur à partir d’une valeur de départ.
+wnteyp	Monde des motifs
+1c4nbru	Case classes et matching
+i4ddws	Les case classes n’ont pas besoin de new, leurs champs se lisent directement.
+19a54ss	Quel mot-clé manque ?
+z46g8l	match compare à des motifs, _ attrape le reste.
+i26i53	Qu’est-ce qu’Option ?
+1g307yl	Une valeur ou rien : Some(x) ou None
+24vlyb	Un import facultatif
+5jogps	Un fichier de configuration
+1njavu8	Option remplace null par un type sûr.
+nafxh3	map modifie la valeur dans Some, getOrElse la déballe.
+1sb3vue	Case classes et match
+5lrijt	Les case classes sont des classes de données compactes sans new. match décompose les valeurs par motif, _ attrape le reste.
+1pin1uo	Option au lieu de null
+u7ekz3	Option est soit Some(valeur) soit None. map agit sur la valeur, getOrElse donne une valeur de secours quand il n’y a rien.
+1kuwn4z	Toute la puissance pour les jeux et les moteurs
+1rozcd5	Essai moteur
+79vvm3	Sortie et types
+6uh38b	Quel opérateur manque ?
+1qx36et	<< pousse les données dans le flux de sortie.
+iragx8	La division entière supprime le reste.
+1orolk7	Que fait auto ici ?
+o7at0z	Le compilateur déduit double
+6tots7	speed est typé dynamiquement
+3fea04	speed devient un int
+3bqatx	auto prend le type de la valeur, ici double. Il reste fixe.
+1vqamql	Lis un nombre dans n.
+pp2b9h	cin lit avec >>, cout écrit avec <<.
+rl6ddi	std::cout écrit avec <<, std::cin lit avec >>. std::endl termine la ligne.
+10suzjz	Types et auto
+1mk8ot4	C++ est typé statiquement. auto laisse le compilateur déduire le type une fois, ensuite il reste fixe. Diviser deux int tronque.
+1p3pkh4	Anneau d’amarrage
+17gi4vh	Références et vecteurs
+wnnpw	int& est une référence : la fonction modifie l’original.
+6omec6	Ajoute 42 à la fin.
+14n05cb	push_back ajoute à la fin d’un vecteur.
+1l89ib	Que vaut v.size() ensuite ?
+1kqfnhv	pop_back retire le dernier élément.
+aqe451	À quoi sert const& sur un paramètre ?
+10ej5gs	Copie la chaîne
+1s0u73o	Accès en lecture seule sans copie
+1rtdb18	Pointeur qui peut être null
+14fbmtp	Rend s statique
+fkh5jp	Ainsi on passe de gros objets vite et en toute sécurité.
+1p1yprf	Références
+9wgcn3	int& est un second nom pour la même variable. Les fonctions qui prennent des références modifient l’original. const& ne permet que la lecture, sans copie.
+eafmdp	std::vector
+17djjgc	vector est un tableau qui peut grandir. push_back ajoute à la fin, pop_back retire le dernier élément, size() donne la longueur.
+1930ioo	Cœur du réacteur
+s4ndap	RAII et pointeurs intelligents
+10kvjpk	Quand le destructeur de e s’exécute-t-il ?
+j9801g	Jamais automatiquement
+1umarr4	Quand e quitte le bloc
+1r2hlpc	Au démarrage du programme
+hhbox4	Seulement avec delete
+1xr1pzg	RAII : les objets font le ménage à la fin de leur portée.
+di1ace	Crée un unique_ptr.
+pjisra	make_unique crée l’objet et le pointeur intelligent en même temps.
+19gu0wl	b partage le pointeur
+gwra6g	Erreur de compilation : non copiable
+zbwb5	a est supprimé
+1g9dkhu	b vaut nullptr
+186w8uq	unique_ptr a exactement un propriétaire. On ne le transmet qu’avec std::move.
+1yseh4t	Quel pointeur intelligent compte ses propriétaires ?
+179vv32	shared_ptr supprime l’objet quand le dernier propriétaire disparaît.
+12u0hde	RAII
+14cgn0u	Un objet prend des ressources dans son constructeur et les libère dans son destructeur. Le destructeur s’exécute automatiquement quand l’objet quitte son bloc.
+1euhb44	Pointeurs intelligents
+bp1j7o	Au lieu de new et delete, tu utilises des pointeurs intelligents. unique_ptr a exactement un propriétaire, shared_ptr compte les propriétaires et supprime avec le dernier.
+cc486w	Qu’affiche le code ?
+bnw6sr	x prend la valeur 5 + 3, donc 8.
+1lvc7n6	Pourquoi 8 ?
+3kxh0f	x reçoit la nouvelle valeur 5 + 3
+s9bfh1	print fait le calcul tout seul
+1lx5o0c	Ajoute "Linus" à la liste.
+k4y3lt	En JavaScript, push() ajoute à la fin.
+1df4nw6	Que fait push ?
+46oaqk	Ajoute à la fin
+t3knh4	Remplace le premier élément
+1buwek2	Où est l’erreur ?
+1w4xyiw	Il manque les deux-points après range(3)
+17j1dwj	range a besoin de deux nombres
+1vr3au4	print doit prendre une majuscule
+48ncb0	Pas d’erreur
+9wjlsl	En Python, les en-têtes de boucle se terminent par deux-points.
+1lqsjzr	À quoi servent les deux-points ?
+ermsee	Ils ouvrent un bloc indenté
+w7qa1	Ils terminent le programme
+8w6yug	Que renvoie la requête ?
+4i1nqx	Les noms de tout l’équipage de plus de 30 ans
+1eqpcft	Toutes les colonnes de crew
+ywwowm	Le nombre de membres d’équipage
+lzlarq	Les noms de tous ceux de moins de 30 ans
+k7twlx	SELECT name choisit la colonne, WHERE filtre les lignes.
+svd1j9	Que fait WHERE ?
+1mg8i0c	Il filtre les lignes
+1vhaixu	Il trie les lignes
+7bmgin	Un robot part de 2 et double 3 fois. Où arrive-t-il ?
+svb1jw	2 → 4 → 8 → 16.
+qg045s	Quel est le raccourci ?
+131lja9	Que donne l’expression ?
+tyzbny	OR est true dès qu’un côté est true.
+eo0yq9	Quand OR est-il true ?
+5vtb7u	Quand au moins un côté est true
+1ht49o2	Seulement quand les deux côtés sont true
+1v0r9zi	map renvoie [2, 4, 6], qui a 3 éléments.
+1lvu6qt	Pourquoi 3 ?
+1q2n9zo	map garde la longueur
+1deddz3	length compte la somme
+xeiyxi	Pourquoi undefined s’affiche-t-il ?
+pralzp	Il manque return
+1jrv40z	a et b sont des chaînes
+12bjatj	console.log est faux
+1a7omn6	sum doit être async
+tk8icd	Sans return, une fonction renvoie undefined.
+1rqxg4u	Que renvoie une fonction sans return ?
+npfmze	Que montre le résultat ?
+8tzjh0	Combien de membres d’équipage par planète
+tto9a2	Chaque planète deux fois
+1kfyyet	Seulement la plus grande planète
+126hmhg	Une erreur
+2qkvms	GROUP BY forme un groupe par planète, COUNT le compte.
+hip0oy	Que fait GROUP BY ?
+1b7oxem	Il regroupe les valeurs égales
+wmfa9q	Il trie par ordre alphabétique
+1h4993v	Lis l’âge de Linus, sinon 0.
+1oix0kh	dict.get() renvoie une valeur par défaut quand la clé manque.
+1s8xyfu	Pourquoi get au lieu de ages["Linus"] ?
+1e4agez	get donne une valeur par défaut au lieu d’une erreur
+cch7c6	get est juste plus rapide
+naxdt0	Que vaut 0b1010 en décimal ?
+1xv35jh	1·8 + 0·4 + 1·2 + 0·1 = 10.
+9e9vbu	Quelles positions comptent ?
+14wb8uy	"Orbit" a 5 caractères.
+3h11ld	Que compte length() ?
+3u9n11	Les caractères de la chaîne
+1qwpbag	Les mots de la chaîne
+1fdjv9e	Dans quel ordre la sortie apparaît-elle ?
+a15c14	Le callback de setTimeout ne s’exécute qu’une fois le code en cours terminé.
+1pw5tul	Pourquoi B arrive-t-il en dernier ?
+1rvh537	Les callbacks s’exécutent après le code en cours
+14s1jnf	0 ms veut en fait dire 1 seconde
+tku27j	i <= 3 lit au-delà du tableau
+1p44nkf	printf a besoin de \n
+1sdsk97	Les tableaux commencent à 1
+xpbxhc	Les index valides vont de 0 à 2. a[3] est un comportement indéfini.
+t86q54	Quel index est le dernier ?
+1spoz20	Que devient l’équipage sans vaisseau ?
+1946x2a	Ils apparaissent avec NULL pour model
+8sat9p	Ils manquent
+jbi29x	La requête échoue
+mg1npf	Ils reçoivent un vaisseau au hasard
+1msrit7	LEFT JOIN garde toutes les lignes de la table de gauche et remplit les trous avec NULL.
+1hbhi70	En quoi LEFT JOIN diffère-t-il de JOIN ?
+1idp50b	LEFT JOIN garde toutes les lignes de gauche
+16mxh3i	LEFT JOIN trie vers la gauche
+1go3arn	Recherche binaire dans 1024 nombres triés : combien d’étapes au maximum, environ ?
+1q249oi	Chaque étape divise l’intervalle par deux : 2¹⁰ = 1024.
+4smz8o	Pourquoi si peu ?
+4df3mh	Chaque étape divise la zone de recherche par deux
+1keqij2	Elle vérifie 100 nombres d’un coup
+i69hm9	Complète la récursion.
+1ikuzd0	La fonction s’appelle elle-même avec n - 1.
+o0zolv	Qu’est-ce qui arrête une récursion infinie ?
+1ffn1r8	Le cas n == 0
+oeyxau	La multiplication
+1793j0j	b = a ne copie pas, les deux noms désignent la même liste.
+gacba0	Pourquoi a change-t-il ?
+1qg2jw7	a et b désignent la même liste
+ymhmep	append modifie toutes les listes
