@@ -13,6 +13,7 @@ create table if not exists public.profiles (
 -- 2) Sicherheit: jeder darf nur sein eigenes Profil sehen und ändern
 alter table public.profiles enable row level security;
 
+grant select, insert, update on public.profiles to authenticated;
 drop policy if exists "eigenes Profil lesen" on public.profiles;
 create policy "eigenes Profil lesen" on public.profiles
   for select to authenticated using ((select auth.uid()) = id);

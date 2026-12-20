@@ -29,6 +29,7 @@ drop policy if exists "fr entfernen" on public.friendships;
 create policy "fr entfernen" on public.friendships for delete to authenticated
   using ((select auth.uid()) in (a, b));
 
+grant select, insert, delete on public.friendships to authenticated;
 revoke update on public.friendships from authenticated;
 grant update (status) on public.friendships to authenticated;
 
@@ -95,6 +96,7 @@ create policy "ch antworten" on public.challenges for update to authenticated
   using (to_id = (select auth.uid()) and status = 'open')
   with check (to_id = (select auth.uid()) and status = 'done');
 
+grant select, insert on public.challenges to authenticated;
 revoke update on public.challenges from authenticated;
 grant update (to_score, to_log, status, done_at) on public.challenges to authenticated;
 
@@ -122,6 +124,7 @@ drop policy if exists "msg gelesen" on public.messages;
 create policy "msg gelesen" on public.messages for update to authenticated
   using (to_id = (select auth.uid())) with check (to_id = (select auth.uid()));
 
+grant select, insert on public.messages to authenticated;
 revoke update on public.messages from authenticated;
 grant update (read) on public.messages to authenticated;
 
