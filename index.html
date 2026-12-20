@@ -185,7 +185,7 @@ main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:8px 16px
  <section class="view" id="v-me">
   <div class="subtabs" id="mTabs"><button class="px" data-mt="profile" data-i="tabProfile"></button><button class="px" data-mt="coll" data-i="collT"></button></div>
   <div id="mtProfile">
-  <h1 class="vh" id="hiName"></h1>
+  <h1 class="vh" id="hiName"></h1><p class="uhandle" id="hiUser" hidden></p>
   <div class="card px avcard" id="avCard"></div>
   <div class="card px"><h2 data-i="evoTrack"></h2><p class="muted" data-i="evoTrackD"></p><div class="evo" id="evo"></div></div>
   <div class="grid pstats" id="pStats" style="margin-bottom:24px"></div>
@@ -457,6 +457,11 @@ nav.dock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));tr
 <nav class="dock px" id="dock"></nav>
 
 <style>
+.acf .unwrap{display:flex;align-items:stretch;margin:0;font-weight:400;color:inherit}.unwrap i{display:grid;place-items:center;padding:0 12px;border:2px solid var(--line);border-right:0;font-style:normal;font-weight:700;font-size:20px;color:var(--ice);background:rgba(3,6,20,.8)}
+.unst{display:block;margin-top:6px;font-size:14px;color:var(--dim)}.unst.ok{color:var(--ok)}.unst.bad{color:#ff9cbc}
+.acun{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 12px}.acun span{color:var(--dim)}.acun b{color:var(--ice)}
+.namerow{display:flex;gap:10px;flex-wrap:wrap}.namerow input{flex:1;min-width:180px}
+.uhandle{margin:-6px 0 14px;color:var(--ice);font-weight:700;font-size:17px}
 .gearb svg{width:20px;height:20px}
 .setwin{width:min(760px,100%)}.setwin .card h2{font-size:22px;margin:0 0 8px}.setwin .card h2[style]{margin-top:24px!important}.setwin .seg{margin-bottom:14px}
 .btn .soon{background:rgba(7,16,48,.18);padding:2px 6px;color:inherit;opacity:1}.setwin .card{margin:0 0 16px}.seth{margin:0 0 16px}
@@ -532,6 +537,7 @@ nav.dock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));tr
 <div class="modal" id="avm" role="dialog" aria-modal="true"><div class="win px avwin"><div class="tbar"><span>orbitcode://alien</span><button id="avX" aria-label="×">×</button></div><div class="obin" id="avIn"></div></div></div>
 <div class="modal" id="setm" role="dialog" aria-modal="true" aria-labelledby="setH"><div class="win px setwin"><div class="tbar"><span>orbitcode://settings</span><button id="setX" aria-label="×">×</button></div><div class="obin">
    <h2 id="setH" class="seth" data-i="settings"></h2>
+   <div class="card px"><h2 data-i="dispName"></h2><p class="muted" data-i="dispNameD"></p><form class="namerow" id="nameF"><input id="setName" maxlength="24" autocomplete="nickname" required><button class="btn" type="submit" data-i="saveL"></button></form><p class="unst ok" id="nameOk" hidden></p></div>
    <div class="card px" id="acctCard" hidden></div>
    <div class="card px">
    <h2 data-i="settingsApp"></h2>
@@ -1096,7 +1102,7 @@ function profile(){
  $('mtProfile').hidden=mt!=='profile';$('mtColl').hidden=mt!=='coll';
  if(mt==='coll')return collection();
  const v=lvl(S.xp),ri=rankOf(v.L),stg=myStage();
- $('hiName').textContent=t('hi',{n:S.name||'Kommandant'});
+ $('hiName').textContent=t('hi',{n:S.name||'Kommandant'});const un=(window.Acct&&Acct.user&&Acct.username)||'';$('hiUser').hidden=!un;$('hiUser').textContent='@'+un;
  $('avCard').innerHTML=`<div class="avstage"><div class="avbig">${A.svg(S.av,stg)}</div>${S.pet?`<span class="pet">${G.sprite(...G.PETS[S.pet])}</span>`:''}<span class="pship">${shipSvg(S.ship)}</span></div><div><p class="kind">&gt; ${esc(t('stages')[stg])}</p><h2>${esc(t('ranks')[ri])} · ${esc(t('level',{n:v.L}))}</h2><div class="thin" style="--c:var(--gold)"><b style="width:${v.into/v.need*100}%"></b></div><p class="note" style="margin:4px 0 0">${esc(t('toNext',{a:v.into,b:v.need,n:v.L+1}))}</p><p class="gemline">${spr('gem')}<b>${S.stones}</b> ${esc(t('stones'))} · ${spr('cup')}<b>${S.trophies||0}</b> ${esc(t('trophies'))}</p><div class="btns"><button class="btn" data-av="look">${esc(t('avEdit'))}</button><button class="ghost px" data-av="shop">${esc(t('avShop'))}</button><button class="ghost px" data-mtgo="coll">${esc(t('collT'))}</button></div></div>`;
  $('evo').innerHTML=A.STAGES.map((lv,i)=>`<div class="estep px ${i>stg?'off':''} ${i===stg?'now':''}"><span class="ava">${A.svg(S.av,i)}</span><b>${esc(t('stages')[i])}</b><small>${esc(t('rankLv',{n:lv}))}</small></div>`).join('');
  const n=missionsDone();
@@ -1109,6 +1115,7 @@ function profile(){
  perf();
 }
 function setDraw(){
+ if(document.activeElement!==$('setName'))$('setName').value=S.name||'';
  $('langSeg').innerHTML=LANGS.map(([k,v])=>`<button class="px" data-lang="${k}" aria-pressed="${k===S.lang}">${v}</button>`).join('');
  const seg=(arr,key,cur)=>arr.map(([v,k])=>`<button class="px" data-${key}="${v}" aria-pressed="${cur===v}">${esc(t(k))}</button>`).join('');
  $('fontSeg').innerHTML=seg([['easy','fontEasy'],['pixel','fontPx']],'font',S.font==='pixel'?'pixel':'easy');
@@ -1405,7 +1412,8 @@ $('bMix').addEventListener('click',()=>start(shuf(doneKeys()).slice(0,6),'#9fb0f
 $('bKnown').addEventListener('click',obEdit);
 ['font','size','motion'].forEach(k=>$(k+'Seg').addEventListener('click',e=>{const b=e.target.closest('[data-'+k+']');if(!b)return;const v=b.dataset[k];if(k==='font')S.font=v;if(k==='size')S.big=v==='b';if(k==='motion')S.calm=v==='less';save();applyUi();profile()}));
 $('bTour').addEventListener('click',()=>{setClose();show('learn');tourStart()});
-$('setBtn').addEventListener('click',setOpen);$('setX').addEventListener('click',setClose);
+$('setBtn').addEventListener('click',setOpen);
+$('nameF').addEventListener('submit',e=>{e.preventDefault();const v=$('setName').value.trim().slice(0,24);if(!v)return;S.name=v;save();if(window.Acct)Acct.render();if(S.view==='me')profile();const o=$('nameOk');o.textContent='✓ '+t('savedL');o.hidden=false;setTimeout(()=>o.hidden=true,2000)});$('setX').addEventListener('click',setClose);
 $('setm').addEventListener('click',e=>{if(e.target.id==='setm')return setClose();setTimeout(setDraw,0)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('setm').classList.contains('open')&&!document.querySelector('#acm.open')){e.stopPropagation();setClose()}},true);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-plus]');if(b){const s=b.querySelector('.soon');s&&s.animate([{transform:'scale(1)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],{duration:300})}});
@@ -1558,7 +1566,7 @@ function loop(tm){if(tm-lastT>70){lastT=tm;draw(tm)}requestAnimationFrame(loop)}
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{build();draw(performance.now());fxSize()},150)});
 build();fxSize();draw(0);requestAnimationFrame(loop);
 /* ---------- Konto ---------- */
-if(window.Notes)Notes.mount({getState:()=>S,lang:()=>S.lang,save,go:()=>show('notes')});
+if(window.Notes)Notes.mount({getState:()=>S,onName:()=>{if(S.view==='me')profile()},lang:()=>S.lang,save,go:()=>show('notes')});
 if(window.Acct)Acct.mount({goProfile:()=>{setOpen();const c=$('acctCard');c&&c.scrollIntoView({block:'start',behavior:'auto'})},getState:()=>S,lang:()=>S.lang,save,setState:o=>{try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}location.reload()},wipe:()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()}});
 }
 </script>

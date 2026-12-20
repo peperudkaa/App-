@@ -3,7 +3,7 @@
 const CFG=window.ORBIT_CONFIG||{};
 const enabled=!!(CFG.supabaseUrl&&CFG.supabaseKey&&window.supabase);
 const L={
-de:{orL:'oder',withP:'Weiter mit {p}',acct:'Konto',login:'Anmelden',signup:'Konto erstellen',logout:'Abmelden',email:'E-Mail',pw:'Passwort',pw2:'Neues Passwort',pwHint:'Mindestens 8 Zeichen',
+de:{uname:"Benutzername",unameHint:"3–20 Zeichen: a–z, 0–9 und _",unameT:"Wähle deinen Benutzernamen",unameD:"Dein Benutzername ist einzigartig. Freunde finden dich damit, z. B. in der Arena.",unameFree:"✓ Noch frei",unameTaken:"Dieser Benutzername ist schon vergeben.",unameBad:"Nur a–z, 0–9 und _ und 3–20 Zeichen.",unameSaved:"Benutzername gespeichert!",unameNone:"Noch kein Benutzername",change:"Ändern",unameCheck:"Wird geprüft …",orL:'oder',withP:'Weiter mit {p}',acct:'Konto',login:'Anmelden',signup:'Konto erstellen',logout:'Abmelden',email:'E-Mail',pw:'Passwort',pw2:'Neues Passwort',pwHint:'Mindestens 8 Zeichen',
  haveAcc:'Du hast schon ein Konto?',noAcc:'Noch kein Konto?',forgot:'Passwort vergessen?',sendLink:'Link senden',back:'Zurück',
  signupD:'Mit einem Konto wird dein Fortschritt online gespeichert. So hast du ihn auf jedem Gerät.',loginD:'Melde dich an, um deinen gespeicherten Fortschritt zu laden.',
  nudgeT:'Sichere deinen Fortschritt',nudgeD:'Erstelle ein kostenloses Konto. Dann geht nichts verloren und du kannst auf jedem Gerät weiterlernen.',later:'Später',
@@ -16,7 +16,7 @@ de:{orL:'oder',withP:'Weiter mit {p}',acct:'Konto',login:'Anmelden',signup:'Kont
  delT:'Konto wirklich löschen?',delD:'Dein Konto und dein gesamter Fortschritt werden endgültig gelöscht. Das kann nicht rückgängig gemacht werden.',delType:'Tippe LÖSCHEN zur Bestätigung',delWord:'LÖSCHEN',delGo:'Endgültig löschen',cancel:'Abbrechen',
  logoutT:'Abmelden?',logoutD:'Dein Fortschritt bleibt in deinem Konto gespeichert. Auf diesem Gerät startest du danach als Gast.',
  e_cred:'E-Mail oder Passwort stimmt nicht.',e_conf:'Bitte bestätige zuerst deine E-Mail-Adresse (Link im Postfach).',e_exists:'Zu dieser E-Mail gibt es schon ein Konto. Melde dich an.',e_rate:'Zu viele Versuche. Bitte warte kurz.',e_pw:'Das Passwort braucht mindestens 8 Zeichen.',e_mail:'Bitte gib eine gültige E-Mail ein.',e_net:'Keine Verbindung. Bitte versuch es noch einmal.'},
-en:{orL:'or',withP:'Continue with {p}',acct:'Account',login:'Log in',signup:'Create account',logout:'Log out',email:'Email',pw:'Password',pw2:'New password',pwHint:'At least 8 characters',
+en:{uname:"Username",unameHint:"3–20 characters: a–z, 0–9 and _",unameT:"Choose your username",unameD:"Your username is unique. Friends find you with it, e.g. in the Arena.",unameFree:"✓ Available",unameTaken:"This username is already taken.",unameBad:"Only a–z, 0–9 and _, 3–20 characters.",unameSaved:"Username saved!",unameNone:"No username yet",change:"Change",unameCheck:"Checking …",orL:'or',withP:'Continue with {p}',acct:'Account',login:'Log in',signup:'Create account',logout:'Log out',email:'Email',pw:'Password',pw2:'New password',pwHint:'At least 8 characters',
  haveAcc:'Already have an account?',noAcc:'No account yet?',forgot:'Forgot password?',sendLink:'Send link',back:'Back',
  signupD:'With an account your progress is saved online, so you have it on every device.',loginD:'Log in to load your saved progress.',
  nudgeT:'Save your progress',nudgeD:'Create a free account so nothing gets lost and you can keep learning on any device.',later:'Later',
@@ -29,7 +29,7 @@ en:{orL:'or',withP:'Continue with {p}',acct:'Account',login:'Log in',signup:'Cre
  delT:'Really delete your account?',delD:'Your account and all your progress will be permanently deleted. This cannot be undone.',delType:'Type DELETE to confirm',delWord:'DELETE',delGo:'Delete forever',cancel:'Cancel',
  logoutT:'Log out?',logoutD:'Your progress stays saved in your account. On this device you will continue as a guest.',
  e_cred:'Email or password is wrong.',e_conf:'Please confirm your email first (link in your inbox).',e_exists:'An account with this email already exists. Please log in.',e_rate:'Too many attempts. Please wait a moment.',e_pw:'The password needs at least 8 characters.',e_mail:'Please enter a valid email.',e_net:'No connection. Please try again.'},
-es:{orL:'o',withP:'Continuar con {p}',acct:'Cuenta',login:'Iniciar sesión',signup:'Crear cuenta',logout:'Cerrar sesión',email:'Correo',pw:'Contraseña',pw2:'Nueva contraseña',pwHint:'Mínimo 8 caracteres',
+es:{uname:"Nombre de usuario",unameHint:"3–20 caracteres: a–z, 0–9 y _",unameT:"Elige tu nombre de usuario",unameD:"Tu nombre de usuario es único. Tus amigos te encuentran con él, p. ej. en la Arena.",unameFree:"✓ Disponible",unameTaken:"Este nombre de usuario ya está ocupado.",unameBad:"Solo a–z, 0–9 y _, 3–20 caracteres.",unameSaved:"¡Nombre de usuario guardado!",unameNone:"Aún sin nombre de usuario",change:"Cambiar",unameCheck:"Comprobando …",orL:'o',withP:'Continuar con {p}',acct:'Cuenta',login:'Iniciar sesión',signup:'Crear cuenta',logout:'Cerrar sesión',email:'Correo',pw:'Contraseña',pw2:'Nueva contraseña',pwHint:'Mínimo 8 caracteres',
  haveAcc:'¿Ya tienes cuenta?',noAcc:'¿Aún no tienes cuenta?',forgot:'¿Olvidaste la contraseña?',sendLink:'Enviar enlace',back:'Atrás',
  signupD:'Con una cuenta tu progreso se guarda en línea y lo tienes en todos tus dispositivos.',loginD:'Inicia sesión para cargar tu progreso guardado.',
  nudgeT:'Guarda tu progreso',nudgeD:'Crea una cuenta gratis para no perder nada y seguir aprendiendo en cualquier dispositivo.',later:'Más tarde',
@@ -42,7 +42,7 @@ es:{orL:'o',withP:'Continuar con {p}',acct:'Cuenta',login:'Iniciar sesión',sign
  delT:'¿Eliminar tu cuenta?',delD:'Tu cuenta y todo tu progreso se borrarán para siempre. No se puede deshacer.',delType:'Escribe ELIMINAR para confirmar',delWord:'ELIMINAR',delGo:'Eliminar para siempre',cancel:'Cancelar',
  logoutT:'¿Cerrar sesión?',logoutD:'Tu progreso queda guardado en tu cuenta. En este dispositivo seguirás como invitado.',
  e_cred:'Correo o contraseña incorrectos.',e_conf:'Confirma primero tu correo (enlace en tu bandeja).',e_exists:'Ya existe una cuenta con este correo. Inicia sesión.',e_rate:'Demasiados intentos. Espera un momento.',e_pw:'La contraseña necesita al menos 8 caracteres.',e_mail:'Escribe un correo válido.',e_net:'Sin conexión. Inténtalo de nuevo.'},
-fr:{orL:'ou',withP:'Continuer avec {p}',acct:'Compte',login:'Se connecter',signup:'Créer un compte',logout:'Se déconnecter',email:'E-mail',pw:'Mot de passe',pw2:'Nouveau mot de passe',pwHint:'Au moins 8 caractères',
+fr:{uname:"Nom d’utilisateur",unameHint:"3–20 caractères : a–z, 0–9 et _",unameT:"Choisis ton nom d’utilisateur",unameD:"Ton nom d’utilisateur est unique. Tes amis te trouvent avec, p. ex. dans l’Arène.",unameFree:"✓ Disponible",unameTaken:"Ce nom d’utilisateur est déjà pris.",unameBad:"Seulement a–z, 0–9 et _, 3–20 caractères.",unameSaved:"Nom d’utilisateur enregistré !",unameNone:"Pas encore de nom d’utilisateur",change:"Modifier",unameCheck:"Vérification …",orL:'ou',withP:'Continuer avec {p}',acct:'Compte',login:'Se connecter',signup:'Créer un compte',logout:'Se déconnecter',email:'E-mail',pw:'Mot de passe',pw2:'Nouveau mot de passe',pwHint:'Au moins 8 caractères',
  haveAcc:'Tu as déjà un compte ?',noAcc:'Pas encore de compte ?',forgot:'Mot de passe oublié ?',sendLink:'Envoyer le lien',back:'Retour',
  signupD:'Avec un compte, ta progression est sauvegardée en ligne et disponible sur tous tes appareils.',loginD:'Connecte-toi pour charger ta progression.',
  nudgeT:'Sauvegarde ta progression',nudgeD:'Crée un compte gratuit pour ne rien perdre et continuer sur n’importe quel appareil.',later:'Plus tard',
@@ -57,13 +57,14 @@ fr:{orL:'ou',withP:'Continuer avec {p}',acct:'Compte',login:'Se connecter',signu
  e_cred:'E-mail ou mot de passe incorrect.',e_conf:'Confirme d’abord ton e-mail (lien dans ta boîte).',e_exists:'Un compte existe déjà avec cet e-mail. Connecte-toi.',e_rate:'Trop de tentatives. Patiente un instant.',e_pw:'Le mot de passe doit faire au moins 8 caractères.',e_mail:'Entre un e-mail valide.',e_net:'Pas de connexion. Réessaie.'}
 };
 let H={};          // Hooks aus der App: getState, setState, lang, rerender
-let prov=[],sb=null,user=null,status='',pushT=null,busy=false,mode='signup',intro=false,mail='',syncing=false;
+let uname=null,unOk=null,unT=null,prov=[],sb=null,user=null,status='',pushT=null,busy=false,mode='signup',intro=false,mail='',syncing=false;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tx=(k,v={})=>{const lg=(H.lang&&H.lang())||'de';let s=(L[lg]||L.en)[k]??L.de[k]??k;for(const x in v)s=s.replace('{'+x+'}',v[x]);return s};
 const redirect=()=>location.origin+location.pathname;
 
 function errMsg(e){const m=String(e&&(e.message||e.code)||e).toLowerCase();
+ if(m==='taken')return tx('unameTaken');if(m==='bad')return tx('unameBad');
  if(m.includes('invalid login')||m.includes('invalid_credentials'))return tx('e_cred');
  if(m.includes('not confirmed'))return tx('e_conf');
  if(m.includes('already registered')||m.includes('already exists')||m.includes('user_already_exists'))return tx('e_exists');
@@ -72,6 +73,27 @@ function errMsg(e){const m=String(e&&(e.message||e.code)||e).toLowerCase();
  if(m.includes('email'))return tx('e_mail');
  if(m.includes('fetch')||m.includes('network'))return tx('e_net');
  return e&&e.message||String(e)}
+
+/* ---------- Benutzername ---------- */
+const RES=['admin','administrator','orbitcode','support','moderator','mod','system','root','team','help','staff'];
+const unValid=u=>/^[a-z0-9_]{3,20}$/.test(u)&&!RES.includes(u);
+const unClean=v=>String(v||'').toLowerCase().replace(/^@/,'').replace(/[^a-z0-9_]/g,'').slice(0,20);
+async function unFree(u){if(!unValid(u))return false;const {data,error}=await sb.rpc('username_available',{u});if(error)throw error;return !!data}
+async function claim(u){const {error}=await sb.from('profiles').update({username:u}).eq('id',user.id);if(error){if(String(error.code)==='23505'||/duplicate|unique/i.test(error.message))throw new Error('taken');if(String(error.code)==='23514')throw new Error('bad');throw error}
+ uname=u;const S=H.getState();if(S.username!==u){S.username=u;H.save&&H.save()}render();H.onName&&H.onName()}
+function unWatch(){const i=$('acU'),o=$('acUo');if(!i||!o)return;
+ i.addEventListener('input',()=>{const v=unClean(i.value);if(v!==i.value)i.value=v;unOk=null;clearTimeout(unT);
+  if(!v){o.textContent=tx('unameHint');o.className='unst';return}
+  if(!unValid(v)){o.textContent=tx('unameBad');o.className='unst bad';return}
+  if(v===uname){o.textContent='';return}
+  o.textContent=tx('unameCheck');o.className='unst';
+  unT=setTimeout(async()=>{try{const f=await unFree(v);if(i.value!==v)return;unOk=f;o.textContent=f?tx('unameFree'):tx('unameTaken');o.className='unst '+(f?'ok':'bad')}catch(e){o.textContent=''}},400)})}
+async function afterSync(){
+ const {data}=await sb.from('profiles').select('username').eq('id',user.id).maybeSingle();
+ if(data&&data.username){uname=data.username;const S=H.getState();if(S.username!==uname){S.username=uname;H.save&&H.save()}render();H.onName&&H.onName();return}
+ const want=unClean(user.user_metadata&&user.user_metadata.username);
+ if(want&&unValid(want)){try{await claim(want);return}catch(e){}}
+ setTimeout(()=>{if(!$('acm').classList.contains('open'))open('uname')},400)}
 
 /* ---------- Speicherung ---------- */
 async function pushNow(){
@@ -92,6 +114,7 @@ async function sync(){
    if(JSON.stringify(remote)!==JSON.stringify(local)){remote._uid=user.id;H.setState(remote);return}
   }
   await pushNow();
+  await afterSync();
  }catch(e){console.warn('sync',e);setStatus('err')}
  finally{syncing=false;render()}
 }
@@ -109,7 +132,7 @@ function card(){
  const c=$('acctCard');if(!c)return;
  if(!enabled){c.hidden=true;return}c.hidden=false;
  if(!user)c.innerHTML=`<h2>${esc(tx('acct'))}</h2><p class="kind" style="--c:var(--sun)">&gt; ${esc(tx('guestT'))}</p><p class="muted">${esc(tx('guestD'))}</p><div class="acbtns"><button class="btn" data-acct="signup">${esc(tx('signup'))}</button><button class="ghost px" data-acct="login">${esc(tx('login'))}</button></div>`;
- else c.innerHTML=`<h2>${esc(tx('acct'))}</h2><p class="muted" style="margin-bottom:4px">${esc(tx('signedAs'))}</p><p class="acmail">${esc(user.email)}</p><p class="acsync" id="acctSync"></p>
+ else c.innerHTML=`<h2>${esc(tx('acct'))}</h2><p class="muted" style="margin-bottom:4px">${esc(tx('signedAs'))}</p><p class="acmail">${esc(user.email)}</p><div class="acun"><span>${esc(tx('uname'))}</span><b>${uname?'@'+esc(uname):esc(tx('unameNone'))}</b><button class="lnk" data-acct="uname">${esc(tx('change'))}</button></div><p class="acsync" id="acctSync"></p>
   <div class="aclist">
    <button class="ghost px" data-acct="newpw">${esc(tx('changePw'))}</button>
    <button class="ghost px" data-acct="subs">${esc(tx('subs'))} <small class="soon">${esc(tx('soon'))}</small></button>
@@ -132,22 +155,26 @@ function draw(msg='',ok=false){
  const f=(id,type,lbl,ac,extra='')=>`<label class="acf"><span>${esc(lbl)}</span><input id="${id}" type="${type}" autocomplete="${ac}" ${extra}></label>`;
  const m=msg?`<p class="acmsg ${ok?'ok':''}" role="alert">${esc(msg)}</p>`:'';
  let h='';
- if(mode==='signup')h=`<h2>${esc(intro?tx('nudgeT'):tx('signup'))}</h2><p class="sub">${esc(intro?tx('nudgeD'):tx('signupD'))}</p><form id="acForm">${f('acE','email',tx('email'),'email','required value="'+esc(mail)+'"')}${f('acP','password',tx('pw'),'new-password','required minlength="8" placeholder="'+esc(tx('pwHint'))+'"')}${m}<div class="acbtns"><button class="btn" type="submit">${esc(tx('signup'))}</button>${intro?`<button class="ghost px" type="button" data-acct="close">${esc(tx('later'))}</button>`:''}</div></form>${soc()}<p class="acalt">${esc(tx('haveAcc'))} <button class="lnk" data-acct="login">${esc(tx('login'))}</button></p>`;
+ const uf=`<label class="acf"><span>${esc(tx('uname'))}</span><span class="unwrap"><i>@</i><input id="acU" type="text" autocomplete="username" autocapitalize="off" spellcheck="false" maxlength="20" required value="${esc(mode==='uname'?(uname||''):'')}"></span><small id="acUo" class="unst">${esc(tx('unameHint'))}</small></label>`;
+ if(mode==='uname')h=`<h2>${esc(tx('unameT'))}</h2><p class="sub">${esc(tx('unameD'))}</p><form id="acForm">${uf}${m}<div class="acbtns"><button class="btn" type="submit" ${ok?'hidden':''}>${esc(tx('save'))}</button>${ok||uname?`<button class="ghost px" type="button" data-acct="close">${esc(ok?'OK':tx('cancel'))}</button>`:''}</div></form>`;
+ if(mode==='signup')h=`<h2>${esc(intro?tx('nudgeT'):tx('signup'))}</h2><p class="sub">${esc(intro?tx('nudgeD'):tx('signupD'))}</p><form id="acForm">${uf}${f('acE','email',tx('email'),'email','required value="'+esc(mail)+'"')}${f('acP','password',tx('pw'),'new-password','required minlength="8" placeholder="'+esc(tx('pwHint'))+'"')}${m}<div class="acbtns"><button class="btn" type="submit">${esc(tx('signup'))}</button>${intro?`<button class="ghost px" type="button" data-acct="close">${esc(tx('later'))}</button>`:''}</div></form>${soc()}<p class="acalt">${esc(tx('haveAcc'))} <button class="lnk" data-acct="login">${esc(tx('login'))}</button></p>`;
  if(mode==='login')h=`<h2>${esc(tx('login'))}</h2><p class="sub">${esc(tx('loginD'))}</p><form id="acForm">${f('acE','email',tx('email'),'email','required value="'+esc(mail)+'"')}${f('acP','password',tx('pw'),'current-password','required')}${m}<div class="acbtns"><button class="btn" type="submit">${esc(tx('login'))}</button></div></form>${soc()}<p class="acalt"><button class="lnk" data-acct="forgot">${esc(tx('forgot'))}</button></p><p class="acalt">${esc(tx('noAcc'))} <button class="lnk" data-acct="signup">${esc(tx('signup'))}</button></p>`;
  if(mode==='forgot')h=`<h2>${esc(tx('forgot'))}</h2><p class="sub">${esc(tx('forgotD'))}</p><form id="acForm">${f('acE','email',tx('email'),'email','required value="'+esc(mail)+'"')}${m}<div class="acbtns"><button class="btn" type="submit">${esc(tx('sendLink'))}</button><button class="ghost px" type="button" data-acct="login">${esc(tx('back'))}</button></div></form>`;
  if(mode==='sent')h=`<h2>${esc(tx('sentT'))}</h2><p class="sub">${esc(tx('sentD',{e:mail}))}</p><div class="acbtns"><button class="btn" data-acct="close">OK</button></div>`;
  if(mode==='newpw')h=`<h2>${esc(tx('newpwT'))}</h2><p class="sub">${esc(tx('newpwD'))}</p><form id="acForm">${f('acP','password',tx('pw2'),'new-password','required minlength="8" placeholder="'+esc(tx('pwHint'))+'"')}${m}<div class="acbtns"><button class="btn" type="submit" ${ok?'hidden':''}>${esc(tx('save'))}</button><button class="ghost px" type="button" data-acct="close">${esc(ok?'OK':tx('cancel'))}</button></div></form>`;
  if(mode==='logout')h=`<h2>${esc(tx('logoutT'))}</h2><p class="sub">${esc(tx('logoutD'))}</p>${m}<div class="acbtns"><button class="btn" data-acct="logoutY">${esc(tx('logout'))}</button><button class="ghost px" data-acct="close">${esc(tx('cancel'))}</button></div>`;
  if(mode==='delete')h=`<h2>${esc(tx('delT'))}</h2><p class="sub">${esc(tx('delD'))}</p><form id="acForm">${f('acD','text',tx('delType'),'off','required')}${m}<div class="acbtns"><button class="btn red" type="submit">${esc(tx('delGo'))}</button><button class="ghost px" type="button" data-acct="close">${esc(tx('cancel'))}</button></div></form>`;
- $('acIn').innerHTML=h;
+ $('acIn').innerHTML=h;unWatch();
 }
 async function submit(){
  if(busy)return;const e=$('acE'),p=$('acP');if(e)mail=e.value.trim();
  busy=true;const btn=$('acForm').querySelector('[type=submit]');btn.disabled=true;
  try{
+  if(mode==='uname'){const v=unClean($('acU').value);if(!unValid(v))throw new Error('bad');if(v!==uname){if(!await unFree(v))throw new Error('taken');await claim(v)}draw(tx('unameSaved'),true);return}
   if(mode==='signup'){
+   const un=unClean($('acU').value);if(!unValid(un))throw new Error('bad');if(!await unFree(un))throw new Error('taken');
    if(p.value.length<8)throw new Error('password');
-   const {data,error}=await sb.auth.signUp({email:mail,password:p.value,options:{emailRedirectTo:redirect()}});
+   const {data,error}=await sb.auth.signUp({email:mail,password:p.value,options:{emailRedirectTo:redirect(),data:{username:un}}});
    if(error)throw error;
    if(data.user&&Array.isArray(data.user.identities)&&!data.user.identities.length)throw new Error('already registered');
    if(data.session){closeM()}else{mode='sent';draw()}
@@ -160,9 +187,10 @@ async function submit(){
    const {error}=await sb.rpc('delete_my_account');if(error)throw error;
    await sb.auth.signOut({scope:'local'}).catch(()=>{});wipe();
   }
- }catch(err){draw(err.message===tx('delType')?err.message:errMsg(err))}
+ }catch(err){showErr(err.message===tx('delType')?err.message:errMsg(err))}
  finally{busy=false;const b=$('acForm')&&$('acForm').querySelector('[type=submit]');if(b)b.disabled=false}
 }
+function showErr(msg){const f=$('acForm');if(!f)return draw(msg);let el=f.querySelector('.acmsg');if(!el){el=document.createElement('p');el.className='acmsg';el.setAttribute('role','alert');f.querySelector('.acbtns').before(el)}el.className='acmsg';el.textContent=msg}
 function wipe(){user=null;H.wipe&&H.wipe()}
 async function logout(){if(busy)return;busy=true;try{await pushNow()}catch(e){}await sb.auth.signOut().catch(()=>{});wipe()}
 
@@ -183,7 +211,7 @@ function mount(hooks){
   if(a==='close')return closeM();
   if(a==='subs'){b.querySelector('.soon')&&b.querySelector('.soon').animate([{transform:'scale(1)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],{duration:300});return}
   if(a==='logoutY')return logout();
-  if(a==='login'||a==='signup'||a==='forgot'){if($('acE'))mail=$('acE').value.trim();if($('acm').classList.contains('open')){mode=a;intro=false;draw();const i=$('acm').querySelector('input');i&&i.focus();return}}
+  if(a==='login'||a==='signup'||a==='forgot'||a==='uname'){if($('acE'))mail=$('acE').value.trim();if($('acm').classList.contains('open')){mode=a;intro=false;draw();const i=$('acm').querySelector('input');i&&i.focus();return}}
   open(a);
  });
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('acm').classList.contains('open')){e.stopPropagation();closeM()}},true);
@@ -200,5 +228,5 @@ function mount(hooks){
  });
  render();loadProv();
 }
-window.Acct={get enabled(){return enabled},get user(){return user},mount,push,nudge,open,render};
+window.Acct={get enabled(){return enabled},get user(){return user},get username(){return uname},mount,push,nudge,open,render};
 })();
