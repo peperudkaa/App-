@@ -148,7 +148,7 @@ main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:8px 16px
 <main>
  <section class="view" id="v-home"><div id="homeRoot"></div></section>
  <section class="view on" id="v-learn">
-  <div class="subtabs" id="lTabs" role="tablist"><button class="px" data-lt="mission">▶ <span data-i="tabMission"></span></button><button class="px" data-lt="skills">◆ <span data-i="tabSkills"></span></button><button class="px" data-lt="galaxy">✦ <span data-i="tabGalaxy"></span></button></div>
+  <div class="subtabs" id="lTabs" role="tablist"><button class="px" data-lt="mission">▶ <span data-i="tabMission"></span></button><button class="px" data-lt="skills">◆ <span data-i="tabSkills"></span></button><button class="px" data-lt="galaxy">✦ <span data-i="uniT"></span></button></div>
   <div id="ltMission">
    <nav class="crumb" id="crumb" aria-label="breadcrumb"></nav>
    <div class="hero px" id="hero"></div>
@@ -164,6 +164,7 @@ main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:8px 16px
    <div class="skwrap"><div class="skmap" id="skMap"></div><div class="card px skpanel" id="skPanel"></div></div>
   </div>
   <div id="ltGalaxy" hidden>
+   <nav class="crumb" id="gCrumb" aria-label="breadcrumb"></nav>
    <p class="muted" id="gHint" style="margin:0 0 12px"></p>
    <div class="gwrap"><div class="gmap" id="gmap"></div><div class="gpanel card px" id="gpanel"></div></div>
   </div>
@@ -344,6 +345,24 @@ body.calm *,body.calm *::before,body.calm *::after{animation:none!important;tran
 .mlist .mrow .mart{width:44px;height:44px;flex:none;display:grid;place-items:center}.mlist .mrow .mart>*{max-width:100%;max-height:100%;width:auto;height:auto}.mlist .mrow .mart svg{width:44px;height:44px}.mlist .mrow{border-style:dashed}
 .lockmsg{display:flex;gap:8px;align-items:center;color:var(--dim);margin:0}.lockmsg .sp{height:16px}
 .gpanel .btn.big{width:100%}
+.umap{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.gcard{position:relative;display:flex;gap:12px;align-items:center;text-align:left;padding:10px 12px;border:2px solid var(--line);background:rgba(3,6,20,.6);color:var(--ink);font:inherit;cursor:pointer}
+.gcard:hover,.gcard:focus-visible{border-color:var(--c)}.gcard.sel{border-color:var(--gold);box-shadow:0 0 12px rgba(255,209,102,.35)}.gcard:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.gcard>.pxi{width:72px;height:72px;flex:none;filter:drop-shadow(0 0 8px color-mix(in srgb,var(--c) 55%,transparent))}
+.gcard>span{flex:1;min-width:0;display:grid;gap:3px}.gcard b{font-size:16px;color:var(--c)}.gcard small{color:var(--dim);font-size:13px;line-height:1.3}.gcard em{font-style:normal;font-size:12px;color:var(--ink)}
+.gcard .thin{--c:inherit;margin-top:2px}.gcard.home{grid-column:1/-1}.gcard .gship{width:34px;left:auto;right:8px;top:6px}
+.ghead{display:flex;gap:12px;align-items:center;margin-bottom:6px}.ghead .pxi{width:64px;height:64px;filter:drop-shadow(0 0 10px var(--c))}.ghead h2{margin:0;color:var(--c)}
+.gsys{border-left:2px dashed color-mix(in srgb,var(--c) 50%,transparent);padding:2px 0 6px 14px;margin:0 0 14px 8px}
+.gsys h3{display:flex;gap:8px;align-items:center;margin:0 0 6px;font-size:15px;color:var(--ink)}.gsun{width:12px;height:12px;background:var(--c);box-shadow:0 0 10px var(--c);margin-left:-21px}
+.gorb{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px}
+.gp2{position:relative;display:grid;justify-items:center;gap:2px;padding:6px 4px;border:2px solid transparent;background:none;color:var(--ink);font:inherit;cursor:pointer}
+.gp2 .pxi{width:64px;height:64px}.gp2.open .pxi{filter:drop-shadow(0 0 8px color-mix(in srgb,var(--c) 55%,transparent))}
+.gp2 .gn{font-size:13px;font-weight:700;text-align:center;line-height:1.2}.gp2 small{font-size:11px;color:var(--dim)}.gp2.plan .gn,.gp2.lock .gn{color:var(--dim)}.gp2.plan .pxi{opacity:.6}
+.gp2.sel{border-color:var(--gold)}.gp2:hover{border-color:var(--line)}.gp2.sel:hover{border-color:var(--gold)}.gp2:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.gp2 .gt{position:absolute;right:10px;top:46px;width:20px;height:20px;display:grid;place-items:center;background:#2a3364;color:#9db1dc}.gp2 .gt.ok{background:var(--gold);color:#3a2600}.gp2 .gt .sp{height:11px}
+.gp2 .gship{width:30px;left:2px;top:2px}
+@media(max-width:520px){.gorb{grid-template-columns:repeat(3,1fr)}.gp2 .pxi{width:56px;height:56px}.gcard>.pxi{width:60px;height:60px}}
+
 @media(max-width:560px){.pstats{grid-template-columns:1fr 1fr!important;gap:10px}.pstats>*{padding:12px!important}}
 /* Belohnung */
 .rwin{width:min(460px,100%);text-align:center;--hl:var(--gold);border-color:var(--gold);box-shadow:0 0 40px rgba(255,209,102,.35)}
@@ -728,6 +747,8 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 <script src="courses.js"></script>
 <script src="python.js"></script>
 <script src="launchpad.js"></script>
+<script src="universe.js"></script>
+<script src="planets.js"></script>
 <script src="avatar.js"></script>
 <script src="game.js"></script>
 <script src="content/l10n.js"></script>
@@ -810,7 +831,10 @@ function planet(col,style,seed,gray){
  }
  g.putImageData(im,0,0);return PC[key]=cv.toDataURL();
 }
-const cPlanet=(c,gray)=>planet(c.c,STY[c.id]||'bands',hashStr(c.id),gray);
+const UV=window.UNIVERSE,PA=window.PlanetArt;
+const HOME={id:'hw',c:'hw',t:1,s:{style:'grid',b:0,a:2,a2:3,size:'l',g:5,atmo:1,ring:'thin'},pal:{c:['#3f6fd8','#24357a','#ffd166','#ffffff','#5ef2c1','#c3a6ff'],glow:'#8fe8ff'}};
+const pArt=(p,gray)=>PA.draw(p.id,p.s,p===HOME?HOME.pal:UV.gal(p.g).pal,gray);
+const cPlanet=(c,gray)=>{const p=c.id==='hw'?HOME:UV.byCourse(c.id);return p?pArt(p,gray):planet(c.c,STY[c.id]||'bands',hashStr(c.id),gray)};
 const rPlanet=(i,gray)=>planet(RCOL[i],['craters','bands','ring'][i%3],i*13+5,gray);
 const img=(src,cls='')=>`<img class="pxi ${cls}" src="${src}" alt="">`;
 
@@ -838,6 +862,7 @@ const t=(k,v={})=>{let s=(T[S.lang]||T.en)[k]??T.en[k]??k;if(typeof s==='string'
 const tr=x=>Array.isArray(x)?x[S.lang==='de'?0:1]:x;
 /* Index der UI-Sprache für mehrsprachige Namenslisten (Reihenfolge wie window.UI_LANGS, fehlt ein Eintrag: Englisch) */
 const LN=()=>Math.max(0,window.UI_LANGS.findIndex(l=>l.code===S.lang));
+const un=x=>Array.isArray(x)?x[LN()]||x[1]:x;
 const byId=id=>C.find(c=>c.id===id)||C[0];
 const course=()=>byId(S.course);
 const getQ=k=>{const[c,l,i]=k.split(':');return byId(c).L[+l].Q[+i]};
@@ -1039,7 +1064,8 @@ function learn(){
 function mission(){
  const c=course(),done=S.done[c.id]||[],cur=c.L.findIndex((l,i)=>!done.includes(i)),n=c.L.length,tn=tierOf(c.id);
  const rw=G.PLANET_REWARD[c.id],rwIt=rw&&G.COLLECT.find(x=>x.id===rw);
- $('crumb').innerHTML=`<button class="lnk" data-gal="1">${spr('planet')}${esc(t('galaxyT'))}</button><span>›</span><span>${esc(tierName(tn))}</span><span>›</span><b>${esc(tr(c.name))}</b>${cur>=0?`<span>›</span><span>${esc(t('missionN',{i:cur+1,n}))}</span>`:''}`;
+ const gl=UV.gal(galOfCourse(c.id));
+ $('crumb').innerHTML=`<button class="lnk" data-gal="u">${spr('planet')}${esc(t('uniT'))}</button><span>›</span><button class="lnk" data-gal="1">${esc(gl?un(gl.n):t('homeT'))}</button><span>›</span><b>${esc(tr(c.name))}</b>${cur>=0?`<span>›</span><span>${esc(t('missionN',{i:cur+1,n}))}</span>`:''}`;
  $('hero').style.setProperty('--c',c.c);
  const vch=c.CH?(S.chViewC===c.id&&S.chView!=null&&S.chView<c.CH.length?S.chView:(cur>=0?c.L[cur].ch:c.CH.length-1)):null;
  if(cur>=0){const l=c.L[cur],last=cur===n-1;
@@ -1088,35 +1114,59 @@ function drawPath(c,done,cur,rwIt,vch=null){
  });
  $('path').style.height=pts.length*H+'px';$('path').innerHTML=h;
 }
-const GR=[17,28,38.5,47.5],GA=[-90,-62,-100,-75];
+/* Universum: Startrampe + 8 Galaxien (universe.js) → Sonnensysteme → Planeten → Kurs */
+const plOf=id=>id==='hw'?HOME:UV.all().find(p=>p.id===id)||UV.byCourse(id);
+const galOfCourse=id=>{const p=id==='hw'?null:UV.byCourse(id);return p?p.g:''};
+const pCourse=p=>p&&(p.c||p.link)?byId(p.c||p.link):null;
+function toPlanet(id){S.gsel=id;S.gv=galOfCourse(id)}
+function galStats(g){let d=0,n=0,c=0,pl=0;for(const s of g.sys)for(const p of s.p){if(p.c){const k=byId(p.c);d+=(S.done[k.id]||[]).length;n+=k.L.length;c++}else if(!p.link)pl++}return{d,n,c,pl}}
 function galaxy(){
- const mt=maxTier(),selId=S.gsel||S.course,sel=byId(selId);
- let h=`<svg class="orbits" viewBox="0 0 100 100" aria-hidden="true">${GR.map((r,i)=>`<circle cx="50" cy="50" r="${r}" class="${i+1>mt?'off':''}"/>`).join('')}</svg><div class="sun">${img(planet('#ffd166','bands',7))}</div>`;
- GR.forEach((r,i)=>{h+=`<span class="rlbl ${i+1>mt?'off':''}" style="left:50%;top:${50-r}%">${esc(t('tier',{n:i+1}))}</span>`});
- TIERS.forEach((ids,ti)=>ids.forEach((id,j)=>{
-  const c=byId(id),ang=(GA[ti]+j*360/ids.length+18)*Math.PI/180,r=GR[ti],x=50+r*Math.cos(ang),y=50+r*Math.sin(ang);
-  const open=isOpen(id),hid=ti+1>mt+1,cur=id===S.course,ms=complete(id);
-  const pic=hid?planet('#1a2350','craters',hashStr(id),true):cPlanet(c,!open);
-  h+=`<button class="gp ${open?'open':hid?'hid':'lock'} ${id===selId?'sel':''} ${cur?'cur':''}" style="left:${x}%;top:${y}%;--c:${c.c}" data-gp="${id}" aria-label="${esc(hid?t('unknownP'):tr(c.name))}">${img(pic)}${ms?`<span class="gt ok">${spr('check')}</span>`:!open&&!hid?`<span class="gt">${spr('lock')}</span>`:''}${cur?`<span class="gship">${shipSvg(S.ship)}</span>`:''}<span class="gn">${esc(hid?'???':tr(c.name))}</span></button>`;
- }));
+ const mt=maxTier(),gv=S.gv&&UV.gal(S.gv);
+ let selP=plOf(S.gsel||S.course)||HOME;
+ if(!gv&&selP!==HOME)selP=plOf(S.course)||HOME;
+ if(gv&&selP.g!==gv.id){const ps=gv.sys.flatMap(s=>s.p);selP=ps.find(p=>p.c===S.course)||ps.find(p=>p.c)||ps[0];S.gsel=selP.id}
+ const hidden=p=>{const c=pCourse(p);return c&&tierOf(c.id)>mt+1};
+ let h='';
+ if(!gv){
+  $('gCrumb').innerHTML=`<b>${spr('planet')}${esc(t('uniT'))}</b>`;
+  $('gHint').textContent=t('uniD',{n:masteredN(),m:C.length});
+  const hw=byId('hw'),hd=(S.done.hw||[]).length;
+  h+=`<button class="gcard home ${S.gsel==='hw'?'sel':''}" style="--c:${HOME.pal.glow}" data-gp="hw">${img(pArt(HOME))}<span><b>${esc(t('homeT'))}</b><small>${esc(tr(hw.name))} · ${esc(t('homeD'))}</small><span class="thin"><b style="width:${hd/hw.L.length*100}%"></b></span></span>${S.course==='hw'?`<span class="gship">${shipSvg(S.ship)}</span>`:''}</button>`;
+  for(const g of UV.G){const st=galStats(g),here=galOfCourse(S.course)===g.id;
+   h+=`<button class="gcard" style="--c:${g.pal.glow}" data-gv="${g.id}">${img(PA.galaxy(g.id,g.pal,g.arms,g.tw))}<span><b>${esc(un(g.n))}</b><small>${esc(un(g.d))}</small><em>${esc(t('gCount',{c:st.c,p:st.pl}))}</em><span class="thin"><b style="width:${st.n?st.d/st.n*100:0}%"></b></span></span>${here?`<span class="gship" title="${esc(t('stCur'))}">${shipSvg(S.ship)}</span>`:''}</button>`}
+  $('gmap').className='umap';
+ }else{
+  $('gCrumb').innerHTML=`<button class="lnk" data-gv="">${spr('planet')}${esc(t('uniT'))}</button><span>›</span><b>${esc(un(gv.n))}</b>`;
+  $('gHint').textContent=un(gv.d);
+  h+=`<div class="ghead" style="--c:${gv.pal.glow}">${img(PA.galaxy(gv.id,gv.pal,gv.arms,gv.tw))}<h2>${esc(un(gv.n))}</h2></div>`;
+  for(const s of gv.sys){
+   h+=`<section class="gsys" style="--c:${gv.pal.glow}"><h3><i class="gsun"></i>${esc(un(s.n))}</h3><div class="gorb">`;
+   for(const p of s.p){const c=pCourse(p),hid=hidden(p),open=c&&isOpen(c.id),plan=!c,ms=c&&complete(c.id),cur=c&&c.id===S.course;
+    h+=`<button class="gp2 ${plan?'plan':open?'open':'lock'} ${p.id===selP.id?'sel':''}" data-gp="${p.id}" style="--c:${gv.pal.glow}" aria-label="${esc(hid?t('unknownP'):un(p.n))}${plan?' ('+esc(t('planT'))+')':''}">${img(pArt(p,hid||(!plan&&!open)))}${ms?`<span class="gt ok">${spr('check')}</span>`:c&&!open&&!hid?`<span class="gt">${spr('lock')}</span>`:''}${cur?`<span class="gship">${shipSvg(S.ship)}</span>`:''}<span class="gn">${esc(hid?'???':un(p.n))}</span>${plan?`<small>${esc(t('planT'))}</small>`:''}</button>`}
+   h+='</div></section>'}
+  $('gmap').className='gsmap';
+ }
  $('gmap').innerHTML=h;
- $('gHint').textContent=t('galaxyD',{n:masteredN(),m:C.length});
- const id=sel.id,o=isOpen(id),tn=tierOf(id),hid=tn>mt+1,dn=S.done[id]||[],n=sel.L.length,ms=complete(id);
+ $('gpanel').innerHTML=planetPanel(selP,mt,hidden(selP));
+}
+function planetPanel(pl,mt,hid){
+ const sel=pCourse(pl);
+ if(!sel){const g=UV.gal(pl.g);return `<div class="gph" style="--c:${g.pal.glow}">${img(pArt(pl))}<div><p class="kind">&gt; ${esc(tierName(pl.t))}</p><h2>${esc(un(pl.n))}</h2><p class="muted">${esc(un(g.n))}</p></div></div><div class="gmeta"><span class="st lock">${esc(t('planT'))}</span><span class="diff">${esc(t('diffL'))} ${[1,2,3,4].map(k=>`<i class="${k<=pl.t?'on':''}"></i>`).join('')}</span></div><p class="muted" style="margin:0">${esc(t('planD'))}</p>`}
+ const id=sel.id,o=isOpen(id),tn=tierOf(id),dn=S.done[id]||[],n=sel.L.length,ms=complete(id);
  const rw=G.PLANET_REWARD[id],rwIt=rw&&G.COLLECT.find(x=>x.id===rw);
- let p;
- if(hid)p=`<div class="gph">${img(planet('#1a2350','craters',hashStr(id),true))}<div><p class="kind">&gt; ${esc(tierName(tn))}</p><h2>${esc(t('unknownP'))}</h2></div></div><p class="muted">${esc(t('unknownD',{t:tierName(tn-1)}))}</p>`;
- else{
-  const status=id===S.course?['cur',t('stCur')]:ms?['ok',t('stMastered')]:o?['open',t('stOpen')]:['lock',t('stLocked')];
-  p=`<div class="gph" style="--c:${sel.c}">${img(cPlanet(sel,!o))}<div><p class="kind">&gt; ${esc(tierName(tn))}</p><h2>${esc(tr(sel.name))}</h2><p class="muted">${esc(tr(sel.sub))}</p></div></div>
+ if(hid)return `<div class="gph">${img(pArt(pl,true))}<div><p class="kind">&gt; ${esc(tierName(tn))}</p><h2>${esc(t('unknownP'))}</h2></div></div><p class="muted">${esc(t('unknownD',{t:tierName(tn-1)}))}</p>`;
+ const status=id===S.course?['cur',t('stCur')]:ms?['ok',t('stMastered')]:o?['open',t('stOpen')]:['lock',t('stLocked')];
+ const home=pl.link?UV.gal(UV.byCourse(pl.link).g):null;
+ let p=`<div class="gph" style="--c:${sel.c}">${img(cPlanet(sel,!o))}<div><p class="kind">&gt; ${esc(tierName(tn))}</p><h2>${esc(tr(sel.name))}</h2><p class="muted">${esc(tr(sel.sub))}</p></div></div>
+  ${home?`<p class="note" style="margin:0 0 10px">${esc(t('linkD',{g:un(home.n)}))}</p>`:''}
   <div class="gmeta"><span class="st ${status[0]}">${esc(status[1])}</span><span class="diff" title="${esc(t('diffL'))}">${esc(t('diffL'))} ${[1,2,3,4].map(k=>`<i class="${k<=tn?'on':''}"></i>`).join('')}</span></div>
   <div class="thin" style="--c:${sel.c}"><b style="width:${dn.length/n*100}%"></b></div><p class="note" style="margin:4px 0 12px">${esc(t('progressOf',{d:dn.length,n}))}</p>
   <ol class="mlist">${sel.CH?sel.CH.map((ch,k)=>{const ls=chLessons(sel,k),d2=ls.filter(x=>dn.includes(x.i)).length,ok=d2===ls.length;return `<li class="${ok?'ok':''}">${spr(ok?'check':o?'star':'lock')}<span><b>${esc(t('chapter',{n:k+1}))}: ${esc(tr(ch.t))}</b><small>${esc(tr(ch.d))} · ${d2}/${ls.length}</small></span><em class="lvtag">${esc(t('lv'+ls[0].l.lv))}</em></li>`}).join(''):sel.L.map((l,i)=>`<li class="${dn.includes(i)?'ok':''}">${spr(dn.includes(i)?'check':o?'star':'lock')}<span><b>${esc(tr(l.t))}</b><small>${esc(tr(l.d))}</small></span><em class="lvtag">${esc(t('lv'+l.lv))}</em></li>`).join('')}<li class="mrow ${ms?'ok':''}"><span class="mart k-${rwIt?rwIt.kind:'badge'}">${rwIt?itemArt(rwIt,!ms):badgeSvg('master',!ms)}</span><span><b>${esc(t('masteryT'))}</b><small>${esc(rwIt?nm(rwIt):t('masteryD'))}</small></span></li></ol>`;
-  if(!o)p+=`<p class="lockmsg">${spr('lock')} ${esc(t('tierLock',{n:tn-1}))}</p>`;
-  else if(id===S.course)p+=`<button class="btn big" data-gm="1">▶ ${esc(ms?t('toTraining'):t('startMission'))}</button>`;
-  else if(S.courses.includes(id))p+=`<button class="btn big" data-fly="${id}">${esc(t('flyTo'))}</button>`;
-  else p+=`<button class="btn big" data-enter="${id}">${esc(t('enterP'))}</button>`;
- }
- $('gpanel').innerHTML=p;
+ if(!o)p+=`<p class="lockmsg">${spr('lock')} ${esc(t('tierLock',{n:tn-1}))}</p>`;
+ else if(id===S.course)p+=`<button class="btn big" data-gm="1">▶ ${esc(ms?t('toTraining'):t('startMission'))}</button>`;
+ else if(S.courses.includes(id))p+=`<button class="btn big" data-fly="${id}">${esc(t('flyTo'))}</button>`;
+ else p+=`<button class="btn big" data-enter="${id}">${esc(t('enterP'))}</button>`;
+ return p;
 }
 $('v-learn').addEventListener('click',e=>{
  const chb=e.target.closest('[data-ch]');if(chb){S.chView=+chb.dataset.ch;S.chViewC=S.course;save();mission();SND.card();return}
@@ -1128,10 +1178,11 @@ $('v-learn').addEventListener('click',e=>{
  if(b.dataset.skc)return skillPractice(b.dataset.skc,true);
  if(b.dataset.rev)return startReview();
  if(b.dataset.sktree){S.lt='skills';if(b.dataset.sktree!=='1')S.sksel=b.dataset.sktree;save();return learn()}
- if(b.dataset.gal){S.lt='galaxy';S.gsel=S.course;save();return learn()}
- if(b.dataset.gsel){S.lt='galaxy';S.gsel=b.dataset.gsel;save();learn();window.scrollTo({top:0,behavior:still?'auto':'smooth'});return}
+ if(b.dataset.gal){S.lt='galaxy';toPlanet(S.course);if(b.dataset.gal==='u')S.gv='';save();return learn()}
+ if(b.dataset.gv!==undefined){S.gv=b.dataset.gv;save();galaxy();SND.card();window.scrollTo({top:0,behavior:still?'auto':'smooth'});return}
+ if(b.dataset.gsel){S.lt='galaxy';toPlanet(b.dataset.gsel);save();learn();window.scrollTo({top:0,behavior:still?'auto':'smooth'});return}
  if(b.dataset.col){S.mt='coll';return show('me')}
- if(b.dataset.gp){S.gsel=b.dataset.gp;galaxy();SND.card();if(innerWidth<861)$('gpanel').scrollIntoView({block:'start',behavior:still?'auto':'smooth'});return}
+ if(b.dataset.gp){S.gsel=b.dataset.gp;save();galaxy();SND.card();if(innerWidth<861)$('gpanel').scrollIntoView({block:'start',behavior:still?'auto':'smooth'});return}
  if(b.dataset.gm){if(complete(S.course))return show('train');S.lt='mission';return learn()}
  if(b.dataset.fly){S.course=b.dataset.fly;S.lt='mission';save();show('learn');burst(...center($('hero')),[course().c,'#ffffff','#8fe8ff'],50,1.2);SND.combo();return}
  if(b.dataset.enter){const id=b.dataset.enter;ob={step:5,course:id,add:true,lvl:S.known[id]?Math.min(2,S.known[id]):undefined};$('ob').classList.add('open');obDraw()}
@@ -1430,7 +1481,7 @@ $('sheetIn').addEventListener('click',e=>{
  if(b.dataset.add){sheetClose();ob={step:5,course:b.dataset.add,add:true,lvl:S.known[b.dataset.add]?Math.min(2,S.known[b.dataset.add]):undefined};$('ob').classList.add('open');obDraw()}
 });
 $('sheetX').addEventListener('click',sheetClose);
-$('curBtn').addEventListener('click',()=>{if(L||D)return;sheetClose();S.lt='galaxy';S.gsel=S.course;show('learn')});
+$('curBtn').addEventListener('click',()=>{if(L||D)return;sheetClose();S.lt='galaxy';toPlanet(S.course);show('learn')});
 
 /* ---------- Kontoerstellung ---------- */
 let ob={step:0,course:null};
