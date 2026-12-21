@@ -127,7 +127,7 @@ function headBtn(){
  const b=$('acctBtn');if(!b)return;
  if(!enabled){b.hidden=true;return}
  b.hidden=false;
- b.textContent=user?((H.getState().name||user.email||'?')[0].toUpperCase()):tx('login');
+ const head=user&&H.avatar&&H.avatar();if(head)b.innerHTML=head;else b.textContent=user?((H.getState().name||user.email||'?')[0].toUpperCase()):tx('login');b.classList.toggle('ah',!!head);
  b.classList.toggle('in',!!user);b.title=user?user.email:tx('login');b.setAttribute('aria-label',user?tx('acct'):tx('login'));
 }
 function card(){
@@ -231,5 +231,5 @@ function mount(hooks){
  });
  render();loadProv();
 }
-window.Acct={get sb(){return sb},get enabled(){return enabled},get user(){return user},get username(){return uname},mount,push,nudge,open,render};
+window.Acct={get sb(){return sb},get enabled(){return enabled},get user(){return user},get username(){return uname},mount,push,nudge,open,render,headBtn};
 })();
