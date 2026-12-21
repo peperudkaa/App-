@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Orbitcode</title>
+<link rel="icon" href="icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b0f2c">
 <meta name="claude:search" content="Ein spielbarer Prototyp einer Lern-App im Stil von Duolingo für Entwickler, ganz in Pixel-Art: Man konzentriert sich auf einen Kurs und fliegt dessen Lernpfad aus Pixel-Planeten vor einem animierten Pixel-Weltall ab. Jede Lektion wechselt zwischen Erklärungskarten und Übungen, mit Pixel-Explosionen, Combos und Chiptune-Tönen bei richtigen Antworten und Glitch-Effekten bei Fehlern. XP lassen einen Level und Ränge vom Kadett bis zur Sternenlegende aufsteigen. Kurse: Python, JavaScript, TypeScript, Java, Go, Rust, C, SQL und wie Computer funktionieren, in Deutsch, Englisch, Spanisch und Französisch.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Pixelify+Sans:wght@400;500;700&family=VT323&display=swap" rel="stylesheet">
@@ -55,7 +60,7 @@ h1,h2,h3{text-shadow:0 0 12px rgba(127,182,255,.55)}
 header{position:sticky;top:0;z-index:5;padding:12px 16px}
 .hbar{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:8px 10px 8px 14px}
 .logo{color:inherit;text-decoration:none;cursor:pointer;font-weight:700;font-size:24px;display:flex;align-items:center;gap:10px;text-shadow:0 0 12px rgba(127,182,255,.6)}
-.logo .sp{height:28px}
+.logo .sp{height:28px}.logoimg{width:40px;height:40px;flex:none;filter:drop-shadow(0 0 6px rgba(0,212,255,.35))}
 .logo b{color:var(--sun)}
 .cur{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 12px 4px 6px;margin-right:auto;border:2px solid var(--line);background:rgba(10,16,46,.6);font-weight:700}
 .cur .pxi{width:32px;height:32px}
@@ -998,7 +1003,7 @@ function floatTxt(x,y,txt,col='var(--gold)'){const e=document.createElement('div
 function replay(el,cls){el.classList.remove(cls);void el.offsetWidth;el.classList.add(cls)}
 
 /* ---------- Grundgerüst ---------- */
-$('logo').insertAdjacentHTML('afterbegin',spr('rocket'));
+$('logo').insertAdjacentHTML('afterbegin','<img class="logoimg" src="icons/logo-128.png" alt="" width="40" height="40">');
 $('logo').addEventListener('click',e=>{e.preventDefault();if(typeof L!=='undefined'&&L)return;if(typeof D!=='undefined'&&D)return;if(!S.onboarded)return show('home');S.lt='mission';save();show('learn');scrollTo({top:0,behavior:'auto'})});
 $('stFire').insertAdjacentHTML('afterbegin',spr('flame'));
 $('stXp').insertAdjacentHTML('afterbegin',spr('star'));
