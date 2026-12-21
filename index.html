@@ -166,7 +166,7 @@ main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:8px 16px
   <div id="ltGalaxy" hidden>
    <nav class="crumb" id="gCrumb" aria-label="breadcrumb"></nav>
    <p class="muted" id="gHint" style="margin:0 0 12px"></p>
-   <div class="gwrap"><div class="gmap" id="gmap"></div><div class="gpanel card px" id="gpanel"></div></div>
+   <div class="gwrap"><div><div class="gmap" id="gmap"></div><div id="gLeg"></div></div><div class="gpanel card px" id="gpanel"></div></div>
   </div>
  </section>
 
@@ -345,23 +345,23 @@ body.calm *,body.calm *::before,body.calm *::after{animation:none!important;tran
 .mlist .mrow .mart{width:44px;height:44px;flex:none;display:grid;place-items:center}.mlist .mrow .mart>*{max-width:100%;max-height:100%;width:auto;height:auto}.mlist .mrow .mart svg{width:44px;height:44px}.mlist .mrow{border-style:dashed}
 .lockmsg{display:flex;gap:8px;align-items:center;color:var(--dim);margin:0}.lockmsg .sp{height:16px}
 .gpanel .btn.big{width:100%}
-.umap{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.gcard{position:relative;display:flex;gap:12px;align-items:center;text-align:left;padding:10px 12px;border:2px solid var(--line);background:rgba(3,6,20,.6);color:var(--ink);font:inherit;cursor:pointer}
-.gcard:hover,.gcard:focus-visible{border-color:var(--c)}.gcard.sel{border-color:var(--gold);box-shadow:0 0 12px rgba(255,209,102,.35)}.gcard:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.gcard>.pxi{width:72px;height:72px;flex:none;filter:drop-shadow(0 0 8px color-mix(in srgb,var(--c) 55%,transparent))}
-.gcard>span{flex:1;min-width:0;display:grid;gap:3px}.gcard b{font-size:16px;color:var(--c)}.gcard small{color:var(--dim);font-size:13px;line-height:1.3}.gcard em{font-style:normal;font-size:12px;color:var(--ink)}
-.gcard .thin{--c:inherit;margin-top:2px}.gcard.home{grid-column:1/-1}.gcard .gship{width:34px;left:auto;right:8px;top:6px}
-.ghead{display:flex;gap:12px;align-items:center;margin-bottom:6px}.ghead .pxi{width:64px;height:64px;filter:drop-shadow(0 0 10px var(--c))}.ghead h2{margin:0;color:var(--c)}
-.gsys{border-left:2px dashed color-mix(in srgb,var(--c) 50%,transparent);padding:2px 0 6px 14px;margin:0 0 14px 8px}
-.gsys h3{display:flex;gap:8px;align-items:center;margin:0 0 6px;font-size:15px;color:var(--ink)}.gsun{width:12px;height:12px;background:var(--c);box-shadow:0 0 10px var(--c);margin-left:-21px}
-.gorb{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px}
-.gp2{position:relative;display:grid;justify-items:center;gap:2px;padding:6px 4px;border:2px solid transparent;background:none;color:var(--ink);font:inherit;cursor:pointer}
-.gp2 .pxi{width:64px;height:64px}.gp2.open .pxi{filter:drop-shadow(0 0 8px color-mix(in srgb,var(--c) 55%,transparent))}
-.gp2 .gn{font-size:13px;font-weight:700;text-align:center;line-height:1.2}.gp2 small{font-size:11px;color:var(--dim)}.gp2.plan .gn,.gp2.lock .gn{color:var(--dim)}.gp2.plan .pxi{opacity:.6}
-.gp2.sel{border-color:var(--gold)}.gp2:hover{border-color:var(--line)}.gp2.sel:hover{border-color:var(--gold)}.gp2:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.gp2 .gt{position:absolute;right:10px;top:46px;width:20px;height:20px;display:grid;place-items:center;background:#2a3364;color:#9db1dc}.gp2 .gt.ok{background:var(--gold);color:#3a2600}.gp2 .gt .sp{height:11px}
-.gp2 .gship{width:30px;left:2px;top:2px}
-@media(max-width:520px){.gorb{grid-template-columns:repeat(3,1fr)}.gp2 .pxi{width:56px;height:56px}.gcard>.pxi{width:60px;height:60px}}
+.gmap .orb{position:absolute;inset:0;animation:spin var(--d) linear infinite;pointer-events:none}.gmap .orb .gp{pointer-events:auto}
+.gp .gpi{position:relative;display:block;width:100%;height:100%;animation:spin var(--d) linear infinite reverse}
+.gmap .orb .gp .gpi{--d:inherit}
+.gmap:hover .orb,.gmap:hover .gpi,.gmap:focus-within .orb,.gmap:focus-within .gpi{animation-play-state:paused}
+.gp .pxi{transition:transform .2s}.gp:hover .pxi,.gp:focus-visible .pxi{transform:scale(1.12)}
+.gmap .gp.sel::before{content:none}.gp.sel .gpi::before{content:"";position:absolute;inset:-10%;border:3px solid var(--gold);box-shadow:0 0 14px var(--gold);animation:selp 1.6s steps(4) infinite}@keyframes selp{50%{box-shadow:0 0 26px var(--gold);inset:-16%}}
+.gmap.gal .gp.plan .gn,.gmap.gal .gp.hid .gn{opacity:0;transition:opacity .15s}.gmap.gal .gp.sel .gn,.gmap.gal .gp:hover .gn,.gmap.gal .gp:focus-visible .gn{opacity:1;z-index:3}
+.rnum{position:absolute;transform:translate(-50%,-50%);min-width:18px;height:18px;display:grid;place-items:center;font-size:11px;font-weight:700;color:#06091a;background:var(--c)}
+.glegend{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--dim)}.glegend b{display:inline-grid;place-items:center;min-width:18px;height:18px;margin-right:6px;font-size:11px;color:#06091a;background:var(--c)}
+.gp.plan .pxi{opacity:.65;filter:none}.gp.plan .gn{color:var(--dim)}
+.gp.home{width:17%;z-index:2}.gp.home .pxi{filter:drop-shadow(0 0 14px var(--c))}.gp.gx{width:14%}.gp.sm{width:10.5%}
+.gspin{animation:spin 40s linear infinite}
+.sun.core{width:15%;filter:drop-shadow(0 0 18px var(--c))}.sun.core .pxi{animation:spin 40s linear infinite,corep 3s steps(3) infinite}@keyframes corep{50%{filter:brightness(1.35)}}
+.gmap.zin{animation:zin .45s ease-out}.gmap.zout{animation:zout .45s ease-out}@keyframes zin{from{transform:scale(.35);opacity:0}}@keyframes zout{from{transform:scale(1.7);opacity:0}}
+.gmap.gal{background:radial-gradient(circle at 50% 50%,color-mix(in srgb,var(--gc,#8fa8ff) 14%,transparent),transparent 35%)}
+.gph .gspin{width:84px;height:84px}.gdot{width:12px;height:12px;flex:none;background:var(--c);box-shadow:0 0 8px var(--c)}
+@media(max-width:520px){.gp.sm{width:12%}.gp.sm .gn{font-size:9px}}
 
 @media(max-width:560px){.pstats{grid-template-columns:1fr 1fr!important;gap:10px}.pstats>*{padding:12px!important}}
 /* Belohnung */
@@ -1120,34 +1120,44 @@ const galOfCourse=id=>{const p=id==='hw'?null:UV.byCourse(id);return p?p.g:''};
 const pCourse=p=>p&&(p.c||p.link)?byId(p.c||p.link):null;
 function toPlanet(id){S.gsel=id;S.gv=galOfCourse(id)}
 function galStats(g){let d=0,n=0,c=0,pl=0;for(const s of g.sys)for(const p of s.p){if(p.c){const k=byId(p.c);d+=(S.done[k.id]||[]).length;n+=k.L.length;c++}else if(!p.link)pl++}return{d,n,c,pl}}
+let lastGv=null;
 function galaxy(){
  const mt=maxTier(),gv=S.gv&&UV.gal(S.gv);
  let selP=plOf(S.gsel||S.course)||HOME;
- if(!gv&&selP!==HOME)selP=plOf(S.course)||HOME;
  if(gv&&selP.g!==gv.id){const ps=gv.sys.flatMap(s=>s.p);selP=ps.find(p=>p.c===S.course)||ps.find(p=>p.c)||ps[0];S.gsel=selP.id}
  const hidden=p=>{const c=pCourse(p);return c&&tierOf(c.id)>mt+1};
- let h='';
+ const pos=(r,a)=>`left:${50+r*Math.cos(a)}%;top:${50+r*Math.sin(a)}%`;
+ let h='',h2='',panel;
  if(!gv){
   $('gCrumb').innerHTML=`<b>${spr('planet')}${esc(t('uniT'))}</b>`;
   $('gHint').textContent=t('uniD',{n:masteredN(),m:C.length});
-  const hw=byId('hw'),hd=(S.done.hw||[]).length;
-  h+=`<button class="gcard home ${S.gsel==='hw'?'sel':''}" style="--c:${HOME.pal.glow}" data-gp="hw">${img(pArt(HOME))}<span><b>${esc(t('homeT'))}</b><small>${esc(tr(hw.name))} · ${esc(t('homeD'))}</small><span class="thin"><b style="width:${hd/hw.L.length*100}%"></b></span></span>${S.course==='hw'?`<span class="gship">${shipSvg(S.ship)}</span>`:''}</button>`;
-  for(const g of UV.G){const st=galStats(g),here=galOfCourse(S.course)===g.id;
-   h+=`<button class="gcard" style="--c:${g.pal.glow}" data-gv="${g.id}">${img(PA.galaxy(g.id,g.pal,g.arms,g.tw))}<span><b>${esc(un(g.n))}</b><small>${esc(un(g.d))}</small><em>${esc(t('gCount',{c:st.c,p:st.pl}))}</em><span class="thin"><b style="width:${st.n?st.d/st.n*100:0}%"></b></span></span>${here?`<span class="gship" title="${esc(t('stCur'))}">${shipSvg(S.ship)}</span>`:''}</button>`}
-  $('gmap').className='umap';
+  const R=37,ug=S.ug&&UV.gal(S.ug),homeSel=!ug;
+  h+=`<svg class="orbits" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="${R}"/><circle cx="50" cy="50" r="${R-9}" class="off"/></svg>`;
+  h+=`<button class="gp home ${homeSel?'sel':''}" style="left:50%;top:50%;--c:${HOME.pal.glow}" data-gp="hw" aria-label="${esc(t('homeT'))}"><span class="gpi">${img(pArt(HOME))}${S.course==='hw'?`<span class="gship">${shipSvg(S.ship)}</span>`:''}<span class="gn">${esc(t('homeT'))}</span></span></button>`;
+  h+=`<div class="orb" style="--d:300s">`+UV.G.map((g,i)=>{const a=(-90+i*45)*Math.PI/180,here=galOfCourse(S.course)===g.id;
+   return `<button class="gp gx ${ug===g?'sel':''}" style="${pos(R,a)};--c:${g.pal.glow}" data-ug="${g.id}" aria-label="${esc(un(g.n))}"><span class="gpi">${img(PA.galaxy(g.id,g.pal,g.arms,g.tw),'gspin')}${here?`<span class="gship">${shipSvg(S.ship)}</span>`:''}<span class="gn">${esc(un(g.n))}</span></span></button>`}).join('')+`</div>`;
+  if(ug){const st=galStats(ug);
+   panel=`<div class="gph" style="--c:${ug.pal.glow}">${img(PA.galaxy(ug.id,ug.pal,ug.arms,ug.tw),'gspin')}<div><p class="kind">&gt; ${esc(t('gCount',{c:st.c,p:st.pl}))}</p><h2 style="color:${ug.pal.glow}">${esc(un(ug.n))}</h2><p class="muted">${esc(un(ug.d))}</p></div></div>
+   <div class="thin" style="--c:${ug.pal.glow}"><b style="width:${st.n?st.d/st.n*100:0}%"></b></div><p class="note" style="margin:4px 0 12px">${esc(t('progressOf',{d:st.d,n:st.n}))}</p>
+   <ol class="mlist">${ug.sys.map(s=>`<li><span class="gdot" style="--c:${ug.pal.glow}"></span><span><b>${esc(un(s.n))}</b><small>${esc(s.p.map(p=>hidden(p)?'???':un(p.n)).join(' · '))}</small></span></li>`).join('')}</ol>
+   <button class="btn big" data-gv="${ug.id}">${esc(t('gEnter'))}</button>`}
+  else panel=planetPanel(HOME,mt,false);
  }else{
   $('gCrumb').innerHTML=`<button class="lnk" data-gv="">${spr('planet')}${esc(t('uniT'))}</button><span>›</span><b>${esc(un(gv.n))}</b>`;
   $('gHint').textContent=un(gv.d);
-  h+=`<div class="ghead" style="--c:${gv.pal.glow}">${img(PA.galaxy(gv.id,gv.pal,gv.arms,gv.tw))}<h2>${esc(un(gv.n))}</h2></div>`;
-  for(const s of gv.sys){
-   h+=`<section class="gsys" style="--c:${gv.pal.glow}"><h3><i class="gsun"></i>${esc(un(s.n))}</h3><div class="gorb">`;
-   for(const p of s.p){const c=pCourse(p),hid=hidden(p),open=c&&isOpen(c.id),plan=!c,ms=c&&complete(c.id),cur=c&&c.id===S.course;
-    h+=`<button class="gp2 ${plan?'plan':open?'open':'lock'} ${p.id===selP.id?'sel':''}" data-gp="${p.id}" style="--c:${gv.pal.glow}" aria-label="${esc(hid?t('unknownP'):un(p.n))}${plan?' ('+esc(t('planT'))+')':''}">${img(pArt(p,hid||(!plan&&!open)))}${ms?`<span class="gt ok">${spr('check')}</span>`:c&&!open&&!hid?`<span class="gt">${spr('lock')}</span>`:''}${cur?`<span class="gship">${shipSvg(S.ship)}</span>`:''}<span class="gn">${esc(hid?'???':un(p.n))}</span>${plan?`<small>${esc(t('planT'))}</small>`:''}</button>`}
-   h+='</div></section>'}
-  $('gmap').className='gsmap';
+  const k=gv.sys.length,radius=i=>14+(i+1)*32/k;
+  h+=`<svg class="orbits" viewBox="0 0 100 100" aria-hidden="true">${gv.sys.map((s,i)=>`<circle cx="50" cy="50" r="${radius(i)}" style="stroke:color-mix(in srgb,${gv.pal.glow} 45%,transparent)"/>`).join('')}</svg><div class="sun core" style="--c:${gv.pal.glow}">${img(PA.galaxy(gv.id,gv.pal,gv.arms,gv.tw),'gspin')}</div>`;
+  gv.sys.forEach((s,i)=>{const r=radius(i);
+   h+=`<span class="rnum" style="left:50%;top:${50-r}%;--c:${gv.pal.glow}">${i+1}</span><div class="orb" style="--d:${160+i*70}s">`;
+   s.p.forEach((p,j)=>{const a=(-90+i*41+j*360/s.p.length+(s.p.length>1?360/s.p.length/2:0))*Math.PI/180,c=pCourse(p),hid=hidden(p),open=c&&isOpen(c.id),plan=!c,ms=c&&complete(c.id),cur=c&&c.id===S.course;
+    h+=`<button class="gp ${plan?'plan':open?'open':hid?'hid':'lock'} ${p.id===selP.id?'sel':''} ${k>3?'sm':''}" style="${pos(r,a)};--c:${gv.pal.glow}" data-gp="${p.id}" aria-label="${esc(hid?t('unknownP'):un(p.n))}${plan?' ('+esc(t('planT'))+')':''}"><span class="gpi">${img(pArt(p,hid||(!plan&&!open)))}${ms?`<span class="gt ok">${spr('check')}</span>`:c&&!open&&!hid?`<span class="gt">${spr('lock')}</span>`:''}${cur?`<span class="gship">${shipSvg(S.ship)}</span>`:''}<span class="gn">${esc(hid?'???':un(p.n))}</span></span></button>`});
+   h+='</div>'});
+  panel=planetPanel(selP,mt,hidden(selP));
+  h2=`<ol class="glegend">${gv.sys.map((s,i)=>`<li style="--c:${gv.pal.glow}"><b>${i+1}</b>${esc(un(s.n))}</li>`).join('')}</ol>`;
  }
- $('gmap').innerHTML=h;
- $('gpanel').innerHTML=planetPanel(selP,mt,hidden(selP));
+ const m=$('gmap'),nv=gv?gv.id:'';m.className='gmap'+(gv?' gal':' uni');m.style.setProperty('--gc',gv?gv.pal.glow:'#ffd166');m.innerHTML=h;
+ if(lastGv!==null&&lastGv!==nv&&!still){m.classList.add(gv?'zin':'zout')}lastGv=nv;
+ $('gLeg').innerHTML=h2;$('gpanel').innerHTML=panel;
 }
 function planetPanel(pl,mt,hid){
  const sel=pCourse(pl);
@@ -1179,10 +1189,11 @@ $('v-learn').addEventListener('click',e=>{
  if(b.dataset.rev)return startReview();
  if(b.dataset.sktree){S.lt='skills';if(b.dataset.sktree!=='1')S.sksel=b.dataset.sktree;save();return learn()}
  if(b.dataset.gal){S.lt='galaxy';toPlanet(S.course);if(b.dataset.gal==='u')S.gv='';save();return learn()}
- if(b.dataset.gv!==undefined){S.gv=b.dataset.gv;save();galaxy();SND.card();window.scrollTo({top:0,behavior:still?'auto':'smooth'});return}
+ if(b.dataset.ug){S.ug=b.dataset.ug;save();galaxy();SND.card();if(innerWidth<861)$('gpanel').scrollIntoView({block:'start',behavior:still?'auto':'smooth'});return}
+ if(b.dataset.gv!==undefined){S.gv=b.dataset.gv;if(S.gv)S.ug=S.gv;save();galaxy();SND.card();window.scrollTo({top:0,behavior:still?'auto':'smooth'});return}
  if(b.dataset.gsel){S.lt='galaxy';toPlanet(b.dataset.gsel);save();learn();window.scrollTo({top:0,behavior:still?'auto':'smooth'});return}
  if(b.dataset.col){S.mt='coll';return show('me')}
- if(b.dataset.gp){S.gsel=b.dataset.gp;save();galaxy();SND.card();if(innerWidth<861)$('gpanel').scrollIntoView({block:'start',behavior:still?'auto':'smooth'});return}
+ if(b.dataset.gp){S.gsel=b.dataset.gp;if(b.dataset.gp==='hw')S.ug='';save();galaxy();SND.card();if(innerWidth<861)$('gpanel').scrollIntoView({block:'start',behavior:still?'auto':'smooth'});return}
  if(b.dataset.gm){if(complete(S.course))return show('train');S.lt='mission';return learn()}
  if(b.dataset.fly){S.course=b.dataset.fly;S.lt='mission';save();show('learn');burst(...center($('hero')),[course().c,'#ffffff','#8fe8ff'],50,1.2);SND.combo();return}
  if(b.dataset.enter){const id=b.dataset.enter;ob={step:5,course:id,add:true,lvl:S.known[id]?Math.min(2,S.known[id]):undefined};$('ob').classList.add('open');obDraw()}
