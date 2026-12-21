@@ -1683,3 +1683,96 @@ vvv7ps	Binaire et logique
 wssd47	Décomposer, motifs, tests
 tced9n	Environnement de développement
 1h8qz9n	Éditeur, IDE, terminal, fichiers
+1noaoxc	Seule la première branche qui correspond s’exécute : 55 > 50.
+1casgeq	a > 3 vaut True, a > 8 vaut False, et not le transforme en True.
+11q1p56	1 → 3 → 9 → 27. Ce n’est qu’à 27 que n < 20 devient faux.
+12l31jb	5, 9, 13 : à 13, break intervient.
+hogu75	L’indice 1 est le deuxième élément.
+1nimaee	D’abord enlever les espaces, puis tout en majuscules.
+1wlwp9b	7 * 1.5 = 10.5, avec une décimale.
+2og4iw	La boucle appelle la fonction trois fois.
+1blst4s	f(5) utilise b=10 → 15, f(1, 1) → 2.
+r3vpr1	a(2) vaut 6, moins 1 donne 5.
+qorg62	d["a"] devient 11, plus 2 donne 13.
+ukbn1y	L’ensemble supprime les doublons ; sorted renvoie une liste triée.
+4zkd6k	Seuls 3 et 4 sont plus grands que 2 ; doublés, cela donne 6 et 8.
+mpq76k	Chaque objet a sa propre valeur n.
+1q43zie	L’état est conservé entre les appels : 10 − 3 − 2.
+1ow8lsu	Chaque objet a son propre état.
+1n794y2	append ajoute à la fin ; x[-1] est le dernier élément.
+yftur0	Après sort, x vaut [1, 2, 3], donc 1 + 3.
+1tyuk22	* convertit la chaîne en nombre ; seul + concatène.
+1qqfp97	D’abord filtrer (3, 4), puis doubler.
+nvx9xq	then ne s’exécute qu’une fois le code actuel terminé.
+z5hv2d	ids devient [1, 2, 3]
+1qs1fc4	Un number[] n’accepte que des nombres.
+1pc9gc6	crew est optionnel, name ne l’est pas.
+1xts3mq	T devient string, donc wrap renvoie string[].
+zm76hi	7 / 2 est une division entière (3) ; ce n’est qu’ensuite que cela devient 3.0.
+12kicg6	a et b désignent le même objet.
+1alcdy1	Un Set ne stocke chaque valeur qu’une fois.
+117tbtf	Valeurs zéro : 0 pour int, "" pour string.
+giyzim	defer ne s’exécute que lorsque f se termine.
+12jqu39	Le canal a de la place pour une valeur, donc l’envoi ne bloque pas.
+1byt4ta	Shadowing : let x crée une nouvelle variable avec 6 * 2.
+1u761q3	Affiche "hi hi"
+p1rqbh	Erreur de compilation : s a été déplacé
+1wvsh9a	&s ne fait qu’emprunter ; s reste propriétaire.
+yfuvkk	get renvoie None pour un indice invalide au lieu de paniquer.
+10uu4iv	% donne le reste de la division.
+9u2nwa	Une adresse
+zqlwii	p++ avance le pointeur d’un élément.
+lxa39e	Double free : comportement indéfini
+1sq3exf	La mémoire est libérée deux fois sans risque
+11k26a4	Chaque bloc de mémoire ne peut être libéré qu’une fois.
+1wa3kxs	Combien de lignes la requête renvoie-t-elle ? Table crew : Ada 36, Linus 28, Grace 45
+c9xm4a	Seules Ada (36) et Grace (45) ont plus de 30 ans.
+yuo4sw	Que renvoie la requête ? Table crew : Ada sur Mars, Linus sur Mars, Grace sur Venus
+1d97hsl	GROUP BY crée une ligne par planète et compte à l’intérieur.
+1m2qpt2	Le transfert s’arrête après le premier UPDATE. Qu’est-ce qui garantit qu’aucun carburant n’est perdu ?
+1m2lnow	Une transaction avec ROLLBACK
+1aj5l5y	Un index
+qq32jr	Dans une transaction, c’est tout ou rien.
+gv8spl	Une montre connectée mesure ton pouls et l’affiche. Pourquoi est-ce un ordinateur ?
+q1eai0	Il reçoit des données, les traite et affiche un résultat
+1jpk96d	Il a un bracelet
+1yukdrz	Il est petit
+928700	Il a besoin d’électricité
+12gzc38	Entrée, traitement, sortie : c’est ce qui fait un ordinateur.
+1cxwsd0	Un jeu doit tourner sur un ordinateur sans Python installé. De quoi as-tu besoin ?
+1du8rmv	Un compilateur qui crée un fichier programme prêt
+xr76iw	Un écran plus grand
+cpgluv	Plus de commentaires dans le code
+8iisg7	Un interpréteur sur un autre ordinateur
+1kr16us	Le code compilé fonctionne sans le traducteur.
+ionhx6	Un programme crée une grande image encore nécessaire après la fonction. Où se trouve-t-elle en général ?
+10dszoo	Dans un registre du CPU
+1lov57m	Dans le clavier
+18yqjnh	Les données grandes et durables vont dans le heap ; la pile est vidée après la fonction.
+1rn6x8q	Quel nombre manque : 2, 5, 8, __, 14 ?
+15u489z	Le motif est toujours +3.
+9sv1df	Ton programme affiche une somme fausse. Qu’est-ce qui aide le plus à trouver la cause ?
+1cpqjla	Utiliser le débogueur pour suivre les valeurs pas à pas
+pa39rb	Changer la police
+pbvb9s	Retaper le code
+gziw94	Redémarrer l’ordinateur
+i7a9l	Le débogueur montre à partir de quelle ligne une valeur devient fausse.
+w99mm3	Qu’est-ce qui ne va pas ici ?
+mytknu	La balise fermante a besoin de / : </p>
+6x14rc	<p> n’existe pas
+1men2bc	Le texte a besoin de guillemets
+44aohi	Les balises fermantes commencent par </.
+ul8n1p	Quelle ligne est la plus accessible ?
+18goq12	<img src="map.png" alt="Carte stellaire d’Orion">
+4ixlmy	alt décrit ce que montre l’image.
+rwneuo	Où se place la mention de copyright du site ?
+1ubcdju	<footer> est le bas de page.
+1wxmnoi	15 / 4 avec int donne 3.
+1wo0e1h	Les listes sont des types référence : a et b sont la même liste.
+1fdi0zu	Where garde 3, 8, 6 ; Select donne 30, 80, 60 ; First prend 30.
+fh15h0	n vaut 5, qui est impair.
+b84im4	Filtre : 2, 3, 4 ; fois 2 : 4, 6, 8 ; somme 18.
+ge1ubq	_ attrape tous les autres cas.
+14gvnfo	7 / 2 est déjà une division entière avant de devenir un double.
+3ylhj	Sans &, la fonction ne reçoit qu’une copie.
+abiubn	Les objets sont détruits dans l’ordre inverse.

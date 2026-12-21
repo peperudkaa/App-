@@ -1683,3 +1683,96 @@ vvv7ps	İkilik sistem ve mantık
 wssd47	Parçalara ayırma, örüntüler, test
 tced9n	Geliştirme ortamı
 1h8qz9n	Editör, IDE, terminal, dosyalar
+1noaoxc	Yalnızca uyan ilk dal çalışır: 55 > 50.
+1casgeq	a > 3 True, a > 8 False’tur; not bunu True yapar.
+11q1p56	1 → 3 → 9 → 27. n < 20 ancak 27’de yanlış olur.
+12l31jb	5, 9, 13: 13’te break devreye girer.
+hogu75	1 numaralı indeks ikinci elemandır.
+1nimaee	Önce boşluklar silinir, sonra büyük harfe çevrilir.
+1wlwp9b	7 * 1.5 = 10.5, tek ondalık basamakla.
+2og4iw	Döngü fonksiyonu üç kez çağırır.
+1blst4s	f(5) b=10 kullanır → 15, f(1, 1) → 2.
+r3vpr1	a(2) 6’dır, eksi 1 sonucu 5 verir.
+qorg62	d["a"] 11 olur, artı 2 sonucu 13’tür.
+ukbn1y	Küme tekrarları siler; sorted sıralı bir liste döndürür.
+4zkd6k	Yalnızca 3 ve 4, 2’den büyüktür; iki katı 6 ve 8’dir.
+mpq76k	Her nesnenin kendi n değeri vardır.
+1q43zie	Durum çağrılar arasında korunur: 10 − 3 − 2.
+1ow8lsu	Her nesnenin kendi durumu vardır.
+1n794y2	append sona ekler; x[-1] son elemandır.
+yftur0	sort sonrası x [1, 2, 3] olur, yani 1 + 3.
+1tyuk22	* metni sayıya çevirir; yalnızca + birleştirir.
+1qqfp97	Önce süz (3, 4), sonra iki katına çıkar.
+nvx9xq	then ancak mevcut kod bittiğinde çalışır.
+z5hv2d	ids [1, 2, 3] olur
+1qs1fc4	number[] yalnızca sayı kabul eder.
+1pc9gc6	crew isteğe bağlıdır, name değildir.
+1xts3mq	T string olur, bu yüzden wrap string[] döndürür.
+zm76hi	7 / 2 tam sayı bölmesidir (3); ancak sonra 3.0 olur.
+12kicg6	a ve b aynı nesneyi gösterir.
+1alcdy1	Bir Set her değeri yalnızca bir kez saklar.
+117tbtf	Sıfır değerler: int için 0, string için "".
+giyzim	defer yalnızca f dönerken çalışır.
+12jqu39	Kanalda bir değerlik yer var, bu yüzden gönderme beklemez.
+1byt4ta	Shadowing: let x, 6 * 2 ile yeni bir değişken oluşturur.
+1u761q3	"hi hi" yazdırır
+p1rqbh	Derleme hatası: s taşındı
+1wvsh9a	&s yalnızca ödünç alır; sahibi s olarak kalır.
+yfuvkk	get geçersiz indekste çökmek yerine None döndürür.
+10uu4iv	% bölmeden kalanı verir.
+9u2nwa	Bir adres
+zqlwii	p++ işaretçiyi bir eleman ileri taşır.
+lxa39e	Çift free: tanımsız davranış
+1sq3exf	Bellek güvenle iki kez serbest bırakılır
+11k26a4	Her bellek bloğu yalnızca bir kez serbest bırakılabilir.
+1wa3kxs	Sorgu kaç satır döndürür? crew tablosu: Ada 36, Linus 28, Grace 45
+c9xm4a	Yalnızca Ada (36) ve Grace (45) 30’dan büyüktür.
+yuo4sw	Sorgu ne döndürür? crew tablosu: Ada Mars’ta, Linus Mars’ta, Grace Venus’te
+1d97hsl	GROUP BY her gezegen için bir satır oluşturur ve içinde sayar.
+1m2qpt2	Aktarım ilk UPDATE’ten sonra kesiliyor. Yakıtın kaybolmamasını ne sağlar?
+1m2lnow	ROLLBACK içeren bir transaction
+1aj5l5y	Bir indeks
+qq32jr	Bir transaction’da ya hepsi ya hiçbiri geçerlidir.
+gv8spl	Akıllı saat nabzını ölçer ve gösterir. Neden bir bilgisayardır?
+q1eai0	Veri alır, işler ve bir sonuç verir
+1jpk96d	Kayışı var
+1yukdrz	Küçüktür
+928700	Elektriğe ihtiyaç duyar
+12gzc38	Girdi, işleme, çıktı: her bilgisayarı bilgisayar yapan budur.
+1cxwsd0	Bir oyun Python kurulu olmayan bir bilgisayarda çalışmalı. Neye ihtiyacın var?
+1du8rmv	Hazır bir program dosyası oluşturan bir derleyici
+xr76iw	Daha büyük bir ekran
+cpgluv	Kodda daha fazla yorum
+8iisg7	Başka bir bilgisayarda bir yorumlayıcı
+1kr16us	Derlenmiş kod çevirmen olmadan çalışır.
+ionhx6	Bir program, fonksiyon bittikten sonra da gereken büyük bir resim oluşturur. Genelde nerede durur?
+10dszoo	Bir CPU yazmacında
+1lov57m	Klavyede
+18yqjnh	Büyük ve uzun ömürlü veriler heap’te durur; stack fonksiyondan sonra temizlenir.
+1rn6x8q	Hangi sayı eksik: 2, 5, 8, __, 14?
+15u489z	Örüntü her zaman +3’tür.
+9sv1df	Programın yanlış bir toplam yazdırıyor. Nedeni bulmaya en çok ne yardım eder?
+1cpqjla	Hata ayıklayıcıyla değerleri adım adım izlemek
+pa39rb	Yazı tipini değiştirmek
+pbvb9s	Kodu yeniden yazmak
+gziw94	Bilgisayarı yeniden başlatmak
+i7a9l	Hata ayıklayıcı, bir değerin hangi satırdan itibaren yanlış olduğunu gösterir.
+w99mm3	Burada yanlış olan ne?
+mytknu	Kapanış etiketi / ister: </p>
+6x14rc	<p> diye bir şey yok
+1men2bc	Metin tırnak ister
+44aohi	Kapanış etiketleri </ ile başlar.
+ul8n1p	Hangi satır en erişilebilir?
+18goq12	<img src="map.png" alt="Avcı takımyıldızının yıldız haritası">
+4ixlmy	alt, resimde ne göründüğünü anlatır.
+rwneuo	Sitenin telif hakkı notu nereye konur?
+1ubcdju	<footer> sayfanın alt bölümüdür.
+1wxmnoi	int ile 15 / 4 sonucu 3’tür.
+1wo0e1h	Listeler referans tipidir: a ve b aynı listedir.
+1fdi0zu	Where 3, 8, 6’yı tutar; Select 30, 80, 60 yapar; First 30’u alır.
+fh15h0	n 5’tir, yani tek sayıdır.
+b84im4	Süzgeç: 2, 3, 4; 2 ile çarpım: 4, 6, 8; toplam 18.
+ge1ubq	_ geri kalan tüm durumları yakalar.
+14gvnfo	7 / 2, double olmadan önce zaten tam sayı bölmesidir.
+3ylhj	& olmadan fonksiyon yalnızca bir kopya alır.
+abiubn	Nesneler ters sırada yok edilir.

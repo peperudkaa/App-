@@ -1683,3 +1683,96 @@ vvv7ps	Binário e lógica
 wssd47	Decompor, padrões, testes
 tced9n	Ambiente de desenvolvimento
 1h8qz9n	Editor, IDE, terminal, arquivos
+1noaoxc	Só o primeiro ramo que serve é executado: 55 > 50.
+1casgeq	a > 3 é True, a > 8 é False, e not transforma isso em True.
+11q1p56	1 → 3 → 9 → 27. Só em 27 n < 20 fica falso.
+12l31jb	5, 9, 13: em 13 o break entra em ação.
+hogu75	O índice 1 é o segundo elemento.
+1nimaee	Primeiro tira os espaços, depois passa para maiúsculas.
+1wlwp9b	7 * 1.5 = 10.5, com uma casa decimal.
+2og4iw	O laço chama a função três vezes.
+1blst4s	f(5) usa b=10 → 15, f(1, 1) → 2.
+r3vpr1	a(2) é 6, menos 1 dá 5.
+qorg62	d["a"] vira 11, mais 2 dá 13.
+ukbn1y	O conjunto remove duplicados; sorted devolve uma lista ordenada.
+4zkd6k	Só 3 e 4 são maiores que 2; dobrados dão 6 e 8.
+mpq76k	Cada objeto tem seu próprio valor n.
+1q43zie	O estado é mantido entre as chamadas: 10 − 3 − 2.
+1ow8lsu	Cada objeto tem seu próprio estado.
+1n794y2	append adiciona no fim; x[-1] é o último elemento.
+yftur0	Depois do sort, x é [1, 2, 3], então 1 + 3.
+1tyuk22	* converte a string em número; só + concatena.
+1qqfp97	Primeiro filtrar (3, 4), depois dobrar.
+nvx9xq	then só roda quando o código atual termina.
+z5hv2d	ids vira [1, 2, 3]
+1qs1fc4	Um number[] só aceita números.
+1pc9gc6	crew é opcional, name não.
+1xts3mq	T vira string, então wrap devolve string[].
+zm76hi	7 / 2 é divisão inteira (3); só depois vira 3.0.
+12kicg6	a e b apontam para o mesmo objeto.
+1alcdy1	Um Set guarda cada valor uma única vez.
+117tbtf	Valores zero: 0 para int, "" para string.
+giyzim	defer só roda quando f retorna.
+12jqu39	O canal tem espaço para um valor, então enviar não bloqueia.
+1byt4ta	Shadowing: let x cria uma nova variável com 6 * 2.
+1u761q3	Imprime "hi hi"
+p1rqbh	Erro de compilação: s foi movido
+1wvsh9a	&s só empresta; s continua sendo o dono.
+yfuvkk	get devolve None para um índice inválido em vez de travar.
+10uu4iv	% dá o resto da divisão.
+9u2nwa	Um endereço
+zqlwii	p++ move o ponteiro um elemento para frente.
+lxa39e	Free duplo: comportamento indefinido
+1sq3exf	A memória é liberada duas vezes com segurança
+11k26a4	Cada bloco de memória só pode ser liberado uma vez.
+1wa3kxs	Quantas linhas a consulta devolve? Tabela crew: Ada 36, Linus 28, Grace 45
+c9xm4a	Só Ada (36) e Grace (45) têm mais de 30.
+yuo4sw	O que a consulta devolve? Tabela crew: Ada em Mars, Linus em Mars, Grace em Venus
+1d97hsl	GROUP BY cria uma linha por planeta e conta dentro dela.
+1m2qpt2	A transferência para após o primeiro UPDATE. O que garante que nenhum combustível se perca?
+1m2lnow	Uma transação com ROLLBACK
+1aj5l5y	Um índice
+qq32jr	Numa transação vale tudo ou nada.
+gv8spl	Um relógio inteligente mede seu pulso e o mostra. Por que ele é um computador?
+q1eai0	Recebe dados, processa e mostra um resultado
+1jpk96d	Tem uma pulseira
+1yukdrz	É pequeno
+928700	Precisa de energia
+12gzc38	Entrada, processamento, saída: é isso que faz um computador.
+1cxwsd0	Um jogo deve rodar num computador sem Python instalado. Do que você precisa?
+1du8rmv	Um compilador que cria um arquivo de programa pronto
+xr76iw	Uma tela maior
+cpgluv	Mais comentários no código
+8iisg7	Um interpretador em outro computador
+1kr16us	O código compilado roda sem o tradutor.
+ionhx6	Um programa cria uma imagem grande que ainda é necessária depois da função. Onde ela costuma ficar?
+10dszoo	Num registrador da CPU
+1lov57m	No teclado
+18yqjnh	Dados grandes e duradouros ficam no heap; a stack é limpa depois da função.
+1rn6x8q	Que número falta: 2, 5, 8, __, 14?
+15u489z	O padrão é sempre +3.
+9sv1df	Seu programa mostra uma soma errada. O que mais ajuda a achar a causa?
+1cpqjla	Usar o depurador para ver os valores passo a passo
+pa39rb	Mudar a fonte
+pbvb9s	Digitar o código de novo
+gziw94	Reiniciar o computador
+i7a9l	O depurador mostra a partir de qual linha um valor fica errado.
+w99mm3	O que está errado aqui?
+mytknu	A tag de fechamento precisa de /: </p>
+6x14rc	<p> não existe
+1men2bc	O texto precisa de aspas
+44aohi	As tags de fechamento começam com </.
+ul8n1p	Qual linha é a mais acessível?
+18goq12	<img src="map.png" alt="Mapa estelar de Órion">
+4ixlmy	alt descreve o que a imagem mostra.
+rwneuo	Onde fica o aviso de copyright do site?
+1ubcdju	<footer> é a área inferior de uma página.
+1wxmnoi	15 / 4 com int dá 3.
+1wo0e1h	Listas são tipos de referência: a e b são a mesma lista.
+1fdi0zu	Where mantém 3, 8, 6; Select faz 30, 80, 60; First pega 30.
+fh15h0	n é 5, que é ímpar.
+b84im4	Filtro: 2, 3, 4; vezes 2: 4, 6, 8; soma 18.
+ge1ubq	_ pega todos os outros casos.
+14gvnfo	7 / 2 já é divisão inteira antes de virar double.
+3ylhj	Sem & a função só recebe uma cópia.
+abiubn	Os objetos são destruídos em ordem inversa.
