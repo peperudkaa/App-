@@ -34,6 +34,9 @@ function make(lang){
  const tx=(o,k,parent)=>{
   if(Array.isArray(o)){
    if(k==='o')return o.map(x=>Array.isArray(x)?text(x):code(x));
+   if(k==='m')return o.map(p=>p.map(x=>Array.isArray(x)?text(x):code(x)));
+   if(k==='steps')return o.map(text);
+   if(k==='code'&&o.length===2&&typeof o[0]==='string')return text(o);
    if(TEXTK.has(k)&&!(k==='t'&&parent&&parent.k)){if(o.length===2&&typeof o[0]==='string')return text(o);return o}
    return o.map(x=>tx(x,k,parent))}
   if(o&&typeof o==='object'){const r={};for(const kk in o)r[kk]=tx(o[kk],kk,o);return r}

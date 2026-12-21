@@ -1260,3 +1260,426 @@ oeyxau	Çarpma
 gacba0	a neden değişiyor?
 1qg2jw7	a ve b aynı listeyi gösterir
 ymhmep	append tüm listeleri değiştirir
+6aw2n0	BT temelleri
+jio5ro	Bilgisayarlar ve yazılım nasıl çalışır
+1e1ky0c	Bilgisayar nedir?
+1bnriu5	Girdi, işlem, çıktı
+10vgezs	Bilgisayar veri işler
+46tlo5	Bilgisayar veriyi alır (girdi), talimatlara göre işler (işlem) ve bir sonuç üretir (çıktı). Buna girdi–işlem–çıktı modeli denir. Örnek, hesap makinesi: 2 + 3 yazarsın, hesaplar, ekranda 5 görünür.
+19v12dd	Donanım ve yazılım
+44xtvk	Donanım dokunabildiğin her şeydir: ekran, klavye, işlemci. Yazılım ise programlardır: donanıma ne yapacağını söyleyen talimatlar. Yazılım olmadan donanım işe yaramaz; donanım olmadan yazılım çalışamaz.
+1834j5u	Hesap makinesinin çıktısı nedir?
+1xyejsw	Tuşlar
+7jg92f	Çipteki hesaplama
+tmbifr	Ekrandaki sayı
+1wbzdxt	Pil
+5wazv5	Çıktı, gördüğün sonuçtur.
+io46g8	Her cihazı rolüyle eşleştir.
+b1qnmc	Klavye
+189z5sr	Girdi
+1q87a7b	İşlemci
+emytwm	İşlem
+u3il0i	Hoparlör
+1u5xhd0	Çıktı
+1wn1pni	Klavye veriyi alır, işlemci işler, hoparlör çıktı verir.
+dtda3i	Bunlardan hangisi yazılımdır?
+1iotod2	Ekran kartı
+o9243t	Web tarayıcısı
+byo4mc	Fare
+vji5xx	Bellek (RAM)
+150gyex	Tarayıcı bir programdır. Diğerlerine dokunabilirsin.
+1wn7gkv	Bir fotoğraf çekiyorsun. Adımları doğru sıraya koy.
+1tpf1o5	Deklanşöre dokunursun
+1ghl2bh	Telefon, sensör verilerinden görüntüyü hesaplar
+1q0knec	Fotoğraf ekranda görünür
+16u4jex	Girdi, işlem, çıktı.
+66ddbi	Akıllı telefon neden bir bilgisayardır?
+127dj1l	Ekranı olduğu için
+12vk94g	Programlara göre veri işlediği için
+16wovs9	Arama yapabildiği için
+1ecjqnn	Küçük olduğu için
+5nlon7	Önemli olan, verinin talimatlara göre işlenmesidir.
+1hupjwd	Her yerde bilgisayar
+joj255	Bilgisayar türleri
+d94hm8	Birçok biçim
+1ixoxll	Bilgisayarlar birçok boyutta olur: tek kişilik akıllı telefonlar ve dizüstüler, veri merkezlerinden milyonlarca kişiye web sitesi sunan sunucular, hava durumu modelleri için süper bilgisayarlar ve çamaşır makinesi, araba ya da trafik ışığında gizlice çalışan gömülü sistemler.
+yjkhj7	Aynı ilke
+1nnhwm	Ne kadar farklı görünseler de hepsinde işlemci, bellek ve programlar vardır ve hepsi girdi–işlem–çıktı modeline uyar. Bir bilgisayar hakkında öğrendiğin her şey hepsi için geçerlidir.
+dok6yq	Her bilgisayarı tipik göreviyle eşleştir.
+ud9alu	Sunucu
+1uv5w43	Birçok kullanıcıya web sitesi sunar
+1xmll5w	Gömülü sistem
+1ek5f2s	Çamaşır makinesini kontrol eder
+spu3fh	Süper bilgisayar
+wscirv	Hava durumu modellerini hesaplar
+11ue1jh	Dizüstü bilgisayar
+1jg73sq	Hareket halinde kişisel çalışma
+edcj0y	Her tür kendi görevi için optimize edilmiştir.
+108o9qp	Gömülü sistem nerede çalışır?
+3p514g	Bir arabanın fren sisteminde
+108fejy	Bir kitapta
+f6wxit	Ahşap bir masada
+8vb9ny	Bir su şişesinde
+1nec02s	Gömülü sistemler cihazların içinde bulunur ve onları kontrol eder.
+1y8tmgo	Akıllı telefon ile sunucunun ortak noktası nedir?
+11kxzo8	İkisinde de dokunmatik ekran var
+146pbz6	İkisinde de işlemci, bellek ve programlar var
+179q1z3	İkisi de cebe sığar
+1wx3giv	Özünde aynı şekilde yapılmışlardır.
+zkedg4	Bir sunucunun çoğu zaman ekranı yoktur. Yine de neden bir bilgisayardır?
+m7aewc	Veri alır, işler ve yanıt gönderir
+186h4r4	Bir veri merkezinde durur
+d32trx	Pahalıdır
+dwdg5c	Gürültülüdür
+tgcryr	Sunucuda girdi ve çıktı ağ üzerinden gerçekleşir.
+18zsgf4	Bileşenler
+pbgaoi	CPU, RAM, depolama, işletim sistemi
+11zhqx8	CPU ve RAM
+5p3hhn	CPU (işlemci) talimatları yürütür, saniyede milyarlarca. RAM (ana bellek) o anda kullanılan programları ve verileri tutar. Hızlıdır ama elektrik kesilince her şeyi kaybeder.
+1gxatrx	Depolama ve işletim sistemi
+82yxy4	SSD veya sabit disk dosyaları elektrik olmasa bile kalıcı olarak saklar. İşletim sistemi (ör. Windows, macOS, Linux, Android) her şeyi yönetir: programları başlatır, belleği dağıtır ve cihazlara erişimi düzenler.
+172n20m	Her bileşeni göreviyle eşleştir.
+1gqlor2	Talimatları yürütür
+11i5fu2	Çalışan programları ve verileri tutar
+y6vdy5	Dosyaları kalıcı olarak saklar
+f5prg9	İşletim sistemi
+11n3aly	Programları ve cihazları yönetir
+179cb5	Hesaplama, çalışma belleği, kalıcı depolama, yönetim.
+dp1gwg	Metnini kaydetmeden elektrik kesiliyor. Neden kayboldu?
+1nl3ikg	Sadece RAM’deydi
+h164e4	CPU onu sildi
+1q3kfo7	SSD bozuk
+1r1a0b8	Ekran kapalıydı
+1siw77x	Metin ancak kaydedince SSD’ye yazılır.
+x0yz1u	Bunlardan hangisi bir işletim sistemidir?
+13h7v09	Python bir programlama dilidir; Chrome ve Excel uygulamadır.
+zxi82z	Bir program başlarken neden SSD’den RAM’e yüklenir?
+1k9c45z	RAM çok daha hızlıdır
+104xhdv	SSD çok küçüktür
+153pdsq	RAM kalıcı olarak saklar
+17qv4gq	Bu sadece oyunlarda olur
+1dyh7jc	CPU hızlı RAM’deki verilerle çalışır.
+fowgoz	Bir uygulama başlatıyorsun. Adımları doğru sıraya koy.
+1u3lrp1	Uygulama simgesine tıklarsın
+jj5id0	İşletim sistemi uygulamayı SSD’den RAM’e yükler
+12ngy8b	CPU uygulamanın talimatlarını yürütür
+1pf0awn	Uygulamanın penceresi açılır
+chrt2m	İşletim sistemi seninle depolama ve CPU arasında aracılık eder.
+1axly6h	RAM varken CPU’nun neden önbelleği var?
+3tz6r2	Önbellek CPU’ya daha yakın ve daha hızlıdır
+10k9ip1	Önbellek kalıcı olarak saklar
+pfxaqd	RAM sadece oyunlar içindir
+15bdtkn	Dosyalar güvende olsun diye
+yumkxa	Sık kullanılan veriler önbellekte durur, böylece CPU daha az bekler.
+1wtq3kd	CPU bir döngüde çalışır: talimatı getirir, çözer, yürütür ve bunu tekrar tekrar yapar. Bir bellek CPU’ya ne kadar yakınsa o kadar hızlı ama küçüktür: yazmaçlar, önbellek, RAM, SSD.
+1cznv2h	Programlama nedir?
+1jq2d33	Diller ve kaynak kod
+1e0z155	Bilgisayar için talimatlar
+1745w73	Programlama, bilgisayara kesin talimatlar vermektir. Bunları Python, JavaScript veya Java gibi bir programlama dilinde kaynak kod olarak yazarsın. Bilgisayar tam olarak yazılanı yapar, kastettiğini değil.
+1gcakq8	İlk örnek
+9suf83	Bu Python satırı bir metin yazdırır. print komuttur; tırnak içindeki metin yazdırılacak olandır.
+1urmasc	Kaynak kod nedir?
+9bippf	Bir programın insanların okuyabildiği metni
+6rn18l	Bir parola
+wm0iv7	İşlemcideki akım
+1uu0igl	Bir kablo
+dizv7a	Kaynak kodu insanlar yazar; bilgisayar onu çevirir.
+1yg95l4	Bu program ne yazdırır?
+1xggi8l	print, 2 + 3 sonucunu yazdırır.
+j48s08	Bilgisayar kodun söylediğini tam olarak yapar. Bundan ne çıkar?
+uiyad8	Küçük bir yazım hatası programı durdurabilir
+197gycn	Bilgisayar hataları kendisi düzeltir
+1bgslop	Hiç test etmek gerekmez
+n6la81	Sıra önemli değil
+1moyr7f	Bu yüzden kesinlik ve test etmek çok önemlidir.
+zf6zvi	Her dili tipik bir kullanım alanıyla eşleştir.
+8btu37	Veri analizi ve otomasyon
+j5ssdz	Etkileşimli web siteleri
+2k1vzg	Veritabanlarındaki verileri sorgulamak
+qw591k	iPhone uygulamaları
+7lk5a0	Her dilin güçlü yanları vardır.
+mi8gwg	Yazılım nasıl yapılır? Adımları sıraya koy.
+1ik6khz	Problemi anlamak
+5hb1qw	Bir çözüm planlamak
+1iq6v6c	Kodu yazmak
+j138qe	Test etmek ve hataları düzeltmek
+1ib3bl1	Önce düşün, sonra yaz, sonra kontrol et.
+cjlu84	Kaynak koddan programa
+nwqtcp	Çeviri gerekir
+1b9rlyt	CPU yalnızca makine kodunu anlar: sıfır ve birlerden oluşan talimatlar. Bu yüzden kaynak kodun çevrilmesi gerekir. Bunun iki yolu vardır.
+vr4f9z	Derleyici mi yorumlayıcı mı
+1t4yuof	Derleyici tüm programı önceden makine koduna çevirir. Sonuç çalıştırılabilir bir dosyadır (ör. C, Rust, Go). Yorumlayıcı kodu çalışırken okur ve adım adım yürütür (ör. Python, JavaScript). Derlenen programlar genelde daha hızlı çalışır; yorumlananlar daha çabuk denenir.
+fct5m1	CPU hangi dili doğrudan anlar?
+927mjr	Makine kodu
+7nql6j	İngilizce
+1sgy28r	Geri kalan her şey çevrilmelidir.
+3thojx	Her terimi anlamıyla eşleştir.
+18mg55r	Tüm programı önceden çevirir
+qc6u2z	Kodu çalışırken adım adım yürütür
+vjxbh1	CPU’nun doğrudan yürüttüğü talimatlar
+1wfncr1	Kaynak kod
+ffuewt	Programcıların yazdığı metin
+l5av05	Kaynak kod çevrilir; CPU makine kodunu çalıştırır.
+t3i7a6	Bir Python programının 10. satırında print yerine prnt yazıyor. 1–9. satırlar yine de çalışıyor. Neden?
+zxq4j8	Python kodu çalışırken adım adım yürütür
+c1rz28	Python tüm programı önceden makine koduna çevirdi
+1qg4d9d	Bilgisayar hataları yok sayar
+11bdfsg	Önce 10. satır çalışır
+cpfanq	Bilinmeyen ad ancak 10. satıra gelince fark edilir.
+c8vnh8	Hangi ifade doğrudur?
+1an5t7e	Derlenmiş bir programın çalışmak için artık derleyiciye ihtiyacı yoktur
+10b044f	Yorumlayıcı her zaman bir .exe dosyası oluşturur
+1m3x9ig	Derleyiciler tüm mantık hatalarını bulur
+1a6ebd6	Makine kodu insanlar için kolay okunur
+frewhh	Hazır dosya zaten makine kodu içerir.
+1gcqhr9	Yığın, heap ve çekirdek
+73vkw	Program çalışırken her fonksiyon çağrısı yerel değişkenleri için yığında (stack) kendi alanını alır. Daha büyük veya daha uzun yaşayan veriler heap’te durur. Çekirdek (kernel) işletim sisteminin özüdür: programlara CPU zamanı, bellek ve cihaz verir.
+1voob6k	0b1101’i ondalık sayı olarak yaz.
+19bqimi	8 + 4 + 0 + 1 = 13
+1vawaig	İkilik sistemde saymak
+uanq3u	Bilgisayarlar her şeyi iki durumla saklar: 0 ve 1. İkilik bir sayının her basamağı sağındakinin iki katı değerindedir: 8, 4, 2, 1. Yani 0b101 = 4 + 1 = 5. Onaltılık sistem 16 rakam kullanır (0–9 ve A–F); F, 15 demektir.
+fptkvb	Bitler ve baytlar
+1gph37l	Sayı sistemleri ve boyutlar
+1jzxzpt	Bit tek bir 0 ya da 1’dir. 8 bit bir bayt eder. n bit ile 2 üzeri n farklı değer gösterilebilir: 8 bit ile 256 (0’dan 255’e).
+qx5a21	Daha büyük birimler
+1ptrdrx	1 kilobayt (KB) 1000 bayttır, 1 megabayt (MB) 1000 KB, 1 gigabayt (GB) 1000 MB. Bazı programlar 1000 yerine 1024 ile hesaplar; tam adıyla bu birimler KiB, MiB ve GiB’dir.
+w4btv9	3 bite kaç farklı değer sığar?
+gquksk	2 · 2 · 2 = 8, 000’dan 111’e.
+fsulwd	3 KB kaç bayttır (1000 ile hesaplayınca)?
+1krhs2d	3 · 1000 = 3000. 1024 ile 3072 bayt olurdu (3 KiB).
+emnpbc	Her sayı sistemini rakamlarıyla eşleştir.
+1wkihp8	İkilik
+b5xxwg	Taban 2: 0 ve 1 rakamları
+19yt52k	Onluk
+5zlpcl	Taban 10: 0’dan 9’a rakamlar
+ioo1c4	Taban 16: 0’dan 9’a ve A’dan F’ye rakamlar
+1ptzolv	Taban, kaç rakam olduğunu söyler.
+zj05lv	Ondalık 6 sayısını ikilik sistemde yaz.
+1dt479l	4 + 2 = 6, yani 110.
+1w14w5l	Bilgisayarlar neden ikilik sistem kullanır?
+ykj4br	Elektronik iki durumu (açık/kapalı) çok güvenilir şekilde ayırt edebilir
+1jp8hum	Çünkü 2 en küçük sayıdır
+ai04o8	Çünkü programcılar öyle istedi
+gc89dd	Çünkü ondalık sayılar yoktur
+kvk1no	İki gerilim seviyesi parazite karşı dayanıklıdır.
+1a79921	Doğru mu yanlış mı
+136hmop	Boole mantığı
+3g5x6b	Boole değerleri
+cm8d79	Boole değeri ya doğru (True) ya da yanlıştır (False). Programlar bununla karar verir, örneğin: parola doğru mu?
+1mdhc5w	AND, OR, NOT
+1lzazol	AND yalnızca iki taraf da doğruysa doğrudur. OR en az bir taraf doğruysa doğrudur. NOT bir değeri tersine çevirir. Python’da and, or ve not yazılır.
+xaoa6k	OR için tek bir doğru taraf yeter.
+1c9lq6e	A AND B ne zaman doğrudur?
+1u089gu	Yalnızca A ve B ikisi de doğruysa
+1jeat01	A ya da B doğruysa
+1c30550	Her zaman
+e6zvct	İkisi de yanlışsa
+7rlhip	AND iki tarafı da ister.
+1qvtuc1	True yazdırılsın diye boşluğu doldur.
+1pzu3k1	True or False, True’dur. Diğerleri False verir.
+13y1ak9	3 > 5 False’tur; not onu True yapar.
+1xu89ax	Bir giriş şunu kontrol eder: parola doğru AND hesap kilitli değil. Neden OR değil de AND?
+3751ko	İki koşul da sağlanmalıdır
+1nxy9kg	OR daha yavaş olurdu
+ihbjar	AND daha kısadır
+oqfv47	Python’da OR yoktur
+ty4qhm	OR ile doğru parola kilitli bir hesabı da açardı.
+14rk8au	Adım adım
+lo6f8i	Algoritma nedir?
+tyvnok	Algoritma bir tariftir
+u1l8ej	Algoritma, bir problemi çözen, sonlu ve belirsizlik içermeyen adımlar dizisidir. Yemek tarifi gündelik bir örnektir. Bilgisayar için her adım hiçbir şeyi açıkta bırakmayacak kadar kesin olmalıdır.
+4bmgxs	Örnek: en büyük sayıyı bulmak
+14gdrrc	İlk sayıyı aklında tut. Sonraki her sayıyı onunla karşılaştır. Daha büyükse onun yerine bunu aklında tut. Tüm sayılar kontrol edilince aklındaki sayı en büyüğüdür. Algoritma her zaman biter ve aynı girdi için aynı sonucu verir.
+1eusz46	Bir problemi çözen sonlu ve belirsizlik içermeyen adımlar dizisi
+1g5ne8b	Hızlı bir bilgisayar
+6t0ed1	Bir programlama dili
+sirjye	Programdaki bir hata
+1l70ju0	Algoritmalar bilgisayar olmadan da vardır.
+94t9lo	“En büyük sayıyı bul” algoritmasını doğru sıraya koy.
+1xw9lxf	İlk sayıyı en büyük olarak aklında tut
+1mldyzv	Sonraki sayıyı al
+s40e7n	Daha büyükse onu en büyük olarak aklında tut
+140vl9o	Tüm sayılar kontrol edilene kadar tekrarla
+z8hw30	Aklındaki sayıyı çıktı olarak ver
+8shxzr	Aklında tut, karşılaştır, tekrarla, çıktı ver.
+1ez2kz6	Algoritmayı 4, 9, 2, 7 üzerinde uygula. 2’yi kontrol ettikten sonra hangi sayıyı aklında tutuyorsun?
+1bpsmx6	4 → 9 daha büyük → 2 daha küçük, yani 9 kalır.
+i80363	“İyi görünene kadar karıştır” bir bilgisayar için kötü bir adımdır. Neden?
+cf67ll	“İyi görünmek” kesin olarak ölçülemez
+bq5ji0	Karıştırmak çok yavaştır
+9c01x6	Adım çok kısadır
+jov447	Bilgisayarlar hiçbir şeyi tekrarlayamaz
+s1r5vo	Daha iyisi: “2 dakika karıştır” ya da “sıcaklık 70 °C olana kadar”.
+m4qft6	Bir işlem hiç bitmezse ne olur?
+1r0499p	Program sonsuz bir döngüde takılır
+4rpkaz	Gittikçe hızlanır
+1da7ilk	Hemen bir sonuç verir
+eran34	Hiçbir şey, bu normaldir
+6afmat	Bu yüzden bir algoritma sonlu sayıda adımdan sonra bitmelidir.
+1cd7909	Akış şemaları ve sözde kod
+1po3ysp	Algoritmaları yazıya dökmek
+1szra48	Akış şemaları
+sxbkom	Akış şeması bir algoritmayı çizer: ovaller başlangıç ve bitişi, dikdörtgenler eylemleri, eşkenar dörtgenler evet ve hayır oklu kararları, paralelkenarlar girdi veya çıktıyı gösterir.
+1kaemcm	Sözde kod
+1172cta	Sözde kod bir algoritmayı programın yapısıyla ama gerçek bir dilin katı kuralları olmadan sade bir dille anlatır. Programlamadan önce plan yapmak için kullanılır.
+1npbskr	sayı ← girdi\nEĞER sayı > 0 İSE\n    çıktı "pozitif"\nDEĞİLSE\n    çıktı "pozitif değil"
+1fyq0rs	Akış şemasındaki her şekli anlamıyla eşleştir.
+1jiqzxx	Oval
+133bi89	Başlangıç ya da bitiş
+6dmxwu	Dikdörtgen
+1xhe84g	Bir eylem
+1pyyslj	Eşkenar dörtgen
+1nyhd6c	Bir karar (evet/hayır)
+7n8fu0	Paralelkenar
+1145rkl	Girdi ya da çıktı
+uxmskh	Bu dört şekille çoğu işlem çizilebilir.
+1grnu34	Çıktı nedir?
+1f7k2uc	x ← 3\n2 KEZ TEKRARLA\n    x ← x * 2\nçıktı x
+17eikp1	3 · 2 = 6, 6 · 2 = 12.
+a6knjx	sıcaklık = 0 iken çıktı nedir?
+7pneiq	EĞER sıcaklık < 0 İSE\n    çıktı "Buzlanma"\nDEĞİLSE\n    çıktı "Açık"
+1n7utcw	Buzlanma
+1aeugy	Açık
+mkyb42	İkisi de
+1yxca14	0 < 0 yanlıştır, bu yüzden DEĞİLSE dalı çalışır.
+16udw5q	Programlamadan önce neden sözde kod yazılır?
+17fysln	Sözdizimini dert etmeden mantığı planlarsın
+1jv32wp	Sözde kod daha hızlı çalışır
+yug5oe	Bilgisayarın açılmak için ona ihtiyacı vardır
+1msya8h	Test etmenin yerini tutar
+1pdyqft	Önce fikir, sonra tam sözdizimi.
+1kxosus	“Sayı çift mi?” sözde kodunu sıraya koy.
+5gpw5w	sayı ← girdi
+1qsk2c4	EĞER sayı % 2 = 0 İSE
+qasukc	çıktı "çift"
+tebbxs	DEĞİLSE
+1infrzb	çıktı "tek"
+alnxrw	% kalanı verir. 2’ye bölünce kalan 0 ise sayı çifttir.
+1kn7z02	Parçalara ayır ve örüntü bul
+ok31ld	Büyük problemleri küçültmek
+16jdins	Parçalara ayırma
+1mvv66j	Büyük problemler, tek tek çözülebilecek küçük alt problemlere bölünerek çözülür. Örneğin bir bilgi yarışması oyunu şunlardan oluşur: soruları saklamak, soru göstermek, cevabı okumak, cevabı kontrol etmek, puan saymak.
+1i6vexq	Örüntü tanıma
+e77jp4	Çoğu zaman bir şey tekrar eder. Örüntüyü fark edersen çözümü bir kez yazar ve tekrar kullanırsın. Örnek: 2, 4, 6, 8 “artı 2” kuralını izler. Bir döngü bu kuralı gerektiği kadar uygulayabilir.
+qop8ro	Bir alışveriş listesi uygulaması için mantıklı bir alt problem hangisidir?
+1nsprzu	Bir öğe eklemek
+1862wgl	İnterneti icat etmek
+spqzfu	Dünyadaki tüm uygulamaları bilmek
+9kyefm	Ekranı üretmek
+1h7l4x9	Alt problem küçüktür ve tek başına çözülebilir.
+1fqfmfu	Sırada hangi sayı var: 3, 6, 12, 24, …?
+1ei4tvp	Örüntü “2 ile çarp”.
+976muh	“Çay demlemek” işini doğru sıraya ayır.
+15bblbx	Su ısıtıcısını suyla doldur
+lea0gf	Suyu kaynat
+9qemqo	Sıcak suyu bardağa dök
+3vn2tl	Poşet çayı 3 dakika demlendir
+1fbz3bp	Poşet çayı çıkar
+1dy9ic	Her adım bir öncekine dayanır.
+1hhpjwb	Parçalara ayırmak programlamada neden işe yarar?
+3xjhbd	Küçük parçalar tek tek çözülüp test edilebilir
+rfk58b	Program otomatik olarak hızlanır
+1h8diak	Artık bilgisayara gerek kalmaz
+1d811ix	O zaman hiç hata kalmaz
+cap3k6	Hata küçük bir parçada çok daha kolay bulunur.
+gb91wu	Çözüm geliştirmek
+13bbqb5	Soyutlama, test, uç durumlar
+rsfrzb	Soyutlama
+1xmitn7	Soyutlama, önemsiz ayrıntıları dışarıda bırakmaktır. Bir otobüs saatleri uygulaması için duraklar ve saatler önemlidir, otobüsün rengi değil.
+oy2yi4	Örneklerle test etmek
+vqc7ke	Bir çözümü sonucunu bildiğin örneklerle kontrol et. Özellikle uç durumları düşün: boş bir liste, 0 sayısı, negatif sayılar ya da çok büyük değerler. Hataların çoğu oralarda saklanır.
+1di483p	Bir problemi daha küçük parçalara bölmek
+d5p1ph	Tekrar eden kuralları bulmak
+1343qbm	Önemsiz ayrıntıları dışarıda bırakmak
+16iyz9m	Algoritma
+1u8orbc	Çözüme giden adımları belirlemek
+kiji7w	Bu dört araç birlikte bilgi işlemsel düşünme olarak adlandırılır.
+1teri99	Bir algoritma ortalamayı hesaplıyor: toplam bölü adet. Hangi test önemli bir uç durumdur?
+ciedpt	Boş bir liste
+6lrutw	1, 2, 3 listesi
+l1u0c3	10, 20 listesi
+1krf3ul	5, 5, 5 listesi
+1im75kw	Boş bir listede 0’a bölünürdü.
+1st9pmt	Hava durumu uygulaması için hangi bilgi önemsizdir?
+bhbzc9	Televizyondaki hava raporunun yazı tipi
+1ub9whq	Sıcaklık
+j2z4pv	Konum
+1trsiet	Saat
+1bws3v7	Soyutlama: yalnızca görev için önemli olanı tut.
+mt2tj7	Problem çözme adımlarını mantıklı bir sıraya koy.
+qtxec6	Alt problemlere ayır
+e8fb8k	Algoritmayı planla
+132rezj	Uygula
+16wwldp	Örnekler ve uç durumlarla test et
+pcw7rn	Problemi anlamazsan çoğu zaman yanlış problemi çözersin.
+hxmeaz	Programın 3 örnekle çalışıyor. Neden yine de uç durumları test edersin?
+1872z1a	Hatalar çoğu zaman yalnızca alışılmadık girdilerde ortaya çıkar
+tvz4b7	Çünkü testler zorunludur
+1tunbxj	Program daha uzun çalışsın diye
+1o5483c	Uç durumlar önemsizdir
+108uv0	Gerçek kullanıcılar boş ya da tuhaf değerler de girer.
+ixbfde	Editör ve IDE
+142gt6e	Geliştirici araçları
+14ndnat	Kod editörü
+rtfgj1	Kaynak kod düz metindir. Bir kod editörü (ör. VS Code) komutları renklendirir, kodu girintiler ve satır numaralarını gösterir. Word uygun değildir çünkü kod olmayan biçimlendirme ekler.
+1gsnvi1	IDE ve hata ayıklayıcı
+175qltp	Bir IDE (tümleşik geliştirme ortamı, ör. PyCharm veya IntelliJ) editörü, çalıştırmayı, hata gösterimini ve hata ayıklayıcıyı tek programda toplar. Hata ayıklayıcıyla programı satır satır durdurur ve değişkenlerin değerlerine bakarsın.
+1su40i1	Her aracı göreviyle eşleştir.
+1odd80r	Kodu metin olarak düzenlemek
+v4a3z4	Editör, çalıştırma ve hata ayıklayıcı bir arada
+16yh29i	Programı durdurup değerleri kontrol etmek
+15wpp7a	Sözdizimi vurgulama
+w6s8rn	Kodun bölümlerini renklendirir
+198xezh	İyi araçlar çok fazla hata ayıklamadan kurtarır.
+1xq1dse	Neden Word’de kod yazılmaz?
+sp4f2e	Word, koda ait olmayan biçimlendirme ekler
+1cnk78o	Word çok pahalıdır
+mk89w8	Word sayılarla çalışamaz
+vjfqwy	Kod elle yazılmalıdır
+1g06yj3	Örneğin düz tırnaklar kıvrık tırnaklara dönüşür ve Python bunları anlamaz.
+17t10s2	Bir Python programının dosya uzantısı nedir?
+16zu72k	.py, Python demektir.
+19wpb5g	Hata ayıklayıcı ne yapar?
+1amzrva	Programı durdurur ve değişkenlerin değerlerini gösterir
+yklfi4	Tüm hataları otomatik olarak kaldırır
+ysup11	Programı hızlandırır
+ycvv68	Kodu senin yerine yazar
+13mtatu	Hatayı yine sen bulursun; hata ayıklayıcı ne olduğunu gösterir.
+1usfznk	Terminal temelleri
+1803a77	Dosyalar, klasörler, komutlar
+azqgl0	Dosyalar ve klasörler
+xmhjaf	Dosyalar klasörlerde (dizin de denir) durur ve klasörler başka klasörler içerebilir. Yol (path) oraya giden yolu tarif eder, ör. /home/ada/orbit/main.py. Son parça dosya adıdır.
+1w1u7lg	Terminal
+95stal	Terminalde bilgisayarı metin komutlarıyla yönetirsin. pwd geçerli klasörü gösterir, ls içeriğini listeler, cd klasör değiştirir, mkdir yeni bir klasör oluşturur. cd .. bir seviye yukarı çıkar.
+zisp4d	Her komutu yaptığı işle eşleştir.
+r1xwth	Geçerli klasörü gösterir
+bzu95x	İçeriği listeler
+1bmcygb	Klasör değiştirir
+3d429v	Klasör oluşturur
+1iyckqj	Bu dört komutu her gün kullanacaksın.
+btd730	orbit klasörüne geçen komutu yaz.
+1ubee7	cd ve ardından klasör adı.
+ejhzw9	/home/ada/orbit içindesin ve cd .. yazıyorsun – şimdi neredesin?
+1n1opkg	.. bir seviye yukarı demektir.
+1h8ossh	tests klasörünü oluştur ve içine geç.
+d2398s	Önce oluştur, sonra içine geç. ls gerekmez.
+1s1qmoq	/home/ada/orbit/main.py yolunda dosya adı hangisidir?
+9607rz	Yolun son parçası dosyadır.
+a5kw1j	Fare ve pencereler varken geliştiriciler neden terminal kullanır?
+mlbsfb	Komutlar birebir tekrarlanabilir ve otomatikleştirilebilir
+uganei	Daha havalı görünür
+1jqs92c	Fare yasaktır
+r8mqu2	Pencereler kodla çalışmaz
+1ogoua1	Git veya Python paketleri gibi birçok araç terminalde kullanılır.
+1dnufi0	Donanım, yazılım, girdi–çıktı
+1fkdhl0	CPU, RAM, depolama, işletim sistemi
+14qaryb	Programlamaya giriş
+93px2c	Diller, kaynak kod, derleyiciler
+vvv7ps	İkilik sistem ve mantık
+1bcjowc	Bitler, sayı sistemleri, Boole mantığı
+1hi3ed7	Algoritmalar
+1l4bahy	Adımlar, akış şemaları, sözde kod
+1t25w6g	Problem çözme
+wssd47	Parçalara ayırma, örüntüler, test
+tced9n	Geliştirme ortamı
+1h8qz9n	Editör, IDE, terminal, dosyalar

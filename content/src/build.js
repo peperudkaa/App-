@@ -6,7 +6,7 @@ const words=JSON.parse(cp.execSync(`python3 -I -c "import json,runpy;d=runpy.run
 const src=f=>fs.readFileSync(ROOT+f,'utf8');
 function ctx(packs){
  const win={};const c={window:win,JSON,Math,Object,Array,RegExp,String,Set,Promise};
- vm.runInNewContext(src('courses.js')+src('python.js')+src('game.js').replace(/^[\s\S]*?const DUEL=/m,'window.GAME={DUEL:').replace(/;\s*\nconst BOTS[\s\S]*$/,'};'),c);
+ vm.runInNewContext(src('courses.js')+src('python.js')+src('launchpad.js')+src('game.js').replace(/^[\s\S]*?const DUEL=/m,'window.GAME={DUEL:').replace(/;\s*\nconst BOTS[\s\S]*$/,'};'),c);
  win.CT=packs;vm.runInNewContext(src('content/l10n.js'),c);return win;
 }
 const run=items=>JSON.parse(cp.spawnSync('python3',['-I',__dirname+'/batchrun.py'],{input:JSON.stringify(items),encoding:'utf8',maxBuffer:1<<28}).stdout);
@@ -62,7 +62,7 @@ for(const lang of(only.length?only:LANGS)){
  const P=pack(lang);let r=check(lang,P,true);
  if(Object.keys(r.fix).length){Object.assign(P.X,r.fix);r=check(lang,P,false)}
  const de=ctx({});const texts=new Set();
- const walkT=(o,k,p)=>{if(Array.isArray(o)){if(k==='o'){o.forEach(x=>Array.isArray(x)&&texts.add(x[1]));return}if(['name','sub','t','d','h','p','q','e','hint'].includes(k)&&!(k==='t'&&p&&p.k)){if(o.length===2&&typeof o[0]==='string')texts.add(o[1]);return}o.forEach(x=>walkT(x,k,p));return}if(o&&typeof o==='object')for(const kk in o)walkT(o[kk],kk,o)};
+ const walkT=(o,k,p)=>{if(Array.isArray(o)){if(k==='o'){o.forEach(x=>Array.isArray(x)&&texts.add(x[1]));return}if(k==='m'){o.forEach(p=>p.forEach(x=>Array.isArray(x)&&texts.add(x[1])));return}if(k==='steps'){o.forEach(x=>texts.add(x[1]));return}if(k==='code'&&o.length===2&&typeof o[0]==='string'){texts.add(o[1]);return}if(['name','sub','t','d','h','p','q','e','hint'].includes(k)&&!(k==='t'&&p&&p.k)){if(o.length===2&&typeof o[0]==='string')texts.add(o[1]);return}o.forEach(x=>walkT(x,k,p));return}if(o&&typeof o==='object')for(const kk in o)walkT(o[kk],kk,o)};
  walkT(de.COURSES);walkT(de.GAME.DUEL);
  const miss=lang==='en'?0:[...texts].filter(s=>P.T[de.ContentL10n.fnv(s)]==null).length;
  emit(lang,P);

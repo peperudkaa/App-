@@ -318,3 +318,15 @@ for(const c of window.COURSES)(X[c.id]||[]).forEach((x,i)=>{if(c.L[i])c.L[i].X=x
 window.TIERS=[['py','html','hw'],['js','sql','go'],['ts','java','cs','scala'],['c','cpp','rs']];
 /* Weitere Sprachen, die man beim Konto als Vorwissen angeben kann (ohne eigenen Kurs). */
 window.EXTRA=[['css','CSS',1],['php','PHP',2],['ruby','Ruby',2],['dart','Dart',2],['r','R',2],['kotlin','Kotlin',3],['swift','Swift',3]];
+/* Lehrplan in 5 Phasen (Namen der Phasen bleiben englisch, Beschreibung in [de,en,es,fr,pt,it,tr]).
+   c = Kurse dieser Phase, soon = geplante Bereiche (noch ohne Inhalt, nur angezeigt). */
+window.PHASES=[
+ {n:'Launchpad',d:['IT-Grundlagen','IT fundamentals','Fundamentos de TI','Bases de l’informatique','Fundamentos de TI','Fondamenti di informatica','BT temelleri'],c:['hw']},
+ {n:'Exploration',d:['Programmieren mit Python','Programming with Python','Programar con Python','Programmer avec Python','Programar com Python','Programmare con Python','Python ile programlama'],c:['py']},
+ {n:'Engineering',d:['Professionelle Softwareentwicklung','Professional software development','Desarrollo de software profesional','Développement logiciel professionnel','Desenvolvimento de software profissional','Sviluppo software professionale','Profesyonel yazılım geliştirme'],c:['sql'],
+  soon:[['Git & GitHub'],['Testen & Debugging','Testing & debugging','Pruebas y depuración','Tests et débogage','Testes e depuração','Test e debug','Test ve hata ayıklama'],['Algorithmen & Big O','Algorithms & Big O','Algoritmos y Big O','Algorithmes et Big O','Algoritmos e Big O','Algoritmi e Big O','Algoritmalar ve Big O'],['APIs & HTTP']]},
+ {n:'Specialization',d:['Karrierepfade','Career paths','Rutas profesionales','Parcours métiers','Trilhas de carreira','Percorsi di carriera','Kariyer yolları'],c:['html','js','ts','java','cs','go','scala','c','cpp','rs'],
+  soon:[['Cybersecurity'],['Data Science & KI','Data science & AI','Ciencia de datos e IA','Data science et IA','Ciência de dados e IA','Data science e IA','Veri bilimi ve YZ'],['Cloud & DevOps'],['Data Engineering']]},
+ {n:'Mission Control',d:['Berufseinstieg','Career readiness','Preparación profesional','Préparation à l’emploi','Preparação para a carreira','Preparazione al lavoro','Kariyere hazırlık'],c:[],
+  soon:[['Projekte & Portfolio','Projects & portfolio','Proyectos y portafolio','Projets et portfolio','Projetos e portfólio','Progetti e portfolio','Projeler ve portfolyo'],['Zusammenarbeit & Code-Reviews','Collaboration & code reviews','Colaboración y revisiones de código','Collaboration et revues de code','Colaboração e code reviews','Collaborazione e code review','İş birliği ve kod incelemeleri'],['Bewerbung & Interviews','Applications & interviews','Candidaturas y entrevistas','Candidatures et entretiens','Candidaturas e entrevistas','Candidature e colloqui','Başvuru ve mülakatlar']]}
+];

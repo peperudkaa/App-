@@ -8,6 +8,8 @@ const SKILLS=[
  {id:'vars',r:1,x:1,need:['fund'],ic:'bolt',n:['Variablen & Datentypen','Variables & data types','Variables y tipos','Variables et types','Variáveis e tipos','Variabili e tipi','Değişkenler ve veri tipleri']},
  {id:'machine',r:1,x:3,need:['fund'],ic:'gear',n:['Computer & Speicher','Computers & memory','Ordenador y memoria','Ordinateur et mémoire','Computador e memória','Computer e memoria','Bilgisayar ve bellek']},
  {id:'web',r:1,x:4,need:['fund'],ic:'planet',n:['Webseiten','Web pages','Páginas web','Pages web','Páginas web','Pagine web','Web sayfaları']},
+ {id:'think',r:1,x:0,need:['fund'],ic:'star',n:['Problemlösen & Algorithmen-Denken','Problem solving & algorithmic thinking','Resolución de problemas y pensamiento algorítmico','Résolution de problèmes et pensée algorithmique','Resolução de problemas e pensamento algorítmico','Problem solving e pensiero algoritmico','Problem çözme ve algoritmik düşünme']},
+ {id:'tools',r:1,x:2,need:['fund'],ic:'gear',n:['Werkzeuge & Terminal','Tools & terminal','Herramientas y terminal','Outils et terminal','Ferramentas e terminal','Strumenti e terminale','Araçlar ve terminal']},
  {id:'cond',r:2,x:0,need:['vars'],ic:'flag',n:['Bedingungen','Conditions','Condiciones','Conditions','Condições','Condizioni','Koşullar']},
  {id:'text',r:2,x:3,need:['vars'],ic:'star',n:['Texte & Strings','Text & strings','Texto y strings','Texte et chaînes','Texto e strings','Testo e stringhe','Metin ve string']},
  {id:'loops',r:3,x:0,need:['cond'],ic:'flame',n:['Schleifen','Loops','Bucles','Boucles','Laços','Cicli','Döngüler']},
@@ -23,7 +25,7 @@ const SKILLS=[
 const MAP={
  py:['fund','vars','vars','vars','cond','cond','cond','cond','loops','loops','loops','loops','coll','coll','coll','algo','text','text','text','text','func','func','func','func','ds','ds','ds','adv','errors','oop','oop','algo'],
  js:['vars','coll','adv'],ts:['vars','oop','adv'],java:['fund','oop','coll'],go:['vars','errors','adv'],rs:['vars','machine','cond'],
- c:['fund','machine','machine'],sql:['data','data','data'],hw:['machine','machine','machine'],html:['web','web','web'],
+ c:['fund','machine','machine'],sql:['data','data','data'],hw:['machine','machine','machine','machine','fund','fund','machine','machine','machine','cond','think','think','think','think','tools','tools'],html:['web','web','web'],
  cs:['vars','oop','adv'],scala:['vars','func','oop'],cpp:['vars','coll','machine']
 };
 /* Abstände der Wiederholung in Tagen je Gedächtnisstufe (Leitner-System) */

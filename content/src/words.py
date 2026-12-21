@@ -190,6 +190,6 @@ X = {
 
 # Texte (Teilstring der Übersetzung), in denen W NICHT ersetzt: dort ist das Wort echte Sprache, kein Code-Name
 FINAL = {
-'fr': ['Le monde sur lequel', 'Monde des motifs'],
+'fr': ['Le monde sur lequel', 'Monde des motifs', 'applis du monde'],
 'it': ['Le liste usano', 'Modificare le liste', 'costruisci le liste', 'Scorrere le liste', 'come liste di caratteri', 'entrambe le liste', 'Tuple: liste', 'Creare liste', 'Le liste mantengono', 'Le liste usano <ul>', 'Link, immagini e liste', 'Classi e liste', 'nuove liste', 'cambia tutte le liste', 'Tag e struttura', 'Tag semantici', 'Tag come <header>'],
 }

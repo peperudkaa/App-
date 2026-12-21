@@ -1260,3 +1260,426 @@ oeyxau	La multiplicación
 gacba0	¿Por qué cambia a?
 1qg2jw7	a y b apuntan a la misma lista
 ymhmep	append cambia todas las listas
+6aw2n0	Fundamentos de TI
+jio5ro	Cómo funcionan los ordenadores y el software
+1e1ky0c	¿Qué es un ordenador?
+1bnriu5	Entrada, procesamiento, salida
+10vgezs	Un ordenador procesa datos
+46tlo5	Un ordenador recibe datos (entrada), los procesa siguiendo instrucciones (procesamiento) y produce un resultado (salida). Es el modelo entrada–proceso–salida. Ejemplo, una calculadora: escribes 2 + 3, calcula y la pantalla muestra 5.
+19v12dd	Hardware y software
+44xtvk	El hardware es todo lo que puedes tocar: pantalla, teclado, procesador. El software son los programas: instrucciones que le dicen al hardware qué hacer. Sin software, el hardware no sirve; sin hardware, el software no puede funcionar.
+1834j5u	¿Cuál es la salida de una calculadora?
+1xyejsw	Las teclas
+7jg92f	El cálculo en el chip
+tmbifr	El número en la pantalla
+1wbzdxt	La pila
+5wazv5	La salida es el resultado que ves.
+io46g8	Relaciona cada dispositivo con su función.
+b1qnmc	Teclado
+189z5sr	Entrada
+1q87a7b	Procesador
+emytwm	Procesamiento
+u3il0i	Altavoz
+1u5xhd0	Salida
+1wn1pni	El teclado recibe datos, el procesador los procesa y el altavoz los emite.
+dtda3i	¿Cuál de estos es software?
+1iotod2	Tarjeta gráfica
+o9243t	Navegador web
+byo4mc	Ratón
+vji5xx	Memoria (RAM)
+150gyex	Un navegador es un programa. Los demás se pueden tocar.
+1wn7gkv	Haces una foto. Ordena los pasos correctamente.
+1tpf1o5	Tocas el botón del obturador
+1ghl2bh	El móvil calcula la imagen a partir de los datos del sensor
+1q0knec	La foto aparece en la pantalla
+16u4jex	Entrada, procesamiento, salida.
+66ddbi	¿Por qué un smartphone es un ordenador?
+127dj1l	Porque tiene pantalla
+12vk94g	Porque procesa datos siguiendo programas
+16wovs9	Porque puede hacer llamadas
+1ecjqnn	Porque es pequeño
+5nlon7	Lo decisivo es que procesa datos siguiendo instrucciones.
+1hupjwd	Ordenadores por todas partes
+joj255	Tipos de ordenadores
+d94hm8	Muchas formas
+1ixoxll	Hay ordenadores de muchos tamaños: smartphones y portátiles para una persona, servidores que entregan webs a millones de personas desde centros de datos, superordenadores para modelos meteorológicos y sistemas embebidos que trabajan ocultos en lavadoras, coches o semáforos.
+yjkhj7	El mismo principio
+1nnhwm	Por diferentes que parezcan, todos tienen procesador, memoria y programas, y todos siguen el modelo entrada–proceso–salida. Lo que aprendes sobre un ordenador vale para todos.
+dok6yq	Relaciona cada ordenador con su tarea típica.
+ud9alu	Servidor
+1uv5w43	Entrega webs a muchos usuarios
+1xmll5w	Sistema embebido
+1ek5f2s	Controla una lavadora
+spu3fh	Superordenador
+wscirv	Calcula modelos meteorológicos
+11ue1jh	Portátil
+1jg73sq	Trabajo personal en movimiento
+edcj0y	Cada tipo está optimizado para su tarea.
+108o9qp	¿Dónde trabaja un sistema embebido?
+3p514g	En el sistema de frenos de un coche
+108fejy	En un libro
+f6wxit	En una mesa de madera
+8vb9ny	En una botella de agua
+1nec02s	Los sistemas embebidos están dentro de los aparatos y los controlan.
+1y8tmgo	¿Qué tienen en común un smartphone y un servidor?
+11kxzo8	Ambos tienen pantalla táctil
+146pbz6	Ambos tienen procesador, memoria y programas
+179q1z3	Ambos caben en un bolsillo
+1wx3giv	En el fondo están construidos igual.
+zkedg4	Un servidor a menudo no tiene pantalla. ¿Por qué sigue siendo un ordenador?
+m7aewc	Recibe datos, los procesa y devuelve respuestas
+186h4r4	Está en un centro de datos
+d32trx	Es caro
+dwdg5c	Hace ruido
+tgcryr	En un servidor, la entrada y la salida van por la red.
+18zsgf4	Los componentes
+pbgaoi	CPU, RAM, almacenamiento, SO
+11zhqx8	CPU y RAM
+5p3hhn	La CPU (procesador) ejecuta instrucciones, miles de millones por segundo. La RAM (memoria principal) guarda los programas y datos que se están usando. Es rápida, pero lo pierde todo al apagarse.
+1gxatrx	Almacenamiento y sistema operativo
+82yxy4	Un SSD o disco duro guarda archivos de forma permanente, incluso sin corriente. El sistema operativo (p. ej. Windows, macOS, Linux, Android) lo gestiona todo: inicia programas, reparte la memoria y controla el acceso a los dispositivos.
+172n20m	Relaciona cada componente con su tarea.
+1gqlor2	Ejecuta instrucciones
+11i5fu2	Guarda los programas y datos en uso
+y6vdy5	Guarda archivos de forma permanente
+f5prg9	Sistema operativo
+11n3aly	Gestiona programas y dispositivos
+179cb5	Calcular, memoria de trabajo, almacenamiento permanente, gestión.
+dp1gwg	Se va la luz antes de guardar tu texto. ¿Por qué ha desaparecido?
+1nl3ikg	Solo estaba en la RAM
+h164e4	La CPU lo borró
+1q3kfo7	El SSD está roto
+1r1a0b8	La pantalla estaba apagada
+1siw77x	Solo al guardar el texto pasa al SSD.
+x0yz1u	¿Cuál de estos es un sistema operativo?
+13h7v09	Python es un lenguaje de programación; Chrome y Excel son aplicaciones.
+zxi82z	¿Por qué un programa se carga del SSD a la RAM al iniciarse?
+1k9c45z	La RAM es mucho más rápida
+104xhdv	El SSD es demasiado pequeño
+153pdsq	La RAM guarda de forma permanente
+17qv4gq	Eso solo pasa con los juegos
+1dyh7jc	La CPU trabaja con datos de la RAM rápida.
+fowgoz	Abres una app. Ordena los pasos correctamente.
+1u3lrp1	Haces clic en el icono de la app
+jj5id0	El sistema operativo carga la app del SSD a la RAM
+12ngy8b	La CPU ejecuta las instrucciones de la app
+1pf0awn	Aparece la ventana de la app
+chrt2m	El sistema operativo hace de intermediario entre ti, el almacenamiento y la CPU.
+1axly6h	¿Por qué la CPU tiene una caché si ya existe la RAM?
+3tz6r2	La caché está más cerca de la CPU y es más rápida
+10k9ip1	La caché guarda de forma permanente
+pfxaqd	La RAM es solo para juegos
+15bdtkn	Para que los archivos estén seguros
+yumkxa	Los datos más usados están en la caché, así la CPU espera menos.
+1wtq3kd	La CPU trabaja en un ciclo: busca una instrucción, la decodifica y la ejecuta, una y otra vez. Cuanto más cerca de la CPU está una memoria, más rápida pero más pequeña es: registros, caché, RAM, SSD.
+1cznv2h	¿Qué es programar?
+1jq2d33	Lenguajes y código fuente
+1e0z155	Instrucciones para el ordenador
+1745w73	Programar es dar instrucciones precisas a un ordenador. Las escribes como código fuente en un lenguaje de programación como Python, JavaScript o Java. El ordenador hace exactamente lo que está escrito, no lo que querías decir.
+1gcakq8	Un primer ejemplo
+9suf83	Esta línea de Python muestra un texto. print es el comando; el texto entre comillas es lo que debe mostrar.
+1urmasc	¿Qué es el código fuente?
+9bippf	El texto de un programa que las personas pueden leer
+6rn18l	Una contraseña
+wm0iv7	La corriente en el procesador
+1uu0igl	Un cable
+dizv7a	Las personas escriben el código fuente; el ordenador lo traduce.
+1yg95l4	¿Qué muestra este programa?
+1xggi8l	print muestra el resultado de 2 + 3.
+j48s08	El ordenador hace exactamente lo que dice el código. ¿Qué se deduce de eso?
+uiyad8	Un pequeño error de escritura puede detener el programa
+197gycn	El ordenador corrige los errores solo
+1bgslop	Nunca hace falta probar
+n6la81	El orden da igual
+1moyr7f	Por eso la precisión y las pruebas son tan importantes.
+zf6zvi	Relaciona cada lenguaje con un uso típico.
+8btu37	Análisis de datos y automatización
+j5ssdz	Webs interactivas
+2k1vzg	Consultar datos en bases de datos
+qw591k	Apps para iPhone
+7lk5a0	Cada lenguaje tiene sus puntos fuertes.
+mi8gwg	¿Cómo se crea el software? Ordena los pasos.
+1ik6khz	Entender el problema
+5hb1qw	Planificar una solución
+1iq6v6c	Escribir el código
+j138qe	Probar y corregir errores
+1ib3bl1	Primero pensar, luego escribir, luego comprobar.
+cjlu84	Del código fuente al programa
+nwqtcp	Hace falta traducir
+1b9rlyt	La CPU solo entiende código máquina: instrucciones hechas de ceros y unos. Por eso el código fuente debe traducirse. Hay dos formas de hacerlo.
+vr4f9z	Compilador o intérprete
+1t4yuof	Un compilador traduce todo el programa a código máquina por adelantado. El resultado es un archivo ejecutable (p. ej. C, Rust, Go). Un intérprete lee el código mientras se ejecuta y lo ejecuta paso a paso (p. ej. Python, JavaScript). Los programas compilados suelen ser más rápidos; los interpretados se prueban antes.
+fct5m1	¿Qué lenguaje entiende la CPU directamente?
+927mjr	Código máquina
+7nql6j	Inglés
+1sgy28r	Todo lo demás debe traducirse.
+3thojx	Relaciona cada término con su significado.
+18mg55r	Traduce todo el programa por adelantado
+qc6u2z	Ejecuta el código paso a paso mientras corre
+vjxbh1	Instrucciones que la CPU ejecuta directamente
+1wfncr1	Código fuente
+ffuewt	Texto que escriben los programadores
+l5av05	El código fuente se traduce; la CPU ejecuta código máquina.
+t3i7a6	En la línea 10 de un programa de Python pone prnt en vez de print. Las líneas 1 a 9 se ejecutan igualmente. ¿Por qué?
+zxq4j8	Python ejecuta el código paso a paso mientras corre
+c1rz28	Python tradujo todo el programa a código máquina por adelantado
+1qg4d9d	El ordenador ignora los errores
+11bdfsg	La línea 10 se ejecuta primero
+cpfanq	El nombre desconocido solo se detecta al llegar a la línea 10.
+c8vnh8	¿Qué afirmación es cierta?
+1an5t7e	Un programa compilado ya no necesita el compilador para ejecutarse
+10b044f	Un intérprete siempre crea un archivo .exe
+1m3x9ig	Los compiladores encuentran todos los errores de lógica
+1a6ebd6	El código máquina es fácil de leer para las personas
+frewhh	El archivo terminado ya contiene código máquina.
+1gcqhr9	Pila, heap y kernel
+73vkw	Mientras un programa se ejecuta, cada llamada a función recibe su propia zona en la pila (stack) para sus variables locales. Los datos más grandes o que viven más tiempo están en el heap. El kernel es el núcleo del sistema operativo: da a los programas tiempo de CPU, memoria y dispositivos.
+1voob6k	Escribe 0b1101 como número decimal.
+19bqimi	8 + 4 + 0 + 1 = 13
+1vawaig	Contar en binario
+uanq3u	Los ordenadores guardan todo con dos estados: 0 y 1. Cada cifra de un número binario vale el doble que la de su derecha: 8, 4, 2, 1. Así, 0b101 = 4 + 1 = 5. El hexadecimal usa 16 cifras (0–9 y A–F); F vale 15.
+fptkvb	Bits y bytes
+1gph37l	Sistemas numéricos y tamaños
+1jzxzpt	Un bit es un único 0 o 1. 8 bits forman un byte. Con n bits puedes representar 2 elevado a n valores distintos: con 8 bits son 256 (de 0 a 255).
+qx5a21	Unidades más grandes
+1ptrdrx	1 kilobyte (KB) son 1000 bytes, 1 megabyte (MB) son 1000 KB, 1 gigabyte (GB) son 1000 MB. Algunos programas cuentan con 1024 en vez de 1000; en rigor, esas unidades se llaman KiB, MiB y GiB.
+w4btv9	¿Cuántos valores distintos caben en 3 bits?
+gquksk	2 · 2 · 2 = 8, de 000 a 111.
+fsulwd	¿Cuántos bytes son 3 KB (contando con 1000)?
+1krhs2d	3 · 1000 = 3000. Con 1024 serían 3072 bytes (3 KiB).
+emnpbc	Relaciona cada sistema numérico con sus cifras.
+1wkihp8	Binario
+b5xxwg	Base 2: cifras 0 y 1
+19yt52k	Decimal
+5zlpcl	Base 10: cifras de 0 a 9
+ioo1c4	Base 16: cifras de 0 a 9 y de A a F
+1ptzolv	La base indica cuántas cifras hay.
+zj05lv	Escribe el número decimal 6 en binario.
+1dt479l	4 + 2 = 6, así que 110.
+1w14w5l	¿Por qué los ordenadores usan binario?
+ykj4br	La electrónica distingue dos estados (encendido/apagado) de forma muy fiable
+1jp8hum	Porque 2 es el número más pequeño
+ai04o8	Porque los programadores lo quisieron así
+gc89dd	Porque los números decimales no existen
+kvk1no	Dos niveles de tensión son robustos frente a interferencias.
+1a79921	Verdadero o falso
+136hmop	Lógica booleana
+3g5x6b	Valores booleanos
+cm8d79	Un valor booleano es verdadero (True) o falso (False). Los programas los usan para decidir, por ejemplo: ¿es correcta la contraseña?
+1mdhc5w	AND, OR, NOT
+1lzazol	AND solo es verdadero si ambos lados lo son. OR es verdadero si al menos un lado lo es. NOT invierte un valor. En Python se escribe and, or y not.
+xaoa6k	A OR le basta con un lado verdadero.
+1c9lq6e	¿Cuándo es verdadero A AND B?
+1u089gu	Solo cuando A y B son verdaderos
+1jeat01	Cuando A o B es verdadero
+1c30550	Siempre
+e6zvct	Cuando ambos son falsos
+7rlhip	AND exige ambos lados.
+1qvtuc1	Completa el hueco para que se muestre True.
+1pzu3k1	True or False es True. Los demás dan False.
+13y1ak9	3 > 5 es False; not lo convierte en True.
+1xu89ax	Un inicio de sesión comprueba: contraseña correcta AND cuenta no bloqueada. ¿Por qué AND y no OR?
+3751ko	Deben cumplirse ambas condiciones
+1nxy9kg	OR sería más lento
+ihbjar	AND es más corto
+oqfv47	Python no tiene OR
+ty4qhm	Con OR, la contraseña correcta abriría también una cuenta bloqueada.
+14rk8au	Paso a paso
+lo6f8i	¿Qué es un algoritmo?
+tyvnok	Un algoritmo es una receta
+u1l8ej	Un algoritmo es una secuencia finita de pasos inequívocos que resuelve un problema. Una receta de cocina es un ejemplo cotidiano. Para un ordenador, cada paso debe ser tan preciso que no quede nada abierto.
+4bmgxs	Ejemplo: encontrar el número mayor
+14gdrrc	Recuerda el primer número. Compara cada número siguiente con él. Si es mayor, recuerda ese en su lugar. Cuando hayas revisado todos, el número recordado es el mayor. El algoritmo siempre termina y da el mismo resultado para la misma entrada.
+1eusz46	Una secuencia finita e inequívoca de pasos que resuelve un problema
+1g5ne8b	Un ordenador rápido
+6t0ed1	Un lenguaje de programación
+sirjye	Un error en un programa
+1l70ju0	Los algoritmos existen incluso sin ordenadores.
+94t9lo	Ordena correctamente el algoritmo «encontrar el número mayor».
+1xw9lxf	Recuerda el primer número como el mayor
+1mldyzv	Toma el siguiente número
+s40e7n	Si es mayor, recuérdalo como el mayor
+140vl9o	Repite hasta revisar todos los números
+z8hw30	Muestra el número recordado
+8shxzr	Recordar, comparar, repetir, mostrar.
+1ez2kz6	Aplica el algoritmo a 4, 9, 2, 7. ¿Qué número recuerdas después de revisar el 2?
+1bpsmx6	4 → 9 es mayor → 2 es menor, así que se queda 9.
+i80363	«Remueve hasta que tenga buen aspecto» es un mal paso para un ordenador. ¿Por qué?
+cf67ll	«Buen aspecto» no se puede medir de forma inequívoca
+bq5ji0	Remover es demasiado lento
+9c01x6	El paso es demasiado corto
+jov447	Los ordenadores no pueden repetir nada
+s1r5vo	Mejor: «remueve 2 minutos» o «hasta que la temperatura llegue a 70 °C».
+m4qft6	¿Qué pasa si un procedimiento nunca termina?
+1r0499p	El programa se queda colgado en un bucle infinito
+4rpkaz	Se vuelve cada vez más rápido
+1da7ilk	Da un resultado inmediatamente
+eran34	Nada, es normal
+6afmat	Por eso un algoritmo debe terminar tras un número finito de pasos.
+1cd7909	Diagramas de flujo y pseudocódigo
+1po3ysp	Escribir algoritmos
+1szra48	Diagramas de flujo
+sxbkom	Un diagrama de flujo dibuja un algoritmo: los óvalos marcan inicio y fin, los rectángulos son acciones, los rombos son decisiones con una flecha de sí y otra de no, y los paralelogramos son entradas o salidas.
+1kaemcm	Pseudocódigo
+1172cta	El pseudocódigo describe un algoritmo en lenguaje sencillo con la estructura de un programa, pero sin las reglas estrictas de un lenguaje real. Sirve para planificar antes de programar.
+1npbskr	número ← entrada\nSI número > 0 ENTONCES\n    salida "positivo"\nSI NO\n    salida "no positivo"
+1fyq0rs	Relaciona cada forma del diagrama de flujo con su significado.
+1jiqzxx	Óvalo
+133bi89	Inicio o fin
+6dmxwu	Rectángulo
+1xhe84g	Una acción
+1pyyslj	Rombo
+1nyhd6c	Una decisión (sí/no)
+7n8fu0	Paralelogramo
+1145rkl	Entrada o salida
+uxmskh	Con estas cuatro formas se puede dibujar la mayoría de procesos.
+1grnu34	¿Cuál es la salida?
+1f7k2uc	x ← 3\nREPETIR 2 veces\n    x ← x * 2\nsalida x
+17eikp1	3 · 2 = 6, 6 · 2 = 12.
+a6knjx	¿Cuál es la salida si temperatura = 0?
+7pneiq	SI temperatura < 0 ENTONCES\n    salida "Hielo"\nSI NO\n    salida "Despejado"
+1n7utcw	Hielo
+1aeugy	Despejado
+mkyb42	Ambos
+1yxca14	0 < 0 es falso, así que se ejecuta la rama SI NO.
+16udw5q	¿Por qué escribir pseudocódigo antes de programar?
+17fysln	Planificas la lógica sin preocuparte de la sintaxis
+1jv32wp	El pseudocódigo se ejecuta más rápido
+yug5oe	El ordenador lo necesita para arrancar
+1msya8h	Sustituye a las pruebas
+1pdyqft	Primero la idea, luego la sintaxis exacta.
+1kxosus	Ordena el pseudocódigo de «¿Es par el número?».
+5gpw5w	número ← entrada
+1qsk2c4	SI número % 2 = 0 ENTONCES
+qasukc	salida "par"
+tebbxs	SI NO
+1infrzb	salida "impar"
+alnxrw	% da el resto. Resto 0 al dividir entre 2 significa par.
+1kn7z02	Descomponer y encontrar patrones
+ok31ld	Hacer pequeños los grandes problemas
+16jdins	Descomposición
+1mvv66j	Los grandes problemas se resuelven dividiéndolos en subproblemas pequeños que puedes resolver uno a uno. Un juego de preguntas, por ejemplo, consiste en: guardar preguntas, mostrar una pregunta, leer la respuesta, comprobarla y contar puntos.
+1i6vexq	Reconocer patrones
+e77jp4	A menudo algo se repite. Si detectas el patrón, escribes la solución una vez y la reutilizas. Ejemplo: 2, 4, 6, 8 sigue la regla «más 2». Un bucle puede aplicar esa regla tantas veces como haga falta.
+qop8ro	¿Cuál es un subproblema sensato para una app de lista de la compra?
+1nsprzu	Añadir un elemento
+1862wgl	Inventar internet
+spqzfu	Conocer todas las apps del mundo
+9kyefm	Fabricar la pantalla
+1h7l4x9	Un subproblema es pequeño y se puede resolver por sí solo.
+1fqfmfu	¿Qué número sigue: 3, 6, 12, 24, …?
+1ei4tvp	El patrón es «por 2».
+976muh	Divide «preparar té» en el orden correcto.
+15bblbx	Llenar el hervidor de agua
+lea0gf	Hervir el agua
+9qemqo	Echar el agua caliente en la taza
+3vn2tl	Dejar reposar la bolsita 3 minutos
+1fbz3bp	Sacar la bolsita
+1dy9ic	Cada paso se apoya en el anterior.
+1hhpjwb	¿Por qué ayuda descomponer al programar?
+3xjhbd	Las partes pequeñas se pueden resolver y probar una a una
+rfk58b	El programa se vuelve más rápido automáticamente
+1h8diak	Ya no necesitas un ordenador
+1d811ix	Entonces ya no hay errores
+cap3k6	Un error es mucho más fácil de encontrar en una parte pequeña.
+gb91wu	Desarrollar soluciones
+13bbqb5	Abstracción, pruebas, casos límite
+rsfrzb	Abstracción
+1xmitn7	Abstraer significa dejar fuera los detalles sin importancia. Para una app de horarios de autobús importan las paradas y las horas, no el color del autobús.
+oy2yi4	Probar con ejemplos
+vqc7ke	Comprueba una solución con ejemplos cuyo resultado conoces. Piensa sobre todo en los casos límite: una lista vacía, el número 0, números negativos o valores muy grandes. Ahí se esconden la mayoría de los errores.
+1di483p	Dividir un problema en partes más pequeñas
+d5p1ph	Encontrar reglas que se repiten
+1343qbm	Dejar fuera los detalles sin importancia
+16iyz9m	Algoritmo
+1u8orbc	Definir los pasos hacia una solución
+kiji7w	Juntas, estas cuatro herramientas se llaman pensamiento computacional.
+1teri99	Un algoritmo calcula la media: suma dividida entre cantidad. ¿Qué prueba es un caso límite importante?
+ciedpt	Una lista vacía
+6lrutw	La lista 1, 2, 3
+l1u0c3	La lista 10, 20
+1krf3ul	La lista 5, 5, 5
+1im75kw	Con una lista vacía se dividiría entre 0.
+1st9pmt	¿Qué información no importa para una app del tiempo?
+bhbzc9	La tipografía del parte meteorológico de la tele
+1ub9whq	La temperatura
+j2z4pv	El lugar
+1trsiet	La hora
+1bws3v7	Abstracción: quedarse solo con lo que importa para la tarea.
+mt2tj7	Ordena los pasos para resolver problemas de forma lógica.
+qtxec6	Dividirlo en subproblemas
+e8fb8k	Planificar el algoritmo
+132rezj	Implementarlo
+16wwldp	Probar con ejemplos y casos límite
+pcw7rn	Si no entiendes el problema, a menudo resuelves el equivocado.
+hxmeaz	Tu programa funciona con 3 ejemplos. ¿Por qué probar igualmente casos límite?
+1872z1a	Los errores suelen aparecer solo con entradas poco habituales
+tvz4b7	Porque las pruebas son obligatorias
+1tunbxj	Para que el programa dure más
+1o5483c	Los casos límite no importan
+108uv0	Los usuarios reales también introducen valores vacíos o raros.
+ixbfde	Editor e IDE
+142gt6e	Herramientas para desarrolladores
+14ndnat	Editor de código
+rtfgj1	El código fuente es texto plano. Un editor de código (p. ej. VS Code) colorea los comandos, sangra el código y muestra números de línea. Word no sirve porque añade formato que no es código.
+1gsnvi1	IDE y depurador
+175qltp	Un IDE (entorno de desarrollo integrado, p. ej. PyCharm o IntelliJ) reúne editor, ejecución, avisos de error y depurador en un solo programa. Con un depurador detienes un programa línea a línea y miras los valores de sus variables.
+1su40i1	Relaciona cada herramienta con su función.
+1odd80r	Editar código como texto
+v4a3z4	Editor, ejecución y depurador en uno
+16yh29i	Detener un programa y comprobar valores
+15wpp7a	Resaltado de sintaxis
+w6s8rn	Colorea partes del código
+198xezh	Las buenas herramientas ahorran mucha búsqueda de errores.
+1xq1dse	¿Por qué no escribir código en Word?
+sp4f2e	Word añade formato que no forma parte del código
+1cnk78o	Word es demasiado caro
+mk89w8	Word no maneja números
+vjfqwy	El código hay que escribirlo a mano
+1g06yj3	Por ejemplo, las comillas rectas se convierten en tipográficas, y Python no las entiende.
+17t10s2	¿Qué extensión tiene un programa de Python?
+16zu72k	.py significa Python.
+19wpb5g	¿Qué hace un depurador?
+1amzrva	Detiene el programa y muestra los valores de las variables
+yklfi4	Elimina todos los errores automáticamente
+ysup11	Hace el programa más rápido
+ycvv68	Escribe el código por ti
+13mtatu	El error lo encuentras tú; el depurador te muestra lo que pasa.
+1usfznk	Fundamentos del terminal
+1803a77	Archivos, carpetas, comandos
+azqgl0	Archivos y carpetas
+xmhjaf	Los archivos están en carpetas (también llamadas directorios), y las carpetas pueden contener más carpetas. Una ruta describe el camino hasta ellos, p. ej. /home/ada/orbit/main.py. La última parte es el nombre del archivo.
+1w1u7lg	El terminal
+95stal	En el terminal controlas el ordenador con comandos de texto. pwd muestra la carpeta actual, ls lista su contenido, cd cambia de carpeta y mkdir crea una nueva. cd .. sube un nivel.
+zisp4d	Relaciona cada comando con lo que hace.
+r1xwth	Muestra la carpeta actual
+bzu95x	Lista el contenido
+1bmcygb	Cambia de carpeta
+3d429v	Crea una carpeta
+1iyckqj	Usarás estos cuatro comandos todos los días.
+btd730	Escribe el comando que entra en la carpeta orbit.
+1ubee7	cd seguido del nombre de la carpeta.
+ejhzw9	Estás en /home/ada/orbit y escribes cd .. – ¿dónde estás ahora?
+1n1opkg	.. significa un nivel más arriba.
+1h8ossh	Crea la carpeta tests y entra en ella.
+d2398s	Primero crear, luego entrar. ls no hace falta.
+1s1qmoq	En la ruta /home/ada/orbit/main.py, ¿cuál es el nombre del archivo?
+9607rz	La última parte de una ruta es el archivo.
+a5kw1j	¿Por qué los desarrolladores usan el terminal aunque existan el ratón y las ventanas?
+mlbsfb	Los comandos se pueden repetir exactamente y automatizar
+uganei	Queda más chulo
+1jqs92c	El ratón está prohibido
+r8mqu2	Las ventanas no funcionan con código
+1ogoua1	Muchas herramientas, como Git o los paquetes de Python, se usan en el terminal.
+1dnufi0	Hardware, software, entrada–salida
+1fkdhl0	CPU, RAM, almacenamiento, sistema operativo
+14qaryb	Introducción a la programación
+93px2c	Lenguajes, código fuente, compiladores
+vvv7ps	Binario y lógica
+1bcjowc	Bits, sistemas numéricos, lógica booleana
+1hi3ed7	Algoritmos
+1l4bahy	Pasos, diagramas de flujo, pseudocódigo
+1t25w6g	Resolución de problemas
+wssd47	Descomponer, patrones, pruebas
+tced9n	Entorno de desarrollo
+1h8qz9n	Editor, IDE, terminal, archivos
