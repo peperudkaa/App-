@@ -2465,3 +2465,322 @@ gnf0rt	Un cambio en un solo lugar se aplica en todas partes, por ejemplo para un
 1ldgr18	Las variables hacen los colores más claros
 t98gg2	Sin variables no se pueden usar colores
 149bmum	Para un tema oscuro solo cambias los valores de las variables.
+1431g8e	El esqueleto de toda página web: contenido, formularios, accesibilidad
+v90ap6	¿Cuántos <h1> debería tener normalmente una página?
+7ym8b3	Uno
+10v5w2b	Al menos cinco
+9o0307	Tantos como párrafos
+1dxjoid	El h1 es el título de la página; h2, h3, etc. estructuran lo que hay debajo.
+uqbw9f	Texto y títulos
+1fhoxxq	Estructura, énfasis, comentarios
+eupz3j	Los títulos estructuran
+17zshrn	Hay seis niveles, de <h1> a <h6>. Forman un índice: un <h1> como título, <h2> para las secciones y dentro <h3> para las subsecciones. Elige el nivel por su significado, no por su tamaño; del tamaño se encarga el CSS.
+12mb3is	Destacar texto
+kdekeq	<strong> marca algo como importante (normalmente en negrita), <em> lo enfatiza (normalmente en cursiva). <br> fuerza un salto de línea, por ejemplo en una dirección. Los comentarios <!-- … --> no se ven en la página; son notas para quien lee el código.
+1hvbhy6	<p>Esto es <strong>importante</strong>.</p>\n<!-- nota: añadir imagen más tarde -->
+1mf2yi0	¿Qué etiqueta marca un texto como importante?
+19kr1s0	<strong> tiene significado; los lectores de pantalla pueden enfatizarlo.
+s2n3gx	Ordena los títulos de una página con una sección y una subsección.
+8bx2sf	<h1> título de la página
+1stgus2	<h2> sección
+1ionh3h	<h3> subsección
+ugxelx	Los títulos bajan un nivel cada vez.
+183wrvq	Escribe un comentario que el navegador no muestre.
+qyey9	Los comentarios HTML empiezan con <!-- y terminan con -->.
+gc3d7y	Quieres un título más pequeño. ¿Qué es lo correcto?
+1ht72mu	Escribir el título como <p>
+1o7u3d5	Mantener el nivel adecuado y cambiar el tamaño con CSS
+cd60gz	Usar simplemente <h5>
+1tz1cdz	Envolver el h1 en <small>
+1sd9mm5	El nivel describe la estructura; el CSS, el aspecto.
+gifkal	Relaciona cada etiqueta con su función.
+1908hlx	importante
+tfdpbg	enfatizado
+1x9qd2w	salto de línea
+hbkyy4	nota invisible
+17gsgdq	Cada etiqueta dice algo sobre el significado del texto.
+1szjevi	¿Por qué los títulos no deben saltarse niveles (p. ej., de h1 directamente a h4)?
+hu08yq	Entonces el navegador no muestra el h4
+1gv3v9h	h4 está obsoleto
+q8b6jf	Hace la página más lenta
+1igqiu6	Quienes usan lector de pantalla saltan entre títulos y perderían la visión de conjunto
+y8jwoe	Los títulos son el mapa de la página.
+1k3551u	¿Qué etiqueta crea una lista con viñetas?
+1p8t18f	ul = unordered list, es decir, viñetas en lugar de números.
+10797or	Rutas y anclas
+z1yo56	Rutas relativas, pestañas nuevas, enlaces de salto
+1kfjtzb	Rutas absolutas y relativas
+angpur	Una ruta absoluta contiene la dirección completa: https://example.com/imagen.png. Una ruta relativa parte de la carpeta actual: imagenes/luna.png significa «en la subcarpeta imagenes» y ../index.html, «una carpeta más arriba». Las rutas relativas siguen funcionando si la web cambia de sitio.
+gr7ekv	<img src="imagenes/luna.png" alt="Luna">\n<a href="../index.html">Inicio</a>
+71lfvv	Pestañas nuevas y enlaces de salto
+1aj4hx4	target="_blank" abre un enlace en una pestaña nueva; añade entonces rel="noopener". Un enlace con href="#contacto" salta al elemento con id="contacto" de la misma página. mailto: abre el programa de correo.
+1ykmcst	<a href="#contacto">Ir a contacto</a>\n…\n<h2 id="contacto">Contacto</h2>
+bsnr18	La página está en /site/ y la imagen en /site/img/logo.png. ¿Qué ruta relativa encaja?
+1potvi0	Desde la carpeta site se entra en la subcarpeta img.
+hggglq	¿Qué significa ../ en una ruta?
+u8q0hd	La página de inicio de internet
+1hbbn8c	Una carpeta oculta
+ocuayi	Una carpeta más arriba
+y23ig7	La carpeta actual
+u8v1ov	Dos puntos significan la carpeta superior.
+3gr5bk	El enlace debe abrirse en una pestaña nueva.
+1dq7xzz	_blank = ventana o pestaña nueva.
+62klds	El enlace debe saltar a la sección con id="faq".
+1fvuqsr	Los enlaces de salto empiezan con # y el nombre del id.
+12cgpad	Relaciona cada destino de href.
+1mbd7pl	otra web
+10sjarj	archivo en la misma carpeta
+1l8j0uw	lugar de la misma página
+bamggr	escribir un correo
+1hkd4p2	href puede apuntar a páginas, archivos, lugares y direcciones de correo.
+1cfolgz	¿Por qué para tus propios archivos sueles usar rutas relativas en vez de absolutas?
+1uf40br	Las rutas absolutas están prohibidas
+dcv1p9	Las rutas relativas son secretas
+1k605k1	Los enlaces siguen funcionando si la web pasa a otra dirección
+3u0ml	Las rutas relativas cargan las imágenes con mejor calidad
+1a0wtt	Por ejemplo, al pasar de una dirección de prueba al dominio real.
+15fobms	Tablas
+3r7qrd	Filas, celdas, encabezados
+jgy48e	Cómo se construye una tabla
+1gjq378	<table> envuelve la tabla. Cada fila es un <tr> (table row). Dentro van las celdas: <th> para los encabezados y <td> para los datos normales. Así que una tabla se construye fila a fila.
+5gjvf3	<table>\n  <tr><th>Planeta</th><th>Lunas</th></tr>\n  <tr><td>Tierra</td><td>1</td></tr>\n  <tr><td>Marte</td><td>2</td></tr>\n</table>
+zin66g	Solo para datos
+1gco694	Las tablas son para datos con filas y columnas, como horarios o resultados, no para la maquetación de una página. <caption> da un título a la tabla. colspan="2" hace que una celda ocupe dos columnas.
+qloysu	¿Qué etiqueta es una fila de tabla?
+1noynuu	tr = table row.
+1a4rxh1	Relaciona cada etiqueta de tabla con su función.
+1qje58w	toda la tabla
+ivs7sr	fila
+1uf9dv0	celda de encabezado
+drs05f	celda de datos
+1tcghj2	Tabla, fila, celda de encabezado, celda de datos.
+odxfge	¿Cuántas celdas de datos (<td>) tiene esta tabla?
+1dlaj2j	3 filas de datos con 2 celdas cada una.
+hoej5h	¿Cuántas filas (<tr>) tiene esta tabla en total?
+xubf1y	1 fila de encabezado + 3 filas de datos.
+v5aiqf	Esta celda debe ocupar dos columnas.
+f6ymet	colspan une columnas; rowspan une filas.
+gnm99n	¿Por qué no se deben usar tablas para maquetar una página?
+1ijhhla	Las tablas no tienen bordes
+yhzoh1	Se adaptan mal a los móviles y los lectores de pantalla lo leen todo como datos
+mi7y5v	Las tablas no pueden contener imágenes
+m7tl4t	Las tablas están prohibidas desde 2010
+13afasy	Para maquetar está el CSS con flexbox y grid.
+obohht	Imágenes y multimedia
+17ppglu	figure, video, audio
+1jmd9mc	Imágenes con pie de foto
+1hgepv7	<figure> agrupa una imagen y su pie de foto <figcaption>. Indica siempre width y height en las imágenes; así el navegador reserva el espacio y la página no salta al cargar.
+1pmsss0	<figure>\n  <img src="saturn.jpg" alt="Saturno con anillos" width="400" height="300">\n  <figcaption>Saturno, fotografiado en 2024</figcaption>\n</figure>
+letej	Vídeo y audio
+2tkm0v	<video> y <audio> reproducen contenido directamente en el navegador. El atributo controls muestra botones para reproducir, pausar y el volumen. Sin controls no hay forma de manejarlo. <track> añade subtítulos.
+rhxswt	¿Qué etiqueta es el pie de foto dentro de un <figure>?
+1wemyms	<caption> es para tablas; <figcaption>, para figure.
+1olw0iw	El vídeo debe mostrar botones de reproducción.
+vvlh2v	controls muestra los controles de reproducción.
+11ackvl	¿Por qué se indican width y height en las imágenes?
+x2348s	Solo hace falta en los vídeos
+1ewyg31	El navegador reserva el espacio y la página no salta
+jbl89d	Si no, la imagen no se carga
+z0vegb	Para que la imagen sea más nítida
+mjaboy	Así se evita que el contenido se desplace al cargar.
+162epoz	Relaciona cada etiqueta con su contenido.
+1dr5e62	imagen
+1lfe6i4	vídeo
+3wdeac	sonido
+89qwvy	subtítulos
+bk9b7b	Hay una etiqueta para cada tipo de contenido multimedia.
+16oau27	Una imagen es solo decoración, sin información. ¿Qué alt es correcto?
+1c68o6m	alt="imagen"
+1iscicu	alt="decoracion.png"
+jdjeth	sin atributo alt
+1rb3mzg	Un alt vacío indica a los lectores de pantalla: aquí no hay nada que leer.
+mx0q3u	¿Por qué un vídeo con voz debería tener subtítulos?
+1qj5kst	Las personas sordas y quienes no tienen sonido (p. ej., en el tren) también lo entienden
+1rr8nkb	Los subtítulos hacen el archivo más pequeño
+16cj8vo	Sin subtítulos el vídeo no se reproduce
+12r6scy	Los subtítulos mejoran la calidad de imagen
+22eoqq	La accesibilidad ayuda a todos, no solo a unos pocos.
+tl3w49	¿Por qué cada campo de formulario necesita un <label>?
+1hol30w	Los lectores de pantalla leen el nombre y al hacer clic en la etiqueta se activa el campo
+1dfgwo4	Sin label el formulario no se envía
+1wp4f39	Los labels hacen el campo más grande
+qanai8	Es solo decoración
+14brif7	Un placeholder por sí solo desaparece al escribir y no es una etiqueta.
+17cfs88	Campos de entrada
+1x9cag4	type, name, placeholder, value
+ihy8p7	Un formulario recoge datos
+13i23hx	<form> envuelve los campos. action indica adónde se envían los datos y method cómo (get o post). Cada campo necesita un atributo name; si no, su valor no se envía.
+q7m350	<form action="/registro" method="post">\n  <label for="mail">Correo</label>\n  <input id="mail" name="mail" type="email">\n  <button>Enviar</button>\n</form>
+1wh5mga	El type adecuado
+1sm0lo3	type="email" muestra en el móvil un teclado con @, type="number" un teclado numérico, type="password" oculta lo que escribes y type="date" abre un calendario. placeholder muestra un texto de ejemplo y value un valor ya rellenado.
+1qj4rqd	¿Qué type oculta los caracteres escritos?
+1srs1ff	type="password" muestra puntos en lugar de letras.
+l2cg4m	Relaciona cada type con su campo.
+2lkcs3	dirección de correo
+7q2940	número
+pgt1yb	fecha con calendario
+f2by1k	contraseña
+fp336i	El type adecuado ayuda a escribir y a comprobar.
+1at1sno	Sin este atributo, el valor del campo no se envía.
+1uhgcgn	El servidor recibe los datos como name=valor.
+tkh42d	¿Cuál es la diferencia entre placeholder y value?
+6m15ga	placeholder se envía y value no
+xmtosl	placeholder es un texto de ejemplo; value, un valor real ya rellenado
+13szinr	No hay ninguna
+15zrri	value solo sirve para botones
+jq13uv	Un placeholder desaparece al escribir y no se envía.
+i4rip1	Crea un campo de correo con etiqueta. Pon los pasos en un orden lógico.
+1ijk3d7	Abrir <form>
+61dyph	Escribir <label for="mail">
+1vj64ub	Añadir <input id="mail" name="mail" type="email">
+bdbex	Botón de envío y </form>
+3l7h4r	La etiqueta y el campo se unen con for e id.
+k9xzkw	¿Por qué type="email" es mejor que type="text" para una dirección de correo?
+hfti1f	Solo así llega el correo
+18au0ux	type="text" está obsoleto
+10wycev	Los campos email tienen color
+mjp5zt	El móvil muestra un teclado adecuado y el navegador comprueba el formato
+mhqxj1	El type adecuado ahorra escritura y errores.
+t9ptxg	Opciones y validación
+hj30pu	select, checkbox, radio, required
+ir8wr3	Campos de opción
+1kj3xhm	Los botones de radio permiten elegir exactamente una opción de un grupo; todos los del grupo comparten el mismo name. Las casillas de verificación permiten marcar las que quieras. <select> con <option> es una lista desplegable. <textarea> es un campo para textos largos.
+17iglnz	<input type="radio" name="level" value="nuevo"> Nuevo\n<input type="radio" name="level" value="pro"> Pro\n\n<select name="lenguaje">\n  <option>Python</option>\n  <option>JavaScript</option>\n</select>
+i9wjrc	Validar la entrada
+lhshbz	required hace que un campo sea obligatorio. min y max limitan los números; minlength, la longitud del texto. El navegador muestra entonces su propio mensaje de error. Importante: el servidor debe volver a comprobar los datos, porque las comprobaciones del navegador se pueden saltar.
+7gb8hd	Hay que elegir exactamente una respuesta de cuatro. ¿Qué encaja?
+z965uc	Un <textarea>
+mysivl	Botones de radio con el mismo name
+npkuhi	Cuatro casillas de verificación
+kk2dj9	Cuatro campos de texto
+1v7txc1	Los botones de radio del mismo grupo se excluyen entre sí.
+italmd	El campo debe ser obligatorio.
+61obce	required es el atributo de obligatoriedad.
+hwahah	Relaciona cada elemento con su función.
+1gd788a	exactamente una opción
+127z87q	las que quieras
+176rtkp	lista desplegable
+iy45m2	texto largo
+93nyh2	Para cada tipo de respuesta hay un campo adecuado.
+13jve0q	¿Cuál es el número más grande que permite este campo?
+40mpj8	max fija el límite superior.
+13yz44m	¿Qué etiqueta es una entrada de una lista <select>?
+7kruk5	Cada opción es un <option>.
+1uft7qt	El navegador ya comprueba required. ¿Por qué debe comprobar también el servidor?
+ou784p	Los navegadores solo comprueban en inglés
+157hkxj	No hace falta
+100cbcn	Las comprobaciones del navegador se pueden saltar, p. ej., con peticiones hechas a mano
+d463yr	El servidor lee mejor
+1e6zuzu	Todo lo que viene del navegador puede estar manipulado.
+g3ia3	Estructura de la página
+ctwfyh	header, main, section, article, footer
+1vqer10	Zonas con significado
+ng5sz6	Las etiquetas semánticas dicen qué es cada zona: <header> la cabecera, <nav> la navegación, <main> el contenido principal (solo una vez por página) y <footer> el pie. Para el navegador se ven como <div>, pero los lectores de pantalla y los buscadores entienden mejor la página.
+1nwcary	section, article, aside
+1hqce8n	<article> es un contenido que tiene sentido por sí solo, como una entrada de blog o una ficha de producto. <section> es una sección temática con su propio título. <aside> contiene información secundaria, por ejemplo un recuadro con consejos. Usa <div> solo cuando ninguna de ellas encaje.
+1k4jxpv	¿Qué etiqueta envuelve el contenido principal y solo puede aparecer una vez?
+rcaj32	<main> marca el contenido principal único.
+1ttka8v	Relaciona cada etiqueta con su zona.
+1yb3rut	zona superior
+cftl0j	navegación
+vrke8c	información secundaria
+19059q3	zona inferior
+kzzuem	Los nombres describen directamente su función.
+1t3j3qi	Una entrada de blog también debe tener sentido si se comparte sola. ¿Qué etiqueta encaja?
+c62rxt	article = contenido independiente.
+1b6d7qy	Ordena las zonas de una página típica de arriba abajo.
+f8knaj	<header> con el logo
+1b0qbsl	<nav> con el menú
+on3zy9	<main> con el contenido
+edjhr5	<footer> con el aviso legal
+1a4h6ie	Cabecera, navegación, contenido, pie.
+1kfu416	¿Cuándo es <div> la elección correcta?
+1qqct3t	Cuando no encaja ninguna etiqueta semántica, p. ej., solo para dar estilo
+1j4q496	Siempre, es la mejor etiqueta
+2mxhfd	Nunca, <div> está prohibido
+z20tvb	Solo para títulos
+lcslu2	<div> no tiene significado; es el contenedor neutro.
+1bitxin	¿Por qué <nav> es mejor que <div class="nav">?
+92fwjk	<nav> carga más rápido
+15x6fqa	Las ayudas técnicas reconocen la navegación y pueden saltar directamente a ella
+4uyp8c	<nav> tiene color automáticamente
+1afiy0y	Las clases no funcionan en <div>
+ipzmy8	La semántica es información para máquinas y ayudas técnicas.
+10tizdr	Accesibilidad
+1oy0kxj	Construir para todos
+15omvcd	Webs para todos
+1oiu7t3	Algunas personas usan un lector de pantalla, solo el teclado o mucha ampliación. El HTML accesible las ayuda: <button> de verdad en lugar de <div> clicables, campos con etiqueta, textos alt, un orden de títulos lógico y lang="es" en la etiqueta <html> para que se use la pronunciación correcta.
+19jbxaw	<html lang="es">\n…\n<button>Guardar</button>
+1j4syet	Teclado y nombres
+xkkwzg	Todo lo que se puede pulsar con el ratón también debe poder alcanzarse con Tab y activarse con Enter. Un <button> lo hace solo; un <div>, no. Si un botón solo tiene un icono, aria-label le da un nombre que se puede leer en voz alta.
+hepaie	<button aria-label="Abrir menú">☰</button>
+1xv6ylt	Un botón solo muestra el símbolo ✕. ¿Cómo obtiene un nombre que se pueda leer en voz alta?
+19fvq0d	title="✕"
+1v91z1a	aria-label="Cerrar"
+ctcpk0	aria-label es el nombre para las ayudas técnicas.
+16j314q	¿Por qué <button> es mejor que <div onclick="…">?
+jhfcuu	Se puede alcanzar con Tab y activar con Enter
+1vd6dlq	Tiene más color
+1ukvus7	<div> no admite onclick
+fbi9et	Los botones de verdad traen el manejo con teclado de serie.
+6dy93j	Indica al navegador que la página está en alemán.
+1i61avt	lang define la pronunciación, la división de palabras y las ofertas de traducción.
+1xuj43o	Relaciona cada problema con su solución.
+glqxx8	Imagen sin descripción
+1k0g0pd	Campo sin etiqueta
+44t1dm	Botón de icono sin nombre
+lods90	<div> clicable
+cmxjmi	Cada solución hace que un elemento sea comprensible para las ayudas técnicas.
+1hvo3k3	¿Cuál es la forma más rápida de comprobar si tu página funciona sin ratón?
+lhlmpg	Apagar la pantalla
+7nap7u	Imprimir la página
+12e8vh	Borrar todas las imágenes
+1xsil0j	Recorrerla solo con Tab, Mayús+Tab y Enter
+1qbf9ai	Si llegas a todo y puedes activarlo todo, es buena señal.
+1utfz1w	¿Por qué la accesibilidad merece la pena no solo para personas con discapacidad?
+138agmc	Una estructura clara, el manejo con teclado y el contraste ayudan a todos, p. ej., con el móvil al sol
+1uvsmhr	Hace las páginas más rápidas automáticamente
+un2h3y	Sustituye al CSS
+u0sqku	Los buscadores cobran por ella
+6nhkmd	Una buena accesibilidad es, sencillamente, buena usabilidad.
+fqihm5	La cabecera del documento
+1u289wc	title, meta, favicon
+cjf9jv	Qué va en el <head>
+1mrb7v2	El <head> es invisible, pero importante. <meta charset="utf-8"> hace que las tildes, la ñ y los emojis se vean bien. <title> es el nombre en la pestaña del navegador y en los resultados de búsqueda. La metaetiqueta viewport da a la página el tamaño correcto en móviles.
+ptjh0r	<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <title>Orbitcode – aprende a programar</title>\n</head>
+1w10iky	Descripción e iconos
+199s430	<meta name="description" content="…"> es el texto corto bajo el título en los resultados de búsqueda. <link rel="icon" href="favicon.png"> pone el pequeño icono de la pestaña. <link rel="stylesheet"> incluye CSS y <script src="…"> JavaScript.
+1ffh1g3	<meta name="description" content="Aprende a programar en el espacio.">\n<link rel="icon" href="favicon.png">
+1qaktsu	¿Dónde aparece el contenido de <title>?
+rl6jfl	En ningún sitio
+og6ezr	Solo en el código fuente
+3k2s6c	En la pestaña del navegador y en los resultados de búsqueda
+lzxevw	Como el título más grande de la página
+vokwrk	Para el título visible se usa <h1>.
+vlsqtt	Para que las tildes y los emojis se vean bien:
+1ysxpnk	UTF‑8 puede representar todos los caracteres Unicode.
+865r7v	Relaciona cada línea del <head> con su efecto.
+zcdt4l	nombre en la pestaña
+1xkwrd9	texto en los resultados de búsqueda
+1ocecuz	icono en la pestaña
+1tqq3lk	tamaño correcto en móviles
+uclbkl	La cabecera controla cómo se ve la página desde fuera.
+1cm16hr	¿Qué línea incluye una hoja de estilos?
+1wmqwng	El CSS entra con <link>; el JavaScript, con <script>.
+l7u40h	Pon la estructura de un archivo HTML en el orden correcto.
+1i6pc6h	<!DOCTYPE html>
+1l4lol2	<html lang="es">
+1xnbykr	<head> con meta y title
+hi2ezn	<body> con el contenido
+vju638	Doctype, html, head, body.
+3521b6	¿Por qué merece la pena un buen <title> en cada página?
+1r5tysc	Sin title la página no carga
+1mvf6fx	El title agranda la letra
+1eoj02l	Sustituye al h1
+c7ov2f	Encuentras la página antes en pestañas, marcadores y resultados de búsqueda
+3enilu	El título suele ser lo primero que la gente ve de tu página.
+k5a4dq	Etiquetas, texto, enlaces, imágenes
+ul80ae	Rutas, tablas, multimedia
+whc12j	Entradas, opciones, validación
+13d4jqs	Semántica y accesibilidad
+y767u0	Estructura, accesibilidad, cabecera

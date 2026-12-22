@@ -2465,3 +2465,322 @@ gnf0rt	Tek bir yerdeki değişiklik her yerde geçerli olur, örneğin koyu tema
 1ldgr18	Değişkenler renkleri açar
 t98gg2	Değişkenler olmadan renk kullanılamaz
 149bmum	Koyu tema için yalnızca değişkenlerin değerlerini değiştirirsin.
+1431g8e	Her web sayfasının iskeleti: içerik, formlar, erişilebilirlik
+v90ap6	Bir sayfada genellikle kaç tane <h1> olmalı?
+7ym8b3	Bir
+10v5w2b	En az beş
+9o0307	Paragraf sayısı kadar
+1dxjoid	h1 sayfanın başlığıdır; h2, h3 vb. altındakileri düzenler.
+uqbw9f	Metin ve başlıklar
+1fhoxxq	Yapı, vurgu, yorumlar
+eupz3j	Başlıklar düzen verir
+17zshrn	<h1>’den <h6>’ya altı seviye vardır. Bir içindekiler tablosu oluştururlar: başlık olarak bir <h1>, bölümler için <h2>, bunların içinde alt bölümler için <h3>. Seviyeyi boyuta göre değil anlama göre seç; boyutu CSS ayarlar.
+12mb3is	Metni vurgulamak
+kdekeq	<strong> bir şeyi önemli olarak işaretler (genellikle kalın), <em> vurgular (genellikle italik). <br> satırı zorla kırar, örneğin bir adreste. <!-- … --> yorumları sayfada görünmez; kodu okuyanlar için notlardır.
+1hvbhy6	<p>Bu <strong>önemli</strong>.</p>\n<!-- not: görseli sonra ekle -->
+1mf2yi0	Hangi etiket metni önemli olarak işaretler?
+19kr1s0	<strong> anlam taşır; ekran okuyucular onu vurgulayabilir.
+s2n3gx	Bir bölüm ve alt bölüm içeren sayfanın başlıklarını sırala.
+8bx2sf	<h1> sayfa başlığı
+1stgus2	<h2> bölüm
+1ionh3h	<h3> alt bölüm
+ugxelx	Başlıklar her seferinde bir seviye iner.
+183wrvq	Tarayıcının göstermediği bir yorum yaz.
+qyey9	HTML yorumları <!-- ile başlar ve --> ile biter.
+gc3d7y	Bir başlığı daha küçük istiyorsun. Doğrusu hangisi?
+1ht72mu	Başlığı <p> olarak yazmak
+1o7u3d5	Doğru seviyeyi korumak ve boyutu CSS ile değiştirmek
+cd60gz	Doğrudan <h5> kullanmak
+1tz1cdz	h1’i <small> içine almak
+1sd9mm5	Seviye yapıyı, CSS görünümü belirler.
+gifkal	Her etiketi göreviyle eşleştir.
+1908hlx	önemli
+tfdpbg	vurgulu
+1x9qd2w	satır sonu
+hbkyy4	görünmez not
+17gsgdq	Her etiket metnin anlamı hakkında bir şey söyler.
+1szjevi	Başlıklar neden seviye atlamamalı (ör. h1’den doğrudan h4’e)?
+hu08yq	Tarayıcı o zaman h4’ü göstermez
+1gv3v9h	h4 eskidi
+q8b6jf	Sayfayı yavaşlatır
+1igqiu6	Ekran okuyucu kullananlar başlıklar arasında atlar ve aksi halde genel görünümü kaybeder
+y8jwoe	Başlıklar sayfanın haritasıdır.
+1k3551u	Hangi etiket madde işaretli bir liste oluşturur?
+1p8t18f	ul = unordered list, yani numara yerine madde işaretleri.
+10797or	Yollar ve çapalar
+z1yo56	Göreli yollar, yeni sekmeler, sayfa içi bağlantılar
+1kfjtzb	Mutlak ve göreli yollar
+angpur	Mutlak yol adresin tamamını içerir: https://example.com/resim.png. Göreli yol geçerli klasörden başlar: resimler/ay.png “resimler alt klasöründe” demektir, ../index.html “bir klasör yukarı” demektir. Göreli yollar site taşınsa da çalışmaya devam eder.
+gr7ekv	<img src="resimler/ay.png" alt="Ay">\n<a href="../index.html">Ana sayfa</a>
+71lfvv	Yeni sekmeler ve sayfa içi bağlantılar
+1aj4hx4	target="_blank" bir bağlantıyı yeni sekmede açar; o zaman rel="noopener" de ekle. href="#iletisim" olan bir bağlantı aynı sayfadaki id="iletisim" öğesine atlar. mailto: e‑posta programını açar.
+1ykmcst	<a href="#iletisim">İletişime git</a>\n…\n<h2 id="iletisim">İletişim</h2>
+bsnr18	Sayfa /site/ içinde, görsel /site/img/logo.png konumunda. Hangi göreli yol uygundur?
+1potvi0	site klasöründen img alt klasörüne girilir.
+hggglq	Bir yolda ../ ne anlama gelir?
+u8q0hd	İnternetteki ana sayfa
+1hbbn8c	Gizli bir klasör
+ocuayi	Bir klasör yukarı
+y23ig7	Geçerli klasör
+u8v1ov	İki nokta üst klasörü ifade eder.
+3gr5bk	Bağlantı yeni bir sekmede açılmalı.
+1dq7xzz	_blank = yeni pencere veya sekme.
+62klds	Bağlantı id="faq" olan bölüme atlamalı.
+1fvuqsr	Sayfa içi bağlantılar # ve id adıyla başlar.
+12cgpad	Her href hedefini eşleştir.
+1mbd7pl	başka bir web sitesi
+10sjarj	aynı klasördeki dosya
+1l8j0uw	aynı sayfadaki bir yer
+bamggr	e‑posta yazmak
+1hkd4p2	href sayfalara, dosyalara, sayfa içi yerlere ve e‑posta adreslerine işaret edebilir.
+1cfolgz	Kendi dosyaların için neden genellikle mutlak yerine göreli yollar kullanılır?
+1uf40br	Mutlak yollar yasaktır
+dcv1p9	Göreli yollar gizlidir
+1k605k1	Site başka bir adrese taşındığında bağlantılar çalışmaya devam eder
+3u0ml	Göreli yollar görselleri daha kaliteli yükler
+1a0wtt	Örneğin bir test adresinden gerçek alan adına geçerken.
+15fobms	Tablolar
+3r7qrd	Satırlar, hücreler, başlıklar
+jgy48e	Bir tablo nasıl kurulur
+1gjq378	<table> tabloyu sarar. Her satır bir <tr>’dir (table row). İçinde hücreler bulunur: başlık hücreleri için <th>, normal veriler için <td>. Yani tablo satır satır kurulur.
+5gjvf3	<table>\n  <tr><th>Gezegen</th><th>Uydular</th></tr>\n  <tr><td>Dünya</td><td>1</td></tr>\n  <tr><td>Mars</td><td>2</td></tr>\n</table>
+zin66g	Yalnızca veri için
+1gco694	Tablolar ders programı veya sonuçlar gibi satır ve sütunlu veriler içindir, sayfa yerleşimi için değil. <caption> tabloya bir başlık verir. colspan="2" bir hücrenin iki sütuna yayılmasını sağlar.
+qloysu	Hangi etiket bir tablo satırıdır?
+1noynuu	tr = table row.
+1a4rxh1	Her tablo etiketini göreviyle eşleştir.
+1qje58w	tablonun tamamı
+ivs7sr	satır
+1uf9dv0	başlık hücresi
+drs05f	veri hücresi
+1tcghj2	Tablo, satır, başlık hücresi, veri hücresi.
+odxfge	Bu tabloda kaç veri hücresi (<td>) var?
+1dlaj2j	Her biri 2 hücreli 3 veri satırı.
+hoej5h	Bu tabloda toplam kaç satır (<tr>) var?
+xubf1y	1 başlık satırı + 3 veri satırı.
+v5aiqf	Bu hücre iki sütuna yayılmalı.
+f6ymet	colspan sütunları, rowspan satırları birleştirir.
+gnm99n	Sayfa yerleşimi için neden tablo kullanılmamalı?
+1ijhhla	Tabloların kenarlığı yoktur
+yhzoh1	Telefonlara kötü uyum sağlarlar ve ekran okuyucular her şeyi veri olarak okur
+mi7y5v	Tablolar görsel içeremez
+m7tl4t	Tablolar 2010’dan beri yasak
+13afasy	Yerleşim için flexbox ve grid’li CSS vardır.
+obohht	Görseller ve medya
+17ppglu	figure, video, audio
+1jmd9mc	Altyazılı görseller
+1hgepv7	<figure> bir görseli ve onun açıklaması <figcaption>’ı bir araya getirir. Görsellere her zaman width ve height ver; böylece tarayıcı yeri ayırır ve sayfa yüklenirken zıplamaz.
+1pmsss0	<figure>\n  <img src="saturn.jpg" alt="Halkalarıyla Satürn" width="400" height="300">\n  <figcaption>Satürn, 2024’te çekildi</figcaption>\n</figure>
+letej	Video ve ses
+2tkm0v	<video> ve <audio> medyayı doğrudan tarayıcıda oynatır. controls özniteliği oynat, duraklat ve ses düğmelerini gösterir. controls olmadan kullanmanın bir yolu yoktur. <track> altyazı ekler.
+rhxswt	Bir <figure> içindeki açıklama hangi etikettir?
+1wemyms	<caption> tablolar için, <figcaption> figure içindir.
+1olw0iw	Video oynatma düğmeleri göstermeli.
+vvlh2v	controls oynatma kontrollerini gösterir.
+11ackvl	Görsellere neden width ve height verilir?
+x2348s	Bu yalnızca videolar için gerekir
+1ewyg31	Tarayıcı yeri ayırır ve sayfa zıplamaz
+jbl89d	Aksi halde görsel yüklenmez
+z0vegb	Görsel daha net olsun diye
+mjaboy	Bu, yükleme sırasında içeriğin kaymasını önler.
+162epoz	Her etiketi içeriğiyle eşleştir.
+1dr5e62	görsel
+1lfe6i4	video
+3wdeac	ses
+89qwvy	altyazı
+bk9b7b	Her medya türü için bir etiket vardır.
+16oau27	Bir görsel yalnızca süs, bilgi içermiyor. Hangi alt doğrudur?
+1c68o6m	alt="görsel"
+1iscicu	alt="susleme.png"
+jdjeth	alt özniteliği yok
+1rb3mzg	Boş bir alt, ekran okuyuculara “burada okunacak bir şey yok” der.
+mx0q3u	Konuşma içeren bir video neden altyazılı olmalı?
+1qj5kst	İşitme engelliler ve sesi olmayanlar (ör. trende) de anlayabilir
+1rr8nkb	Altyazılar dosyayı küçültür
+16cj8vo	Altyazı olmadan video oynamaz
+12r6scy	Altyazılar görüntü kalitesini artırır
+22eoqq	Erişilebilirlik yalnızca birkaç kişiye değil, herkese yardımcı olur.
+tl3w49	Her form alanının neden bir <label>’a ihtiyacı var?
+1hol30w	Ekran okuyucular adı okur ve etikete tıklamak alanı etkinleştirir
+1dfgwo4	Label olmadan form gönderilmez
+1wp4f39	Label’lar alanı büyütür
+qanai8	Sadece süstür
+14brif7	Tek başına bir placeholder yazarken kaybolur ve etiket değildir.
+17cfs88	Giriş alanları
+1x9cag4	type, name, placeholder, value
+ihy8p7	Bir form veri toplar
+13i23hx	<form> alanları sarar. action verilerin nereye gönderileceğini, method nasıl gönderileceğini (get veya post) söyler. Her alanın bir name özniteliği olmalı, yoksa değeri gönderilmez.
+q7m350	<form action="/kayit" method="post">\n  <label for="mail">E-posta</label>\n  <input id="mail" name="mail" type="email">\n  <button>Gönder</button>\n</form>
+1wh5mga	Doğru type
+1sm0lo3	type="email" telefonlarda @ içeren bir klavye, type="number" sayı tuş takımı gösterir, type="password" yazılanı gizler ve type="date" bir takvim açar. placeholder örnek bir metin, value önceden doldurulmuş bir değer gösterir.
+1qj4rqd	Hangi type yazılan karakterleri gizler?
+1srs1ff	type="password" harfler yerine nokta gösterir.
+l2cg4m	Her type’ı alanıyla eşleştir.
+2lkcs3	e‑posta adresi
+7q2940	sayı
+pgt1yb	takvimli tarih
+f2by1k	şifre
+fp336i	Doğru type yazmayı ve kontrol etmeyi kolaylaştırır.
+1at1sno	Bu öznitelik olmadan alanın değeri gönderilmez.
+1uhgcgn	Sunucu verileri name=değer olarak alır.
+tkh42d	placeholder ile value arasındaki fark nedir?
+6m15ga	placeholder gönderilir, value gönderilmez
+xmtosl	placeholder örnek metindir, value ise önceden doldurulmuş gerçek bir değerdir
+13szinr	Fark yok
+15zrri	value yalnızca düğmeler içindir
+jq13uv	Bir placeholder yazarken kaybolur ve gönderilmez.
+i4rip1	Etiketli bir e‑posta alanı oluştur. Adımları mantıklı bir sıraya koy.
+1ijk3d7	<form> aç
+61dyph	<label for="mail"> yaz
+1vj64ub	<input id="mail" name="mail" type="email"> ekle
+bdbex	Gönder düğmesi ve </form>
+3l7h4r	Etiket ve alan for ve id ile bağlanır.
+k9xzkw	Bir e‑posta adresi için type="email" neden type="text"ten daha iyidir?
+hfti1f	E‑posta ancak böyle ulaşır
+18au0ux	type="text" eskidi
+10wycev	email alanları renklidir
+mjp5zt	Telefon uygun klavyeyi gösterir ve tarayıcı biçimi kontrol eder
+mhqxj1	Doğru type yazmaktan ve hatalardan tasarruf sağlar.
+t9ptxg	Seçimler ve doğrulama
+hj30pu	select, checkbox, radio, required
+ir8wr3	Seçim alanları
+1kj3xhm	Radyo düğmeleri bir gruptan tam olarak bir seçime izin verir; gruptakilerin hepsi aynı name’i paylaşır. Onay kutuları istediğin kadar seçime izin verir. <option> içeren <select> bir açılır listedir. <textarea> uzun metin içindir.
+17iglnz	<input type="radio" name="level" value="yeni"> Yeni\n<input type="radio" name="level" value="pro"> Pro\n\n<select name="dil">\n  <option>Python</option>\n  <option>JavaScript</option>\n</select>
+i9wjrc	Girdiyi doğrulamak
+lhshbz	required bir alanı zorunlu yapar. min ve max sayıları, minlength metin uzunluğunu sınırlar. Tarayıcı o zaman kendisi bir hata mesajı gösterir. Önemli: sunucu verileri yine de tekrar kontrol etmelidir, çünkü tarayıcı kontrolleri atlatılabilir.
+7gb8hd	Kullanıcılar dört cevaptan tam olarak birini seçmeli. Hangisi uygundur?
+z965uc	Bir <textarea>
+mysivl	Aynı name’e sahip radyo düğmeleri
+npkuhi	Dört onay kutusu
+kk2dj9	Dört metin alanı
+1v7txc1	Aynı gruptaki radyo düğmeleri birbirini dışlar.
+italmd	Alanın doldurulması zorunlu olmalı.
+61obce	required zorunluluk özniteliğidir.
+hwahah	Her öğeyi göreviyle eşleştir.
+1gd788a	tam olarak bir seçim
+127z87q	istediğin kadar
+176rtkp	açılır liste
+iy45m2	uzun metin
+93nyh2	Her cevap türü için uygun bir alan vardır.
+13jve0q	Bu alan en büyük hangi sayıya izin verir?
+40mpj8	max üst sınırı belirler.
+13yz44m	Hangi etiket bir <select> listesindeki bir seçenektir?
+7kruk5	Her seçenek bir <option>’dır.
+1uft7qt	Tarayıcı required’ı zaten kontrol ediyor. Sunucu neden yine de kontrol etmeli?
+ou784p	Tarayıcılar yalnızca İngilizce kontrol eder
+157hkxj	Gerek yok
+100cbcn	Tarayıcı kontrolleri atlatılabilir, ör. elle hazırlanmış isteklerle
+d463yr	Sunucu daha iyi okur
+1e6zuzu	Tarayıcıdan gelen her şey değiştirilmiş olabilir.
+g3ia3	Sayfa yapısı
+ctwfyh	header, main, section, article, footer
+1vqer10	Anlamlı alanlar
+ng5sz6	Anlamsal etiketler bir alanın ne olduğunu söyler: <header> üst kısım, <nav> gezinme, <main> ana içerik (sayfa başına yalnızca bir kez), <footer> alt kısım. Tarayıcılar için <div> gibi görünürler, ama ekran okuyucular ve arama motorları sayfayı daha iyi anlar.
+1nwcary	section, article, aside
+1hqce8n	<article> tek başına da anlamlı olan bir içeriktir, örneğin bir blog yazısı veya ürün kartı. <section> kendi başlığı olan tematik bir bölümdür. <aside> yan bilgiler içerir, örneğin ipuçları kutusu. Hiçbiri uymuyorsa ancak o zaman <div> kullan.
+1k4jxpv	Ana içeriği hangi etiket sarar ve yalnızca bir kez kullanılabilir?
+rcaj32	<main> benzersiz ana içeriği işaretler.
+1ttka8v	Her etiketi alanıyla eşleştir.
+1yb3rut	üst alan
+cftl0j	gezinme
+vrke8c	yan bilgiler
+19059q3	alt alan
+kzzuem	Adlar rolü doğrudan tanımlar.
+1t3j3qi	Bir blog yazısı tek başına paylaşıldığında da anlamlı olmalı. Hangi etiket uygundur?
+c62rxt	article = kendi başına bütün içerik.
+1b6d7qy	Tipik bir sayfanın alanlarını yukarıdan aşağıya sırala.
+f8knaj	logolu <header>
+1b0qbsl	menülü <nav>
+on3zy9	içerikli <main>
+edjhr5	yasal bilgili <footer>
+1a4h6ie	Üst kısım, gezinme, içerik, alt kısım.
+1kfu416	<div> ne zaman doğru seçimdir?
+1qqct3t	Hiçbir anlamsal etiket uymadığında, ör. yalnızca stil için
+1j4q496	Her zaman, en iyi etiket odur
+2mxhfd	Asla, <div> yasaktır
+z20tvb	Yalnızca başlıklar için
+lcslu2	<div>’in anlamı yoktur; tarafsız kapsayıcıdır.
+1bitxin	<nav> neden <div class="nav">’dan daha iyidir?
+92fwjk	<nav> daha hızlı yüklenir
+15x6fqa	Yardımcı teknolojiler gezinmeyi tanır ve doğrudan oraya atlayabilir
+4uyp8c	<nav> otomatik olarak renklidir
+1afiy0y	Sınıflar <div> içinde çalışmaz
+ipzmy8	Anlamsallık, makineler ve yardımcı teknolojiler için bilgidir.
+10tizdr	Erişilebilirlik
+1oy0kxj	Herkes için yapmak
+15omvcd	Herkes için web siteleri
+1oiu7t3	Bazı insanlar ekran okuyucu, yalnızca klavye veya güçlü büyütme kullanır. Erişilebilir HTML onlara yardımcı olur: tıklanabilir <div> yerine gerçek <button>, etiketli alanlar, alt metinleri, mantıklı bir başlık sırası ve doğru telaffuz kullanılsın diye <html> etiketinde lang="tr".
+19jbxaw	<html lang="tr">\n…\n<button>Kaydet</button>
+1j4syet	Klavye ve adlar
+xkkwzg	Tıklanabilen her şeye Tab ile ulaşılabilmeli ve Enter ile etkinleştirilebilmelidir. Bir <button> bunu kendiliğinden yapar, bir <div> yapmaz. Bir düğmede yalnızca simge varsa, aria-label ona sesli okunabilecek bir ad verir.
+hepaie	<button aria-label="Menüyü aç">☰</button>
+1xv6ylt	Bir düğme yalnızca ✕ simgesi gösteriyor. Sesli okunabilecek bir adı nasıl olur?
+19fvq0d	title="✕"
+1v91z1a	aria-label="Kapat"
+ctcpk0	aria-label yardımcı teknolojiler için addır.
+16j314q	<button> neden <div onclick="…">’ten daha iyidir?
+jhfcuu	Tab ile ulaşılabilir ve Enter ile etkinleştirilebilir
+1vd6dlq	Daha renklidir
+1ukvus7	<div> onclick desteklemez
+fbi9et	Gerçek düğmeler klavye desteğiyle birlikte gelir.
+6dy93j	Tarayıcıya sayfanın Almanca olduğunu söyle.
+1i61avt	lang telaffuzu, heceleme bölmesini ve çeviri önerilerini belirler.
+1xuj43o	Her sorunu çözümüyle eşleştir.
+glqxx8	Açıklamasız görsel
+1k0g0pd	Etiketsiz alan
+44t1dm	Adı olmayan simge düğmesi
+lods90	Tıklanabilir <div>
+cmxjmi	Her çözüm bir öğeyi yardımcı teknolojiler için anlaşılır kılar.
+1hvo3k3	Sayfanın faresiz çalışıp çalışmadığını en hızlı nasıl test edersin?
+lhlmpg	Ekranı kapatarak
+7nap7u	Sayfayı yazdırarak
+12e8vh	Tüm görselleri silerek
+1xsil0j	Yalnızca Tab, Shift+Tab ve Enter ile gezerek
+1qbf9ai	Her yere ulaşabiliyor ve her şeyi etkinleştirebiliyorsan bu iyi bir işarettir.
+1utfz1w	Erişilebilirlik neden yalnızca engelli insanlar için değil de herkes için faydalıdır?
+138agmc	Açık yapı, klavyeyle kullanım ve kontrast herkese yardımcı olur, ör. güneşte telefonda
+1uvsmhr	Sayfaları otomatik olarak hızlandırır
+un2h3y	CSS’in yerini alır
+u0sqku	Arama motorları bunun için ücret alır
+6nhkmd	İyi erişilebilirlik, kısaca iyi kullanılabilirliktir.
+fqihm5	Belgenin başlık bölümü
+1u289wc	title, meta, favicon
+cjf9jv	<head> içine neler yazılır
+1mrb7v2	<head> görünmez ama önemlidir. <meta charset="utf-8"> Türkçe karakterlerin ve emojilerin doğru görünmesini sağlar. <title> tarayıcı sekmesindeki ve arama sonuçlarındaki addır. viewport meta etiketi sayfayı telefonlarda doğru boyuta getirir.
+ptjh0r	<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <title>Orbitcode – kodlamayı öğren</title>\n</head>
+1w10iky	Açıklama ve simgeler
+199s430	<meta name="description" content="…"> arama sonuçlarında başlığın altındaki kısa metindir. <link rel="icon" href="favicon.png"> sekmedeki küçük simgeyi belirler. <link rel="stylesheet"> CSS’i, <script src="…"> JavaScript’i ekler.
+1ffh1g3	<meta name="description" content="Uzayda kodlamayı öğren.">\n<link rel="icon" href="favicon.png">
+1qaktsu	<title> içeriği nerede görünür?
+rl6jfl	Hiçbir yerde
+og6ezr	Yalnızca kaynak kodda
+3k2s6c	Tarayıcı sekmesinde ve arama sonuçlarında
+lzxevw	Sayfadaki en büyük başlık olarak
+vokwrk	Görünen başlık için <h1> kullanılır.
+vlsqtt	Türkçe karakterler ve emojiler doğru görünsün diye:
+1ysxpnk	UTF‑8 tüm Unicode karakterlerini gösterebilir.
+865r7v	<head> içindeki her satırı etkisiyle eşleştir.
+zcdt4l	sekmedeki ad
+1xkwrd9	arama sonuçlarındaki metin
+1ocecuz	sekmedeki simge
+1tqq3lk	telefonlarda doğru boyut
+uclbkl	Başlık bölümü sayfanın dışarıdan nasıl göründüğünü belirler.
+1cm16hr	Hangi satır bir stil dosyası ekler?
+1wmqwng	CSS <link> ile, JavaScript <script> ile gelir.
+l7u40h	Bir HTML dosyasının yapısını doğru sıraya koy.
+1i6pc6h	<!DOCTYPE html>
+1l4lol2	<html lang="tr">
+1xnbykr	meta ve title içeren <head>
+hi2ezn	içerikli <body>
+vju638	Doctype, html, head, body.
+3521b6	Her sayfa için iyi bir <title> neden faydalıdır?
+1r5tysc	title olmadan sayfa yüklenmez
+1mvf6fx	title yazıyı büyütür
+1eoj02l	h1’in yerini alır
+c7ov2f	Sayfayı sekmelerde, yer imlerinde ve arama sonuçlarında daha hızlı bulursun
+3enilu	Başlık, insanların sayfandan gördüğü ilk şey olur çoğu zaman.
+k5a4dq	Etiketler, metin, bağlantılar, görseller
+ul80ae	Yollar, tablolar, medya
+whc12j	Girdiler, seçimler, doğrulama
+13d4jqs	Anlamsallık ve erişilebilirlik
+y767u0	Yapı, erişilebilirlik, başlık bölümü
