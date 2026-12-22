@@ -4026,3 +4026,392 @@ rpktib	Faydası olmayan bir alışkanlıktan ibarettir
 flrk1	Çünkü yoksa Git başlamaz
 16hm5fn	Daha az commit oluşsun diye
 jmn5ss	Açık kurallar ekibe çok fazla koordinasyon tasarrufu sağlar.
+xgfv4f	Algoritmalar ve veri yapıları
+50kqel	Arama, sıralama, graflar – gerçek Python ile
+12y1o9j	Arama
+6mjo1x	İyi algoritmalar, doğrusal ve ikili arama
+17k6q7z	Karmaşıklık ve sıralama
+1igs8o6	O gösterimi, sıralama algoritmaları
+10y68xx	Veri yapıları
+ozanoy	Yığın, kuyruk, hash tablosu
+1rblj1h	Ağaçlar ve graflar
+1pm3w4a	Özyineleme, genişlik öncelikli arama, en kısa yollar
+16k1ihu	İyi algoritmalar
+841om1	Doğru, sonlu, verimli
+1vi00n3	Her algoritmaya üç soru
+1y8fiq7	Algoritma, kesin bir adımlar dizisidir. İzin verilen her girdi için doğru sonucu veriyor, sonlu sayıda adımdan sonra bitiyor ve olabildiğince az zaman ve bellek kullanıyorsa iyidir.
+jnvmd3	Adımları saymak
+z5r7we	Bir algoritmanın hızı saniyeyle değil, girdi boyutu n’ye göre adım sayısıyla ölçülür. En büyüğü bulmak her öğeye tam bir kez bakar: n adım.
+1dkbw1h	Bir algoritmayı doğru yapan nedir?
+ffocim	Her bilgisayarda aynı hızda çalışması
+1gf4g1z	Döngü kullanması
+aogkwk	İzin verilen her girdi için doğru sonucu vermesi
+1uhjs6f	Özellikle kısa olması
+8g86r5	Yanlış olması için tek bir karşı örnek yeter.
+7713fd	İç döngü 4 kez çalışır, bu da 3 kez tekrarlanır: 3 · 4 = 12.
+1vsjzz9	max() kullanmadan en büyük sayıyı döndüren find_max(nums) yaz.
+1dtcpub	best = nums[0] ile başla ve bir döngüde karşılaştır.
+24ku25	Başlangıç değeri nums[0] olunca negatif sayılarda da çalışır.
+10riz88	best neden 0 ile değil de nums[0] ile başlıyor?
+x4fsxw	Sadece zevk meselesi
+1g07wj	Hepsi negatif sayılar olursa 0 yanlışlıkla en büyük olurdu
+51ceej	Python’da 0 yasaktır
+1cv9hyg	nums[0] her zaman en büyüğüdür
+60boo2	Negatif sayılar ya da tek öğe gibi uç durumları her zaman test et.
+62n6k1	doğru
+1ws1bnq	her girdi için doğru sonuç
+lo98g6	sonlu
+103yukf	bir noktada durur
+lzeodw	verimli
+iojumm	az zaman ve bellek
+1is6l6	girdi boyutu n
+1m4qlmy	veri miktarı
+50ifet	Bu kavramlar kurs boyunca seninle olacak.
+13cn744	Algoritmalar neden saniyeyle değil de adımla ölçülür?
+1u9wjzy	Saniye ölçülemez
+11acwdn	Adımlar her zaman daha küçüktür
+1xher8g	Çünkü Python’un saati yok
+1vow5pl	Saniye bilgisayara bağlıdır, adım sayısı ise yalnızca algoritmaya ve n’ye
+1ohquyu	Böylece algoritmalar adil şekilde karşılaştırılabilir.
+taopj0	Doğrusal arama
+ky12ii	Birbiri ardına
+wu35hb	Her şey sırayla
+1c152yj	Doğrusal arama, hedefi bulana kadar öğeleri tek tek kontrol eder. Konumu (indeksi) döndürür; hedef yoksa -1 döndürür. Sıralı olmasa bile her listeyle çalışır.
+e619bj	En iyi ve en kötü durum
+5xaku5	Hedef en öndeyse tek karşılaştırma yeter. Sondaysa ya da yoksa arama n karşılaştırma gerektirir. Şöyle deriz: doğrusal arama en kötü durumda O(n) adım gerektirir.
+qh0cek	Sayma 0’dan başlar: 4, 8, 15, 16 → indeks 3.
+j23si5	linear_search(items, target) yaz: hedefin indeksini döndür, yoksa -1. index() ve in kullanmadan.
+s9r4mf	for i in range(len(items)): … items[i] == target ise: return i. Döngüden sonra: return -1.
+19k7zus	return -1 döngüden sonra gelir, yoksa arama çok erken biter.
+sxui0y	1000 öğede doğrusal arama en kötü durumda kaç karşılaştırma yapar?
+7p5cak	Hedef yoksa her öğe kontrol edilmelidir.
+3yufis	== yerine = olmalı
+8wsw1k	Hata yok
+159j968	return -1 döngünün içinde, bu yüzden yalnızca ilk öğe kontrol edilir
+9nc6ur	range yanlış
+1xrxfif	Girinti, return’ün ne zaman çalışacağını belirler.
+iz0kj8	Hedef bulunur bulunmaz arama dursun diye boşluğu doldur.
+xpf17n	break döngüyü hemen bitirir.
+day1eo	Doğrusal arama O(n) olmasına rağmen neden çoğu zaman iyi bir seçimdir?
+1k30ut4	Basittir ve küçük, sırasız listelerde de çalışır
+dhnf64	Her zaman en hızlısıdır
+90mkyl	Hiç karşılaştırma gerektirmez
+iuuil3	Listeyi bu arada sıralar
+1esd5yt	On öğe için karmaşık bir algoritmaya değmez.
+17wltzc	İkili arama
+bb7wx6	Taramak yerine ikiye bölmek
+1l6h0my	Sayı tahmin oyunu gibi
+1g9497q	Liste sıralıysa ortaya bakarsın. Hedef daha küçükse yalnızca solda aramaya devam edersin, değilse sağda. Her adım arama alanını yarıya indirir. 1000 öğede yaklaşık 10 adım yeter.
+8kqu35	O(log n)
+1vkc17h	Alan her seferinde yarıya indiği için adım sayısı yalnızca logaritmik büyür: n iki katına çıkınca sadece bir adım eklenir. Liste sıralı olmalıdır, yoksa ikili arama yanlış sonuç verir.
+1vdhqcm	İkili aramanın ön koşulu nedir?
+id9t8x	Liste sıralıdır
+hy8usn	Listenin uzunluğu çifttir
+10q72ky	Liste yalnızca pozitif sayılar içerir
+l58h3u	Hedef ortadadır
+ox2h74	Ancak o zaman hedefin hangi tarafta olması gerektiğini bilirsin.
+tfynzq	(0 + 6) // 2 = 3 ve items[3] 12’dir.
+t8kj1a	İkili aramanın bir adımını doğru sıraya koy.
+110g9bh	Ortayı hesapla: mid = (lo + hi) // 2
+1tyquk8	items[mid] ile hedefi karşılaştır
+8jdc1h	Eşit mi? O zaman mid döndür
+p3qqlx	Değilse lo ya da hi’yi kaydır ve tekrarla
+1n7xd87	Bu döngü lo <= hi olduğu sürece çalışır.
+epakl4	Sıralı bir liste için binary_search(items, target) yaz. İndeksi döndür, yoksa -1.
+nlfnk5	while lo <= hi: mid’i hesapla, karşılaştır, sonra lo = mid + 1 ya da hi = mid - 1.
+1fk5lzg	Test 100 değeri ve eksik bir değeri kontrol eder.
+69w3vc	İkili arama 1 000 000 öğede yaklaşık kaç adım gerektirir?
+1lnai99	2 üzeri 20 yaklaşık bir milyondur.
+itprvo	İkili arama sırasız bir listede neden çalışmaz?
+to5vcx	O zaman fazla hızlı olurdu
+1rx6g70	Ortayla karşılaştırmak o zaman hedefin hangi tarafta olduğunu söylemez
+12iy2ew	Sırasız listelerin ortası yoktur
+1jg1s5	Python bunu yasaklar
+8hoi3z	İkiye bölme tamamen sıralamaya dayanır.
+17hk2y6	O gösterimi
+rbh8ek	Algoritmalar nasıl büyür
+nb4e90	Kesin sayı yerine büyüme
+f8k5ke	O gösterimi, n büyüdükçe adım sayısının nasıl arttığını anlatır. Sabitler düşer: 3n + 5 adım O(n)’dir. Önemli olan, büyük n’de en hızlı büyüyen kısımdır.
+upsjgh	# O(1): nums[0]\n# O(log n): ikili arama\n# O(n): bir döngü\n# O(n²): döngü içinde döngü
+101b20l	İç içe döngüler
+e9groi	Bir döngü n öğe üzerinde, içindeki ikinci döngü de n öğe üzerinde çalışırsa n · n = n² adım olur. 1000 öğede bu zaten bir milyondur. Çoğu zaman set gibi daha iyi bir veri yapısı bir döngüden tasarruf sağlar.
+152ypl5	Her çalışma süresini eşleştir.
+8712ha	nums[0]’a erişmek
+1ix07oo	ikili arama
+xx26jg	doğrusal arama
+u4asjd	her çifti karşılaştırmak
+xboxy8	Hızlıdan yavaşa: 1, log n, n, n².
+1mveu3b	0 + 1 + 2 + 3 + 4 = 10. Bu da n² gibi büyür.
+11lmppp	3n + 100 adım hangi O sınıfındadır?
+2otz1b	Sabitler ve çarpanlar düşer.
+2kh36i	has_duplicates(nums) yaz: bir sayı iki kez geçiyorsa True, değilse False. O(n) kalması için set kullan.
+1pwya58	seen = set(); döngüde: if n in seen: return True, değilse seen.add(n).
+1psq5fb	Bu da doğru: return len(set(nums)) != len(nums).
+8ol347	Bir algoritma 1000 öğede 1 saniye sürüyor ve O(n²). 2000 öğede yaklaşık ne kadar sürer?
+1ql6qbu	8 saniye
+1ujngs6	4 saniye
+d2p7f0	2 saniye
+1vkiym8	1 saniye
+zf7rc	n² için iki kat n, dört kat iş demektir.
+9pkx2a	“x in seen” sorusu bir set için neden bu kadar hızlı?
+1b88ixo	Bir set en fazla 10 öğe tutar
+18v0poi	in yalnızca ilk öğeyi kontrol eder
+1dcj7vj	Set, girdileri her şeyi taramadan doğrudan hash’leri üzerinden bulur
+e2hky2	Set her zaman sıralıdır
+18mwvpk	Listede ise “x in liste” O(n)’dir.
+1j2nxu3	Basit sıralama algoritmaları
+1ka5sry	Bubble sort ve selection sort
+i72jax	Bubble sort
+latkpg	Bubble sort her zaman iki komşuyu karşılaştırır ve yanlış sıradaysa yerlerini değiştirir. İlk turdan sonra en büyük sayı, yükselen bir kabarcık gibi en sonda olur. Hiçbir şey değişmeyene kadar tekrarlanır.
+i1kj2f	Selection sort
+1iv5u3y	Selection sort en küçük öğeyi bulup başa koyar, sonra ikinci en küçüğü 2. sıraya, ve böyle devam eder. İki yöntem de O(n²)’dir: anlamak için iyidir ama büyük veri için fazla yavaştır.
+mdg40o	3 tek turda en sona gider.
+1goc21c	İki komşunun yer değiştirmesini tamamla.
+1y4v0i9	Python iki değeri aynı anda değiştirir.
+1tbfrrd	Sıralı bir liste döndüren bubble_sort(nums) yaz. sorted() ve sort() kullanmadan.
+1ut3rlh	Turlar için bir dış döngü, içinde komşuları karşılaştır ve yer değiştir.
+a06g53	Test 30 rastgele listeyi sıralar ve sorted() ile karşılaştırır.
+v9atcn	Bubble sort’un ilk turundan sonra en büyük sayı nerededir?
+z9klhb	Rastgele
+18xhd2k	En sonda
+1pe3tp2	En başta
+t1rs7a	Ortada
+erowwl	Her karşılaştırmada bir adım ileri taşınır.
+18ti4pu	komşuların yerini değiştirmek
+1qjymrc	en küçüğü başa getirmek
+1miux7x	ikisinin de çalışma süresi
+susp9v	Python’un hızlı sıralaması
+w7m6s1	Günlük işte sorted() kullanırsın; basit yöntemler sıralamanın nasıl çalıştığını gösterir.
+psu93k	Python’da sorted() varken neden bubble sort öğrenilir?
+ht6otf	Bubble sort, sorted()’dan hızlıdır
+12byq2e	sorted() yalnızca metinle çalışır
+mkn78e	sorted() sınavlarda yasaktır
+1ljpwfs	Karşılaştırmayı, yer değiştirmeyi ve O(n²)’nin neden fazla yavaşladığını öğrenirsin
+k1p61n	Temeli bilen, sonra doğru aracı seçer.
+cfcdo4	Böl ve yönet
+1co7e9a	Merge sort ve sorted()
+r7fkc1	Merge sort
+2asmn0	Merge sort listeyi iki yarıya böler, her yarıyı özyinelemeli olarak sıralar, sonra iki sıralı yarıyı birleştirir. Birleştirmek kolaydır: her zaman öndeki iki öğeden küçük olanı alırsın. Çalışma süresi: O(n log n).
+1664apy	key ile sorted()
+aj5ypw	Python’un sorted()’ı da O(n log n)’dir. key ile neye göre sıralanacağını, reverse=True ile ters sırayı belirlersin. sorted() yeni bir liste döndürür, eskisini değiştirmez.
+12pla1c	key=len uzunluğa göre sıralar: 2, 4, 5 harf.
+8jqr7r	Merge sort fikrini doğru sıraya koy.
+yr4uhd	Listeyi iki yarıya böl
+1nhr7g	Her yarıyı özyinelemeli olarak sırala
+j7zi8u	Sıralı yarıları birleştir
+gyrjrr	0 ya da 1 öğeli liste zaten sıralıdır; özyineleme orada biter.
+xgqrpd	İki sıralı listeyi tek bir sıralı listede birleştiren merge(a, b) yaz. sorted() ve sort() kullanmadan.
+fo9ag7	İki listede de öğe olduğu sürece: öndekilerden küçük olanı ekle. Sonra kalanları ekle.
+4i1lqa	Kalanlar a[i:] ve b[j:] zaten sıralıdır.
+1gda3p	sorted(nums) ile orijinal listeye ne olur?
+2gc5y8	Silinir
+8yle0l	Ters çevrilir
+hnmuoh	Değişmeden kalır, sorted() yeni bir liste döndürür
+1tmr3oe	Sıralanır
+1yae7fx	nums.sort() ise listenin kendisini sıralar ve None döndürür.
+16jzf39	n = 1 000 000 için O(n log n), O(n²)’den yaklaşık kaç kat hızlıdır?
+2qygwd	iki kat hızlı
+f2u69a	aynı hızda
+fj2lzu	10 kat
+4bdc0h	yaklaşık 50 000 kat
+58pczq	n² = 10¹², n log n ≈ 2 · 10⁷. Fark muazzam.
+1q4gfw9	“Böl ve yönet” neden bu kadar etkili?
+jdsurj	Küçük alt problemler kolay çözülür ve onları birleştirmek ucuzdur
+wfglrx	Çünkü bölmek bedavadır
+1fgu0xc	Çünkü bilgisayar o zaman birden çok çekirdek kullanır
+1s091rd	Yalnızca sayılarla çalışır
+1ebztu9	Yarıya bölmeler log n’yi, birleştirme n’yi verir.
+6o796k	Yığın
+hgoty2	Yığın (stack): son giren ilk çıkar
+1ucch5p	LIFO
+hrf3st	Yığın (stack) bir tabak yığını gibi çalışır: En son koyduğunu ilk alırsın (Last In, First Out). Python’da bir liste kullanırsın: append üste koyar, pop üstten alır. İkisi de O(1)’dir.
+1hiu4yc	Yığınlar ne işe yarar
+yv80jx	Editöründeki geri al düğmesi bir yığındır, tarayıcıdaki geri düğmesi de öyle. Python da fonksiyon çağrılarını bir yığında tutar. Parantezlerin doğru kapanıp kapanmadığı da bir yığınla kontrol edilir.
+v6h0jp	pop 2’yi alır, sonra 3 üste konur.
+dyd406	LIFO ne demektir?
+1lb6vdv	En fazla bir öğe vardır
+dpdkh1	En son eklenen öğe ilk çıkar
+ftzwp1	İlk öğe ilk çıkar
+1k6g77e	Öğeler sıralanır
+140k650	Last In, First Out: son giren ilk çıkar.
+1yo4d2z	balanced(text) yaz: bütün yuvarlak parantezler ( ) doğru kapanmışsa True, değilse False. Yığın olarak bir liste kullan.
+1d23cm2	( görünce append, ) görünce pop – ama yalnızca yığın boş değilse. Sonunda yığın boş olmalı.
+9lkrvy	)( sayısı tutsa da yanlıştır: yığın bu yüzden gerekir.
+1pdfa6r	“Merhaba” yazıyorsun, kalın yapıyorsun, sonra bir kelime siliyorsun. Geri al önce neyi geri alır? İlk geri alıştan sonuncuya sırala.
+oay2cq	Silme
+j9uidy	Kalın
+1cor4h2	Yazma
+1d4rw3e	Yığın işlemleri ters sırada geri verir.
+1yyqs5z	Tamamla: en üstteki öğeye onu kaldırmadan bak.
+1gebz1g	-1 indeksi son öğedir, yani en üstteki.
+v2gxuy	Yığın için neden listenin başı değil de sonu kullanılır?
+aaqxkd	Sondaki append ve pop O(1)’dir; başta bütün öğelerin kaydırılması gerekirdi
+1hxikyf	Listenin başı salt okunurdur
+1l1w2w3	pop yalnızca sonda çalışır
+138rkp4	list.pop(0) ve insert(0, …) O(n)’dir.
+1aie5yz	Kuyruk
+1g8hd7z	Kuyruk (queue): ilk giren ilk çıkar
+1mbgobb	FIFO
+gcknxn	Kuyruk (queue) kasadaki sıra gibi çalışır: İlk gelen ilk hizmet alır (First In, First Out). Python’da collections modülündeki deque’i kullanırsın: append arkaya ekler, popleft önden alır, ikisi de O(1).
+s57j0m	Kuyruklar nerede
+1aivh4t	Yazdırma işleri, bir sohbet sunucusundaki mesajlar ve bir web sitesine gelen istekler kuyruklarda işlenir. Yakında tanışacağın graflarda genişlik öncelikli arama da bir kuyruğa ihtiyaç duyar. deque ayrıca döndürebilir.
+iod3bh	popleft öndeki 5’i alır.
+14eopoy	son giren ilk çıkar
+1mgupka	ilk giren ilk çıkar
+t381ua	önden almak
+5o9f9o	arkadan almak
+1553ho7	Sırayı veri yapısı belirler.
+x50l6c	Kuyruk için neden pop(0) ile bir liste yerine deque kullanılır?
+1j6tfhn	Listeler metin saklayamaz
+895yzv	deque otomatik sıralar
+11v90py	pop(0) diye bir şey yok
+1fngtua	popleft O(1), list.pop(0) ise O(n)
+1139qn5	Milyonlarca girdide bu dev bir farktır.
+1clnk7k	Listeyi k basamak sola döndüren rotate_left(items, k) yaz. deque kullan.
+146cl3e	d = deque(items); k kez: d.append(d.popleft()); return list(d). Ya da d.rotate(-k).
+nlu94a	Bu da doğru: d.rotate(-k).
+uf5eqb	Üç yazdırma işi geliyor: mektup, fotoğraf, plan. Kuyruk hangi sırayla yazdırır?
+f136nx	Mektup
+n2dhtv	Fotoğraf
+8icj76	Plan
+i0zgci	İlk gelen ilk hizmet alır.
+11064hh	Çok istek alan bir sunucu için kuyruk neden mantıklıdır?
+zqn8tk	Kuyruklar sunucuyu her çözümden daha hızlı yapar
+3eov1b	İstekler sıralansın diye
+kw4m6a	İstekler geliş sırasına göre adil işlenir, hiçbiri unutulmaz
+10z8m1e	En yeni istek her zaman en önemlisidir
+6hm9xi	Yığında ilk istekler sonsuza kadar beklerdi.
+ilk0ma	Hash tabloları
+1y9stmo	Işık hızında dict ve set
+1hf05pq	Doğrudan erişim
+1wp6uk3	dict ve set hash tablolarıdır. Python anahtardan hash denen bir sayı hesaplar ve değerin nerede olduğunu hemen bilir. Bu yüzden arama, ekleme ve silme, tablo ne kadar büyük olursa olsun ortalama O(1)’dir.
+1kn9uik	dict ile saymak
+1lqebt4	Klasik bir hile: dict ile bir şeyin kaç kez geçtiğini tek turda sayarsın. get(key, 0), anahtar henüz yoksa 0 döndürür. Bu O(n²) yerine O(n)’dir.
+1224xoh	"a" üç kez geçiyor.
+1pcukj5	Bir milyon öğeli bir set için “x in s” ortalama ne kadar sürer?
+wxh6o5	O(n), bir milyon adım
+tkbaz5	O(n²)
+mwjb1u	O(1), neredeyse 10 öğedeki kadar hızlı
+erezl7	Hash doğrudan doğru yere götürür.
+y9s348	Toplamı target olan iki sayının indekslerini (i, j) döndüren two_sum(nums, target) yaz (i < j). O(n) için dict kullan.
+8t3fnd	Her sayıyı indeksiyle seen içine kaydet. target - n zaten oradaysa çifti buldun.
+v80nxj	Çift yoksa fonksiyon None döndürür.
+1wrgbki	Hangi veri yapısı uygun?
+1oimdes	Telefon rehberi: isim → numara
+1y5aog6	Kim zaten geldi? (tekrarsız)
+tpssg7	Geri alma geçmişi
+1aw65pm	yığın (liste)
+pwhpbl	Sunucudaki kuyruk
+7w6zuc	Doğru yapı, kodu kısaltır ve hızlandırır.
+2bsurw	dict’te ne anahtar olamaz?
+dmrawl	Bir sayı
+rpc9bd	Sayılardan oluşan bir demet
+1r6pdi6	Anahtarlar değiştirilemez olmalıdır, yoksa hash’leri değişirdi.
+1487gzn	dict’li two_sum neden iç içe iki döngüden hızlıdır?
+1ohj6p7	dict’ler daha hızlı hesap yapar
+1e8r2f6	Python’da iç içe döngüler yasaktır
+1jje0jm	Çünkü enumerate, range’den hızlıdır
+1al9p8b	Her çifti kontrol etmek (O(n²)) yerine her sayı için dict’e bir kez sorarsın (O(n))
+1hmk6qi	Bellek karşılığında zaman kazanmak yaygın bir hiledir.
+1gokycy	Ağaçlar
+15kghul	Hiyerarşiler ve özyineleme
+1kzu8vz	Ağaç nedir?
+12dka36	Ağaç düğümlerden oluşur. En üstte kök vardır, her düğümün çocukları olabilir ve çocuğu olmayan düğümlere yaprak denir. Bilgisayarındaki klasörler, HTML sayfaları ve soy ağaçları birer ağaçtır. Python’da onu örneğin dict olarak saklarsın: düğüm → çocukların listesi.
+11x2472	Ağaçları özyinelemeli gezmek
+n2rmy3	Ağaç özyinelemelidir: Her çocuk kendisi daha küçük bir ağacın köküdür. Bu yüzden özyineleme mükemmel uyar. Fonksiyon bir düğümü işler, sonra her çocuk için kendini çağırır. Yaprakta durur.
+95igqt	kök
+wzxdtc	en üst düğüm
+ametzp	yaprak
+1tqsvsc	çocuğu olmayan düğüm
+1rpnxwd	çocuk
+12k2q50	hemen altındaki düğüm
+1ylq31m	derinlik
+32gp17	köke uzaklık
+2ok726	Bilgisayar biliminde ağaçlar yukarıdan aşağıya büyür.
+1g3s0v9	C ve D’nin çocuğu yok.
+17oohk4	node’dan başlayan alt ağacın kaç düğümü olduğunu (node dahil) özyinelemeli sayan count_nodes(tree, node) yaz.
+1sd3gne	1 ile başla (düğümün kendisi) ve her çocuk için count_nodes ekle.
+1q9iig5	Yaprakta döngü çalışmaz ve toplam 1’de kalır: Bu temel durumdur.
+ycor6i	count_nodes’taki özyineleme nerede biter?
+8gamkz	Tam 10 çağrıdan sonra
+hteu6l	Bir yaprakta, çünkü çocuk yok
+rkzek1	Kökte
+hepj7b	Temel durum olmasa özyineleme hiç bitmezdi.
+vbkk1w	Bu yapılardan hangisi bir ağaçtır?
+19hkbo8	Bir alışveriş listesi
+ykg34h	Tek bir sayı
+1likcf5	Herkesin birbirini tanıdığı bir arkadaş grubu
+iir4ck	Bilgisayarındaki klasörler ve alt klasörler
+1ow8c3i	Her klasörün tam olarak bir üst klasörü vardır.
+96js23	Özyineleme ağaçlara neden bu kadar iyi uyar?
+uiwdd5	Her çocuk kendisi daha küçük bir ağaçtır, bu yüzden aynı fonksiyon her alt problemi çözer
+1bzk56w	Çünkü ağaçlar sonsuz büyüktür
+ssd9sq	Döngüler dict’lerle çalışmaz
+1o1xvzr	Özyineleme her zaman daha hızlıdır
+71i5i9	Verinin şekli kodun şeklini belirler.
+1p70vf1	Graflar ve genişlik öncelikli arama
+1fitg42	Ağlarda arama
+104asbx	Düğümler ve kenarlar
+7tkq1b	Graf, düğümlerden ve aralarındaki bağlantılardan, yani kenarlardan oluşur. Ağaçtan farklı olarak döngüler içerebilir. Yol ağları, sosyal ağlar ve internet birer graftır. Genellikle komşuluk listesi olarak saklanır: düğüm → komşuların listesi.
+uu17kq	Genişlik öncelikli arama (BFS)
+1la285n	Genişlik öncelikli arama grafı katman katman keşfeder: önce bütün doğrudan komşular, sonra onların komşuları. Döngüler olsa bile hiçbir düğüm iki kez ziyaret edilmesin diye bir kuyruk ve bir visited set’i kullanır.
+1qbcu1d	Grafı ağaçtan ayıran nedir?
+1aystzh	Graf döngü içerebilir ve köke ihtiyaç duymaz
+1jxhlpx	Grafın kenarı yoktur
+9418no	Grafın en fazla 10 düğümü vardır
+1dus0bl	Her ağaç bir graftır ama tersi doğru değildir.
+12jz0ge	C, A ve D’ye bağlı.
+1osz2s8	Genişlik öncelikli arama visited set’ine ne için ihtiyaç duyar?
+1g2t06c	Bellek tasarrufu için
+2ky224	Sadece süs
+114837u	Düğümleri iki kez ziyaret etmemek ve döngülerde sonsuza kadar dönmemek için
+1pj901i	Düğümleri sıralamak için
+12v2e9n	Yoksa Terra → Luna → Terra → … hiç bitmezdi.
+1perkhe	start’tan ulaşılabilen bütün düğümlerin (start dahil) sıralı listesini döndüren reachable(graph, start) yaz.
+xejgry	visited = {start}, q = deque([start]); q boş olmadığı sürece: bir düğüm al, ziyaret edilmemiş komşuları işaretle ve kuyruğa ekle.
+na4xv8	Kenarlar tek yönlü olduğu için D’ye A’dan ulaşılamaz.
+1sir463	Genişlik öncelikli aramanın bir adımını sıraya koy.
+1trnkq6	Kuyruğun önündeki düğümü al
+1wkth3z	Komşularına bak
+1jrvfi5	Ziyaret edilmemiş komşuları ziyaret edildi olarak işaretle
+1k3v9kc	Onları kuyruğun arkasına ekle
+osobfg	Bu, kuyruk boşalana kadar tekrarlanır.
+t2jfhe	Genişlik öncelikli arama neden yığın değil de kuyruk kullanır?
+1415uue	Tamamen tesadüf
+18ga5ek	Kuyruk, uzaktakilerden önce bütün yakın düğümleri işler
+yvfgj0	Yığın metin saklayamaz
+58m47t	Kuyruklar her zaman daha hızlıdır
+wuhu50	Yığınla bu, önce bir yolu sonuna kadar izleyen derinlik öncelikli aramaya dönüşür.
+169xxhl	Proje: rota planlayıcı
+154e3u2	Uzay istasyonları arasında en kısa yollar
+gi4dnf	BFS ile en kısa yol
+1mohbwc	Genişlik öncelikli arama katman katman ilerlediği için her düğüme ilk önce atlama sayısıyla ölçülen en kısa yoldan ulaşır. Her düğümün uzaklığını saklarsın: komşular uzaklık + 1 alır.
+1bo7hik	Ağırlıklı yollar
+11qhqr0	Kenarların kilometre ya da dakika gibi farklı uzunlukları varsa BFS artık yetmez. O zaman Dijkstra algoritması kullanılır: Her seferinde şimdiye kadarki toplam uzaklığı en küçük olan düğümü genişletir. Navigasyon cihazları ve ağ yönlendiricileri böyle çalışır.
+1b6frmq	# Terra → Mars: 5\n# Terra → Luna: 1, Luna → Mars: 2\n# Mars’a en kısa yol: Luna üzerinden, uzunluk 3
+17hbom0	Her atlama 1 ekler.
+vavqqh	start’tan goal’e en az atlama sayısını döndüren shortest(graph, start, goal) yaz; goal’e ulaşılamıyorsa -1 döndür.
+rka13k	Önceki gibi BFS, ama visited yerine dist ile. node == goal ise dist[node] döndür. Döngüden sonra: -1.
+me8a7v	Burada dist iki iş görür: uzaklığı saklar ve “zaten ziyaret edildi” bilgisini tutar.
+4rhpyw	BFS ağırlıksız graflarda neden her zaman en kısa yolu bulur?
+zrbrfg	Rastgele yollar dener
+5280d	Önce düğümleri sıralar
+1vo7stj	Uzaklığı 1 olan bütün düğümleri uzaklığı 2 olanlardan önce ziyaret eder, ve böyle devam eder
+1h0vjmx	İlk ziyaret otomatik olarak en kısa olandır.
+1kxgsvc	Kenarların uzunlukları dakika cinsinden. Hangi algoritma uygun?
+sv2s9v	Dijkstra
+1fqljec	Dijkstra kenar uzunluklarını hesaba katar.
+1he9x3i	Her problemi doğru algoritmayla eşleştir.
+15g9m7j	sıralı bir listede değer bulmak
+jrh2z0	bir ağda en az aktarma
+1gbyb7y	genişlik öncelikli arama
+5iwrn4	yolculuk süresine göre en hızlı rota
+1qar5ov	büyük bir listeyi sıralamak
+1b7woe6	merge sort / sorted()
+ygumj1	Algoritmalar araçtır: seçimi problem belirler.
+4f5ak4	Yol yokken shortest neden hata fırlatmak yerine -1 döndürür?
+2r76wt	Python’da hata yoktur
+a544sl	Döngü daha hızlı çalışsın diye
+tmympo	“Ulaşılamaz” normal bir sonuçtur, çağıran kolayca kontrol edebilir
+1ipimtf	-1 Mars’a olan uzaklıktır
+oagy73	Tıpkı doğrusal aramadaki gibi: -1 “bulunamadı” demektir.

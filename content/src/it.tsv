@@ -4026,3 +4026,392 @@ rpktib	È pura abitudine senza utilità
 flrk1	Perché altrimenti Git non parte
 16hm5fn	Per creare meno commit
 jmn5ss	Regole chiare fanno risparmiare alla squadra molto coordinamento.
+xgfv4f	Algoritmi e strutture dati
+50kqel	Cercare, ordinare, grafi – con Python vero
+12y1o9j	Ricerca
+6mjo1x	Buoni algoritmi, ricerca lineare e binaria
+17k6q7z	Complessità e ordinamento
+1igs8o6	Notazione O, algoritmi di ordinamento
+10y68xx	Strutture dati
+ozanoy	Pila, coda, tabella hash
+1rblj1h	Alberi e grafi
+1pm3w4a	Ricorsione, ricerca in ampiezza, cammini minimi
+16k1ihu	Buoni algoritmi
+841om1	Corretto, finito, efficiente
+1vi00n3	Tre domande per ogni algoritmo
+1y8fiq7	Un algoritmo è una sequenza precisa di passi. È buono se dà il risultato giusto per ogni input ammesso, termina dopo un numero finito di passi e usa meno tempo e memoria possibile.
+jnvmd3	Contare i passi
+z5r7we	La velocità di un algoritmo non si misura in secondi, ma in passi rispetto alla dimensione dell’input n. La ricerca del massimo guarda ogni elemento esattamente una volta: n passi.
+1dkbw1h	Che cosa rende corretto un algoritmo?
+ffocim	Gira ugualmente veloce su ogni computer
+1gf4g1z	Usa un ciclo
+aogkwk	Dà il risultato giusto per ogni input ammesso
+1uhjs6f	È particolarmente corto
+8g86r5	Basta un solo controesempio per renderlo sbagliato.
+7713fd	Il ciclo interno gira 4 volte, per 3 volte: 3 · 4 = 12.
+1vsjzz9	Scrivi find_max(nums), che restituisce il numero più grande senza usare max().
+1dtcpub	Parti da best = nums[0] e confronta in un ciclo.
+24ku25	Partendo da nums[0] funziona anche con numeri negativi.
+10riz88	Perché best parte da nums[0] e non da 0?
+x4fsxw	È solo questione di gusti
+1g07wj	Con soli numeri negativi, 0 sarebbe per errore il massimo
+51ceej	0 è vietato in Python
+1cv9hyg	nums[0] è sempre il più grande
+60boo2	Prova sempre i casi limite, come numeri negativi o un solo elemento.
+62n6k1	corretto
+1ws1bnq	risultato giusto per ogni input
+lo98g6	finito
+103yukf	prima o poi si ferma
+lzeodw	efficiente
+iojumm	poco tempo e memoria
+1is6l6	dimensione dell’input n
+1m4qlmy	quantità di dati
+50ifet	Questi termini ti accompagneranno per tutto il corso.
+13cn744	Perché si misurano gli algoritmi in passi invece che in secondi?
+1u9wjzy	I secondi non si possono misurare
+11acwdn	I passi sono sempre più piccoli
+1xher8g	Perché Python non ha un orologio
+1vow5pl	I secondi dipendono dal computer, il numero di passi solo dall’algoritmo e da n
+1ohquyu	Così gli algoritmi si possono confrontare in modo equo.
+taopj0	Ricerca lineare
+ky12ii	Uno dopo l’altro
+wu35hb	Tutto in ordine
+1c152yj	La ricerca lineare controlla un elemento dopo l’altro finché trova l’obiettivo. Restituisce la posizione (l’indice) oppure -1 se l’obiettivo manca. Funziona con qualsiasi elenco, anche non ordinato.
+e619bj	Caso migliore e caso peggiore
+5xaku5	Se l’obiettivo è all’inizio, basta un confronto. Se è alla fine o manca, la ricerca richiede n confronti. Si dice: la ricerca lineare richiede O(n) passi nel caso peggiore.
+qh0cek	Si conta da 0: 4, 8, 15, 16 → indice 3.
+j23si5	Scrivi linear_search(items, target): restituisci l’indice dell’obiettivo, altrimenti -1. Senza index() e senza in.
+s9r4mf	for i in range(len(items)): … se items[i] == target: return i. Dopo il ciclo: return -1.
+19k7zus	return -1 va solo dopo il ciclo, altrimenti la ricerca si ferma troppo presto.
+sxui0y	Quanti confronti richiede la ricerca lineare nel caso peggiore con 1000 elementi?
+7p5cak	Se l’obiettivo manca, bisogna controllare ogni elemento.
+3yufis	== dovrebbe essere =
+8wsw1k	Non c’è nessun errore
+159j968	return -1 è dentro il ciclo, quindi viene controllato solo il primo elemento
+9nc6ur	range è sbagliato
+1xrxfif	L’indentazione decide quando viene eseguito return.
+iz0kj8	Completa in modo che la ricerca si fermi appena trova l’obiettivo.
+xpf17n	break termina subito il ciclo.
+day1eo	Perché la ricerca lineare è spesso una buona scelta nonostante O(n)?
+1k30ut4	È semplice e funziona anche con elenchi piccoli non ordinati
+dhnf64	È sempre la più veloce
+90mkyl	Non ha bisogno di confronti
+iuuil3	Ordina l’elenco nel frattempo
+1esd5yt	Per dieci elementi un algoritmo complicato non vale la pena.
+17wltzc	Ricerca binaria
+bb7wx6	Dimezzare invece di scorrere
+1l6h0my	Come un gioco a indovinare
+1g9497q	Se l’elenco è ordinato, guardi nel mezzo. Se l’obiettivo è più piccolo, continui a cercare solo a sinistra, altrimenti a destra. Ogni passo dimezza la zona di ricerca. Con 1000 elementi bastano circa 10 passi.
+8kqu35	O(log n)
+1vkc17h	Poiché la zona si dimezza ogni volta, il numero di passi cresce solo in modo logaritmico: se n raddoppia, si aggiunge un solo passo. L’elenco deve essere ordinato, altrimenti la ricerca binaria dà risultati sbagliati.
+1vdhqcm	Qual è il requisito per la ricerca binaria?
+id9t8x	L’elenco è ordinato
+hy8usn	L’elenco ha lunghezza pari
+10q72ky	L’elenco contiene solo numeri positivi
+l58h3u	L’obiettivo è nel mezzo
+ox2h74	Solo così sai da quale parte deve trovarsi l’obiettivo.
+tfynzq	(0 + 6) // 2 = 3, e items[3] vale 12.
+t8kj1a	Metti in ordine un passo della ricerca binaria.
+110g9bh	Calcolare il mezzo: mid = (lo + hi) // 2
+1tyquk8	Confrontare items[mid] con l’obiettivo
+8jdc1h	Uguale? Allora restituire mid
+p3qqlx	Altrimenti spostare lo o hi e ripetere
+1n7xd87	Questo ciclo gira finché lo <= hi.
+epakl4	Scrivi binary_search(items, target) per un elenco ordinato. Restituisci l’indice, altrimenti -1.
+nlfnk5	while lo <= hi: calcola mid, confronta, poi lo = mid + 1 oppure hi = mid - 1.
+1fk5lzg	Il test controlla 100 valori e uno mancante.
+69w3vc	Circa quanti passi richiede la ricerca binaria con 1 000 000 di elementi?
+1lnai99	2 alla 20 è circa un milione.
+itprvo	Perché la ricerca binaria non funziona su un elenco non ordinato?
+to5vcx	Sarebbe troppo veloce
+1rx6g70	Il confronto con il mezzo non dice allora da che parte sia l’obiettivo
+12iy2ew	Gli elenchi non ordinati non hanno un mezzo
+1jg1s5	Python lo vieta
+8hoi3z	Il dimezzamento si basa interamente sull’ordine.
+17hk2y6	Notazione O
+rbh8ek	Come crescono gli algoritmi
+nb4e90	La crescita invece di un numero esatto
+f8k5ke	La notazione O descrive come cresce il numero di passi quando n aumenta. Le costanti spariscono: 3n + 5 passi è O(n). Conta la parte che cresce di più per n grande.
+upsjgh	# O(1): nums[0]\n# O(log n): ricerca binaria\n# O(n): un ciclo\n# O(n²): ciclo dentro un ciclo
+101b20l	Cicli annidati
+e9groi	Se un ciclo scorre n elementi e al suo interno un secondo ciclo scorre n elementi, sono n · n = n² passi. Con 1000 elementi è già un milione. Spesso una struttura dati migliore, come un set, fa risparmiare un ciclo.
+152ypl5	Abbina ogni tempo di esecuzione.
+8712ha	accedere a nums[0]
+1ix07oo	ricerca binaria
+xx26jg	ricerca lineare
+u4asjd	confrontare ogni coppia
+xboxy8	Dal più veloce al più lento: 1, log n, n, n².
+1mveu3b	0 + 1 + 2 + 3 + 4 = 10. Anche questo cresce come n².
+11lmppp	Quale classe O hanno 3n + 100 passi?
+2otz1b	Costanti e fattori spariscono.
+2kh36i	Scrivi has_duplicates(nums): True se un numero compare due volte, altrimenti False. Usa un set perché resti O(n).
+1pwya58	seen = set(); nel ciclo: if n in seen: return True, altrimenti seen.add(n).
+1psq5fb	Corretto anche: return len(set(nums)) != len(nums).
+8ol347	Un algoritmo impiega 1 secondo con 1000 elementi ed è O(n²). Circa quanto con 2000?
+1ql6qbu	8 secondi
+1ujngs6	4 secondi
+d2p7f0	2 secondi
+1vkiym8	1 secondo
+zf7rc	Il doppio di n significa quattro volte il lavoro con n².
+9pkx2a	Perché la domanda “x in seen” è così veloce per un set?
+1b88ixo	Un set contiene al massimo 10 elementi
+18v0poi	in controlla solo il primo elemento
+1dcj7vj	Un set trova le voci direttamente tramite il loro hash, senza scorrere tutto
+e2hky2	Un set è sempre ordinato
+18mwvpk	Con un elenco, invece, “x in elenco” è O(n).
+1j2nxu3	Algoritmi di ordinamento semplici
+1ka5sry	Bubble sort e selection sort
+i72jax	Bubble sort
+latkpg	Il bubble sort confronta sempre due vicini e li scambia se sono nell’ordine sbagliato. Dopo il primo passaggio, il numero più grande è in fondo, come una bolla che sale. Si ripete finché non si scambia più niente.
+i1kj2f	Selection sort
+1iv5u3y	Il selection sort cerca l’elemento più piccolo e lo mette davanti, poi il secondo più piccolo al posto 2 e così via. Entrambi i metodi sono O(n²): ottimi per capire, ma troppo lenti per grandi quantità di dati.
+mdg40o	Il 3 si sposta fino in fondo in un solo passaggio.
+1goc21c	Completa lo scambio di due vicini.
+1y4v0i9	Python scambia entrambi i valori nello stesso momento.
+1tbfrrd	Scrivi bubble_sort(nums), che restituisce un elenco ordinato. Senza sorted() e sort().
+1ut3rlh	Un ciclo esterno per i passaggi, all’interno confrontare e scambiare i vicini.
+a06g53	Il test ordina 30 elenchi casuali e confronta con sorted().
+v9atcn	Dove si trova il numero più grande dopo il primo passaggio del bubble sort?
+z9klhb	È casuale
+18xhd2k	In fondo
+1pe3tp2	All’inizio
+t1rs7a	Nel mezzo
+erowwl	Viene spostato avanti a ogni confronto.
+18ti4pu	scambiare i vicini
+1qjymrc	portare davanti il più piccolo
+1miux7x	tempo di esecuzione di entrambi
+susp9v	l’ordinamento veloce di Python
+w7m6s1	Nella pratica usi sorted(); i metodi semplici mostrano come funziona l’ordinamento.
+psu93k	Perché imparare il bubble sort se Python ha sorted()?
+ht6otf	Il bubble sort è più veloce di sorted()
+12byq2e	sorted() funziona solo con il testo
+mkn78e	sorted() è vietato agli esami
+1ljpwfs	Impari a confrontare, scambiare e perché O(n²) diventa troppo lento
+k1p61n	Chi conosce le basi sceglie poi lo strumento giusto.
+cfcdo4	Dividi et impera
+1co7e9a	Merge sort e sorted()
+r7fkc1	Merge sort
+2asmn0	Il merge sort divide l’elenco in due metà, ordina ogni metà in modo ricorsivo e poi unisce le due metà ordinate. Unire è semplice: si prende sempre il più piccolo dei due elementi in testa. Tempo di esecuzione: O(n log n).
+1664apy	sorted() con key
+aj5ypw	Anche sorted() di Python è O(n log n). Con key decidi in base a cosa ordinare, con reverse=True inverti l’ordine. sorted() restituisce un nuovo elenco e lascia invariato quello vecchio.
+12pla1c	key=len ordina per lunghezza: 2, 4, 5 lettere.
+8jqr7r	Metti in ordine l’idea del merge sort.
+yr4uhd	Dividere l’elenco in due metà
+1nhr7g	Ordinare ogni metà in modo ricorsivo
+j7zi8u	Unire le metà ordinate
+gyrjrr	Un elenco con 0 o 1 elemento è già ordinato; lì finisce la ricorsione.
+xgqrpd	Scrivi merge(a, b), che unisce due elenchi ordinati in un unico elenco ordinato. Senza sorted() e sort().
+fo9ag7	Finché entrambi gli elenchi hanno elementi: aggiungi il più piccolo in testa. Poi aggiungi il resto.
+4i1lqa	I resti a[i:] e b[j:] sono già ordinati.
+1gda3p	Che cosa succede all’elenco originale con sorted(nums)?
+2gc5y8	Viene cancellato
+8yle0l	Viene invertito
+hnmuoh	Resta invariato, sorted() restituisce un nuovo elenco
+1tmr3oe	Viene ordinato
+1yae7fx	nums.sort(), invece, ordina l’elenco stesso e restituisce None.
+16jzf39	Circa quante volte O(n log n) è più veloce di O(n²) con n = 1 000 000?
+2qygwd	il doppio
+f2u69a	ugualmente veloce
+fj2lzu	10 volte
+4bdc0h	circa 50 000 volte
+58pczq	n² = 10¹², n log n ≈ 2 · 10⁷. La differenza è enorme.
+1q4gfw9	Perché “dividi et impera” è così efficace?
+jdsurj	I sottoproblemi piccoli sono facili da risolvere e combinarli costa poco
+wfglrx	Perché dividere non costa nulla
+1fgu0xc	Perché il computer usa allora più core
+1s091rd	Funziona solo con i numeri
+1ebztu9	I dimezzamenti danno il log n, l’unione dà la n.
+6o796k	La pila
+hgoty2	Pila: ultimo a entrare, primo a uscire
+1ucch5p	LIFO
+hrf3st	Una pila (stack) funziona come una pila di piatti: quello che metti sopra per ultimo lo togli per primo (Last In, First Out). In Python usi un elenco: append mette sopra, pop toglie da sopra. Entrambi sono O(1).
+1hiu4yc	A cosa servono le pile
+yv80jx	Il pulsante Annulla del tuo editor è una pila, come il pulsante Indietro del browser. Anche Python tiene le chiamate di funzione su una pila. E con una pila si controlla se le parentesi sono chiuse correttamente.
+v6h0jp	pop toglie il 2, poi il 3 va sopra.
+dyd406	Che cosa significa LIFO?
+1lb6vdv	C’è al massimo un elemento
+dpdkh1	L’ultimo elemento aggiunto esce per primo
+ftzwp1	Il primo elemento esce per primo
+1k6g77e	Gli elementi vengono ordinati
+140k650	Last In, First Out: ultimo a entrare, primo a uscire.
+1yo4d2z	Scrivi balanced(text): True se tutte le parentesi tonde ( ) sono chiuse correttamente, altrimenti False. Usa un elenco come pila.
+1d23cm2	Con ( append, con ) pop – ma solo se la pila non è vuota. Alla fine deve essere vuota.
+9lkrvy	)( è sbagliato anche se il numero torna: per questo serve la pila.
+1pdfa6r	Scrivi “Ciao”, lo metti in grassetto e poi cancelli una parola. Che cosa annulla per primo Annulla? Ordina dal primo all’ultimo annullamento.
+oay2cq	Cancellare
+j9uidy	Grassetto
+1cor4h2	Scrivere
+1d4rw3e	La pila restituisce le azioni in ordine inverso.
+1yyqs5z	Completa: guardare l’elemento in cima senza toglierlo.
+1gebz1g	L’indice -1 è l’ultimo elemento, cioè quello in cima.
+v2gxuy	Perché per una pila si usa la fine di un elenco e non l’inizio?
+aaqxkd	append e pop alla fine sono O(1); all’inizio bisognerebbe spostare tutti gli elementi
+1hxikyf	L’inizio di un elenco è di sola lettura
+1l1w2w3	pop funziona solo alla fine
+138rkp4	list.pop(0) e insert(0, …) sono O(n).
+1aie5yz	La coda
+1g8hd7z	Coda: primo a entrare, primo a uscire
+1mbgobb	FIFO
+gcknxn	Una coda (queue) funziona come la fila alla cassa: chi arriva per primo viene servito per primo (First In, First Out). In Python usi deque del modulo collections: append mette in fondo, popleft prende davanti, entrambi in O(1).
+s57j0m	Dove si trovano le code
+1aivh4t	Le stampe, i messaggi di un server di chat e le richieste a un sito web vengono gestiti in code. Anche la ricerca in ampiezza nei grafi, che vedrai presto, ha bisogno di una coda. deque inoltre sa ruotare.
+iod3bh	popleft toglie il 5 davanti.
+14eopoy	ultimo a entrare, primo a uscire
+1mgupka	primo a entrare, primo a uscire
+t381ua	prendere davanti
+5o9f9o	prendere in fondo
+1553ho7	La struttura dati decide l’ordine.
+x50l6c	Perché usare deque per una coda invece di un elenco con pop(0)?
+1j6tfhn	Gli elenchi non possono contenere testo
+895yzv	deque ordina automaticamente
+11v90py	pop(0) non esiste
+1fngtua	popleft è O(1), list.pop(0) è O(n)
+1139qn5	Con milioni di voci la differenza è enorme.
+1clnk7k	Scrivi rotate_left(items, k), che ruota l’elenco di k posti a sinistra. Usa deque.
+146cl3e	d = deque(items); k volte: d.append(d.popleft()); return list(d). Oppure d.rotate(-k).
+nlu94a	Corretto anche: d.rotate(-k).
+uf5eqb	Arrivano tre stampe: lettera, foto, pianta. In che ordine stampa una coda?
+f136nx	Lettera
+n2dhtv	Foto
+8icj76	Pianta
+i0zgci	Chi prima arriva, meglio alloggia.
+11064hh	Perché una coda ha senso per un server con molte richieste?
+zqn8tk	Le code rendono il server più veloce di qualsiasi altra soluzione
+3eov1b	Così le richieste vengono ordinate
+kw4m6a	Le richieste sono gestite in modo equo nell’ordine di arrivo, nessuna viene dimenticata
+10z8m1e	La richiesta più recente è sempre la più importante
+6hm9xi	Con una pila le prime richieste aspetterebbero per sempre.
+ilk0ma	Tabelle hash
+1y9stmo	dict e set velocissimi
+1hf05pq	Accesso diretto
+1wp6uk3	dict e set sono tabelle hash. Dalla chiave Python calcola un numero, l’hash, e sa subito dove si trova il valore. Cercare, inserire e cancellare costano quindi in media O(1), per quanto grande sia la tabella.
+1kn9uik	Contare con dict
+1lqebt4	Un trucco classico: con un dict conti in un solo passaggio quante volte compare qualcosa. get(key, 0) restituisce 0 se la chiave manca ancora. È O(n) invece di O(n²).
+1224xoh	"a" compare tre volte.
+1pcukj5	Quanto impiega in media “x in s” per un set con un milione di elementi?
+wxh6o5	O(n), un milione di passi
+tkbaz5	O(n²)
+mwjb1u	O(1), quasi veloce come con 10 elementi
+erezl7	L’hash porta direttamente al posto giusto.
+y9s348	Scrivi two_sum(nums, target), che restituisce gli indici (i, j) di due numeri la cui somma è target (i < j). Usa un dict per O(n).
+8t3fnd	Memorizza in seen ogni numero con il suo indice. Se target - n c’è già, hai la coppia.
+v80nxj	Se non c’è nessuna coppia, la funzione restituisce None.
+1wrgbki	Quale struttura dati è adatta?
+1oimdes	Rubrica: nome → numero
+1y5aog6	Chi è già passato? (senza doppioni)
+tpssg7	Cronologia di Annulla
+1aw65pm	pila (elenco)
+pwhpbl	Coda al server
+7w6zuc	La struttura giusta rende il codice più corto e più veloce.
+2bsurw	Che cosa non può essere una chiave di un dict?
+dmrawl	Un numero
+rpc9bd	Una tupla di numeri
+1r6pdi6	Le chiavi devono essere immutabili, altrimenti il loro hash cambierebbe.
+1487gzn	Perché two_sum con un dict è più veloce di due cicli annidati?
+1ohj6p7	I dict calcolano più in fretta
+1e8r2f6	I cicli annidati sono vietati in Python
+1jje0jm	Perché enumerate è più veloce di range
+1al9p8b	Invece di controllare ogni coppia (O(n²)), interroghi il dict una volta per numero (O(n))
+1hmk6qi	Scambiare memoria con tempo è un trucco comune.
+1gokycy	Alberi
+15kghul	Gerarchie e ricorsione
+1kzu8vz	Che cos’è un albero?
+12dka36	Un albero è fatto di nodi. In cima c’è la radice, ogni nodo può avere figli e i nodi senza figli si chiamano foglie. Le cartelle del tuo computer, le pagine HTML e gli alberi genealogici sono alberi. In Python puoi salvarlo per esempio come dict: nodo → elenco dei figli.
+11x2472	Percorrere gli alberi in modo ricorsivo
+n2rmy3	Un albero è ricorsivo: ogni figlio è a sua volta la radice di un albero più piccolo. Per questo la ricorsione è perfetta. La funzione gestisce un nodo e poi chiama sé stessa per ogni figlio. Su una foglia si ferma.
+95igqt	radice
+wzxdtc	nodo in cima
+ametzp	foglia
+1tqsvsc	nodo senza figli
+1rpnxwd	figlio
+12k2q50	nodo subito sotto
+1ylq31m	profondità
+32gp17	distanza dalla radice
+2ok726	In informatica gli alberi crescono dall’alto verso il basso.
+1g3s0v9	C e D non hanno figli.
+17oohk4	Scrivi count_nodes(tree, node), che conta in modo ricorsivo quanti nodi ha il sottoalbero a partire da node (node compreso).
+1sd3gne	Parti da 1 (il nodo stesso) e aggiungi count_nodes per ogni figlio.
+1q9iig5	Per una foglia il ciclo non gira e il totale resta 1: questo è il caso base.
+ycor6i	Dove finisce la ricorsione in count_nodes?
+8gamkz	Dopo esattamente 10 chiamate
+hteu6l	Su una foglia, perché non ci sono figli
+rkzek1	Alla radice
+hepj7b	Senza caso base la ricorsione non finirebbe mai.
+vbkk1w	Quale di queste strutture è un albero?
+19hkbo8	Una lista della spesa
+ykg34h	Un singolo numero
+1likcf5	Un gruppo di amici che si conoscono tutti
+iir4ck	Le cartelle e sottocartelle del tuo computer
+1ow8c3i	Ogni cartella ha esattamente una cartella superiore.
+96js23	Perché la ricorsione si adatta così bene agli alberi?
+uiwdd5	Ogni figlio è a sua volta un albero più piccolo, quindi la stessa funzione risolve ogni sottoproblema
+1bzk56w	Perché gli alberi sono infinitamente grandi
+ssd9sq	I cicli non funzionano con i dict
+1o1xvzr	La ricorsione è sempre più veloce
+71i5i9	La forma dei dati dà forma al codice.
+1p70vf1	Grafi e ricerca in ampiezza
+1fitg42	Cercare nelle reti
+104asbx	Nodi e archi
+7tkq1b	Un grafo è fatto di nodi e di collegamenti tra loro, gli archi. A differenza di un albero può contenere cicli. Le reti stradali, i social network e internet sono grafi. Spesso si salvano come lista di adiacenza: nodo → elenco dei vicini.
+uu17kq	Ricerca in ampiezza (BFS)
+1la285n	La ricerca in ampiezza esplora un grafo strato per strato: prima tutti i vicini diretti, poi i loro vicini. Usa una coda e un set visited, così nessun nodo viene visitato due volte, anche se ci sono cicli.
+1qbcu1d	Che cosa distingue un grafo da un albero?
+1aystzh	Un grafo può avere cicli e non ha bisogno di una radice
+1jxhlpx	Un grafo non ha archi
+9418no	Un grafo ha al massimo 10 nodi
+1dus0bl	Ogni albero è un grafo, ma non il contrario.
+12jz0ge	C è collegato ad A e D.
+1osz2s8	A che cosa serve il set visited nella ricerca in ampiezza?
+1g2t06c	A risparmiare memoria
+2ky224	È solo decorazione
+114837u	A non visitare due volte i nodi e a non girare all’infinito nei cicli
+1pj901i	A ordinare i nodi
+12v2e9n	Terra → Luna → Terra → … altrimenti non finirebbe mai.
+1perkhe	Scrivi reachable(graph, start), che restituisce un elenco ordinato di tutti i nodi raggiungibili da start (start compreso).
+xejgry	visited = {start}, q = deque([start]); finché q non è vuota: prendi un nodo, segna i vicini non visitati e mettili in coda.
+na4xv8	D non è raggiungibile da A perché gli archi vanno in una sola direzione.
+1sir463	Metti in ordine un passo della ricerca in ampiezza.
+1trnkq6	Prendere il nodo davanti nella coda
+1wkth3z	Guardare i suoi vicini
+1jrvfi5	Segnare come visitati i vicini non visitati
+1k3v9kc	Metterli in fondo alla coda
+osobfg	Si ripete finché la coda è vuota.
+t2jfhe	Perché la ricerca in ampiezza usa una coda e non una pila?
+1415uue	È puro caso
+18ga5ek	La coda gestisce tutti i nodi vicini prima di quelli più lontani
+yvfgj0	Una pila non può contenere testo
+58m47t	Le code sono sempre più veloci
+wuhu50	Con una pila diventa una ricerca in profondità, che segue prima un percorso fino in fondo.
+169xxhl	Progetto: pianificatore di rotte
+154e3u2	Cammini minimi tra stazioni spaziali
+gi4dnf	Cammino minimo con BFS
+1mohbwc	Poiché la ricerca in ampiezza procede strato per strato, raggiunge ogni nodo prima tramite il cammino più breve, misurato in salti. Memorizzi la distanza di ogni nodo: i vicini ricevono distanza + 1.
+1bo7hik	Cammini pesati
+11qhqr0	Se gli archi hanno lunghezze diverse, come chilometri o minuti, BFS non basta più. Allora si usa l’algoritmo di Dijkstra: espande sempre il nodo con la distanza totale più piccola finora. I navigatori e i router di rete funzionano così.
+1b6frmq	# Terra → Mars: 5\n# Terra → Luna: 1, Luna → Mars: 2\n# cammino minimo verso Mars: passando da Luna, lunghezza 3
+17hbom0	Ogni salto aggiunge 1.
+vavqqh	Scrivi shortest(graph, start, goal), che restituisce il numero minimo di salti da start a goal, oppure -1 se goal non è raggiungibile.
+rka13k	BFS come prima, ma con dist invece di visited. Se node == goal, restituisci dist[node]. Dopo il ciclo: -1.
+me8a7v	Qui dist svolge due compiti: memorizzare la distanza e segnare “già visitato”.
+4rhpyw	Perché BFS trova sempre il cammino minimo nei grafi non pesati?
+zrbrfg	Prova percorsi a caso
+5280d	Prima ordina i nodi
+1vo7stj	Visita tutti i nodi a distanza 1 prima di quelli a distanza 2, e così via
+1h0vjmx	La prima visita è automaticamente la più breve.
+1kxgsvc	Gli archi hanno lunghezze in minuti. Quale algoritmo è adatto?
+sv2s9v	Dijkstra
+1fqljec	Dijkstra tiene conto della lunghezza degli archi.
+1he9x3i	Abbina ogni problema all’algoritmo giusto.
+15g9m7j	trovare un valore in un elenco ordinato
+jrh2z0	meno cambi in una rete
+1gbyb7y	ricerca in ampiezza
+5iwrn4	percorso più rapido per tempo di viaggio
+1qar5ov	ordinare un elenco grande
+1b7woe6	merge sort / sorted()
+ygumj1	Gli algoritmi sono strumenti: è il problema a decidere.
+4f5ak4	Perché shortest restituisce -1 invece di sollevare un errore quando non c’è un cammino?
+2r76wt	Python non ha errori
+a544sl	Così il ciclo va più veloce
+tmympo	“Non raggiungibile” è un risultato normale che chi chiama può controllare facilmente
+1ipimtf	-1 è la distanza fino a Marte
+oagy73	Come nella ricerca lineare: -1 significa “non trovato”.

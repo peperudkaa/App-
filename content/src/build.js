@@ -6,7 +6,7 @@ const words=JSON.parse(cp.execSync(`python3 -I -c "import json,runpy;d=runpy.run
 const src=f=>fs.readFileSync(ROOT+f,'utf8');
 function ctx(packs){
  const win={};const c={window:win,JSON,Math,Object,Array,RegExp,String,Set,Promise};
- vm.runInNewContext(src('courses.js')+src('python.js')+src('py2.js')+src('launchpad.js')+src('digital.js')+src('css.js')+src('checks.js')+src('html.js')+src('js2.js')+src('sql2.js')+src('git.js')+src('game.js').replace(/^[\s\S]*?const DUEL=/m,'window.GAME={DUEL:').replace(/;\s*\nconst BOTS[\s\S]*$/,'};'),c);
+ vm.runInNewContext(src('courses.js')+src('python.js')+src('py2.js')+src('launchpad.js')+src('digital.js')+src('css.js')+src('checks.js')+src('html.js')+src('js2.js')+src('sql2.js')+src('git.js')+src('algo.js')+src('game.js').replace(/^[\s\S]*?const DUEL=/m,'window.GAME={DUEL:').replace(/;\s*\nconst BOTS[\s\S]*$/,'};'),c);
  win.CT=packs;vm.runInNewContext(src('content/l10n.js'),c);return win;
 }
 const run=items=>JSON.parse(cp.spawnSync('python3',['-I',__dirname+'/batchrun.py'],{input:JSON.stringify(items),encoding:'utf8',maxBuffer:1<<28}).stdout);
@@ -24,18 +24,19 @@ function pack(lang){
  if(fin.length){const used=fin.filter(f=>!F.some(h=>T[h].includes(f)));if(used.length)console.log('  FINAL ohne Treffer:',used)}
  return{W,C,X,T,F};
 }
+const PYC=['py','algo'];
 function check(lang,P,autofix){
  const de=ctx({}),lo=ctx({[lang]:P});lo.ContentL10n.apply(lang);
- const D=de.COURSES.find(c=>c.id==='py'),L=lo.COURSES.find(c=>c.id==='py');
  const jobs=[],meta=[];const add=(m,code,inputs)=>{meta.push(m);jobs.push({code,inputs:inputs||[]})};
+ for(const cid of PYC){const D=de.COURSES.find(c=>c.id===cid),L=lo.COURSES.find(c=>c.id===cid);if(!D)continue;const pre=cid==='py'?'':cid+':';
  D.L.forEach((dl,li)=>{const ll=L.L[li];
-  (dl.X||[]).forEach((x,xi)=>{if(x.code&&x.out!=null&&!x.lang){add({t:'card',id:`L${li}X${xi}`,path:`py/${li}/X/${xi}/out`,deOut:x.out,out:ll.X[xi].out},ll.X[xi].code);add({t:'de',id:`L${li}X${xi}`},x.code)}});
-  dl.Q.forEach((q,qi)=>{const lq=ll.Q[qi],id=`L${li}Q${qi}`;
-   if(q.k==='w'){add({t:'w',id,path:`py/${li}/Q/${qi}/out`,deOut:q.out,out:lq.out,need:lq.need,sol:lq.sol},lq.sol+(lq.test?'\n\n'+lq.test:''),lq.inputs);add({t:'de',id},q.sol+(q.test?'\n\n'+q.test:''),q.inputs)}
-   else if(q.k==='t'){add({t:'t',id,path:`py/${li}/Q/${qi}/a`,deA:q.a,a:lq.a},lq.code,lq.inputs)}
+  (dl.X||[]).forEach((x,xi)=>{if(x.code&&x.out!=null&&!x.lang){add({t:'card',id:`${pre}L${li}X${xi}`,path:`${cid}/${li}/X/${xi}/out`,deOut:x.out,out:ll.X[xi].out},ll.X[xi].code);add({t:'de',id:`${pre}L${li}X${xi}`},x.code)}});
+  dl.Q.forEach((q,qi)=>{const lq=ll.Q[qi],id=`${pre}L${li}Q${qi}`;
+   if(q.k==='w'){add({t:'w',id,path:`${cid}/${li}/Q/${qi}/out`,deOut:q.out,out:lq.out,need:lq.need,sol:lq.sol},lq.sol+(lq.test?'\n\n'+lq.test:''),lq.inputs);add({t:'de',id},q.sol+(q.test?'\n\n'+q.test:''),q.inputs)}
+   else if(q.k==='t'){add({t:'t',id,path:`${cid}/${li}/Q/${qi}/a`,deA:q.a,a:lq.a},lq.code,lq.inputs)}
    else if(q.k==='c'&&q.code&&/print/.test(q.code)){add({t:'cde',id},q.code);add({t:'c',id,deO:q.o[q.a],o:lq.o[q.a]},lq.code)}
    else if(q.k==='o'&&lq.t){const pool=[...lq.t];const okO=lq.a.split(' ').every(w=>{const i=pool.indexOf(w);if(i<0)return false;pool.splice(i,1);return true});if(!okO)meta.push({t:'obad',id,a:lq.a,tok:lq.t})}
-  })});
+  })});}
  const res=run(jobs);const probs=[],fix={};let deRes={};
  meta.forEach((m,i)=>{if(m.t==='de')deRes[m.id]=res[jobs.indexOf?i:i]});
  let j=0;const R=meta.map(m=>m.t==='obad'?null:res[j++]);

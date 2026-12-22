@@ -4026,3 +4026,392 @@ rpktib	C’est une pure habitude sans utilité
 flrk1	Parce que sinon Git ne démarre pas
 16hm5fn	Pour créer moins de commits
 jmn5ss	Des règles claires épargnent beaucoup de coordination à une équipe.
+xgfv4f	Algorithmes et structures de données
+50kqel	Chercher, trier, graphes – avec du vrai Python
+12y1o9j	Recherche
+6mjo1x	Bons algorithmes, recherche linéaire et dichotomique
+17k6q7z	Complexité et tri
+1igs8o6	Notation O, algorithmes de tri
+10y68xx	Structures de données
+ozanoy	Pile, file, table de hachage
+1rblj1h	Arbres et graphes
+1pm3w4a	Récursivité, parcours en largeur, plus courts chemins
+16k1ihu	Bons algorithmes
+841om1	Correct, fini, efficace
+1vi00n3	Trois questions pour chaque algorithme
+1y8fiq7	Un algorithme est une suite précise d’étapes. Il est bon s’il donne le bon résultat pour chaque entrée autorisée, se termine après un nombre fini d’étapes et utilise le moins de temps et de mémoire possible.
+jnvmd3	Compter les étapes
+z5r7we	La vitesse d’un algorithme ne se mesure pas en secondes, mais en étapes par rapport à la taille de l’entrée n. La recherche du maximum regarde chaque élément exactement une fois : n étapes.
+1dkbw1h	Qu’est-ce qui rend un algorithme correct ?
+ffocim	Il tourne aussi vite sur tous les ordinateurs
+1gf4g1z	Il utilise une boucle
+aogkwk	Il donne le bon résultat pour chaque entrée autorisée
+1uhjs6f	Il est particulièrement court
+8g86r5	Un seul contre-exemple suffit pour qu’il soit faux.
+7713fd	La boucle intérieure tourne 4 fois, et cela 3 fois : 3 · 4 = 12.
+1vsjzz9	Écris find_max(nums) qui renvoie le plus grand nombre sans utiliser max().
+1dtcpub	Commence avec best = nums[0] et compare dans une boucle.
+24ku25	Avec nums[0] comme départ, ça marche aussi avec des nombres négatifs.
+10riz88	Pourquoi best commence-t-il avec nums[0] et pas avec 0 ?
+x4fsxw	C’est juste une question de goût
+1g07wj	Avec uniquement des nombres négatifs, 0 serait à tort le maximum
+51ceej	0 est interdit en Python
+1cv9hyg	nums[0] est toujours le plus grand
+60boo2	Teste toujours les cas limites comme les nombres négatifs ou un seul élément.
+62n6k1	correct
+1ws1bnq	bon résultat pour chaque entrée
+lo98g6	fini
+103yukf	s’arrête à un moment
+lzeodw	efficace
+iojumm	peu de temps et de mémoire
+1is6l6	taille de l’entrée n
+1m4qlmy	quantité de données
+50ifet	Ces notions t’accompagneront pendant tout le cours.
+13cn744	Pourquoi mesure-t-on les algorithmes en étapes plutôt qu’en secondes ?
+1u9wjzy	On ne peut pas mesurer les secondes
+11acwdn	Les étapes sont toujours plus petites
+1xher8g	Parce que Python n’a pas d’horloge
+1vow5pl	Les secondes dépendent de l’ordinateur, le nombre d’étapes seulement de l’algorithme et de n
+1ohquyu	Ainsi, on peut comparer les algorithmes équitablement.
+taopj0	Recherche linéaire
+ky12ii	L’un après l’autre
+wu35hb	Tout dans l’ordre
+1c152yj	La recherche linéaire vérifie un élément après l’autre jusqu’à trouver la cible. Elle renvoie la position (l’indice) ou -1 si la cible manque. Elle fonctionne avec n’importe quelle liste, même non triée.
+e619bj	Meilleur et pire cas
+5xaku5	Si la cible est au début, une comparaison suffit. Si elle est à la fin ou absente, la recherche a besoin de n comparaisons. On dit : la recherche linéaire a besoin de O(n) étapes dans le pire cas.
+qh0cek	On compte à partir de 0 : 4, 8, 15, 16 → indice 3.
+j23si5	Écris linear_search(items, target) : renvoie l’indice de la cible, sinon -1. Sans index() et sans in.
+s9r4mf	for i in range(len(items)): … si items[i] == target : return i. Après la boucle : return -1.
+19k7zus	return -1 vient seulement après la boucle, sinon la recherche s’arrête trop tôt.
+sxui0y	Combien de comparaisons la recherche linéaire fait-elle dans le pire cas avec 1000 éléments ?
+7p5cak	Si la cible manque, il faut vérifier chaque élément.
+3yufis	== devrait être =
+8wsw1k	Il n’y a pas d’erreur
+159j968	return -1 est dans la boucle, donc seul le premier élément est vérifié
+9nc6ur	range est faux
+1xrxfif	L’indentation décide quand return s’exécute.
+iz0kj8	Complète pour que la recherche s’arrête dès que la cible est trouvée.
+xpf17n	break termine la boucle immédiatement.
+day1eo	Pourquoi la recherche linéaire est-elle souvent un bon choix malgré O(n) ?
+1k30ut4	Elle est simple et marche aussi sur de petites listes non triées
+dhnf64	Elle est toujours la plus rapide
+90mkyl	Elle n’a besoin d’aucune comparaison
+iuuil3	Elle trie la liste au passage
+1esd5yt	Pour dix éléments, un algorithme compliqué n’en vaut pas la peine.
+17wltzc	Recherche dichotomique
+bb7wx6	Couper en deux au lieu de tout parcourir
+1l6h0my	Comme un jeu de devinettes
+1g9497q	Si la liste est triée, tu regardes au milieu. Si la cible est plus petite, tu ne cherches plus qu’à gauche, sinon à droite. Chaque étape coupe la zone de recherche en deux. Avec 1000 éléments, environ 10 étapes suffisent.
+8kqu35	O(log n)
+1vkc17h	Comme la zone est coupée en deux à chaque fois, le nombre d’étapes ne croît que de façon logarithmique : quand n double, une seule étape s’ajoute. La liste doit être triée, sinon la recherche dichotomique donne de faux résultats.
+1vdhqcm	Quelle est la condition pour la recherche dichotomique ?
+id9t8x	La liste est triée
+hy8usn	La liste a une longueur paire
+10q72ky	La liste ne contient que des nombres positifs
+l58h3u	La cible est au milieu
+ox2h74	Ce n’est qu’ainsi qu’on sait de quel côté doit se trouver la cible.
+tfynzq	(0 + 6) // 2 = 3, et items[3] vaut 12.
+t8kj1a	Remets une étape de la recherche dichotomique dans le bon ordre.
+110g9bh	Calculer le milieu : mid = (lo + hi) // 2
+1tyquk8	Comparer items[mid] avec la cible
+8jdc1h	Égal ? Alors renvoyer mid
+p3qqlx	Sinon déplacer lo ou hi et recommencer
+1n7xd87	Cette boucle tourne tant que lo <= hi.
+epakl4	Écris binary_search(items, target) pour une liste triée. Renvoie l’indice, sinon -1.
+nlfnk5	while lo <= hi : calcule mid, compare, puis lo = mid + 1 ou hi = mid - 1.
+1fk5lzg	Le test vérifie 100 valeurs et une valeur absente.
+69w3vc	Combien d’étapes environ la recherche dichotomique fait-elle pour 1 000 000 d’éléments ?
+1lnai99	2 puissance 20 vaut environ un million.
+itprvo	Pourquoi la recherche dichotomique ne marche-t-elle pas sur une liste non triée ?
+to5vcx	Elle serait alors trop rapide
+1rx6g70	La comparaison avec le milieu ne dit alors pas de quel côté se trouve la cible
+12iy2ew	Les listes non triées n’ont pas de milieu
+1jg1s5	Python l’interdit
+8hoi3z	La division en deux repose entièrement sur l’ordre.
+17hk2y6	Notation O
+rbh8ek	Comment les algorithmes grandissent
+nb4e90	La croissance plutôt qu’un nombre exact
+f8k5ke	La notation O décrit comment le nombre d’étapes augmente quand n grandit. Les constantes disparaissent : 3n + 5 étapes, c’est O(n). Ce qui compte, c’est la partie qui croît le plus vite pour un grand n.
+upsjgh	# O(1): nums[0]\n# O(log n): recherche dichotomique\n# O(n): une boucle\n# O(n²): boucle dans une boucle
+101b20l	Boucles imbriquées
+e9groi	Si une boucle parcourt n éléments et qu’une deuxième parcourt n éléments à l’intérieur, cela fait n · n = n² étapes. Avec 1000 éléments, c’est déjà un million. Souvent, une meilleure structure de données, comme un set, économise une boucle.
+152ypl5	Associe chaque temps d’exécution.
+8712ha	accéder à nums[0]
+1ix07oo	recherche dichotomique
+xx26jg	recherche linéaire
+u4asjd	comparer chaque paire
+xboxy8	Du plus rapide au plus lent : 1, log n, n, n².
+1mveu3b	0 + 1 + 2 + 3 + 4 = 10. Cela croît aussi comme n².
+11lmppp	Quelle classe O ont 3n + 100 étapes ?
+2otz1b	Les constantes et les facteurs disparaissent.
+2kh36i	Écris has_duplicates(nums) : True si un nombre apparaît deux fois, sinon False. Utilise un set pour rester en O(n).
+1pwya58	seen = set() ; dans la boucle : if n in seen: return True, sinon seen.add(n).
+1psq5fb	Aussi correct : return len(set(nums)) != len(nums).
+8ol347	Un algorithme met 1 seconde pour 1000 éléments et il est en O(n²). Combien de temps environ pour 2000 ?
+1ql6qbu	8 secondes
+1ujngs6	4 secondes
+d2p7f0	2 secondes
+1vkiym8	1 seconde
+zf7rc	Deux fois plus de n signifie quatre fois plus de travail avec n².
+9pkx2a	Pourquoi la question « x in seen » est-elle si rapide pour un set ?
+1b88ixo	Un set contient au maximum 10 éléments
+18v0poi	in ne vérifie que le premier élément
+1dcj7vj	Un set trouve les entrées directement grâce à leur hash, sans tout parcourir
+e2hky2	Un set est toujours trié
+18mwvpk	Avec une liste, en revanche, « x in liste » est en O(n).
+1j2nxu3	Algorithmes de tri simples
+1ka5sry	Tri à bulles et tri par sélection
+i72jax	Tri à bulles
+latkpg	Le tri à bulles compare toujours deux voisins et les échange s’ils sont dans le mauvais ordre. Après le premier passage, le plus grand nombre est tout à la fin, comme une bulle qui remonte. On répète jusqu’à ce que plus rien ne soit échangé.
+i1kj2f	Tri par sélection
+1iv5u3y	Le tri par sélection cherche le plus petit élément et le met devant, puis le deuxième plus petit à la place 2, et ainsi de suite. Les deux méthodes sont en O(n²) : bonnes pour comprendre, mais trop lentes pour de grandes quantités de données.
+mdg40o	Le 3 va tout au fond en un seul passage.
+1goc21c	Complète l’échange de deux voisins.
+1y4v0i9	Python échange les deux valeurs en même temps.
+1tbfrrd	Écris bubble_sort(nums) qui renvoie une liste triée. Sans sorted() ni sort().
+1ut3rlh	Une boucle extérieure pour les passages, à l’intérieur comparer et échanger les voisins.
+a06g53	Le test trie 30 listes aléatoires et compare avec sorted().
+v9atcn	Où se trouve le plus grand nombre après le premier passage du tri à bulles ?
+z9klhb	C’est aléatoire
+18xhd2k	Tout à la fin
+1pe3tp2	Tout au début
+t1rs7a	Au milieu
+erowwl	Il est échangé un cran plus loin à chaque comparaison.
+18ti4pu	échanger des voisins
+1qjymrc	ramener le plus petit devant
+1miux7x	temps d’exécution des deux
+susp9v	le tri rapide de Python
+w7m6s1	Au quotidien, tu utilises sorted() ; les méthodes simples montrent comment fonctionne un tri.
+psu93k	Pourquoi apprendre le tri à bulles alors que Python a sorted() ?
+ht6otf	Le tri à bulles est plus rapide que sorted()
+12byq2e	sorted() ne fonctionne qu’avec du texte
+mkn78e	sorted() est interdit aux examens
+1ljpwfs	On apprend à comparer, à échanger et pourquoi O(n²) devient trop lent
+k1p61n	Connaître les bases aide à choisir plus tard le bon outil.
+cfcdo4	Diviser pour régner
+1co7e9a	Tri fusion et sorted()
+r7fkc1	Tri fusion
+2asmn0	Le tri fusion coupe la liste en deux moitiés, trie chaque moitié de façon récursive, puis fusionne les deux moitiés triées. La fusion est simple : on prend toujours le plus petit des deux éléments de tête. Temps d’exécution : O(n log n).
+1664apy	sorted() avec key
+aj5ypw	sorted() de Python est aussi en O(n log n). Avec key, tu choisis selon quoi trier, avec reverse=True, tu inverses l’ordre. sorted() renvoie une nouvelle liste et laisse l’ancienne intacte.
+12pla1c	key=len trie par longueur : 2, 4, 5 lettres.
+8jqr7r	Remets l’idée du tri fusion dans le bon ordre.
+yr4uhd	Couper la liste en deux moitiés
+1nhr7g	Trier chaque moitié de façon récursive
+j7zi8u	Fusionner les moitiés triées
+gyrjrr	Une liste de 0 ou 1 élément est déjà triée ; c’est là que la récursivité s’arrête.
+xgqrpd	Écris merge(a, b) qui fusionne deux listes triées en une seule liste triée. Sans sorted() ni sort().
+fo9ag7	Tant que les deux listes ont des éléments : ajoute le plus petit des éléments de tête. Ensuite, ajoute le reste.
+4i1lqa	Les restes a[i:] et b[j:] sont déjà triés.
+1gda3p	Qu’arrive-t-il à la liste d’origine avec sorted(nums) ?
+2gc5y8	Elle est supprimée
+8yle0l	Elle est inversée
+hnmuoh	Elle reste inchangée, sorted() renvoie une nouvelle liste
+1tmr3oe	Elle est triée
+1yae7fx	nums.sort(), en revanche, trie la liste elle-même et renvoie None.
+16jzf39	Environ combien de fois O(n log n) est-il plus rapide que O(n²) pour n = 1 000 000 ?
+2qygwd	deux fois plus rapide
+f2u69a	aussi rapide
+fj2lzu	10 fois
+4bdc0h	environ 50 000 fois
+58pczq	n² = 10¹², n log n ≈ 2 · 10⁷. La différence est énorme.
+1q4gfw9	Pourquoi « diviser pour régner » est-il si efficace ?
+jdsurj	Les petits sous-problèmes sont faciles à résoudre, et les assembler coûte peu
+wfglrx	Parce que couper ne coûte rien
+1fgu0xc	Parce que l’ordinateur utilise alors plusieurs cœurs
+1s091rd	Ça ne marche qu’avec des nombres
+1ebztu9	Les divisions en deux donnent le log n, la fusion donne le n.
+6o796k	La pile
+hgoty2	Pile : dernier entré, premier sorti
+1ucch5p	LIFO
+hrf3st	Une pile (stack) fonctionne comme une pile d’assiettes : ce que tu poses en dernier, tu le reprends en premier (Last In, First Out). En Python, tu utilises une liste : append pose dessus, pop retire du dessus. Les deux sont en O(1).
+1hiu4yc	À quoi servent les piles
+yv80jx	Le bouton Annuler de ton éditeur est une pile, tout comme le bouton Retour du navigateur. Python garde aussi les appels de fonctions sur une pile. Et avec une pile, on vérifie si les parenthèses sont bien fermées.
+v6h0jp	pop retire le 2, puis le 3 va dessus.
+dyd406	Que signifie LIFO ?
+1lb6vdv	Il y a au maximum un élément
+dpdkh1	Le dernier élément ajouté sort en premier
+ftzwp1	Le premier élément sort en premier
+1k6g77e	Les éléments sont triés
+140k650	Last In, First Out : dernier entré, premier sorti.
+1yo4d2z	Écris balanced(text) : True si toutes les parenthèses ( ) sont bien fermées, sinon False. Utilise une liste comme pile.
+1d23cm2	Pour ( append, pour ) pop – mais seulement si la pile n’est pas vide. À la fin, elle doit être vide.
+9lkrvy	)( est faux même si le nombre est bon : c’est pour ça qu’il faut la pile.
+1pdfa6r	Tu tapes « Bonjour », le mets en gras puis supprimes un mot. Qu’est-ce qu’Annuler annule en premier ? Range du premier au dernier Annuler.
+oay2cq	Supprimer
+j9uidy	Gras
+1cor4h2	Taper
+1d4rw3e	La pile rend les actions dans l’ordre inverse.
+1yyqs5z	Complète : regarder l’élément du dessus sans le retirer.
+1gebz1g	L’indice -1 est le dernier élément, donc celui du dessus.
+v2gxuy	Pourquoi utiliser la fin d’une liste pour une pile et pas le début ?
+aaqxkd	append et pop à la fin sont en O(1) ; au début, il faudrait décaler tous les éléments
+1hxikyf	Le début d’une liste est en lecture seule
+1l1w2w3	pop ne marche qu’à la fin
+138rkp4	list.pop(0) et insert(0, …) sont en O(n).
+1aie5yz	La file
+1g8hd7z	File : premier entré, premier sorti
+1mbgobb	FIFO
+gcknxn	Une file (queue) fonctionne comme la queue à la caisse : le premier arrivé est le premier servi (First In, First Out). En Python, tu utilises deque du module collections : append ajoute à l’arrière, popleft retire à l’avant, les deux en O(1).
+s57j0m	Où se cachent les files
+1aivh4t	Les travaux d’impression, les messages d’un serveur de chat et les requêtes vers un site web sont traités dans des files. Le parcours en largeur des graphes, que tu vas bientôt découvrir, a aussi besoin d’une file. deque peut en plus faire une rotation.
+iod3bh	popleft retire le 5 à l’avant.
+14eopoy	dernier entré, premier sorti
+1mgupka	premier entré, premier sorti
+t381ua	retirer à l’avant
+5o9f9o	retirer à l’arrière
+1553ho7	La structure de données décide de l’ordre.
+x50l6c	Pourquoi utiliser deque pour une file plutôt qu’une liste avec pop(0) ?
+1j6tfhn	Les listes ne peuvent pas stocker de texte
+895yzv	deque trie automatiquement
+11v90py	pop(0) n’existe pas
+1fngtua	popleft est en O(1), list.pop(0) est en O(n)
+1139qn5	Avec des millions d’entrées, la différence est énorme.
+1clnk7k	Écris rotate_left(items, k) qui fait tourner la liste de k places vers la gauche. Utilise deque.
+146cl3e	d = deque(items) ; k fois : d.append(d.popleft()) ; return list(d). Ou d.rotate(-k).
+nlu94a	Aussi correct : d.rotate(-k).
+uf5eqb	Trois travaux d’impression arrivent : lettre, photo, plan. Dans quel ordre une file imprime-t-elle ?
+f136nx	Lettre
+n2dhtv	Photo
+8icj76	Plan
+i0zgci	Premier arrivé, premier servi.
+11064hh	Pourquoi une file est-elle judicieuse pour un serveur avec beaucoup de requêtes ?
+zqn8tk	Les files rendent le serveur plus rapide que toute autre solution
+3eov1b	Pour que les requêtes soient triées
+kw4m6a	Les requêtes sont traitées équitablement dans l’ordre d’arrivée, aucune n’est oubliée
+10z8m1e	La requête la plus récente est toujours la plus importante
+6hm9xi	Avec une pile, les premières requêtes attendraient éternellement.
+ilk0ma	Tables de hachage
+1y9stmo	dict et set à la vitesse de l’éclair
+1hf05pq	Accès direct
+1wp6uk3	dict et set sont des tables de hachage. À partir de la clé, Python calcule un nombre, le hash, et sait aussitôt où se trouve la valeur. Chercher, insérer et supprimer coûtent donc O(1) en moyenne, quelle que soit la taille de la table.
+1kn9uik	Compter avec un dict
+1lqebt4	Une astuce classique : avec un dict, tu comptes en un seul passage combien de fois quelque chose apparaît. get(key, 0) renvoie 0 si la clé manque encore. C’est O(n) au lieu de O(n²).
+1224xoh	"a" apparaît trois fois.
+1pcukj5	Combien de temps prend en moyenne « x in s » pour un set d’un million d’éléments ?
+wxh6o5	O(n), un million d’étapes
+tkbaz5	O(n²)
+mwjb1u	O(1), presque aussi vite qu’avec 10 éléments
+erezl7	Le hash mène directement au bon emplacement.
+y9s348	Écris two_sum(nums, target) qui renvoie les indices (i, j) de deux nombres dont la somme vaut target (i < j). Utilise un dict pour O(n).
+8t3fnd	Note dans seen chaque nombre avec son indice. Si target - n y est déjà, tu as la paire.
+v80nxj	S’il n’y a pas de paire, la fonction renvoie None.
+1wrgbki	Quelle structure de données convient ?
+1oimdes	Annuaire : nom → numéro
+1y5aog6	Qui est déjà venu ? (sans doublons)
+tpssg7	Historique d’annulation
+1aw65pm	pile (liste)
+pwhpbl	File d’attente du serveur
+7w6zuc	La bonne structure rend le code plus court et plus rapide.
+2bsurw	Qu’est-ce qui ne peut pas être une clé de dict ?
+dmrawl	Un nombre
+rpc9bd	Un tuple de nombres
+1r6pdi6	Les clés doivent être immuables, sinon leur hash changerait.
+1487gzn	Pourquoi two_sum avec un dict est-il plus rapide que deux boucles imbriquées ?
+1ohj6p7	Les dicts calculent plus vite
+1e8r2f6	Les boucles imbriquées sont interdites en Python
+1jje0jm	Parce qu’enumerate est plus rapide que range
+1al9p8b	Au lieu de vérifier chaque paire (O(n²)), on interroge le dict une fois par nombre (O(n))
+1hmk6qi	Échanger de la mémoire contre du temps est une astuce courante.
+1gokycy	Arbres
+15kghul	Hiérarchies et récursivité
+1kzu8vz	Qu’est-ce qu’un arbre ?
+12dka36	Un arbre est fait de nœuds. Tout en haut se trouve la racine, chaque nœud peut avoir des enfants, et les nœuds sans enfants s’appellent des feuilles. Les dossiers de ton ordinateur, les pages HTML et les arbres généalogiques sont des arbres. En Python, tu peux le stocker par exemple comme dict : nœud → liste des enfants.
+11x2472	Parcourir les arbres de façon récursive
+n2rmy3	Un arbre est récursif : chaque enfant est lui-même la racine d’un arbre plus petit. C’est pourquoi la récursivité convient parfaitement. La fonction traite un nœud, puis s’appelle elle-même pour chaque enfant. Sur une feuille, elle s’arrête.
+95igqt	racine
+wzxdtc	nœud du sommet
+ametzp	feuille
+1tqsvsc	nœud sans enfants
+1rpnxwd	enfant
+12k2q50	nœud juste en dessous
+1ylq31m	profondeur
+32gp17	distance à la racine
+2ok726	En informatique, les arbres poussent de haut en bas.
+1g3s0v9	C et D n’ont pas d’enfants.
+17oohk4	Écris count_nodes(tree, node) qui compte récursivement combien de nœuds a le sous-arbre à partir de node (node compris).
+1sd3gne	Commence à 1 (le nœud lui-même) et ajoute count_nodes pour chaque enfant.
+1q9iig5	Pour une feuille, la boucle ne tourne pas et le total reste à 1 : c’est le cas de base.
+ycor6i	Où s’arrête la récursivité dans count_nodes ?
+8gamkz	Après exactement 10 appels
+hteu6l	À une feuille, parce qu’il n’y a pas d’enfants
+rkzek1	À la racine
+hepj7b	Sans cas de base, la récursivité ne s’arrêterait jamais.
+vbkk1w	Laquelle de ces structures est un arbre ?
+19hkbo8	Une liste de courses
+ykg34h	Un seul nombre
+1likcf5	Un groupe d’amis qui se connaissent tous
+iir4ck	Les dossiers et sous-dossiers de ton ordinateur
+1ow8c3i	Chaque dossier a exactement un dossier parent.
+96js23	Pourquoi la récursivité convient-elle si bien aux arbres ?
+uiwdd5	Chaque enfant est lui-même un arbre plus petit, donc la même fonction résout chaque sous-problème
+1bzk56w	Parce que les arbres sont infiniment grands
+ssd9sq	Les boucles ne marchent pas avec les dicts
+1o1xvzr	La récursivité est toujours plus rapide
+71i5i9	La forme des données donne sa forme au code.
+1p70vf1	Graphes et parcours en largeur
+1fitg42	Explorer des réseaux
+104asbx	Nœuds et arêtes
+7tkq1b	Un graphe est fait de nœuds et de liaisons entre eux, les arêtes. Contrairement à un arbre, il peut contenir des cycles. Les réseaux routiers, les réseaux sociaux et internet sont des graphes. On les stocke souvent sous forme de liste d’adjacence : nœud → liste des voisins.
+uu17kq	Parcours en largeur (BFS)
+1la285n	Le parcours en largeur explore un graphe couche par couche : d’abord tous les voisins directs, puis leurs voisins. Il utilise une file et un set visited pour ne visiter aucun nœud deux fois, même s’il y a des cycles.
+1qbcu1d	Qu’est-ce qui distingue un graphe d’un arbre ?
+1aystzh	Un graphe peut avoir des cycles et n’a pas besoin de racine
+1jxhlpx	Un graphe n’a pas d’arêtes
+9418no	Un graphe a au maximum 10 nœuds
+1dus0bl	Tout arbre est un graphe, mais pas l’inverse.
+12jz0ge	C est relié à A et à D.
+1osz2s8	À quoi sert le set visited dans le parcours en largeur ?
+1g2t06c	À économiser de la mémoire
+2ky224	C’est juste décoratif
+114837u	À ne pas visiter de nœuds deux fois et à ne pas tourner sans fin dans les cycles
+1pj901i	À trier les nœuds
+12v2e9n	Terra → Luna → Terra → … ne s’arrêterait sinon jamais.
+1perkhe	Écris reachable(graph, start) qui renvoie une liste triée de tous les nœuds atteignables depuis start (start compris).
+xejgry	visited = {start}, q = deque([start]) ; tant que q n’est pas vide : prendre un nœud, noter les voisins non visités et les ajouter à la file.
+na4xv8	D n’est pas atteignable depuis A parce que les arêtes ne vont que dans un sens.
+1sir463	Remets une étape du parcours en largeur dans l’ordre.
+1trnkq6	Prendre le nœud à l’avant de la file
+1wkth3z	Regarder ses voisins
+1jrvfi5	Marquer les voisins non visités comme visités
+1k3v9kc	Les ajouter à l’arrière de la file
+osobfg	Cela se répète jusqu’à ce que la file soit vide.
+t2jfhe	Pourquoi le parcours en largeur utilise-t-il une file et pas une pile ?
+1415uue	C’est un pur hasard
+18ga5ek	La file traite tous les nœuds proches avant les plus éloignés
+yvfgj0	Une pile ne peut pas stocker de texte
+58m47t	Les files sont toujours plus rapides
+wuhu50	Avec une pile, cela devient un parcours en profondeur, qui suit d’abord un chemin jusqu’au bout.
+169xxhl	Projet : planificateur d’itinéraire
+154e3u2	Plus courts chemins entre stations spatiales
+gi4dnf	Plus court chemin avec BFS
+1mohbwc	Comme le parcours en largeur avance couche par couche, il atteint chaque nœud d’abord par le plus court chemin, compté en sauts. Tu stockes la distance de chaque nœud : les voisins reçoivent distance + 1.
+1bo7hik	Chemins pondérés
+11qhqr0	Si les arêtes ont des longueurs différentes, comme des kilomètres ou des minutes, BFS ne suffit plus. On utilise alors l’algorithme de Dijkstra : il développe toujours le nœud ayant la plus petite distance totale jusque-là. Les GPS et les routeurs réseau fonctionnent ainsi.
+1b6frmq	# Terra → Mars: 5\n# Terra → Luna: 1, Luna → Mars: 2\n# plus court chemin vers Mars : via Luna, longueur 3
+17hbom0	Chaque saut ajoute 1.
+vavqqh	Écris shortest(graph, start, goal) qui renvoie le plus petit nombre de sauts de start à goal, ou -1 si goal n’est pas atteignable.
+rka13k	BFS comme avant, mais avec dist au lieu de visited. Si node == goal, renvoie dist[node]. Après la boucle : -1.
+me8a7v	Ici, dist a deux rôles : stocker la distance et indiquer « déjà visité ».
+4rhpyw	Pourquoi BFS trouve-t-il toujours le plus court chemin dans les graphes non pondérés ?
+zrbrfg	Il essaie des chemins au hasard
+5280d	Il trie d’abord les nœuds
+1vo7stj	Il visite tous les nœuds à distance 1 avant ceux à distance 2, et ainsi de suite
+1h0vjmx	La première visite est automatiquement la plus courte.
+1kxgsvc	Les arêtes ont des longueurs en minutes. Quel algorithme convient ?
+sv2s9v	Dijkstra
+1fqljec	Dijkstra tient compte de la longueur des arêtes.
+1he9x3i	Associe chaque problème à l’algorithme adapté.
+15g9m7j	trouver une valeur dans une liste triée
+jrh2z0	le moins de correspondances dans un réseau
+1gbyb7y	parcours en largeur
+5iwrn4	itinéraire le plus rapide en temps de trajet
+1qar5ov	trier une grande liste
+1b7woe6	tri fusion / sorted()
+ygumj1	Les algorithmes sont des outils : c’est le problème qui décide.
+4f5ak4	Pourquoi shortest renvoie-t-il -1 au lieu de lever une erreur quand il n’y a pas de chemin ?
+2r76wt	Python n’a pas d’erreurs
+a544sl	Pour que la boucle aille plus vite
+tmympo	« Non atteignable » est un résultat normal que l’appelant peut facilement vérifier
+1ipimtf	-1 est la distance jusqu’à Mars
+oagy73	Comme pour la recherche linéaire : -1 signifie « introuvable ».

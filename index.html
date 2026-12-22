@@ -776,6 +776,7 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 <script src="js2.js?v=2612221400"></script>
 <script src="sql2.js?v=2612221600"></script>
 <script src="git.js?v=2612222000"></script>
+<script src="algo.js?v=2612222200"></script>
 <script src="universe.js?v=2612220800"></script>
 <script src="planets.js?v=2612220800"></script>
 <script src="avatar.js?v=2612220800"></script>
@@ -952,7 +953,7 @@ const friendlyErr=err=>{const m=String(err||'').match(/\b([A-Z][a-zA-Z]*Error)\b
 /* ---------- Stufen & Vorwissen ---------- */
 const TIERS=window.TIERS,EXTRA=window.EXTRA;
 const tierOf=id=>{const i=TIERS.findIndex(x=>x.includes(id));if(i>=0)return i+1;const e=EXTRA.find(e=>e[0]===id);return e?e[2]:1};
-const KNOWN=()=>[...TIERS.flat().filter(id=>!['hw','digfund','git'].includes(id)).map(id=>[id,tr(byId(id).name)]),...EXTRA.map(e=>[e[0],e[1]])];
+const KNOWN=()=>[...TIERS.flat().filter(id=>!['hw','digfund','git','algo'].includes(id)).map(id=>[id,tr(byId(id).name)]),...EXTRA.map(e=>[e[0],e[1]])];
 const knownName=id=>C.find(c=>c.id===id)?tr(byId(id).name):(EXTRA.find(e=>e[0]===id)||[0,id])[1];
 const complete=id=>(S.done[id]||[]).length>=byId(id).L.length;
 const chDone=(c,ch)=>{const d=S.done[c.id]||[];return c.L.every((l,i)=>l.ch!==ch||d.includes(i))};

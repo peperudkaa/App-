@@ -29,6 +29,7 @@ const MAP={
  css:['web','web','web','web','web','web','web','web','web','web','web','web'],
  digfund:['machine','machine','machine','machine','text','machine','cond','cond','think','machine','cond','machine'],
  git:['tools','tools','tools','tools','tools','think','tools','tools','tools','errors','tools','tools'],
+ algo:['algo','algo','algo','algo','algo','algo','ds','ds','ds','ds','ds','algo'],
  cs:['vars','oop','adv'],scala:['vars','func','oop'],cpp:['vars','coll','machine']
 };
 /* Abstände der Wiederholung in Tagen je Gedächtnisstufe (Leitner-System) */

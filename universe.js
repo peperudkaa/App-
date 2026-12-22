@@ -82,8 +82,8 @@ const G=[
  pal:{c:['#3b3fb8','#22266e','#9fb0ff','#eef2ff','#6a5cff','#cfd8ff'],glow:'#8fa8ff'},style:'crystal',arms:3,tw:2.8,
  sys:[
   {n:['Algorithmen','Algorithms','Algoritmos','Algorithmes','Algoritmos','Algoritmi','Algoritmalar'],p:[
-   {id:'algo',n:['Algorithmen','Algorithms','Algoritmos','Algorithmes','Algoritmos','Algoritmi','Algoritmalar'],t:2,s:{b:0,a:2,size:'l',atmo:1,n:2}},
-   {id:'dstruct',n:['Datenstrukturen','Data structures','Estructuras de datos','Structures de données','Estruturas de dados','Strutture dati','Veri yapıları'],t:2,s:{b:4,a:3,size:'m',ring:'thin',n:6}},
+   {id:'algo',c:'algo',n:['Algorithmen','Algorithms','Algoritmos','Algorithmes','Algoritmos','Algoritmi','Algoritmalar'],t:2,s:{b:0,a:2,size:'l',atmo:1,n:2}},
+   {id:'dstruct',link:'algo',n:['Datenstrukturen','Data structures','Estructuras de datos','Structures de données','Estruturas de dados','Strutture dati','Veri yapıları'],t:2,s:{b:4,a:3,size:'m',ring:'thin',n:6}},
    {id:'complex',n:['Komplexität','Computational complexity','Complejidad computacional','Complexité','Complexidade computacional','Complessità computazionale','Hesaplama karmaşıklığı'],t:3,s:{b:1,a:2,size:'m',n:10,moon:1}},
    {id:'ct',n:['Computational Thinking','Computational thinking','Pensamiento computacional','Pensée informatique','Pensamento computacional','Pensiero computazionale','Bilgi işlemsel düşünme'],t:1,s:{b:4,a:5,size:'s',n:1}}]},
   {n:['Mathematik','Mathematics','Matemáticas','Mathématiques','Matemática','Matematica','Matematik'],p:[
