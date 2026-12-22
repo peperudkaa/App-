@@ -23,7 +23,7 @@ const SKILLS=[
  {id:'adv',r:6,x:2,need:['algo','oop','errors'],ic:'flag',n:['Fortgeschrittenes Programmieren','Advanced programming','Programación avanzada','Programmation avancée','Programação avançada','Programmazione avanzata','İleri programlama']}
 ];
 const MAP={
- py:['fund','vars','vars','vars','cond','cond','cond','cond','loops','loops','loops','loops','coll','coll','coll','algo','text','text','text','text','func','func','func','func','ds','ds','ds','adv','errors','oop','oop','algo'],
+ py:['fund','vars','vars','vars','cond','cond','cond','cond','loops','loops','loops','loops','coll','coll','coll','algo','text','text','text','text','func','func','func','func','ds','ds','ds','adv','errors','oop','oop','algo','tools','tools','tools','ds','data','data','data','data','func','func','algo','errors','oop','oop','oop','oop'],
  js:['vars','text','cond','loops','func','func','coll','coll','coll','web','web','adv'],ts:['vars','oop','adv'],java:['fund','oop','coll'],go:['vars','errors','adv'],rs:['vars','machine','cond'],
  c:['fund','machine','machine'],sql:['data','data','data','data','data','data','data','data','data','data','think','data'],hw:['machine','machine','machine','machine','fund','fund','machine','machine','machine','cond','think','think','think','think','tools','tools'],html:['web','web','web','web','data','web','web','web','web','web','web','web'],
  css:['web','web','web','web','web','web','web','web','web','web','web','web'],

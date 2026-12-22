@@ -46,6 +46,22 @@ def _facts(src):
         if isinstance(node,ast.Continue): f.add('continue')
         if isinstance(node,ast.Return): f.add('return')
         if isinstance(node,ast.Try) or t=='TryStar': f.add('try')
+        if isinstance(node,ast.Import):
+            for a in node.names: f.add('import:'+a.name.split('.')[0])
+        if isinstance(node,ast.ImportFrom) and node.module: f.add('import:'+node.module.split('.')[0])
+        if isinstance(node,(ast.With,ast.AsyncWith)): f.add('with')
+        if isinstance(node,ast.Lambda): f.add('lambda')
+        if isinstance(node,ast.Raise): f.add('raise')
+        if isinstance(node,ast.ClassDef):
+            for b in node.bases:
+                if isinstance(b,ast.Name): f.add('inherit:'+b.id)
+                elif isinstance(b,ast.Attribute): f.add('inherit:'+b.attr)
+        if isinstance(node,(ast.FunctionDef,ast.AsyncFunctionDef,ast.ClassDef)):
+            for d in node.decorator_list:
+                dn=d.func if isinstance(d,ast.Call) else d
+                if isinstance(dn,ast.Name): f.add('deco:'+dn.id)
+                elif isinstance(dn,ast.Attribute): f.add('deco:'+dn.attr)
+        if isinstance(node,ast.Call) and isinstance(node.func,ast.Name) and any(isinstance(p,(ast.FunctionDef,ast.AsyncFunctionDef)) and p.name==node.func.id for p in parents): f.add('recur:'+node.func.id)
         if isinstance(node,(ast.List,ast.ListComp)): f.add('list')
         if isinstance(node,(ast.Dict,ast.DictComp)): f.add('dict')
         if isinstance(node,(ast.Set,ast.SetComp)): f.add('set')
@@ -85,7 +101,7 @@ print('@@FACTS@@'+json.dumps(_facts(__SRC__)))
 `;
 function facts(src){return Notes.exec('py',PY.replace('__SRC__',JSON.stringify(src)),[]).then(r=>{const m=(r.out||'').match(/@@FACTS@@(.*)/);if(!m)return null;try{return JSON.parse(m[1])}catch(e){return null}}).catch(()=>null)}
 /* Einfache Textprüfung nur als Notlösung, falls die Strukturprüfung nicht laufen kann */
-const FALL={loop:/\b(for|while)\b/,for:/\bfor\b/,while:/\bwhile\b/,if:/\bif\b/,else:/\belse\b/,elif:/\belif\b/,and:/\band\b/,compare:/[<>]=?|==|!=/,in:/\bin\b/,break:/\bbreak\b/,return:/\breturn\b/,try:/\btry\b/,comp_if:/\[[^\]]*\bfor\b[^\]]*\bif\b/,revslice:/::-1|reversed\(/,list:/\[|list\(/,dict:/\{|dict\(/,set:/set\(|\{/};
+const FALL={loop:/\b(for|while)\b/,for:/\bfor\b/,while:/\bwhile\b/,if:/\bif\b/,else:/\belse\b/,elif:/\belif\b/,and:/\band\b/,compare:/[<>]=?|==|!=/,in:/\bin\b/,break:/\bbreak\b/,return:/\breturn\b/,try:/\btry\b/,comp_if:/\[[^\]]*\bfor\b[^\]]*\bif\b/,revslice:/::-1|reversed\(/,list:/\[|list\(/,dict:/\{|dict\(/,set:/set\(|\{/,with:/\bwith\b/,lambda:/\blambda\b/,raise:/\braise\b/};
 function has1(tok,F,src){
  if(tok.startsWith('!'))return !has1(tok.slice(1),F,src);
  if(F)return F.includes(tok);

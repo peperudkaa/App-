@@ -1,5 +1,5 @@
 # Führt viele Python-Schnipsel aus: stdin = JSON-Liste [{code, inputs}], stdout = JSON-Liste [{out, err}]
-import json,sys,io,builtins,contextlib,signal
+import json,sys,io,builtins,contextlib,signal,os,tempfile
 items=json.load(sys.stdin);res=[]
 class Need(Exception):pass
 class TO(Exception):pass
@@ -12,6 +12,7 @@ for it in items:
         if q: v=q.pop(0);buf.write(v+'\n');return v
         raise Need(p)
     old=builtins.input;builtins.input=inp;err=None
+    os.chdir(tempfile.mkdtemp())
     signal.alarm(3)
     try:
         with contextlib.redirect_stdout(buf):

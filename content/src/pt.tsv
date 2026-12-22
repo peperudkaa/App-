@@ -3261,3 +3261,360 @@ ayr3gj	Tabelas e alteração de dados
 1xvwc05	CREATE, INSERT, UPDATE, chaves
 4aem4z	Ferramentas pro
 1541zv	Subconsultas, design, segurança
+xdhx4g	O planeta inicial amigável · 12 capítulos
+552ye8	import e math
+1lv1ot6	Carregar módulos
+5h1893	Python traz muitas ferramentas prontas, organizadas em módulos. Com import você carrega um módulo e acessa o conteúdo com um ponto: math.sqrt(). Com from … import você traz partes específicas direto.
+1ns5nat	Constantes e arredondamento
+14gulfa	math.pi é o número pi. round(x, 2) arredonda para duas casas decimais; já vem embutido e não precisa de import. math.ceil sempre arredonda para cima.
+l4mdcs	sqrt sempre devolve um número decimal.
+wmypb3	ceil arredonda para cima, floor para baixo.
+xy196f	Traga só sqrt do módulo math.
+1jnxydb	from módulo import nome.
+1t396ut	Calcule a área de um círculo com radius = 3 (π · r²) e mostre arredondada para 2 casas.
+qpxppc	math.pi * radius ** 2, depois round(…, 2).
+1wn93b8	Com math.pi em vez de 3.14 o resultado fica mais preciso.
+6h6lff	Por que é preciso importar math, mas não print?
+1lrkmjt	math é pago
+n81n9d	print é um módulo
+1knmnbp	import deixa o código mais rápido
+1m70h55	print já vem embutido; math é um módulo que você carrega quando precisa
+1yet9x	Assim o Python fica leve: as ferramentas só são carregadas quando você precisa.
+1fqpud7	Gerador aleatório
+1lz7211	Acaso nos programas
+jjuo30	O módulo random gera valores aleatórios. random.randint(1, 6) devolve um número inteiro de 1 a 6, incluindo os dois limites. random.choice(lista) escolhe um elemento.
+1fqyu4m	Embaralhar e sementes
+kmy73p	random.shuffle(lista) embaralha uma lista no lugar. O acaso no computador é calculado: com random.seed(42) toda execução gera a mesma sequência. Isso ajuda nos testes.
+1l8spcv	Quais valores random.randint(1, 3) pode devolver?
+56jsa2	1, 2 ou 3
+1fk4lob	1 ou 2
+ekgnik	0, 1, 2 ou 3
+1c30seh	qualquer decimal entre 1 e 3
+1gio8ss	No randint os dois limites contam.
+zxb70x	choice sempre escolhe um elemento da lista.
+1hgn57v	Embaralhar só muda a ordem, não os valores.
+rfsvgm	Escreva wuerfel(), que devolve um número aleatório de 1 a 6.
+1083d3u	return random.randint(1, 6)
+1al16gp	O teste rola 300 vezes e espera todas as seis faces.
+1vj255p	Por que muitas vezes se usa random.seed(…) nos testes?
+17tod8z	Assim toda execução dá os mesmos valores “aleatórios” e os erros podem ser repetidos
+1i6tm7g	Sem seed não existe acaso
+a99rr6	seed deixa o acaso mais justo
+195peea	seed acelera o programa
+1e6yqgz	Um erro que você consegue repetir é um erro que você consegue corrigir.
+1wwafsd	Data estelar
+141s2ay	Datas e horas
+1fe0jzy	Datas como objetos
+15bg69t	O módulo datetime tem date para dias do calendário. date(2026, 12, 24) é a véspera de Natal de 2026. Subtraindo duas datas, você obtém um timedelta; .days diz quantos dias há entre elas.
+qc9uuz	Calcular com dias
+13qujpc	Com timedelta(days=…) você avança ou volta no tempo. Python conhece a duração dos meses e os anos bissextos, então você nunca precisa contar. .isoformat() escreve uma data como AAAA-MM-DD.
+l10sgt	De 25 de dezembro a 1º de janeiro são 7 dias.
+7nayk3	2028 é um ano bissexto, e o Python sabe disso.
+dybslt	.year, .month e .day leem partes da data.
+ci1b8t	Quantos dias há entre 1º de janeiro e 1º de março de 2026? Mostre o número.
+1abr2fo	(date(2026, 3, 1) - date(2026, 1, 1)).days
+yrs25u	31 dias de janeiro mais 28 de fevereiro.
+1nuza63	Por que calcular com datetime em vez de usar seus próprios números para dia e mês?
+1ul6mpd	Só datetime consegue mostrar resultados
+7syg5d	A duração dos meses e os anos bissextos já estão embutidos corretamente
+1te8lb7	Seus próprios números são proibidos
+wjughm	datetime é mais rápido de digitar
+64frqb	Fazer contas com datas por conta própria é uma fonte clássica de erros.
+1gpwnk7	Explorar a biblioteca
+gtnyps	collections, módulos e pip
+1a2u9mr	Counter: contar sem laço
+14lxzau	collections.Counter conta quantas vezes cada elemento aparece. most_common(1) devolve a entrada mais frequente como uma lista com um par (valor, quantidade).
+r4rcxz	Seus próprios módulos e pip
+iwcgd2	Todo arquivo .py é um módulo: werkzeuge.py vira import werkzeuge. Bibliotecas de outras pessoas são instaladas no seu computador com pip install nome. No navegador do Orbitcode você só tem a biblioteca padrão embutida.
+1r060v3	“banana” tem três letras a.
+18hjp8	Como você importa seu próprio arquivo rechner.py?
+1yzv4oj	Sem .py: o nome do módulo é o nome do arquivo sem extensão.
+8crx3r	Relacione cada módulo à sua tarefa.
+lf6zbm	raízes, π, arredondamento
+5i1q8s	valores aleatórios
+137wzyp	datas e horas
+1mcizev	contadores e coleções especiais
+1ju0vej	Antes de construir algo sozinho, veja se já existe um módulo.
+122pwnh	Use Counter para achar a palavra mais frequente em woerter e mostre só a palavra.
+99bl5g	most_common(1) devolve [(palavra, quantidade)]. [0][0] pega a palavra.
+1s573vb	Primeiro tire o par da lista, depois a palavra do par.
+1rvn6xe	Por que vale a pena olhar a biblioteca padrão antes de programar algo sozinho?
+u79s7j	Módulos só funcionam no navegador
+si1cjg	A biblioteca padrão é paga
+o9p6dy	Módulos prontos são testados, curtos e evitam seus próprios erros
+1bptnu3	Seu próprio código é proibido em Python
+1aynlkr	Bons programadores conhecem suas ferramentas.
+11m2rhr	Salvar o diário de bordo
+1fbczzi	open, write, read e with
+see8lc	Abrir arquivos
+euxu1n	open(nome, "w") abre um arquivo para escrever (e o esvazia), "r" para ler. O bloco with fecha o arquivo automaticamente no fim, mesmo se houver um erro. write escreve texto; as quebras de linha você mesmo precisa escrever (veja o exemplo).
+15g66fi	Onde ficam os arquivos?
+14d6jw8	No seu computador, os arquivos vão para a pasta do programa. No Orbitcode, Python roda no navegador: lá os arquivos só existem na memória enquanto a página está aberta. Para praticar, é mais que suficiente.
+1md38mz	"w" esvazia o arquivo antes de escrever.
+yo9h7n	Abra o arquivo para leitura.
+1d8vv0	r = read = ler.
+1m8ny8q	O que o bloco with faz?
+gcbab0	Repete o código
+mc3iwg	Fecha o arquivo automaticamente no fim
+1awjqkv	Apaga o arquivo
+13yudtl	Deixa o arquivo invisível
+13aa0v9	Esquecer arquivos abertos é um erro clássico; with evita isso.
+4k7mk3	Escreva “Mars” e “Venus” em duas linhas em ziele.txt, leia de novo e mostre o conteúdo.
+8vs0e5	Chame datei.write(…) duas vezes com uma quebra de linha no fim, depois use um segundo bloco with para ler.
+1sm2src	Escrever e ler em dois blocos with separados.
+1y2o3p7	Por que é melhor abrir arquivos com with?
+ala8yf	Sem with não dá para ler
+1fflaw1	with deixa os arquivos menores
+1yxrhsr	with é só decoração
+6nm4ft	O arquivo é fechado com certeza, mesmo depois de um erro
+1qlf4rj	Arquivos que não são fechados podem perder dados.
+u25yny	Linha por linha
+18rjdah	Ler linhas, acrescentar com "a"
+1fej20y	Percorrer linhas
+nruyxs	Você pode percorrer um arquivo aberto direto com for: cada volta dá uma linha, com a quebra de linha no fim. strip() a remove.
+fvrpkg	Acrescentar em vez de sobrescrever
+vej3qh	Com "a" (append) você escreve no fim de um arquivo sem apagar o conteúdo antigo. É ideal para diários de bordo. readlines() devolve todas as linhas como lista.
+1sc25qm	Três linhas, três itens na lista.
+x004qe	"a" acrescenta em vez de sobrescrever.
+1wriyax	Por que o strip() está aqui?
+mv3gw	Senão o arquivo é apagado
+130jrna	strip() lê o arquivo
+ukrak0	Toda linha termina com uma quebra de linha que você quer remover
+i78w4z	strip() ordena as linhas
+1d96c40	Sem strip() aparecem linhas em branco duplicadas na saída.
+1vw5i2f	punkte.txt tem um número por linha. Leia todas as linhas e mostre a soma.
+13qlkr1	for zeile in datei: summe += int(zeile)
+13r3nfp	int() ignora a quebra de linha no fim.
+qmrkvl	Por que abrir um diário de bordo com "a" e não com "w"?
+18gxgmi	"w" apagaria todas as entradas antigas
+16gvmm3	"a" é mais rápido
+yogk2f	"w" não consegue escrever texto
+hnvv0u	append = acrescentar no fim.
+1j7ngh9	Dados em tabela
+1e6hbyg	Arquivos CSV com csv
+8zm1lm	O que é CSV?
+1e1ejf7	CSV é uma tabela em forma de texto: uma linha por registro, valores separados por vírgulas. A primeira linha costuma nomear as colunas. Quase toda planilha consegue abrir e salvar CSV.
+xyub1o	csv.DictReader
+1dr8y76	csv.DictReader lê cada linha como um dicionário, com os nomes das colunas como chaves. Todos os valores chegam como texto; números você converte com int().
+sgnif1	Quantos registros há neste arquivo CSV (sem o cabeçalho)?
+1ywzfnr	A primeira linha só tem os nomes das colunas.
+y6rsvo	zeilen[0] é Eis, zeilen[1] é Erz.
+igddk8	Que tipo tem zeile["alter"] ao ler com csv?
+wz7t3z	CSV é texto; a conversão é com você.
+18dsjkg	Leia lager.csv com csv.DictReader e mostre a quantidade total de todas as mercadorias.
+4skbs5	for zeile in csv.DictReader(datei): summe += int(zeile["menge"])
+oi25eq	4 + 7 + 9 = 20.
+k8a92g	Por que usar o módulo csv em vez de só split(",")?
+1ts8qcp	split não lê arquivos
+v5ei6c	csv lida com casos especiais, como vírgulas dentro de aspas
+13c0ton	split só existe para listas
+it865u	csv é mais curto de escrever
+1q3zfol	"Berlin, DE" viraria dois valores com split(",").
+1sqlbqy	Formato de dados JSON
+1alcr4p	json.dumps, json.loads, salvar
+1tnamqx	Dicts como texto
+l458cd	JSON é um formato de texto muito parecido com listas e dicionários. json.dumps transforma dados do Python em texto, json.loads transforma o texto de volta em dados do Python. É assim que programas trocam dados, inclusive com sites.
+khulpf	Salvar um progresso de jogo
+h70wcr	json.dump(dados, arquivo) grava direto num arquivo, json.load(arquivo) lê de volta. Assim um progresso de jogo ou uma configuração continua lá entre duas execuções do programa.
+1iz2eoz	JSON escreve true e null em minúsculas.
+1urtcpb	O texto vira um dicionário de verdade com uma lista.
+1w2f132	dados do Python → texto
+1f8y952	texto → dados do Python
+1j2zddc	gravar dados num arquivo
+12ua7aw	ler dados de um arquivo
+1t3nyrp	O s quer dizer string: dumps/loads trabalham com texto.
+m8snn7	Salve o dicionário spielstand com json.dump em spielstand.json, leia de novo e mostre punkte.
+iyugn9	json.dump(spielstand, datei) no primeiro bloco with, json.load(datei) no segundo.
+1xxmtag	O que você salva volta exatamente igual.
+mkuw56	Por que salvar dados como JSON em vez de escrevê-los com print num arquivo de texto?
+3r5c4a	Arquivos de texto são proibidos
+13wy0s2	print não consegue escrever números
+16dhpar	JSON pode ser lido de volta exatamente sem código próprio, até por outras linguagens
+1xe21y2	Um formato fixo poupa você de escrever código para interpretar o texto.
+194nrei	Parâmetros flexíveis
+3yxngr	Palavras-chave, *args, **kwargs
+m1g5y2	Argumentos com nome
+2zgl3z	Ao chamar, você pode passar argumentos pelo nome: starte(ziel="Mars", stufe=3). Aí a ordem não importa e a chamada se lê como uma frase.
+pi8qrf	Qualquer número de argumentos
+1k8ds5q	*args junta todos os argumentos posicionais restantes numa tupla, **kwargs todos os nomeados num dicionário. Assim uma função pode ser chamada com 1, 2 ou 10 valores.
+1o7n0c8	werte é uma tupla com três elementos.
+1a2k7hk	**daten é um dict; sorted devolve as chaves em ordem alfabética.
+lli7mt	Com nomes a ordem não importa: a = 10, b = 4.
+1qa76kt	Escreva maximum(*zahlen), que devolve o maior número recebido, sem usar max().
+lkqe0l	Comece com zahlen[0] e compare num laço.
+17q7pfi	Começar com zahlen[0] funciona também com números negativos.
+1uraia4	Por que starte(ziel="Mars", stufe=3) muitas vezes é melhor que starte("Mars", 3)?
+1p7xw8x	É mais rápido
+e8qtd0	Sem nomes dá erro
+z3xkzn	Nomes economizam memória
+nxsow9	Você vê na hora qual valor significa o quê
+1l5h0y2	Código legível é mais fácil de mudar.
+9fail0	Funções curtas
+109ayns	lambda, sorted com key, map e filter
+z8s2y2	lambda
+178ogj	lambda cria uma função pequena em uma linha: lambda x: x * 2. Ela não tem nome e devolve automaticamente a expressão depois dos dois-pontos. Usa-se onde uma função só é necessária rapidinho.
+1yu02ij	Ordenar por uma regra
+1ovmbwg	sorted(lista, key=…) ordena pelo valor que a função key devolve. key=len ordena palavras pelo tamanho, key=lambda p: p[1] ordena pares pelo segundo valor. reverse=True inverte a ordem.
+1if3fjs	Ordenado pelo tamanho: 2, 4 e 5 caracteres.
+1xuswhb	lambda devolve n * n.
+11n21ra	filter mantém aquilo para o qual a função devolve True.
+hdgxym	Ordene planeten pelo número de luas, do maior para o menor, e mostre só os nomes como lista.
+r5muy5	sorted(planeten, key=lambda p: p[1], reverse=True), depois junte os nomes.
+qaexwy	key diz por qual valor ordenar, reverse=True inverte.
+9hgewv	Quando lambda é a escolha certa e quando é def?
+16etmaj	lambda para regras curtas de uso único como key=…, def para tudo que tem nome ou várias linhas
+fpuacz	lambda é sempre melhor
+eqqexo	def não funciona com sorted
+1yzq6rx	lambda pode ter várias linhas
+1uwch25	Se você atribui uma lambda a uma variável, def costuma ser mais legível.
+uqndvr	Recursão
+szt747	Funções que chamam a si mesmas
+qt67i4	Chamar a si mesma
+1ag78mc	Uma função recursiva chama a si mesma com uma tarefa menor. O importante é o caso base: sem ele, ela se chama sem parar até o Python parar com um RecursionError.
+85sk0j	Devolver um resultado
+adetre	O fatorial 4! é 4 · 3 · 2 · 1. De forma recursiva: fakultaet(n) = n · fakultaet(n − 1), e fakultaet(1) = 1. Cada chamada espera o resultado da próxima.
+1xvw53t	4 + 3 + 2 + 1 + 0 = 10.
+1mx9ir6	O que falta nesta função?
+qbsit6	Um laço
+16644qn	Nada, está correta
+1toz9c9	Um caso base que encerre a recursão
+jm88y4	Um return no início
+g91pzi	Sem caso base ela termina num RecursionError.
+1bovh6j	Em que ordem as chamadas de fakultaet(3) terminam?
+lkmyr8	fakultaet(1) devolve 1
+1bk9549	fakultaet(2) devolve 2 · 1 = 2
+1jcloja	fakultaet(3) devolve 3 · 2 = 6
+lz8yv0	A chamada mais interna termina primeiro.
+1aq515r	Escreva potenz(basis, exponent) de forma recursiva: basis elevado a exponent, com potenz(b, 0) = 1. Sem laço e sem **.
+1p2iaed	Caso base exponent == 0; senão basis * potenz(basis, exponent - 1).
+l8acnq	Cada chamada diminui o expoente em 1.
+18n9r3k	Por que toda recursão precisa de um caso base?
+1112b98	O Python exige exatamente um if
+kzh2sa	Senão ela se chama para sempre e o Python para com um erro
+1xcg2gi	Senão ela é rápida demais
+1r08u3a	Para parecer um laço
+w0g2ns	O caso base é o fim da corrente.
+30sdxx	Seus próprios erros
+qpmwnf	raise, else e finally
+1bidemj	Lançar erros
+1fe2luw	Com raise sua função avisa ela mesma de um erro quando algo está errado, por exemplo raise ValueError("…"). Quem chama a função pode capturá-lo com try/except.
+jagl2y	else e finally
+1ftdc3c	Depois de try/except, else só roda se não houve erro. finally roda sempre, mesmo depois de um erro; é ali que se faz a limpeza, como fechar uma conexão.
+cxh62u	except captura o erro, finally roda sempre.
+1agujl3	Não houve erro, então else roda.
+1qyie4e	Avise de um erro se alter for negativo.
+17h74y	Em Python se diz raise, não throw.
+m04l5c	Escreva setze_tempo(t): devolve t se 0 ≤ t ≤ 10; senão raise ValueError.
+1k0npe	if t < 0 or t > 10: raise ValueError("…")
+1a3w50e	Os limites 0 e 10 são permitidos.
+1imqeqe	Por que raise é melhor do que devolver None em silêncio para valores errados?
+qg919g	raise deixa o programa mais rápido
+8ubk6h	raise apaga os valores errados
+1sfgdwl	O erro aparece na hora, em vez de causar problemas depois em outro lugar
+wrmpa7	None é proibido em Python
+1bzpz48	Falhar fazendo barulho é melhor do que calcular errado em silêncio.
+15sp40b	Herança
+xfwfx5	Subclasses e super()
+13ibyik	Estender uma classe
+v6wl5w	class Frachter(Schiff): significa que Frachter herda tudo de Schiff: atributos e métodos. A subclasse só acrescenta o que é novo ou troca um método pela sua própria versão.
+1rfe0br	super()
+1n60lxf	Com super().__init__(…) a subclasse chama o construtor da classe-mãe e depois acrescenta seus próprios atributos. Assim você não escreve nada duas vezes.
+1qe50sh	Roboter troca laut pela sua própria versão.
+1jrf0v2	O que significa class Jaeger(Schiff):?
+1ecx0xz	Jaeger herda tudo de Schiff
+her3yi	Schiff herda de Jaeger
+zkhfwm	Jaeger é uma função
+w1xco9	Schiff é apagado
+e6y8as	A classe-mãe fica entre parênteses.
+sdfjt7	super().__init__() define x, depois y é acrescentado.
+yo6xxo	Escreva a classe Frachter, que herda de Schiff e também guarda ladung. Use super().
+bjaol3	super().__init__(name), depois self.ladung = ladung.
+f1tkcg	O nome é definido por Schiff, a carga por Frachter.
+3zbb3n	Para que serve a herança?
+1d85bp8	Para deixar os programas mais longos
+euvbbu	Sem herança não existem objetos
+1lb9vhm	Herança deixa o código mais rápido
+1aa4597	O que é comum fica uma vez na classe-mãe; as subclasses só acrescentam as diferenças
+1s821zo	Uma mudança em Schiff vale então para todos os tipos de nave.
+1d3k41m	Métodos mágicos
+1l5vhnp	__str__, __len__, __eq__
+108rl5g	Saída bonita com __str__
+1gf0i5x	Métodos com dois sublinhados são “mágicos”: o Python os chama sozinho. __str__ decide o que print(objeto) mostra. Sem ele, você só vê algo como <__main__.Planet object at 0x…>.
+1xwvfkx	len e ==
+spnd63	__len__ faz len(objeto) funcionar, __eq__ decide quando dois objetos são iguais com ==. Sem __eq__, dois objetos só são iguais se forem o mesmo objeto.
+16rklfz	print chama __str__ automaticamente.
+1jyp5nc	Sem __eq__, == só verifica se é o mesmo objeto.
+ecxiz5	Relacione quando o Python chama cada método.
+1m06sqh	ao criar
+15izy6x	com print() e str()
+1sy60b0	com len()
+12hksny	com ==
+51rfy2	Você nunca os chama diretamente; o Python faz isso.
+rgqjo3	Acrescente a Mission __str__ (saída “Mission: ZIEL”) e __len__ (número de tripulantes).
+16j07my	def __str__(self): return f"Mission: {self.ziel}"
+1bt1tqc	Os dois métodos precisam devolver algo, não mostrar.
+16ozfz9	Por que quase sempre vale a pena ter __str__?
+ypmzc7	Ao mostrar e depurar, você vê na hora valores legíveis
+1dnjdc2	Sem __str__ não dá para criar objetos
+1rv6gms	__str__ deixa os objetos mais rápidos
+1aecjv7	Senão o print não funciona de jeito nenhum
+ax6f3t	“Mars (2 Monde)” diz mais que um endereço de memória.
+1rnrnlz	Classes de dados e encapsulamento
+10qqd8a	@dataclass, _privado, @property
+1gq4qvd	@dataclass
+kdm1cr	@dataclass escreve __init__, __str__ (mais exatamente __repr__) e __eq__ por você. Você só lista os campos com o tipo. Ideal para classes que carregam principalmente dados.
+1axda4v	Dentro e fora
+15oa3md	Um sublinhado como em self._fuellstand diz: “Por favor, não mude de fora.” Com @property você deixa um valor legível de fora, sem que alguém possa sobrescrevê-lo diretamente. Isso se chama encapsulamento.
+q3bosn	menge tem o valor padrão 1.
+urt4zf	@dataclass escreve __eq__ por você, então os valores é que contam.
+fxvutv	O que significa o sublinhado em self._fuellstand?
+tnyk9d	A variável foi apagada
+v4uwnd	Um erro de sintaxe
+15txrbc	A variável é um número
+ozkfd8	Um combinado: usar só dentro da classe
+9ys5mo	O Python não proíbe, mas todo mundo entende o sinal.
+mx3ajj	Escreva uma classe de dados Crewmitglied com name (str) e alter (int). Crie Ada, 36 e mostre.
+1w19dp8	@dataclass acima de class Crewmitglied:, com name: str e alter: int dentro.
+182pr9v	Não precisa de __init__, @dataclass cuida disso.
+1dazrkr	Por que proteger valores como o nível do tanque com um método em vez de deixá-los livres para mudar?
+j2meob	Atributos não podem ser números
+1o8vytt	O método pode impor regras, como no máximo 100 litros
+1aa7mue	Senão o Python trava
+5r4u6l	Métodos economizam memória
+1kscy07	Assim ninguém cria um estado inválido sem querer.
+1hiowpa	Projeto final
+1jtjec7	Projeto: gerenciador de carga
+tbn20p	O projeto
+1nh4v34	Você constrói um pequeno gerenciador de carga: uma classe Lager com métodos para guardar e retirar mercadorias, que avisa de erros com raise e salva seu estado como JSON. Tudo o que você aprendeu nos últimos quatro capítulos se junta aqui.
+6cy3y5	Primeiro os dados (um dicionário ware → menge), depois um método após o outro. Faça um teste depois de cada método. Programas grandes nascem exatamente assim: em passos pequenos e testados.
+1lsdq7t	Qual estrutura de dados combina com “mercadoria → quantidade”?
+sojj5e	Uma tupla
+njbhig	Um dicionário
+1g01pnw	Uma lista
+dzx57y	Com o nome da mercadoria como chave você acha a quantidade na hora.
+ku6p86	Coloque as etapas do projeto numa ordem que faça sentido.
+upyzii	Definir os dados: self.waren = {}
+1gey8h0	Escrever e testar einlagern
+1ktspb2	entnehmen com raise quando não houver o suficiente
+kkrhiw	Salvar o estado como JSON
+a1iz3p	Comece pequeno e teste depois de cada passo.
+1o3vwev	Construa a classe Lager: einlagern(ware, menge) soma, entnehmen(ware, menge) subtrai e lança ValueError se não houver o suficiente, bestand(ware) devolve a quantidade (0 se for desconhecida).
+zthruu	self.waren.get(ware, 0) devolve 0 para mercadorias desconhecidas.
+qj8geh	O teste também verifica que nada foi subtraído depois de um erro.
+1hmqnea	Bônus: salve lager.waren com json em lager.json, leia o arquivo de novo e mostre o dicionário.
+fnj2bl	json.dump(waren, datei), depois json.load(datei).
+19pm2tv	Assim o estoque sobrevive ao fim do programa.
+lhjesm	Por que testar depois de cada método novo e não só no fim?
+s4vi87	Testar no fim é proibido
+xu6dxo	Senão o código é apagado
+1rpx7aj	Aí o erro com certeza está no pedaço de código novo e pequeno
+bwhchu	O Python exige isso
+1ogqqu3	Passos pequenos facilitam achar erros.
+1suhcsj	Módulos e ferramentas
+1h7p71o	import, math, random, datetime
+1t9ednq	Arquivos e dados
+797de1	Ler e gravar arquivos, CSV, JSON
+gqtf	Funções para profissionais
+1h3ywbz	*args, lambda, recursão, raise
+11tjycv	Objetos a fundo
+ueaggx	Herança, métodos mágicos, projeto

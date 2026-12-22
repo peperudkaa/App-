@@ -1,4 +1,5 @@
-import json,sys,io,builtins,contextlib,signal
+import json,sys,io,builtins,contextlib,signal,os,tempfile
+os.chdir(tempfile.mkdtemp())
 d=json.load(sys.stdin);q=list(d['inputs'])
 class Buf(io.StringIO):
     def write(self,x):

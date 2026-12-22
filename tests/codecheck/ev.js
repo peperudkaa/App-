@@ -4,6 +4,7 @@ const win={COURSES:[{id:'py'}]};
 const exec=(lang,code,inputs)=>Promise.resolve(JSON.parse(cp.spawnSync('python3',['-I',__dirname+'/runner.py'],{input:JSON.stringify({code,inputs}),encoding:'utf8'}).stdout));
 win.Notes={exec};
 vm.runInNewContext(fs.readFileSync(require('path').join(__dirname,'../../')+'python.js','utf8'),{window:win});
+vm.runInNewContext(fs.readFileSync(require('path').join(__dirname,'../../')+'py2.js','utf8'),{window:win});
 vm.runInNewContext(fs.readFileSync(require('path').join(__dirname,'../../')+'codecheck.js','utf8'),{window:win,Notes:win.Notes,JSON,String,Promise,RegExp,Array,parseFloat});
 const CC=win.CodeCheck,py=win.COURSES[0];
 async function verdict(Q,code){

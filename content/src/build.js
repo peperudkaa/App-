@@ -6,7 +6,7 @@ const words=JSON.parse(cp.execSync(`python3 -I -c "import json,runpy;d=runpy.run
 const src=f=>fs.readFileSync(ROOT+f,'utf8');
 function ctx(packs){
  const win={};const c={window:win,JSON,Math,Object,Array,RegExp,String,Set,Promise};
- vm.runInNewContext(src('courses.js')+src('python.js')+src('launchpad.js')+src('digital.js')+src('css.js')+src('checks.js')+src('html.js')+src('js2.js')+src('sql2.js')+src('game.js').replace(/^[\s\S]*?const DUEL=/m,'window.GAME={DUEL:').replace(/;\s*\nconst BOTS[\s\S]*$/,'};'),c);
+ vm.runInNewContext(src('courses.js')+src('python.js')+src('py2.js')+src('launchpad.js')+src('digital.js')+src('css.js')+src('checks.js')+src('html.js')+src('js2.js')+src('sql2.js')+src('game.js').replace(/^[\s\S]*?const DUEL=/m,'window.GAME={DUEL:').replace(/;\s*\nconst BOTS[\s\S]*$/,'};'),c);
  win.CT=packs;vm.runInNewContext(src('content/l10n.js'),c);return win;
 }
 const run=items=>JSON.parse(cp.spawnSync('python3',['-I',__dirname+'/batchrun.py'],{input:JSON.stringify(items),encoding:'utf8',maxBuffer:1<<28}).stdout);
@@ -34,7 +34,7 @@ function check(lang,P,autofix){
    if(q.k==='w'){add({t:'w',id,path:`py/${li}/Q/${qi}/out`,deOut:q.out,out:lq.out,need:lq.need,sol:lq.sol},lq.sol+(lq.test?'\n\n'+lq.test:''),lq.inputs);add({t:'de',id},q.sol+(q.test?'\n\n'+q.test:''),q.inputs)}
    else if(q.k==='t'){add({t:'t',id,path:`py/${li}/Q/${qi}/a`,deA:q.a,a:lq.a},lq.code,lq.inputs)}
    else if(q.k==='c'&&q.code&&/print/.test(q.code)){add({t:'cde',id},q.code);add({t:'c',id,deO:q.o[q.a],o:lq.o[q.a]},lq.code)}
-   else if(q.k==='o'){const pool=[...lq.t];const okO=lq.a.split(' ').every(w=>{const i=pool.indexOf(w);if(i<0)return false;pool.splice(i,1);return true});if(!okO)meta.push({t:'obad',id,a:lq.a,tok:lq.t})}
+   else if(q.k==='o'&&lq.t){const pool=[...lq.t];const okO=lq.a.split(' ').every(w=>{const i=pool.indexOf(w);if(i<0)return false;pool.splice(i,1);return true});if(!okO)meta.push({t:'obad',id,a:lq.a,tok:lq.t})}
   })});
  const res=run(jobs);const probs=[],fix={};let deRes={};
  meta.forEach((m,i)=>{if(m.t==='de')deRes[m.id]=res[jobs.indexOf?i:i]});
@@ -49,7 +49,7 @@ function check(lang,P,autofix){
    if(m.t==='w')for(const n of(m.need||[]))for(const tok of n.split(/[|+]/)){const mm=tok.match(/^(var|use|func|class|call2?):(.+)$/);if(mm&&!new RegExp('\\b'+mm[2]+'\\b','u').test(m.sol)&&!n.includes('|'))probs.push(`${m.id} need ${tok} fehlt in Lösung`)}
   }
   if(m.t==='t'){const acc=[].concat(m.a).map(normT);if(r.err||!acc.includes(normT(r.out))){if(autofix&&!r.err&&typeof m.deA==='string'){fix[m.path]=norm(r.out)}else probs.push(`${m.id} Tipp-Antwort: ${JSON.stringify(r.out)} statt ${JSON.stringify(m.a)}`)}}
-  if(m.t==='c'){const d=DEO[m.id];const dok=d&&!d.err&&normT(d.out)===normT(typeof m.deO==='string'?m.deO:'');if(dok&&(r.err||normT(r.out)!==normT(m.o)))probs.push(`${m.id} Auswahl: Code gibt ${JSON.stringify(r.out)} aus, richtige Option ist ${JSON.stringify(m.o)}`)}
+  if(m.t==='c'){const d=DEO[m.id];const dok=typeof m.deO==='string'&&d&&!d.err&&normT(d.out)===normT(typeof m.deO==='string'?m.deO:'');if(dok&&(r.err||normT(r.out)!==normT(m.o)))probs.push(`${m.id} Auswahl: Code gibt ${JSON.stringify(r.out)} aus, richtige Option ist ${JSON.stringify(m.o)}`)}
  });
  return{probs,fix,lo};
 }

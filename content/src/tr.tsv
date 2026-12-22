@@ -3261,3 +3261,360 @@ ayr3gj	Tablolar ve veri değiştirme
 1xvwc05	CREATE, INSERT, UPDATE, anahtarlar
 4aem4z	Profesyonel araçlar
 1541zv	Alt sorgular, tasarım, güvenlik
+xdhx4g	Dost canlısı başlangıç gezegeni · 12 bölüm
+552ye8	import ve math
+1lv1ot6	Modül yüklemek
+5h1893	Python, modüllere ayrılmış birçok hazır araçla gelir. import ile bir modülü yüklersin ve içeriğine nokta ile ulaşırsın: math.sqrt(). from … import ile tek tek parçaları doğrudan alırsın.
+1ns5nat	Sabitler ve yuvarlama
+14gulfa	math.pi pi sayısıdır. round(x, 2) iki ondalık basamağa yuvarlar; yerleşiktir ve import gerektirmez. math.ceil her zaman yukarı yuvarlar.
+l4mdcs	sqrt her zaman ondalıklı sayı döndürür.
+wmypb3	ceil yukarı, floor aşağı yuvarlar.
+xy196f	math modülünden sadece sqrt’yi al.
+1jnxydb	from modül import ad.
+1t396ut	radius = 3 olan bir dairenin alanını (π · r²) hesapla ve 2 basamağa yuvarlayarak yazdır.
+qpxppc	math.pi * radius ** 2, sonra round(…, 2).
+1wn93b8	3.14 yerine math.pi ile sonuç daha hassas olur.
+6h6lff	Neden math’i içe aktarmak gerekir de print’i gerekmez?
+1lrkmjt	math ücretlidir
+n81n9d	print bir modüldür
+1knmnbp	import kodu hızlandırır
+1m70h55	print yerleşiktir; math ise gerektiğinde yüklenen bir modüldür
+1yet9x	Böylece Python hafif kalır: araçlar ancak ihtiyacın olduğunda yüklenir.
+1fqpud7	Rastgele sayı üreteci
+1lz7211	Programlarda rastlantı
+jjuo30	random modülü rastgele değerler üretir. random.randint(1, 6) 1 ile 6 arasında, iki sınır da dahil bir tam sayı döndürür. random.choice(liste) bir öğe seçer.
+1fqyu4m	Karıştırma ve tohumlar
+kmy73p	random.shuffle(liste) bir listeyi yerinde karıştırır. Bilgisayardaki rastlantı hesaplanır: random.seed(42) ile her çalıştırmada aynı dizi çıkar. Bu, test ederken işe yarar.
+1l8spcv	random.randint(1, 3) hangi değerleri döndürebilir?
+56jsa2	1, 2 veya 3
+1fk4lob	1 veya 2
+ekgnik	0, 1, 2 veya 3
+1c30seh	1 ile 3 arasındaki her ondalıklı sayı
+1gio8ss	randint’te iki sınır da dahildir.
+zxb70x	choice her zaman listeden bir öğe seçer.
+1hgn57v	Karıştırmak yalnızca sırayı değiştirir, değerleri değil.
+rfsvgm	1 ile 6 arasında rastgele bir sayı döndüren wuerfel() fonksiyonunu yaz.
+1083d3u	return random.randint(1, 6)
+1al16gp	Test 300 kez zar atar ve altı yüzün hepsini bekler.
+1vj255p	Test ederken neden sık sık random.seed(…) kullanılır?
+17tod8z	Böylece her çalıştırma aynı “rastgele” değerleri verir ve hatalar tekrarlanabilir
+1i6tm7g	seed olmadan rastlantı olmaz
+a99rr6	seed rastlantıyı daha adil yapar
+195peea	seed programı hızlandırır
+1e6yqgz	Tekrarlayabildiğin bir hatayı düzeltebilirsin.
+1wwafsd	Yıldız tarihi
+141s2ay	Tarih ve saat
+1fe0jzy	Nesne olarak tarihler
+15bg69t	datetime modülünde takvim günleri için date vardır. date(2026, 12, 24), 2026 Noel arifesidir. İki tarihi birbirinden çıkarınca bir timedelta oluşur; .days aradaki gün sayısını verir.
+qc9uuz	Günlerle hesap
+13qujpc	timedelta(days=…) ile ileri ya da geri atlarsın. Python ay uzunluklarını ve artık yılları bilir, senin saymana gerek yok. .isoformat() bir tarihi YYYY-AA-GG biçiminde yazar.
+l10sgt	25 Aralık’tan 1 Ocak’a 7 gün vardır.
+7nayk3	2028 artık yıldır ve Python bunu bilir.
+dybslt	.year, .month ve .day tarihin parçalarını okur.
+ci1b8t	1 Ocak ile 1 Mart 2026 arasında kaç gün var? Sayıyı yazdır.
+1abr2fo	(date(2026, 3, 1) - date(2026, 1, 1)).days
+yrs25u	Ocak’ın 31 günü artı Şubat’ın 28 günü.
+1nuza63	Gün ve ay için kendi sayıların yerine neden datetime ile hesaplanır?
+1ul6mpd	Sadece datetime yazdırabilir
+7syg5d	Ay uzunlukları ve artık yıllar zaten doğru şekilde içinde
+1te8lb7	Kendi sayıların yasaktır
+wjughm	datetime yazması daha hızlıdır
+64frqb	Tarih hesabını kendin yapmak klasik bir hata kaynağıdır.
+1gpwnk7	Kütüphaneyi keşfetmek
+gtnyps	collections, modüller ve pip
+1a2u9mr	Counter: döngüsüz saymak
+14lxzau	collections.Counter her öğenin kaç kez geçtiğini sayar. most_common(1) en sık geçen öğeyi, tek bir (değer, sayı) çifti içeren bir liste olarak döndürür.
+r4rcxz	Kendi modüllerin ve pip
+iwcgd2	Her .py dosyası bir modüldür: werkzeuge.py, import werkzeuge olur. Başkalarının kütüphaneleri kendi bilgisayarına pip install ad ile kurulur. Orbitcode’un tarayıcısında yalnızca yerleşik standart kütüphane vardır.
+1r060v3	“banana” içinde üç tane a var.
+18hjp8	Kendi dosyan rechner.py’yi nasıl içe aktarırsın?
+1yzv4oj	.py olmadan: modül adı, uzantısız dosya adıdır.
+8crx3r	Her modülü göreviyle eşleştir.
+lf6zbm	karekök, π, yuvarlama
+5i1q8s	rastgele değerler
+137wzyp	tarihler ve saatler
+1mcizev	sayaçlar ve özel koleksiyonlar
+1ju0vej	Bir şeyi kendin yapmadan önce bir modülü olup olmadığına bak.
+122pwnh	Counter ile woerter içindeki en sık kelimeyi bul ve sadece kelimeyi yazdır.
+99bl5g	most_common(1), [(kelime, sayı)] döndürür. [0][0] kelimeyi alır.
+1s573vb	Önce çifti listeden, sonra kelimeyi çiftten al.
+1rvn6xe	Bir şeyi kendin programlamadan önce standart kütüphaneye bakmak neden değerlidir?
+u79s7j	Modüller sadece tarayıcıda çalışır
+si1cjg	Standart kütüphane ücretlidir
+o9p6dy	Hazır modüller test edilmiştir, kısadır ve senin hatalarını önler
+1bptnu3	Python’da kendi kodun yasaktır
+1aynlkr	İyi programcılar araçlarını tanır.
+11m2rhr	Seyir defterini kaydetmek
+1fbczzi	open, write, read ve with
+see8lc	Dosya açmak
+euxu1n	open(ad, "w") bir dosyayı yazmak için açar (ve içini boşaltır), "r" okumak için açar. with bloğu, bir hata olsa bile dosyayı sonunda otomatik kapatır. write metin yazar; satır sonlarını kendin yazman gerekir (örneğe bak).
+15g66fi	Dosyalar nerede durur?
+14d6jw8	Bilgisayarında dosyalar programın klasörüne kaydedilir. Orbitcode’da Python tarayıcıda çalışır: dosyalar orada yalnızca sayfa açıkken bellekte durur. Pratik için bu fazlasıyla yeterli.
+1md38mz	"w" yazmadan önce dosyayı boşaltır.
+yo9h7n	Dosyayı okumak için aç.
+1d8vv0	r = read = okumak.
+1m8ny8q	with bloğu ne yapar?
+gcbab0	Kodu tekrarlar
+mc3iwg	Sonunda dosyayı otomatik kapatır
+1awjqkv	Dosyayı siler
+13yudtl	Dosyayı görünmez yapar
+13aa0v9	Açık dosyaları unutmak klasik bir hatadır; with bunu önler.
+4k7mk3	ziele.txt dosyasına iki satır halinde “Mars” ve “Venus” yaz, geri oku ve içeriği yazdır.
+8vs0e5	datei.write(…) fonksiyonunu sonda satır sonu olacak şekilde iki kez çağır, sonra okumak için ikinci bir with bloğu kullan.
+1sm2src	Yazma ve okuma iki ayrı with bloğunda.
+1y2o3p7	Dosyaları with ile açmak neden daha iyidir?
+ala8yf	with olmadan okunamaz
+1fflaw1	with dosyaları küçültür
+1yxrhsr	with sadece süstür
+6nm4ft	Dosya, bir hatadan sonra bile kesinlikle kapanır
+1qlf4rj	Kapatılmayan dosyalar veri kaybedebilir.
+u25yny	Satır satır
+18rjdah	Satır okumak, "a" ile eklemek
+1fej20y	Satırları dolaşmak
+nruyxs	Açık bir dosyayı doğrudan for ile dolaşabilirsin: her tur bir satır verir, sondaki satır sonuyla birlikte. strip() onu kaldırır.
+fvrpkg	Üzerine yazmak yerine eklemek
+vej3qh	"a" (append) ile eski içeriği silmeden dosyanın sonuna yazarsın. Seyir defterleri için idealdir. readlines() tüm satırları liste olarak döndürür.
+1sc25qm	Üç satır, listede üç öğe.
+x004qe	"a" üzerine yazmak yerine ekler.
+1wriyax	Burada neden strip() var?
+mv3gw	Yoksa dosya silinir
+130jrna	strip() dosyayı okur
+ukrak0	Her satır, kaldırmak istediğin bir satır sonuyla biter
+i78w4z	strip() satırları sıralar
+1d96c40	strip() olmadan çıktıda çift boş satırlar oluşur.
+1vw5i2f	punkte.txt dosyasında her satırda bir sayı var. Tüm satırları oku ve toplamı yazdır.
+13qlkr1	for zeile in datei: summe += int(zeile)
+13r3nfp	int() sondaki satır sonunu yok sayar.
+qmrkvl	Bir seyir defteri neden "w" ile değil de "a" ile açılır?
+18gxgmi	"w" tüm eski kayıtları silerdi
+16gvmm3	"a" daha hızlıdır
+yogk2f	"w" metin yazamaz
+hnvv0u	append = sona eklemek.
+1j7ngh9	Tablo verileri
+1e6hbyg	csv ile CSV dosyaları
+8zm1lm	CSV nedir?
+1e1ejf7	CSV, metin halindeki bir tablodur: kayıt başına bir satır, değerler virgülle ayrılır. İlk satır genellikle sütun adlarını verir. Neredeyse her hesap tablosu CSV açıp kaydedebilir.
+xyub1o	csv.DictReader
+1dr8y76	csv.DictReader her satırı, sütun adları anahtar olacak şekilde bir sözlük olarak okur. Tüm değerler metin olarak gelir; sayıları int() ile dönüştürürsün.
+sgnif1	Bu CSV dosyasında (başlık satırı hariç) kaç kayıt var?
+1ywzfnr	İlk satırda sadece sütun adları var.
+y6rsvo	zeilen[0] Eis, zeilen[1] Erz’dir.
+igddk8	csv ile okunduğunda zeile["alter"] hangi türdedir?
+wz7t3z	CSV metindir; dönüştürmeyi kendin yaparsın.
+18dsjkg	lager.csv dosyasını csv.DictReader ile oku ve tüm malların toplam miktarını yazdır.
+4skbs5	for zeile in csv.DictReader(datei): summe += int(zeile["menge"])
+oi25eq	4 + 7 + 9 = 20.
+k8a92g	Neden sadece split(",") yerine csv modülü kullanılır?
+1ts8qcp	split dosya okuyamaz
+v5ei6c	csv, tırnak içindeki virgüller gibi özel durumlarla başa çıkar
+13c0ton	split sadece listeler için vardır
+it865u	csv yazması daha kısadır
+1q3zfol	"Berlin, DE" split(",") ile iki değer olurdu.
+1sqlbqy	Veri biçimi JSON
+1alcr4p	json.dumps, json.loads, kaydetmek
+1tnamqx	Metin olarak sözlükler
+l458cd	JSON, listelere ve sözlüklere çok benzeyen bir metin biçimidir. json.dumps Python verisini metne, json.loads metni yeniden Python verisine çevirir. Programlar, web siteleri dahil, böyle veri alışverişi yapar.
+khulpf	Oyun durumunu kaydetmek
+h70wcr	json.dump(veri, dosya) doğrudan bir dosyaya yazar, json.load(dosya) geri okur. Böylece bir oyun durumu ya da ayar, programın iki çalıştırması arasında korunur.
+1iz2eoz	JSON true ve null’u küçük harfle yazar.
+1urtcpb	Metin, içinde liste olan gerçek bir sözlüğe dönüşür.
+1w2f132	Python verisi → metin
+1f8y952	metin → Python verisi
+1j2zddc	veriyi dosyaya yazmak
+12ua7aw	veriyi dosyadan okumak
+1t3nyrp	s, string anlamına gelir: dumps/loads metinle çalışır.
+m8snn7	spielstand sözlüğünü json.dump ile spielstand.json dosyasına kaydet, geri oku ve punkte değerini yazdır.
+iyugn9	İlk with bloğunda json.dump(spielstand, datei), ikincisinde json.load(datei).
+1xxmtag	Kaydettiğin şey tıpatıp aynı geri gelir.
+mkuw56	Veriyi print ile bir metin dosyasına yazmak yerine neden JSON olarak kaydedersin?
+3r5c4a	Metin dosyaları yasaktır
+13wy0s2	print sayı yazamaz
+16dhpar	JSON, kendi kodun olmadan, başka dillerden bile aynen geri okunabilir
+1xe21y2	Sabit bir biçim, metni çözümleyecek kod yazmaktan kurtarır.
+194nrei	Esnek parametreler
+3yxngr	Anahtar kelimeler, *args, **kwargs
+m1g5y2	Adlandırılmış argümanlar
+2zgl3z	Çağırırken argümanları adlarıyla verebilirsin: starte(ziel="Mars", stufe=3). O zaman sıra önemli olmaz ve çağrı bir cümle gibi okunur.
+pi8qrf	İstenen sayıda argüman
+1k8ds5q	*args kalan tüm konumsal argümanları bir demette, **kwargs tüm adlandırılmış argümanları bir sözlükte toplar. Böylece bir fonksiyon 1, 2 veya 10 değerle çağrılabilir.
+1o7n0c8	werte üç öğeli bir demettir.
+1a2k7hk	**daten bir sözlüktür; sorted anahtarlarını alfabetik sırayla döndürür.
+lli7mt	Adlarla sıra önemli değildir: a = 10, b = 4.
+1qa76kt	max() kullanmadan, verilen en büyük sayıyı döndüren maximum(*zahlen) fonksiyonunu yaz.
+lkqe0l	zahlen[0] ile başla ve bir döngüde karşılaştır.
+17q7pfi	zahlen[0] ile başlamak negatif sayılarda da işe yarar.
+1uraia4	starte(ziel="Mars", stufe=3) neden çoğu zaman starte("Mars", 3)’ten daha iyidir?
+1p7xw8x	Daha hızlıdır
+e8qtd0	Adlar olmadan hata verir
+z3xkzn	Adlar bellek tasarrufu sağlar
+nxsow9	Hangi değerin ne anlama geldiğini hemen görürsün
+1l5h0y2	Okunabilir kodu değiştirmek daha kolaydır.
+9fail0	Kısa fonksiyonlar
+109ayns	lambda, key ile sorted, map ve filter
+z8s2y2	lambda
+178ogj	lambda tek satırda küçük bir fonksiyon oluşturur: lambda x: x * 2. Adı yoktur ve iki noktadan sonraki ifadeyi otomatik döndürür. Bir fonksiyona sadece kısa süre ihtiyaç duyulan yerlerde kullanılır.
+1yu02ij	Bir kurala göre sıralamak
+1ovmbwg	sorted(liste, key=…), key fonksiyonunun döndürdüğü değere göre sıralar. key=len kelimeleri uzunluğa göre, key=lambda p: p[1] çiftleri ikinci değerlerine göre sıralar. reverse=True sırayı tersine çevirir.
+1if3fjs	Uzunluğa göre sıralandı: 2, 4 ve 5 karakter.
+1xuswhb	lambda n * n döndürür.
+11n21ra	filter, fonksiyonun True döndürdüğü öğeleri tutar.
+hdgxym	planeten’i uydu sayısına göre, en çoktan en aza sırala ve sadece adları liste olarak yazdır.
+r5muy5	sorted(planeten, key=lambda p: p[1], reverse=True), sonra adları topla.
+qaexwy	key neye göre sıralanacağını söyler, reverse=True tersine çevirir.
+9hgewv	lambda ne zaman doğru seçimdir, def ne zaman?
+16etmaj	key=… gibi kısa, tek seferlik kurallar için lambda; adı olan ya da birkaç satırlık her şey için def
+fpuacz	lambda her zaman daha iyidir
+eqqexo	def, sorted ile çalışmaz
+1yzq6rx	lambda birkaç satır olabilir
+1uwch25	Bir lambda’yı bir değişkene atıyorsan def genellikle daha okunur.
+uqndvr	Özyineleme
+szt747	Kendini çağıran fonksiyonlar
+qt67i4	Kendini çağırmak
+1ag78mc	Özyinelemeli bir fonksiyon kendini daha küçük bir görevle çağırır. Önemli olan durma koşuludur: o olmadan fonksiyon, Python RecursionError ile durana kadar kendini sonsuza dek çağırır.
+85sk0j	Sonuç döndürmek
+adetre	4! faktöriyeli 4 · 3 · 2 · 1’dir. Özyinelemeli olarak: fakultaet(n) = n · fakultaet(n − 1) ve fakultaet(1) = 1. Her çağrı bir sonrakinin sonucunu bekler.
+1xvw53t	4 + 3 + 2 + 1 + 0 = 10.
+1mx9ir6	Bu fonksiyonda ne eksik?
+qbsit6	Bir döngü
+16644qn	Hiçbir şey, doğru
+1toz9c9	Özyinelemeyi bitiren bir durma koşulu
+jm88y4	Başta bir return
+g91pzi	Durma koşulu olmadan RecursionError ile biter.
+1bovh6j	fakultaet(3) çağrıları hangi sırayla biter?
+lkmyr8	fakultaet(1) 1 döndürür
+1bk9549	fakultaet(2) 2 · 1 = 2 döndürür
+1jcloja	fakultaet(3) 3 · 2 = 6 döndürür
+lz8yv0	En içteki çağrı önce biter.
+1aq515r	potenz(basis, exponent) fonksiyonunu özyinelemeli yaz: basis üzeri exponent, potenz(b, 0) = 1 olacak. Döngü ve ** yok.
+1p2iaed	Durma koşulu exponent == 0, yoksa basis * potenz(basis, exponent - 1).
+l8acnq	Her çağrı üssü 1 azaltır.
+18n9r3k	Her özyinelemenin neden bir durma koşuluna ihtiyacı vardır?
+1112b98	Python tam olarak bir if ister
+kzh2sa	Yoksa kendini sonsuza dek çağırır ve Python bir hatayla durur
+1xcg2gi	Yoksa çok hızlı olur
+1r08u3a	Bir döngüye benzesin diye
+w0g2ns	Durma koşulu zincirin sonudur.
+30sdxx	Kendi hataların
+qpmwnf	raise, else ve finally
+1bidemj	Hata fırlatmak
+1fe2luw	raise ile fonksiyonun, bir şey yanlış olduğunda kendisi bir hata bildirir, örneğin raise ValueError("…"). Fonksiyonu çağıran, onu try/except ile yakalayabilir.
+jagl2y	else ve finally
+1ftdc3c	try/except’ten sonra else yalnızca hata olmadıysa çalışır. finally her zaman, bir hatadan sonra bile çalışır; örneğin bir bağlantıyı kapatmak gibi temizlik orada yapılır.
+cxh62u	except hatayı yakalar, finally her zaman çalışır.
+1agujl3	Hata yok, bu yüzden else çalışır.
+1qyie4e	alter negatifse bir hata bildir.
+17h74y	Python’da throw değil, raise denir.
+m04l5c	setze_tempo(t) yaz: 0 ≤ t ≤ 10 ise t döndürsün, değilse raise ValueError.
+1k0npe	if t < 0 or t > 10: raise ValueError("…")
+1a3w50e	0 ve 10 sınırlarına izin verilir.
+1imqeqe	Yanlış değerlerde sessizce None döndürmek yerine raise neden daha iyidir?
+qg919g	raise programı hızlandırır
+8ubk6h	raise yanlış değerleri siler
+1sfgdwl	Hata, daha sonra başka bir yerde sorun çıkarmak yerine hemen fark edilir
+wrmpa7	Python’da None yasaktır
+1bzpz48	Sessizce yanlış hesaplamaktansa gürültüyle başarısız olmak daha iyidir.
+15sp40b	Kalıtım
+xfwfx5	Alt sınıflar ve super()
+13ibyik	Bir sınıfı genişletmek
+v6wl5w	class Frachter(Schiff): şu demektir: Frachter, Schiff’ten her şeyi miras alır, nitelikleri ve metotları. Alt sınıf yalnızca yeni olanı ekler ya da bir metodu kendi sürümüyle değiştirir.
+1rfe0br	super()
+1n60lxf	super().__init__(…) ile alt sınıf, üst sınıfın kurucusunu çağırır ve sonra kendi niteliklerini ekler. Böylece hiçbir şeyi iki kez yazmazsın.
+1qe50sh	Roboter, laut metodunu kendi sürümüyle değiştirir.
+1jrf0v2	class Jaeger(Schiff): ne anlama gelir?
+1ecx0xz	Jaeger, Schiff’ten her şeyi miras alır
+her3yi	Schiff, Jaeger’den miras alır
+zkhfwm	Jaeger bir fonksiyondur
+w1xco9	Schiff silinir
+e6y8as	Üst sınıf parantez içine yazılır.
+sdfjt7	super().__init__() x’i ayarlar, ardından y eklenir.
+yo6xxo	Schiff’ten miras alan ve ayrıca ladung saklayan Frachter sınıfını yaz. super() kullan.
+bjaol3	super().__init__(name), sonra self.ladung = ladung.
+f1tkcg	Adı Schiff, yükü Frachter ayarlar.
+3zbb3n	Kalıtım neden kullanılır?
+1d85bp8	Programları uzatmak için
+euvbbu	Kalıtım olmadan nesne olmaz
+1lb9vhm	Kalıtım kodu hızlandırır
+1aa4597	Ortak kısımlar üst sınıfta bir kez durur, alt sınıflar yalnızca farkları ekler
+1s821zo	Schiff’teki bir değişiklik o zaman tüm gemi türleri için geçerli olur.
+1d3k41m	Sihirli metotlar
+1l5vhnp	__str__, __len__, __eq__
+108rl5g	__str__ ile güzel çıktı
+1gf0i5x	Çift alt çizgili metotlar “sihirlidir”: Python onları kendisi çağırır. __str__, print(nesne) ile ne görüneceğini belirler. Onsuz yalnızca <__main__.Planet object at 0x…> gibi bir şey görürsün.
+1xwvfkx	len ve ==
+spnd63	__len__ len(nesne) kullanımını mümkün kılar, __eq__ iki nesnenin == ile ne zaman eşit olduğunu belirler. __eq__ olmadan iki nesne ancak aynı nesneyse eşittir.
+16rklfz	print, __str__’yi otomatik çağırır.
+1jyp5nc	__eq__ olmadan == yalnızca aynı nesne olup olmadığını kontrol eder.
+ecxiz5	Python’un hangi metodu ne zaman çağırdığını eşleştir.
+1m06sqh	oluşturulurken
+15izy6x	print() ve str() ile
+1sy60b0	len() ile
+12hksny	== ile
+51rfy2	Onları asla doğrudan çağırmazsın; Python çağırır.
+rgqjo3	Mission sınıfına __str__ (çıktı “Mission: ZIEL”) ve __len__ (mürettebat sayısı) ekle.
+16j07my	def __str__(self): return f"Mission: {self.ziel}"
+1bt1tqc	İki metot da bir şey döndürmeli, yazdırmamalı.
+16ozfz9	__str__ eklemek neden neredeyse her zaman değerlidir?
+ypmzc7	Yazdırırken ve hata ararken okunabilir değerleri hemen görürsün
+1dnjdc2	__str__ olmadan nesne oluşturulamaz
+1rv6gms	__str__ nesneleri hızlandırır
+1aecjv7	Yoksa print hiç çalışmaz
+ax6f3t	“Mars (2 Monde)”, bir bellek adresinden daha çok şey söyler.
+1rnrnlz	Veri sınıfları ve kapsülleme
+10qqd8a	@dataclass, _özel, @property
+1gq4qvd	@dataclass
+kdm1cr	@dataclass, __init__, __str__ (daha doğrusu __repr__) ve __eq__ metotlarını senin için yazar. Sadece alanları türleriyle listelersin. Daha çok veri taşıyan sınıflar için idealdir.
+1axda4v	İçeride ve dışarıda
+15oa3md	self._fuellstand’daki gibi bir alt çizgi şunu söyler: “Lütfen dışarıdan değiştirme.” @property ile bir değeri dışarıdan okunabilir yaparsın ama doğrudan üzerine yazılamaz. Buna kapsülleme denir.
+q3bosn	menge’nin varsayılan değeri 1’dir.
+urt4zf	@dataclass __eq__’yu senin için yazar, bu yüzden değerler önemlidir.
+fxvutv	self._fuellstand’daki alt çizgi ne anlama gelir?
+tnyk9d	Değişken silinmiştir
+v4uwnd	Bir sözdizimi hatası
+15txrbc	Değişken bir sayıdır
+ozkfd8	Bir anlaşma: sadece sınıfın içinde kullan
+9ys5mo	Python bunu yasaklamaz ama herkes işareti anlar.
+mx3ajj	name (str) ve alter (int) içeren bir Crewmitglied veri sınıfı yaz. Ada, 36 oluştur ve yazdır.
+1w19dp8	class Crewmitglied: üstüne @dataclass, içine name: str ve alter: int.
+182pr9v	__init__ gerekmez, @dataclass halleder.
+1dazrkr	Depo seviyesi gibi değerleri serbestçe değiştirilebilir bırakmak yerine neden bir metotla korursun?
+j2meob	Nitelikler sayı olamaz
+1o8vytt	Metot, en fazla 100 litre gibi kurallar koyabilir
+1aa7mue	Yoksa Python çöker
+5r4u6l	Metotlar bellek tasarrufu sağlar
+1kscy07	Böylece kimse yanlışlıkla geçersiz bir durum oluşturamaz.
+1hiowpa	Bitirme projesi
+1jtjec7	Proje: yük yönetimi
+tbn20p	Proje
+1nh4v34	Küçük bir yük yönetimi kuruyorsun: mal depolayıp çıkarmak için metotları olan, hataları raise ile bildiren ve durumunu JSON olarak kaydeden bir Lager sınıfı. Son dört bölümde öğrendiğin her şey burada bir araya gelir.
+6cy3y5	Önce veri (bir ware → menge sözlüğü), sonra metotlar birbiri ardına. Her metottan sonra bir deneme çalıştırması yap. Büyük programlar tam olarak böyle oluşur: küçük, test edilmiş adımlarla.
+1lsdq7t	“mal → miktar” için hangi veri yapısı uygundur?
+sojj5e	Bir demet
+njbhig	Bir sözlük
+1g01pnw	Bir liste
+dzx57y	Mal adı anahtar olunca miktarı hemen bulursun.
+ku6p86	Projenin iş adımlarını mantıklı bir sıraya koy.
+upyzii	Veriyi belirle: self.waren = {}
+1gey8h0	einlagern yaz ve test et
+1ktspb2	yeterli mal yoksa raise ile entnehmen
+kkrhiw	Durumu JSON olarak kaydet
+a1iz3p	Küçük başla, her adımdan sonra test et.
+1o3vwev	Lager sınıfını kur: einlagern(ware, menge) ekler, entnehmen(ware, menge) çıkarır ve yeterli yoksa ValueError fırlatır, bestand(ware) miktarı döndürür (bilinmiyorsa 0).
+zthruu	self.waren.get(ware, 0) bilinmeyen mallar için 0 döndürür.
+qj8geh	Test, bir hatadan sonra hiçbir şeyin çıkarılmadığını da kontrol eder.
+1hmqnea	Bonus: lager.waren’i json ile lager.json dosyasına kaydet, dosyayı geri oku ve sözlüğü yazdır.
+fnj2bl	json.dump(waren, datei), sonra json.load(datei).
+19pm2tv	Böylece stok, programın bitişinden sonra da kalır.
+lhjesm	Neden sadece sonda değil, her yeni metottan sonra test edilir?
+s4vi87	Sonda test etmek yasaktır
+xu6dxo	Yoksa kod silinir
+1rpx7aj	Hata o zaman kesinlikle yeni ve küçük kod parçasındadır
+bwhchu	Python bunu ister
+1ogqqu3	Küçük adımlar hata aramayı kolaylaştırır.
+1suhcsj	Modüller ve araçlar
+1h7p71o	import, math, random, datetime
+1t9ednq	Dosyalar ve veriler
+797de1	Dosya okuma ve yazma, CSV, JSON
+gqtf	Profesyoneller için fonksiyonlar
+1h3ywbz	*args, lambda, özyineleme, raise
+11tjycv	Derinlemesine nesneler
+ueaggx	Kalıtım, sihirli metotlar, proje
