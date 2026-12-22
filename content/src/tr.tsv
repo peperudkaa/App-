@@ -2784,3 +2784,225 @@ ul80ae	Yollar, tablolar, medya
 whc12j	Girdiler, seçimler, doğrulama
 13d4jqs	Anlamsallık ve erişilebilirlik
 y767u0	Yapı, erişilebilirlik, başlık bölümü
+1usryua	Web’in dili: değişkenlerden olaylara ve async’e
+1giwo0m	.length karakterleri sayar: N, o, v, a.
+fijhlc	Hesaplama ve string’ler
+1wjk698	Operatörler, template string’ler, metotlar
+mm1yl0	Hesaplama
+gyv9v1	JavaScript + − * / ve % (bölmeden kalan) ile hesaplar. ** üs almadır. Dikkat: string ile + toplamak yerine metinleri birleştirir.
+blju19	Template string’ler
+1dt7lfa	Ters tırnak `…` ile değerleri doğrudan metne koyabilirsin: ${…}. String’lerin toUpperCase(), includes() ve slice() gibi metotları vardır. Orijinal string’i değiştirmezler, yeni bir string döndürürler.
+1jo9s3a	17 = 3 · 5 + 2, kalan 2’dir.
+16qfor5	${…} içi hesaplanır, sonra yerleştirilir.
+frh7k1	Önce ORBIT, sonra 0’dan 2’ye kadar karakterler.
+xei24r	Çıkarma sadece sayılar için vardır, bu yüzden "5" 5’e dönüşür.
+j6ko1p	Bir template string ile “Hallo, Nova!” yazdır. name değişkenini kullan.
+ogh44p	console.log(`Hallo, ${name}!`)
+1oce6tu	Ters tırnak ve ${name} değeri yerleştirir.
+7q26br	"3" + 4 neden 7 değil de "34" olur?
+1ad5ei1	String ile + metinleri birleştirir; sayı metne dönüşür
+19naj1x	JavaScript hesap yapamaz
+vnr38s	4 aslında bir string’dir
+1gvsiq3	Bu bir tarayıcı yazım hatasıdır
+1tozba3	Hesap yapmak istiyorsan girdiyi önce Number() ile dönüştür.
+mp168n	Koşullar
+sr7ulv	if, else, ===, && ve ||
+6pgylc	if bir koşulu kontrol eder; else if ve else diğer durumları karşılar. === (aynı değer ve aynı tür) ve !== ile karşılaştır. && “ve”, || “veya” demektir, ! tersine çevirir.
+gc8c3m	Truthy, falsy ve ?:
+hnrzvk	Koşullarda 0, "", null, undefined ve NaN yanlış (“falsy”) sayılır; neredeyse geri kalan her şey doğru sayılır. Koşul operatörü a ? b : c tek satırlık kısa bir if/else’tir.
+1v0oxbb	30, 50’den büyük değil ama 20’den büyük.
+nl24lk	=== türü de kontrol eder: sayı string değildir.
+11ft44g	0 falsy’dir, bu yüzden iki noktadan sonraki kısım geçerlidir.
+n21pt0	!b true’dur, true && true da true’dur.
+1b6dqd9	Hangi değer bir koşulda truthy’dir?
+1snulum	Boş olmayan bir string truthy’dir, "0" bile.
+1wpsn7z	Neden == yerine === kullanmalısın?
+1bmc1jg	=== yazması daha hızlıdır
+18c8lf1	== artık yok
+r9x6xw	=== sadece sayılarla çalışır
+5htam2	== türleri gizlice dönüştürür, bu da şaşırtıcı sonuçlara yol açar
+1nlmvk4	Örneğin 0 == "" true, 0 === "" ise false’tur.
+15y8k6b	for, while, for…of
+syezwf	for döngüsü
+1e5wcxe	Bir for döngüsünün üç parçası vardır: başlangıç, koşul, adım. Koşul sağlandığı sürece gövde çalışır. i++ i’yi 1 artırır.
+1gv2bmv	while ve for…of
+e5osyr	while bir koşul doğru olduğu sürece tekrarlar; koşulun bir noktada yanlış olmasını sağla. for…of bir dizinin veya string’in tüm değerlerini sayaç olmadan doğrudan dolaşır.
+1tksjfs	1 + 2 + 3 + 4 = 10.
+vvc32w	“ping” kaç kez yazdırılır?
+1uqnq5m	i 0, 2 ve 4 olur; 6’da döngü biter.
+1iocl9c	1 → 3 → 9 → 27; 27 artık 20’den küçük değil.
+1hsqnf3	Dizinin tüm değerlerini dolaş.
+11h7aft	for…of değerleri, for…in anahtarları verir.
+35tlnv	Bir döngüyle 5, 4, 3, 2, 1 sayılarını her biri ayrı satırda olacak şekilde yazdır.
+hxks6b	Koşul i >= 1, adım i--, gövdede console.log(i).
+zqmarb	Geri sayım: yüksek başlangıç değeri, adım olarak i--.
+r1the0	break olmadan while (true) { } olursa ne olur?
+7mq1b1	Hiç çalışmaz
+1ondtwa	Tarayıcı 10 turdan sonra durdurur
+ankrex	Sonsuz döngü: sayfa donar
+rp327d	Döngü tam bir kez çalışır
+1vx5ngg	Her döngünün bir noktada yanlış olan bir koşula ihtiyacı vardır.
+1t845a1	Parametreler, return, ok fonksiyonları
+a52ame	Adı olan kod
+1aq1b9d	Bir fonksiyon kodu bir isim altında toplar. Parametreler onun girdileridir; return bir sonuç döndürür ve fonksiyonu bitirir. return olmadan undefined döndürür.
+18sm3bj	Ok fonksiyonları
+drcqo0	Ok fonksiyonları daha kısadır: (a, b) => a + b. Gövde tek bir ifadeyse otomatik olarak döndürülür. Parametrelerin varsayılan değerleri olabilir: function greet(name = "Pilot").
+5wkldn	3 · 5 = 15.
+gvz197	Argüman yoksa varsayılan değer kullanılır.
+1ikju0q	log 1 yazdırır ama return’ü yoktur, bu yüzden r undefined olur.
+woh640	Sonucu fonksiyondan geri döndür.
+1o15uky	return değeri fonksiyonun çağrıldığı yere teslim eder.
+1833fww	İki sayıdan büyük olanı döndüren bir ok fonksiyonu max2 yaz. max2(4, 9) sonucunu yazdır.
+pr3liq	a > b ? a : b
+fgkhy8	Koşul operatörü bir ok fonksiyonuna çok iyi uyar.
+1qptpm2	Tekrarlanan kodu bir fonksiyona koymak neden değerlidir?
+i7g3p1	Tarayıcı bunu şart koşar
+102a7e	Onu tek bir yerde değiştirirsin ve her yerde adıyla çağırabilirsin
+sh25mr	Fonksiyonlar her zaman daha hızlıdır
+1pergv4	Fonksiyonlar olmadan değişken olmaz
+1sg25ug	İyi isimler ayrıca kodu daha okunur yapar.
+18bwvo9	Kapsam ve closure’lar
+1m0ptf5	Değişkenler nerede yaşar
+1u85hwi	Blok kapsamı
+1afeeg7	let ve const ile tanımlanan değişkenler yalnızca tanımlandıkları { … } bloğunda vardır. Dışarıda bilinmezler. Aynı adlı iç değişken, dıştakini yalnızca blok içinde gölgeler.
+1ounagz	Closure’lar
+1hadg6z	Bir fonksiyon, oluşturulduğu ortamın değişkenlerini o ortam bittikten sonra bile hatırlar. Bir sayaç böylece global olmadan değerini koruyabilir.
+ddmg5u	İçteki x yalnızca blok içinde vardır.
+1snmnu2	Fonksiyon count’u saklar ve her çağrıda artırır.
+13pkvjr	makeCounter’ın her çağrısı kendi count’unu oluşturur.
+17429mr	undefined
+x0xxgk	null
+isznf1	ReferenceError: secret blok dışında bilinmiyor
+11pcryb	42
+vhv68k	let yalnızca blok içinde vardır.
+c7rt5v	Eşleştir.
+t7pwj6	yeniden atanabilir, blok kapsamı
+c07otn	yeniden atanamaz, blok kapsamı
+z4hhyu	fonksiyon çevresini hatırlar
+15gwqy6	global değişken
+16i7p8t	her yerden görünür
+122vqrc	Gerektiği kadar görünürlük, mümkün olduğunca az.
+ndx7ct	Çok sayıda global değişken neden sorundur?
+eghzsg	Programın her parçası onları değiştirebilir, bu yüzden hataları bulmak zordur
+1plb3sy	Global değişkenleri yazmak daha yavaştır
+zgj9x8	Tarayıcı yalnızca beş taneye izin verir
+1sq935	Bir dakika sonra kaybolurlar
+1xumu8d	Closure’lar ve blok kapsamı veriyi gerektiği yerde tutar.
+aebmg7	a 7, b 9, yani 9 − 7 = 2.
+pwepwt	Nesneler ve JSON
+1n2ll6s	Özellikler, metotlar, JSON
+2svuyb	Nesneler veriyi bir araya getirir
+uulkf7	Bir nesne { } içinde anahtar–değer çiftleri saklar. Değerleri nokta (ship.name) veya köşeli parantezle (ship["name"]) okursun. Anahtar bir değişkende duruyorsa köşeli parantez gerekir. Değer olarak duran bir fonksiyona metot denir.
+1q2vmwz	JSON
+4l5e88	JSON, JavaScript nesnesine benzeyen bir metin biçimidir. Programlar veri alışverişi için, örneğin bir sunucuyla, onu kullanır. JSON.stringify bir nesneyi metne, JSON.parse metni tekrar nesneye çevirir.
+3titq4	3 + 2 = 5; const içindeki nesneler yine de değiştirilebilir.
+14sshtw	ship[key], key içinde duran anahtarı okur.
+1urf6hp	JSON anahtarları her zaman çift tırnağa koyar ve boşlukları atar.
+1xwb2we	Olmayan özellikler undefined’dır, hata değildir.
+1m534o9	Her yazımı anlamıyla eşleştir.
+1ob7n36	sabit anahtarla değer okuma
+1ob5n3h	anahtar bir değişkenden
+z3c6fv	nesne → metin
+1v0vfof	metin → nesne
+1iunttt	Sabit adlar için nokta, değişken adlar için köşeli parantez.
+b16s9y	Tarayıcı ve sunucu arasında veri neden JSON olarak gönderilir?
+1257bu9	JSON şifrelidir
+9a4jyw	İnternetten sadece JSON geçer
+1mptqvk	JSON bir resim biçimidir
+1ba59v0	JSON, neredeyse her dilin okuyup yazabildiği düz metindir
+1ysulr1	Ortak bir biçim farklı dillerdeki programları uyumlu yapar.
+ionuot	Dizi araçları
+1k7mqgf	reduce, find, some, sort, spread
+m7ykky	map ve filter’dan fazlası
+1q6pnk0	find ilk eşleşen öğeyi döndürür, some en az birinin eşleşip eşleşmediğini, every hepsinin eşleşip eşleşmediğini kontrol eder. reduce bir diziyi tek bir değere indirger, örneğin bir toplama.
+1qbxj0h	Sıralama ve spread
+15hkxfb	Karşılaştırma fonksiyonu olmadan sort metin gibi sıralar: [10, 9, 1] → [1, 10, 9] olur. Sayılar için (a, b) => a - b gerekir. Spread operatörü ... dizileri ve nesneleri kopyalar veya birleştirir.
+5bqsv3	12, 10’dan büyük ilk öğedir.
+nl7ls4	0 + 5 + 10 + 25 = 40.
+iokotj	5 tektir, some için bu yeterlidir.
+6uy31h	b 1, 2 ve 3’ü içerir.
+108x5pg	reduce ile tüm puanların toplamını hesapla ve yazdır.
+a0thy8	points.reduce((sum, p) => sum + p, 0)
+1gubowy	Başlangıç değeri 0 sayesinde boş bir dizi de çalışır.
+k7gk5d	[10, 9, 1].sort() ne döndürür?
+1k3a66k	Karşılaştırma fonksiyonu olmadan metin gibi sıralar: "1" < "10" < "9".
+kq71uo	DOM
+1t3cfwv	Öğeleri bulmak ve değiştirmek
+1trdbpu	Ağaç olarak sayfa
+14hfkad	Tarayıcı HTML’i nesnelerden oluşan bir ağaca çevirir: DOM. document.querySelector(".info") ilk eşleşen öğeyi, querySelectorAll hepsini bulur. Seçiciler CSS’tekiyle aynıdır.
+1ao43o6	İçeriği ve sınıfları değiştirmek
+1ge74vj	textContent düz metin koyar ve güvenlidir. innerHTML HTML koyar; kullanıcı girdisiyle tehlikelidir. classList.add, remove ve toggle sınıfları ve böylece CSS ile görünümü değiştirir. createElement ve append yeni öğeler oluşturur.
+1mr3tie	id="score" olan öğeyi nasıl bulursun?
+tbv7jf	CSS’teki gibi: ID’ler için #.
+hlhhty	Metni öğede güvenli şekilde göster.
+1andi9c	textContent her şeyi HTML olarak değil, metin olarak ele alır.
+mhd5ki	el.classList.toggle("open") ne yapar?
+sretfd	Yeni bir pencere açar
+1hqc1v6	id’yi değiştirir
+ye0aie	Sınıf yoksa ekler, varsa kaldırır
+1y4xsyw	Öğeyi siler
+gj94ps	Açılıp kapanan menüler için kullanışlıdır.
+ldbu5h	Listeye yeni bir öğe ekle. Adımları doğru sıraya koy.
+1ftewri	document.createElement("li")
+lkv7xy	li.textContent = "Mars"
+1u49hru	Listeyi querySelector("ul") ile bul
+1qbu4vz	list.append(li)
+jrxm9n	Önce oluştur ve doldur, sonra ekle.
+1idjthe	Her metodu eşleştir.
+56xx0k	ilk eşleşen öğe
+1ssaq74	tüm eşleşen öğeler
+1o7gb8a	yeni öğe oluşturma
+14r9gf7	öğe ekleme
+aimbfp	Bul, oluştur, ekle: üç temel adım.
+zyjrji	innerHTML kullanıcı girdisiyle neden tehlikelidir?
+1ohhwbl	Sadece büyük harf gösterir
+1wzosq4	Biri script içeren HTML sokabilir (XSS)
+ef9p7z	innerHTML yavaştır
+1rge0ts	innerHTML sayfayı siler
+1s63azl	Kullanıcı metinleri için her zaman textContent kullan.
+217z8	Olaylar
+15ibnyf	Tıklamalara ve girdilere tepki vermek
+19uisv6	Beklemek yerine dinlemek
+1601olk	addEventListener ile şunu dersin: bu olay olduğunda bu fonksiyonu çalıştır. Tipik olaylar click, input, submit ve keydown’dur. Fonksiyon, örneğin hangi tuşa basıldığı gibi ayrıntılar içeren bir olay nesnesi alır.
+1ya4kc8	Formları yakalamak
+mk7t4l	submit’te bir form normalde sayfayı yeniden yükler. event.preventDefault() bunu engeller, böylece verileri JavaScript ile kendin işleyebilirsin. event.target olayı tetikleyen öğedir.
+q8h14u	Düğmeye yapılan tıklamaya tepki ver.
+19jejz	addEventListener(olay, fonksiyon).
+b30uep	Bir metin alanındaki her tuş vuruşuna tepki vermek için hangi olay uygundur?
+1l7ga6j	input, alan içeriğindeki her değişiklikte tetiklenir.
+1k4eal1	event.preventDefault() submit’te ne yapar?
+l3vyz1	Tüm alanları temizler
+qhhldz	Sayfanın yeniden yüklenmesini engeller
+y51dae	Formu siler
+qudegr	Formu iki kez gönderir
+2phtfm	Böylece verileri kendin işleyebilirsin.
+jec8a2	Burada neden launch() değil de launch yazıyor?
+1pbk06q	launch() daha hızlı olurdu
+1bm7b5h	Fark etmez
+1y0vhg8	Fonksiyon hemen değil, sadece tıklamada çalışmalı
+1mqseq9	JavaScript’te parantez yasaktır
+vaq41i	launch() hemen çalışır ve sadece sonucunu iletirdi.
+1jwvvs4	Her olayı tetikleyicisiyle eşleştir.
+1lq6fs9	tıklama veya dokunma
+1e9t9ar	alan içeriği değişir
+1ry031s	form gönderilir
+nvdb16	bir tuşa basılır
+2e9f2h	Olaylar insan ile program arasındaki bağdır.
+1n1ww40	Click olaylı gerçek bir <button> neden click olaylı bir <div>’den daha iyidir?
+13nq2vd	Düğme click’i klavyeyle de (Enter, boşluk) tetikler
+i8uzgw	<div> olay alamaz
+iro49h	Düğmeler daha hızlıdır
+uxv8bn	Böylece sayfa faresiz de kullanılabilir kalır.
+1hsm5es	await neden tüm sayfayı dondurmaz?
+kdwmb1	Sadece fonksiyon duraklar; bu sırada tarayıcı başka işler yapar
+heobxw	await ikinci bir bilgisayarda çalışır
+t17zf1	await beklemeyi atlar
+11vy5rn	Sayfa aslında donar
+11difkk	Bu yüzden veriler yüklenirken arayüz kullanılabilir kalır.
+xjefoq	Değişkenler, string’ler, koşullar
+6493b7	Döngüler ve fonksiyonlar
+52u2n1	Tekrarlama, fonksiyonlar, closure’lar
+hki9qd	Veri
+179ujsb	Diziler, nesneler, JSON
+62xf7r	Web ve async
+1gq5t4c	DOM, olaylar, promise’ler

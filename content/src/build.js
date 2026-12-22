@@ -6,7 +6,7 @@ const words=JSON.parse(cp.execSync(`python3 -I -c "import json,runpy;d=runpy.run
 const src=f=>fs.readFileSync(ROOT+f,'utf8');
 function ctx(packs){
  const win={};const c={window:win,JSON,Math,Object,Array,RegExp,String,Set,Promise};
- vm.runInNewContext(src('courses.js')+src('python.js')+src('launchpad.js')+src('digital.js')+src('css.js')+src('checks.js')+src('html.js')+src('game.js').replace(/^[\s\S]*?const DUEL=/m,'window.GAME={DUEL:').replace(/;\s*\nconst BOTS[\s\S]*$/,'};'),c);
+ vm.runInNewContext(src('courses.js')+src('python.js')+src('launchpad.js')+src('digital.js')+src('css.js')+src('checks.js')+src('html.js')+src('js2.js')+src('game.js').replace(/^[\s\S]*?const DUEL=/m,'window.GAME={DUEL:').replace(/;\s*\nconst BOTS[\s\S]*$/,'};'),c);
  win.CT=packs;vm.runInNewContext(src('content/l10n.js'),c);return win;
 }
 const run=items=>JSON.parse(cp.spawnSync('python3',['-I',__dirname+'/batchrun.py'],{input:JSON.stringify(items),encoding:'utf8',maxBuffer:1<<28}).stdout);

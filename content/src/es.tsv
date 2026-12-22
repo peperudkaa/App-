@@ -2784,3 +2784,225 @@ ul80ae	Rutas, tablas, multimedia
 whc12j	Entradas, opciones, validación
 13d4jqs	Semántica y accesibilidad
 y767u0	Estructura, accesibilidad, cabecera
+1usryua	El lenguaje de la web: de las variables a los eventos y async
+1giwo0m	.length cuenta los caracteres: N, o, v, a.
+fijhlc	Cálculos y strings
+1wjk698	Operadores, template strings, métodos
+mm1yl0	Cálculos
+gyv9v1	JavaScript calcula con + − * / y % (resto de una división). ** es la potencia. Cuidado: + con un string une textos en lugar de sumar.
+blju19	Template strings
+1dt7lfa	Con comillas invertidas `…` puedes poner valores directamente en un texto: ${…}. Los strings tienen métodos como toUpperCase(), includes() y slice(). No cambian el string original, devuelven uno nuevo.
+1jo9s3a	17 = 3 · 5 + 2, el resto es 2.
+16qfor5	Dentro de ${…} se calcula y luego se inserta.
+frh7k1	Primero ORBIT, luego los caracteres 0 a 2.
+xei24r	La resta solo existe para números, así que "5" se convierte en 5.
+j6ko1p	Muestra «Hallo, Nova!» con un template string. Usa la variable name.
+ogh44p	console.log(`Hallo, ${name}!`)
+1oce6tu	Las comillas invertidas y ${name} insertan el valor.
+7q26br	¿Por qué "3" + 4 da "34" y no 7?
+1ad5ei1	+ con un string une textos; el número se convierte en texto
+19naj1x	JavaScript no sabe calcular
+vnr38s	4 en realidad es un string
+1gvsiq3	Es un error de tipeo del navegador
+1tozba3	Convierte la entrada con Number() antes si quieres calcular.
+mp168n	Condiciones
+sr7ulv	if, else, ===, && y ||
+6pgylc	if comprueba una condición; else if y else cubren los demás casos. Compara con === (mismo valor y mismo tipo) y !==. && significa «y», || significa «o», ! invierte.
+gc8c3m	Truthy, falsy y ?:
+hnrzvk	En condiciones, 0, "", null, undefined y NaN cuentan como falso («falsy»); casi todo lo demás cuenta como verdadero. El operador condicional a ? b : c es un if/else corto en una línea.
+1v0oxbb	30 no es mayor que 50, pero sí mayor que 20.
+nl24lk	=== también comprueba el tipo: un número no es un string.
+11ft44g	0 es falsy, así que vale la parte después de los dos puntos.
+n21pt0	!b es true, true && true es true.
+1b6dqd9	¿Qué valor es truthy en una condición?
+1snulum	Un string no vacío es truthy, incluso "0".
+1wpsn7z	¿Por qué conviene usar === en lugar de ==?
+1bmc1jg	=== es más rápido de escribir
+18c8lf1	== ya no existe
+r9x6xw	=== solo funciona con números
+5htam2	== convierte tipos a escondidas, lo que da resultados sorprendentes
+1nlmvk4	Por ejemplo, 0 == "" es true y 0 === "" es false.
+15y8k6b	for, while, for…of
+syezwf	El bucle for
+1e5wcxe	Un bucle for tiene tres partes: inicio, condición y paso. Mientras la condición se cumpla, se ejecuta el cuerpo. i++ aumenta i en 1.
+1gv2bmv	while y for…of
+e5osyr	while repite mientras una condición sea verdadera; asegúrate de que en algún momento sea falsa. for…of recorre directamente todos los valores de un array o string, sin contador.
+1tksjfs	1 + 2 + 3 + 4 = 10.
+vvc32w	¿Cuántas veces se muestra «ping»?
+1uqnq5m	i vale 0, 2 y 4; en 6 el bucle termina.
+1iocl9c	1 → 3 → 9 → 27; 27 ya no es menor que 20.
+1hsqnf3	Recorre todos los valores del array.
+11h7aft	for…of da los valores, for…in las claves.
+35tlnv	Usa un bucle para mostrar los números 5, 4, 3, 2, 1, cada uno en su propia línea.
+hxks6b	Condición i >= 1, paso i--, console.log(i) en el cuerpo.
+zqmarb	Contar hacia atrás: valor inicial alto, i-- como paso.
+r1the0	¿Qué pasa con while (true) { } sin break?
+7mq1b1	No se ejecuta nunca
+1ondtwa	El navegador lo detiene tras 10 vueltas
+ankrex	Un bucle infinito: la página se cuelga
+rp327d	El bucle se ejecuta exactamente una vez
+1vx5ngg	Todo bucle necesita una condición que en algún momento sea falsa.
+1t845a1	Parámetros, return, funciones flecha
+a52ame	Código con nombre
+1aq1b9d	Una función agrupa código bajo un nombre. Los parámetros son sus entradas; return devuelve un resultado y termina la función. Sin return devuelve undefined.
+18sm3bj	Funciones flecha
+drcqo0	Las funciones flecha son más cortas: (a, b) => a + b. Si el cuerpo es una sola expresión, se devuelve automáticamente. Los parámetros pueden tener valores por defecto: function greet(name = "Pilot").
+5wkldn	3 · 5 = 15.
+gvz197	Sin argumento se usa el valor por defecto.
+1ikju0q	log muestra 1 pero no tiene return, así que r es undefined.
+woh640	Devuelve el resultado desde la función.
+1o15uky	return entrega el valor al lugar donde se llamó la función.
+1833fww	Escribe una función flecha max2 que devuelva el mayor de dos números. Muestra max2(4, 9).
+pr3liq	a > b ? a : b
+fgkhy8	El operador condicional encaja bien en una función flecha.
+1qptpm2	¿Por qué vale la pena poner código repetido en una función?
+i7g3p1	El navegador lo exige
+102a7e	Lo cambias en un solo sitio y puedes llamarlo en cualquier parte por su nombre
+sh25mr	Las funciones siempre son más rápidas
+1pergv4	Sin funciones no hay variables
+1sg25ug	Los buenos nombres además hacen el código más fácil de leer.
+18bwvo9	Ámbito y closures
+1m0ptf5	Dónde viven las variables
+1u85hwi	Ámbito de bloque
+1afeeg7	Las variables declaradas con let y const solo existen en el bloque { … } donde se declaran. Fuera son desconocidas. Una variable interna con el mismo nombre oculta la externa solo dentro del bloque.
+1ounagz	Closures
+1hadg6z	Una función recuerda las variables del entorno donde se creó, aunque ese entorno ya haya terminado. Así un contador puede conservar su valor sin ser global.
+ddmg5u	La x interna solo existe dentro del bloque.
+1snmnu2	La función conserva count y lo aumenta en cada llamada.
+13pkvjr	Cada llamada a makeCounter crea su propio count.
+17429mr	undefined
+x0xxgk	null
+isznf1	ReferenceError: secret es desconocida fuera del bloque
+11pcryb	42
+vhv68k	let solo existe dentro del bloque.
+c7rt5v	Relaciona.
+t7pwj6	reasignable, ámbito de bloque
+c07otn	no reasignable, ámbito de bloque
+z4hhyu	la función recuerda su entorno
+15gwqy6	variable global
+16i7p8t	visible en todas partes
+122vqrc	Tanta visibilidad como haga falta, tan poca como sea posible.
+ndx7ct	¿Por qué muchas variables globales son un problema?
+eghzsg	Cualquier parte del programa puede cambiarlas, así que los errores son difíciles de encontrar
+1plb3sy	Las variables globales son más lentas de escribir
+zgj9x8	El navegador solo permite cinco
+1sq935	Desaparecen después de un minuto
+1xumu8d	Los closures y el ámbito de bloque mantienen los datos donde se necesitan.
+aebmg7	a es 7, b es 9, así que 9 − 7 = 2.
+pwepwt	Objetos y JSON
+1n2ll6s	Propiedades, métodos, JSON
+2svuyb	Los objetos agrupan datos
+uulkf7	Un objeto guarda pares clave–valor en { }. Lees valores con un punto (ship.name) o con corchetes (ship["name"]). Necesitas corchetes cuando la clave está en una variable. Una función como valor se llama método.
+1q2vmwz	JSON
+4l5e88	JSON es un formato de texto que parece un objeto de JavaScript. Los programas lo usan para intercambiar datos, por ejemplo con un servidor. JSON.stringify convierte un objeto en texto y JSON.parse convierte el texto de nuevo en objeto.
+3titq4	3 + 2 = 5; los objetos en una const se pueden modificar igualmente.
+14sshtw	ship[key] lee la clave guardada en key.
+1urf6hp	JSON siempre pone las claves entre comillas dobles y omite los espacios.
+1xwb2we	Las propiedades que faltan son undefined, no un error.
+1m534o9	Relaciona cada notación con su significado.
+1ob7n36	leer un valor con clave fija
+1ob5n3h	clave desde una variable
+z3c6fv	objeto → texto
+1v0vfof	texto → objeto
+1iunttt	Punto para nombres fijos, corchetes para nombres variables.
+b16s9y	¿Por qué se envían datos entre navegador y servidor en JSON?
+1257bu9	JSON está cifrado
+9a4jyw	Solo JSON cabe por internet
+1mptqvk	JSON es un formato de imagen
+1ba59v0	JSON es texto plano que casi cualquier lenguaje puede leer y escribir
+1ysulr1	Un formato común hace compatibles programas en distintos lenguajes.
+ionuot	Herramientas de arrays
+1k7mqgf	reduce, find, some, sort, spread
+m7ykky	Más que map y filter
+1q6pnk0	find devuelve el primer elemento que coincide, some comprueba si al menos uno coincide y every si coinciden todos. reduce reduce un array a un solo valor, por ejemplo una suma.
+1qbxj0h	Ordenar y spread
+15hkxfb	Sin función de comparación, sort ordena como texto: [10, 9, 1] se convierte en [1, 10, 9]. Para números necesitas (a, b) => a - b. El operador spread ... copia arrays y objetos o los une.
+5bqsv3	12 es el primer elemento mayor que 10.
+nl7ls4	0 + 5 + 10 + 25 = 40.
+iokotj	5 es impar, y eso basta para some.
+6uy31h	b contiene 1, 2 y 3.
+108x5pg	Usa reduce para calcular la suma de todos los puntos y muéstrala.
+a0thy8	points.reduce((sum, p) => sum + p, 0)
+1gubowy	El valor inicial 0 hace que también funcione con un array vacío.
+k7gk5d	¿Qué devuelve [10, 9, 1].sort()?
+1k3a66k	Sin función de comparación ordena como texto: "1" < "10" < "9".
+kq71uo	El DOM
+1t3cfwv	Encontrar y cambiar elementos
+1trdbpu	La página como árbol
+14hfkad	El navegador convierte el HTML en un árbol de objetos: el DOM. document.querySelector(".info") encuentra el primer elemento que coincide y querySelectorAll los encuentra todos. Los selectores son los mismos que en CSS.
+1ao43o6	Cambiar contenido y clases
+1ge74vj	textContent pone texto plano y es seguro. innerHTML pone HTML; con entradas de usuarios es peligroso. classList.add, remove y toggle cambian clases y, con ellas, el aspecto mediante CSS. createElement y append crean elementos nuevos.
+1mr3tie	¿Cómo encuentras el elemento con id="score"?
+tbv7jf	Como en CSS: # para los IDs.
+hlhhty	Muestra el texto de forma segura en el elemento.
+1andi9c	textContent trata todo como texto, no como HTML.
+mhd5ki	¿Qué hace el.classList.toggle("open")?
+sretfd	Abre una ventana nueva
+1hqc1v6	Cambia el id
+ye0aie	Añade la clase si falta y la quita si está
+1y4xsyw	Borra el elemento
+gj94ps	Práctico para menús que se abren y se cierran.
+ldbu5h	Añade un nuevo elemento a la lista. Pon los pasos en el orden correcto.
+1ftewri	document.createElement("li")
+lkv7xy	li.textContent = "Mars"
+1u49hru	Encontrar la lista con querySelector("ul")
+1qbu4vz	list.append(li)
+jrxm9n	Primero crear y rellenar, después insertar.
+1idjthe	Relaciona cada método.
+56xx0k	primer elemento que coincide
+1ssaq74	todos los elementos que coinciden
+1o7gb8a	crear un elemento nuevo
+14r9gf7	insertar un elemento
+aimbfp	Encontrar, crear, insertar: los tres pasos básicos.
+zyjrji	¿Por qué innerHTML es peligroso con entradas de usuarios?
+1ohhwbl	Solo muestra mayúsculas
+1wzosq4	Alguien puede inyectar HTML con scripts (XSS)
+ef9p7z	innerHTML es lento
+1rge0ts	innerHTML borra la página
+1s63azl	Usa siempre textContent para texto de usuarios.
+217z8	Eventos
+15ibnyf	Reaccionar a clics y entradas
+19uisv6	Escuchar en lugar de esperar
+1601olk	Con addEventListener dices: cuando ocurra este evento, ejecuta esta función. Eventos típicos son click, input, submit y keydown. La función recibe un objeto de evento con detalles, por ejemplo qué tecla se pulsó.
+1ya4kc8	Interceptar formularios
+mk7t4l	Al hacer submit, un formulario normalmente recarga la página. event.preventDefault() lo impide para que puedas procesar los datos tú mismo con JavaScript. event.target es el elemento que disparó el evento.
+q8h14u	Reacciona a un clic en el botón.
+19jejz	addEventListener(evento, función).
+b30uep	¿Qué evento sirve para reaccionar a cada pulsación de tecla en un campo de texto?
+1l7ga6j	input se dispara con cada cambio del contenido del campo.
+1k4eal1	¿Qué hace event.preventDefault() en un submit?
+l3vyz1	Vacía todos los campos
+qhhldz	Impide que la página se recargue
+y51dae	Borra el formulario
+qudegr	Envía el formulario dos veces
+2phtfm	Así puedes procesar los datos tú mismo.
+jec8a2	¿Por qué aquí pone launch y no launch()?
+1pbk06q	launch() sería más rápido
+1bm7b5h	Da igual
+1y0vhg8	La función solo debe ejecutarse al hacer clic, no enseguida
+1mqseq9	Los paréntesis están prohibidos en JavaScript
+vaq41i	launch() se ejecutaría al momento y solo pasaría su resultado.
+1jwvvs4	Relaciona cada evento con lo que lo dispara.
+1lq6fs9	clic o toque
+1e9t9ar	cambia el contenido del campo
+1ry031s	se envía el formulario
+nvdb16	se pulsa una tecla
+2e9f2h	Los eventos son el vínculo entre la persona y el programa.
+1n1ww40	¿Por qué un <button> real con evento click es mejor que un <div> con evento click?
+13nq2vd	El botón también dispara click con el teclado (Enter, espacio)
+i8uzgw	<div> no puede tener eventos
+iro49h	Los botones son más rápidos
+uxv8bn	Así la página se puede usar sin ratón.
+1hsm5es	¿Por qué await no congela toda la página?
+kdwmb1	Solo se pausa la función; mientras tanto el navegador hace otras tareas
+heobxw	await se ejecuta en un segundo ordenador
+t17zf1	await se salta la espera
+11vy5rn	La página sí se congela
+11difkk	Por eso la interfaz sigue usable mientras se cargan los datos.
+xjefoq	Variables, strings, condiciones
+6493b7	Bucles y funciones
+52u2n1	Repetir, funciones, closures
+hki9qd	Datos
+179ujsb	Arrays, objetos, JSON
+62xf7r	Web y async
+1gq5t4c	DOM, eventos, promesas

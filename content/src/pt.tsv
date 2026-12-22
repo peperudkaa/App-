@@ -2784,3 +2784,225 @@ ul80ae	Caminhos, tabelas, mídia
 whc12j	Entradas, escolhas, validação
 13d4jqs	Semântica e acessibilidade
 y767u0	Estrutura, acessibilidade, cabeçalho
+1usryua	A linguagem da web: de variáveis a eventos e async
+1giwo0m	.length conta os caracteres: N, o, v, a.
+fijhlc	Contas e strings
+1wjk698	Operadores, template strings, métodos
+mm1yl0	Contas
+gyv9v1	JavaScript calcula com + − * / e % (resto de uma divisão). ** é a potência. Cuidado: + com uma string junta textos em vez de somar.
+blju19	Template strings
+1dt7lfa	Com crases `…` você coloca valores direto no texto: ${…}. Strings têm métodos como toUpperCase(), includes() e slice(). Eles não mudam a string original, devolvem uma nova.
+1jo9s3a	17 = 3 · 5 + 2, o resto é 2.
+16qfor5	Dentro de ${…} é calculado e depois inserido.
+frh7k1	Primeiro ORBIT, depois os caracteres 0 a 2.
+xei24r	A subtração só existe para números, então "5" vira 5.
+j6ko1p	Mostre “Hallo, Nova!” com um template string. Use a variável name.
+ogh44p	console.log(`Hallo, ${name}!`)
+1oce6tu	Crases mais ${name} inserem o valor.
+7q26br	Por que "3" + 4 dá "34" e não 7?
+1ad5ei1	+ com uma string junta textos; o número vira texto
+19naj1x	JavaScript não sabe fazer contas
+vnr38s	4 na verdade é uma string
+1gvsiq3	É um erro de digitação do navegador
+1tozba3	Converta a entrada com Number() antes, se quiser calcular.
+mp168n	Condições
+sr7ulv	if, else, ===, && e ||
+6pgylc	if verifica uma condição; else if e else cuidam dos outros casos. Compare com === (mesmo valor e mesmo tipo) e !==. && significa “e”, || significa “ou”, ! inverte.
+gc8c3m	Truthy, falsy e ?:
+hnrzvk	Em condições, 0, "", null, undefined e NaN contam como falso (“falsy”); quase todo o resto conta como verdadeiro. O operador condicional a ? b : c é um if/else curto em uma linha.
+1v0oxbb	30 não é maior que 50, mas é maior que 20.
+nl24lk	=== também verifica o tipo: número não é string.
+11ft44g	0 é falsy, então vale a parte depois dos dois-pontos.
+n21pt0	!b é true, true && true é true.
+1b6dqd9	Qual valor é truthy em uma condição?
+1snulum	Uma string não vazia é truthy, até "0".
+1wpsn7z	Por que usar === em vez de ==?
+1bmc1jg	=== é mais rápido de digitar
+18c8lf1	== não existe mais
+r9x6xw	=== só funciona com números
+5htam2	== converte tipos escondido, o que leva a resultados surpreendentes
+1nlmvk4	Por exemplo, 0 == "" é true e 0 === "" é false.
+15y8k6b	for, while, for…of
+syezwf	O laço for
+1e5wcxe	Um laço for tem três partes: início, condição e passo. Enquanto a condição for verdadeira, o corpo roda. i++ aumenta i em 1.
+1gv2bmv	while e for…of
+e5osyr	while repete enquanto uma condição for verdadeira; garanta que ela fique falsa em algum momento. for…of percorre direto todos os valores de um array ou string, sem contador.
+1tksjfs	1 + 2 + 3 + 4 = 10.
+vvc32w	Quantas vezes “ping” aparece?
+1uqnq5m	i vale 0, 2 e 4; em 6 o laço termina.
+1iocl9c	1 → 3 → 9 → 27; 27 já não é menor que 20.
+1hsqnf3	Percorra todos os valores do array.
+11h7aft	for…of dá os valores, for…in as chaves.
+35tlnv	Use um laço para mostrar os números 5, 4, 3, 2, 1, cada um em sua própria linha.
+hxks6b	Condição i >= 1, passo i--, console.log(i) no corpo.
+zqmarb	Contagem regressiva: valor inicial alto, i-- como passo.
+r1the0	O que acontece com while (true) { } sem break?
+7mq1b1	Ele nunca roda
+1ondtwa	O navegador para depois de 10 voltas
+ankrex	Um laço infinito: a página trava
+rp327d	O laço roda exatamente uma vez
+1vx5ngg	Todo laço precisa de uma condição que em algum momento fique falsa.
+1t845a1	Parâmetros, return, arrow functions
+a52ame	Código com nome
+1aq1b9d	Uma função agrupa código sob um nome. Parâmetros são suas entradas; return devolve um resultado e encerra a função. Sem return, ela devolve undefined.
+18sm3bj	Arrow functions
+drcqo0	Arrow functions são mais curtas: (a, b) => a + b. Se o corpo for uma única expressão, ela é devolvida automaticamente. Parâmetros podem ter valores padrão: function greet(name = "Pilot").
+5wkldn	3 · 5 = 15.
+gvz197	Sem argumento, vale o valor padrão.
+1ikju0q	log mostra 1, mas não tem return, então r é undefined.
+woh640	Devolva o resultado da função.
+1o15uky	return entrega o valor no lugar onde a função foi chamada.
+1833fww	Escreva uma arrow function max2 que devolva o maior de dois números. Mostre max2(4, 9).
+pr3liq	a > b ? a : b
+fgkhy8	O operador condicional cabe bem numa arrow function.
+1qptpm2	Por que vale a pena colocar código repetido em uma função?
+i7g3p1	O navegador exige isso
+102a7e	Você muda em um só lugar e pode chamar em qualquer parte pelo nome
+sh25mr	Funções sempre rodam mais rápido
+1pergv4	Sem funções não existem variáveis
+1sg25ug	Bons nomes ainda deixam o código mais fácil de ler.
+18bwvo9	Escopo e closures
+1m0ptf5	Onde as variáveis vivem
+1u85hwi	Escopo de bloco
+1afeeg7	Variáveis declaradas com let e const só existem no bloco { … } onde foram declaradas. Fora dele, são desconhecidas. Uma variável interna com o mesmo nome esconde a externa só dentro do bloco.
+1ounagz	Closures
+1hadg6z	Uma função lembra as variáveis do ambiente onde foi criada, mesmo depois que esse ambiente terminou. É assim que um contador guarda seu valor sem ser global.
+ddmg5u	O x interno só existe dentro do bloco.
+1snmnu2	A função guarda count e o aumenta a cada chamada.
+13pkvjr	Cada chamada de makeCounter cria seu próprio count.
+17429mr	undefined
+x0xxgk	null
+isznf1	ReferenceError: secret é desconhecida fora do bloco
+11pcryb	42
+vhv68k	let só existe dentro do bloco.
+c7rt5v	Relacione.
+t7pwj6	pode ser reatribuída, escopo de bloco
+c07otn	não pode ser reatribuída, escopo de bloco
+z4hhyu	a função lembra o seu entorno
+15gwqy6	variável global
+16i7p8t	visível em todo lugar
+122vqrc	Tanta visibilidade quanto necessário, o mínimo possível.
+ndx7ct	Por que muitas variáveis globais são um problema?
+eghzsg	Qualquer parte do programa pode mudá-las, então é difícil achar bugs
+1plb3sy	Variáveis globais são mais lentas de digitar
+zgj9x8	O navegador só permite cinco
+1sq935	Elas somem depois de um minuto
+1xumu8d	Closures e escopo de bloco mantêm os dados onde eles são necessários.
+aebmg7	a é 7, b é 9, então 9 − 7 = 2.
+pwepwt	Objetos e JSON
+1n2ll6s	Propriedades, métodos, JSON
+2svuyb	Objetos agrupam dados
+uulkf7	Um objeto guarda pares chave–valor em { }. Você lê valores com ponto (ship.name) ou colchetes (ship["name"]). Colchetes são necessários quando a chave está numa variável. Uma função como valor se chama método.
+1q2vmwz	JSON
+4l5e88	JSON é um formato de texto que parece um objeto JavaScript. Programas o usam para trocar dados, por exemplo com um servidor. JSON.stringify transforma um objeto em texto, JSON.parse transforma o texto de volta em objeto.
+3titq4	3 + 2 = 5; objetos numa const ainda podem ser alterados.
+14sshtw	ship[key] lê a chave guardada em key.
+1urf6hp	JSON sempre coloca as chaves entre aspas duplas e tira os espaços.
+1xwb2we	Propriedades que faltam são undefined, não um erro.
+1m534o9	Relacione cada notação ao seu significado.
+1ob7n36	ler valor com chave fixa
+1ob5n3h	chave vinda de uma variável
+z3c6fv	objeto → texto
+1v0vfof	texto → objeto
+1iunttt	Ponto para nomes fixos, colchetes para nomes variáveis.
+b16s9y	Por que os dados entre navegador e servidor são enviados em JSON?
+1257bu9	JSON é criptografado
+9a4jyw	Só JSON passa pela internet
+1mptqvk	JSON é um formato de imagem
+1ba59v0	JSON é texto simples que quase toda linguagem sabe ler e escrever
+1ysulr1	Um formato comum torna compatíveis programas em linguagens diferentes.
+ionuot	Ferramentas de array
+1k7mqgf	reduce, find, some, sort, spread
+m7ykky	Mais que map e filter
+1q6pnk0	find devolve o primeiro elemento que combina, some verifica se pelo menos um combina, every se todos combinam. reduce resume um array em um único valor, por exemplo uma soma.
+1qbxj0h	Ordenar e spread
+15hkxfb	Sem função de comparação, sort ordena como texto: [10, 9, 1] vira [1, 10, 9]. Para números você precisa de (a, b) => a - b. O operador spread ... copia arrays e objetos ou junta eles.
+5bqsv3	12 é o primeiro elemento acima de 10.
+nl7ls4	0 + 5 + 10 + 25 = 40.
+iokotj	5 é ímpar, e isso basta para some.
+6uy31h	b contém 1, 2 e 3.
+108x5pg	Use reduce para calcular a soma de todos os pontos e mostre-a.
+a0thy8	points.reduce((sum, p) => sum + p, 0)
+1gubowy	O valor inicial 0 faz funcionar também com um array vazio.
+k7gk5d	O que [10, 9, 1].sort() devolve?
+1k3a66k	Sem função de comparação, ordena como texto: "1" < "10" < "9".
+kq71uo	O DOM
+1t3cfwv	Encontrar e mudar elementos
+1trdbpu	A página como árvore
+14hfkad	O navegador transforma o HTML numa árvore de objetos: o DOM. document.querySelector(".info") encontra o primeiro elemento que combina, querySelectorAll encontra todos. Os seletores são os mesmos do CSS.
+1ao43o6	Mudar conteúdo e classes
+1ge74vj	textContent define texto puro e é seguro. innerHTML define HTML; com entradas de usuários é perigoso. classList.add, remove e toggle mudam classes e, com isso, a aparência via CSS. createElement e append criam novos elementos.
+1mr3tie	Como você encontra o elemento com id="score"?
+tbv7jf	Como no CSS: # para IDs.
+hlhhty	Mostre o texto com segurança no elemento.
+1andi9c	textContent trata tudo como texto, não como HTML.
+mhd5ki	O que el.classList.toggle("open") faz?
+sretfd	Abre uma nova janela
+1hqc1v6	Muda o id
+ye0aie	Adiciona a classe se faltar e remove se ela estiver lá
+1y4xsyw	Apaga o elemento
+gj94ps	Prático para menus que abrem e fecham.
+ldbu5h	Adicione um novo item à lista. Coloque os passos na ordem certa.
+1ftewri	document.createElement("li")
+lkv7xy	li.textContent = "Mars"
+1u49hru	Encontrar a lista com querySelector("ul")
+1qbu4vz	list.append(li)
+jrxm9n	Primeiro criar e preencher, depois anexar.
+1idjthe	Relacione cada método.
+56xx0k	primeiro elemento que combina
+1ssaq74	todos os elementos que combinam
+1o7gb8a	criar um novo elemento
+14r9gf7	anexar um elemento
+aimbfp	Encontrar, criar, anexar: os três passos básicos.
+zyjrji	Por que innerHTML é perigoso com entradas de usuários?
+1ohhwbl	Só mostra letras maiúsculas
+1wzosq4	Alguém pode injetar HTML com scripts (XSS)
+ef9p7z	innerHTML é lento
+1rge0ts	innerHTML apaga a página
+1s63azl	Use sempre textContent para texto de usuários.
+217z8	Eventos
+15ibnyf	Reagir a cliques e entradas
+19uisv6	Escutar em vez de esperar
+1601olk	Com addEventListener você diz: quando este evento acontecer, rode esta função. Eventos típicos são click, input, submit e keydown. A função recebe um objeto de evento com detalhes, como qual tecla foi pressionada.
+1ya4kc8	Interceptar formulários
+mk7t4l	No submit, um formulário normalmente recarrega a página. event.preventDefault() impede isso para você processar os dados com JavaScript. event.target é o elemento que disparou o evento.
+q8h14u	Reaja a um clique no botão.
+19jejz	addEventListener(evento, função).
+b30uep	Qual evento serve para reagir a cada tecla digitada em um campo de texto?
+1l7ga6j	input dispara a cada mudança no conteúdo do campo.
+1k4eal1	O que event.preventDefault() faz num submit?
+l3vyz1	Limpa todos os campos
+qhhldz	Impede que a página recarregue
+y51dae	Apaga o formulário
+qudegr	Envia o formulário duas vezes
+2phtfm	Aí você pode processar os dados por conta própria.
+jec8a2	Por que aqui está launch e não launch()?
+1pbk06q	launch() seria mais rápido
+1bm7b5h	Tanto faz
+1y0vhg8	A função só deve rodar no clique, não na hora
+1mqseq9	Parênteses são proibidos em JavaScript
+vaq41i	launch() rodaria na hora e só passaria o resultado.
+1jwvvs4	Relacione cada evento ao que o dispara.
+1lq6fs9	clique ou toque
+1e9t9ar	o conteúdo do campo muda
+1ry031s	o formulário é enviado
+nvdb16	uma tecla é pressionada
+2e9f2h	Eventos são a ligação entre a pessoa e o programa.
+1n1ww40	Por que um <button> de verdade com evento click é melhor que um <div> com evento click?
+13nq2vd	O botão também dispara click pelo teclado (Enter, espaço)
+i8uzgw	<div> não pode ter eventos
+iro49h	Botões são mais rápidos
+uxv8bn	Assim a página continua usável sem mouse.
+1hsm5es	Por que await não congela a página inteira?
+kdwmb1	Só a função pausa; enquanto isso o navegador faz outras tarefas
+heobxw	await roda num segundo computador
+t17zf1	await pula a espera
+11vy5rn	A página congela sim
+11difkk	Por isso a interface continua usável enquanto os dados carregam.
+xjefoq	Variáveis, strings, condições
+6493b7	Laços e funções
+52u2n1	Repetir, funções, closures
+hki9qd	Dados
+179ujsb	Arrays, objetos, JSON
+62xf7r	Web e async
+1gq5t4c	DOM, eventos, promises
