@@ -28,6 +28,7 @@ const MAP={
  c:['fund','machine','machine'],sql:['data','data','data','data','data','data','data','data','data','data','think','data'],hw:['machine','machine','machine','machine','fund','fund','machine','machine','machine','cond','think','think','think','think','tools','tools'],html:['web','web','web','web','data','web','web','web','web','web','web','web'],
  css:['web','web','web','web','web','web','web','web','web','web','web','web'],
  digfund:['machine','machine','machine','machine','text','machine','cond','cond','think','machine','cond','machine'],
+ git:['tools','tools','tools','tools','tools','think','tools','tools','tools','errors','tools','tools'],
  cs:['vars','oop','adv'],scala:['vars','func','oop'],cpp:['vars','coll','machine']
 };
 /* Abstände der Wiederholung in Tagen je Gedächtnisstufe (Leitner-System) */

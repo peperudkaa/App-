@@ -98,8 +98,8 @@ const G=[
  pal:{c:['#1f9d63','#11583a','#2ecc71','#d8f5e4','#9ad1b0','#b8c4c0'],glow:'#4dff9a'},style:'industrial',arms:2,tw:4,
  sys:[
   {n:['Versionskontrolle','Version control','Control de versiones','Gestion de versions','Controle de versão','Controllo di versione','Sürüm kontrolü'],p:[
-   {id:'git',n:'Git',t:1,s:{b:0,a:5,size:'l',bands:5,rivets:1,ring:'thin'}},
-   {id:'github',n:'GitHub',t:1,s:{b:1,a:2,size:'m',bands:7,moon:1}}]},
+   {id:'git',c:'git',n:'Git',t:1,s:{b:0,a:5,size:'l',bands:5,rivets:1,ring:'thin'}},
+   {id:'github',link:'git',n:'GitHub',t:1,s:{b:1,a:2,size:'m',bands:7,moon:1}}]},
   {n:['System','System','Sistema','Système','Sistema','Sistema','Sistem'],p:[
    {id:'linux',n:'Linux',t:2,s:{b:0,a:4,size:'m',bands:4,rivets:1,atmo:1}},
    {id:'cli',n:['Kommandozeile','Command line','Línea de comandos','Ligne de commande','Linha de comando','Riga di comando','Komut satırı'],t:1,s:{b:1,a:5,size:'s',bands:9}}]},

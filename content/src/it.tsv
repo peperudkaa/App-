@@ -3618,3 +3618,411 @@ gqtf	Funzioni da professionisti
 1h3ywbz	*args, lambda, ricorsione, raise
 11tjycv	Oggetti in profondità
 ueaggx	Ereditarietà, metodi magici, progetto
+4pqp30	Git & GitHub
+wmm5xb	Gestisci le versioni e lavora in squadra
+1r0fpdw	Repository, commit, cronologia
+10dqi2x	Branch
+hir22h	Creare branch, unire, conflitti
+1cg81ue	Collaborazione
+1o80izj	Remoto, push, pull, pull request
+1hfcyul	Annullare, .gitignore, flussi di lavoro
+gwpfgo	Una macchina del tempo per il codice
+18z4ma5	Perché il controllo di versione?
+nfgplq	Istantanee invece di copie
+wdpuhl	Invece di “progetto_finale_v3_davvero.zip”, Git salva ogni stato del tuo progetto come un’istantanea, un commit. Puoi tornare a uno stato precedente in qualsiasi momento e vedere chi ha cambiato cosa e quando.
+s27ms8	Il repository
+78gh6t	git init trasforma una cartella in un repository: Git crea la cartella nascosta .git, che contiene tutta la cronologia. git status ti mostra in ogni momento cosa è cambiato dall’ultimo commit.
+1oz9o5w	Che cos’è un commit?
+1luze9n	Un messaggio di errore
+10edo7h	Una cartella sul server
+1vfi3z8	Un’istantanea salvata del progetto
+y7i5xj	Ogni commit è uno stato a cui puoi tornare.
+xevypx	Quale comando trasforma la cartella attuale in un repository Git?
+15xvok3	init = inizializzare.
+1bq2mjt	Quale comando ti mostra cosa è cambiato?
+h8ee5z	git status è il comando che digiterai più spesso.
+18ov2y7	Dove salva Git la cronologia del tuo progetto?
+1rq6z5h	Solo nella memoria RAM
+ot1aw8	Nel file README.md
+1frha9p	Nella cartella nascosta .git
+13ixit1	In una e-mail
+8j7gjn	Se cancelli .git, la cronologia sparisce; i tuoi file restano.
+awrpm6	cartella del progetto con cronologia
+1new7eh	uno stato salvato
+1locnty	creare un repository
+p32lit	mostrare le modifiche
+rs4f2c	D’ora in poi ti serviranno sempre questi quattro termini.
+1mhq328	Perché Git è meglio di copie come “progetto_v2”, “progetto_v3”?
+2di6ne	Ogni stato ha un nome, si può confrontare e ripristinare, senza caos di cartelle
+wwuyqv	Le copie sono vietate
+1cg501n	Git rende i file più piccoli
+lwlxdk	Git non ha bisogno di spazio
+1w7my15	Vedi esattamente cosa è cambiato tra due stati.
+1tqjwob	Il primo commit
+15b86fn	add, commit e l’area di staging
+1k5ez3t	Tre zone
+1pzscbm	I tuoi file stanno nella directory di lavoro. Con git add metti le modifiche nell’area di staging, una specie di lista dei bagagli. git commit salva tutto ciò che è in quella lista come nuovo commit nel repository.
+1dyw3tu	git add index.html\ngit commit -m "Crea la pagina iniziale"
+zqmgjb	Buoni messaggi di commit
+lt2ot7	-m dà al commit un breve messaggio. Descrive cosa fa il commit: “Aggiungi il pulsante di accesso” invece di “modifiche”. git add . prepara in un colpo tutti i file modificati della cartella.
+1c28mw9	git add .\ngit commit -m "Aggiungi il pulsante di accesso"
+18mefsj	Metti in ordine i passaggi per un commit.
+14jrw0k	Modificare un file
+ll8yi6	git add file
+bb953k	git commit -m "…"
+bxsmhu	Modificare, preparare, salvare.
+cors7a	Come prepari tutte le modifiche della cartella?
+1n7ctmq	Il punto significa “questa cartella”.
+exok8a	Scrivi il comando per un commit con il messaggio Logo.
+1atox4e	-m sta per message (messaggio).
+j1ts4l	Che cos’è l’area di staging?
+13yxiz5	Un altro nome per branch
+tgi944	Un elenco delle modifiche che entrano nel prossimo commit
+1r0wknr	Un server di GitHub
+2u2tdb	Il cestino di Git
+1x741db	Così decidi esattamente cosa entra in un commit.
+15ot3zq	Quale messaggio di commit è più utile?
+2f7x3r	asdf
+1g69g0i	Venerdì
+tqm2t7	Correggi il controllo della password all’accesso
+z69n1m	Modifiche
+r9o0cu	Il messaggio dice cosa fa il commit, anche fra un anno.
+13kxilw	Perché esiste l’area di staging invece di fare commit di tutto direttamente?
+1d3tltf	Altrimenti Git sarebbe troppo veloce
+1lxy4mu	Perché vengano cancellati dei file
+kdlhzn	Perché GitHub lo richiede
+1x2bq4v	Puoi dividere le modifiche in commit piccoli e sensati
+1m3b18x	Un commit per idea mantiene leggibile la cronologia.
+1qyy0ew	Leggere la cronologia
+1yc8ido	log, diff e show
+yzhgwd	git log
+l4ugto	git log mostra tutti i commit, il più recente in alto. Ogni commit ha un ID unico, un hash come a1b2c3d. Con --oneline ottieni una riga compatta per commit.
+g72oe2	git log --oneline\n# 9f3e2a1 Aggiungi il pulsante di accesso\n# 4c7d0b8 Crea la pagina iniziale
+1rslthk	Vedere le differenze
+b7f4g1	git diff mostra le modifiche non ancora nell’area di staging: le righe con + sono state aggiunte, quelle con − rimosse. git show 4c7d0b8 mostra cosa è successo in un commit preciso.
+l986as	Come mostri la cronologia in modo compatto, una riga per commit?
+1f0fa32	--oneline riduce ogni commit a una riga.
+53rv4f	Quanti commit mostra questo output, e qual è il più recente?
+4dsx4h	1, “Create home page”
+1h76exo	2, “Add menu”
+115jh6v	3, “Add menu”
+11xsxfw	3, “First commit”
+1qpifxx	git log mostra il commit più recente in alto.
+vyhdj2	Cosa significa il + in git diff?
+dncpnd	Questa riga è stata cancellata
+1rdjmtw	Il file è importante
+153rue	Questa riga è stata aggiunta
+2urmbs	− rimosso, + aggiunto: light è stato sostituito da dark.
+126qoj3	Come vedi le modifiche non ancora preparate?
+19qu9oj	git diff confronta la directory di lavoro e l’area di staging.
+n8u5i4	Abbina ogni comando.
+dubyj7	elenco di tutti i commit
+1qs5izo	modifiche non salvate
+1x7q6f9	contenuto di un commit
+1twhmwx	panoramica dello stato
+13yhp2u	Leggere non costa nulla: questi comandi non cambiano mai niente.
+1qbb4tf	Perché ogni commit ha un ID lungo (hash) invece di un numero 1, 2, 3?
+vb1njp	I numeri sono vietati in Git
+ihumfa	L’hash cifra il codice
+1bf34du	Molte persone fanno commit nello stesso momento; un hash resta comunque unico ovunque
+1p1zspg	Gli hash sono più facili da ricordare
+lvgk7e	L’hash è calcolato dal contenuto, nessun punto centrale deve contare.
+1y2n83q	Creare un branch
+1pnhrcl	Creare branch e passare da uno all’altro
+1nvcmzf	Che cos’è un branch?
+1pr4trl	Un branch è una linea di sviluppo a sé. Su main c’è lo stato funzionante; per una nuova funzione crei un branch e lavori lì senza disturbare main.
+1jth0fo	Cambiare branch e HEAD
+x8hpjq	git branch elenca tutti i branch, quello attuale ha un *. git switch main ti riporta indietro. HEAD è il puntatore di Git che dice “sei qui”. Quando cambi branch, i file nella cartella si adattano al branch.
+18ltgi9	Come crei il branch menu e ci passi subito?
+mol4zf	-c sta per create (creare).
+1iyiqct	Come torni su main?
+1jlj501	switch cambia il branch.
+ydt2i3	Su quale branch sei in questo momento?
+12gnu6	su tutti
+1sndq08	L’asterisco * indica il branch attuale.
+j4iacm	Che cos’è HEAD?
+1sn0275	Il capo della squadra
+mva5hz	Il file README.md
+tk9yf	Il puntatore al commit o al branch su cui ti trovi
+7jic8z	HEAD si sposta quando cambi branch o fai un commit.
+6b3ta1	Crei una nuova funzione. Metti in ordine i passaggi.
+1rl0oi8	Creare un nuovo branch
+145wqsk	Lavorare e fare commit sul branch
+cibpzq	Tornare su main
+1gh0zwb	Unire il branch in main
+5zttnv	È proprio così che lavora la maggior parte delle squadre.
+1hg1guw	Perché si sviluppano le nuove funzioni su un branch a parte?
+b0ryf2	Così nessuno vede il codice
+18dbg74	main continua a funzionare mentre la nuova funzione è a metà
+1t2bt6o	I branch sono più veloci
+165cqbz	Su main non si può fare commit
+sfg0d2	Così il codice a metà non disturba nessuno.
+1mz30s0	Unire
+1o0dhu3	git merge
+fgn3rd	Unire i branch
+mist1t	Quando la funzione è pronta, passa su main e portala dentro con git merge. Poi puoi cancellare il branch finito con git branch -d; i commit restano in main.
+zo6oaf	Fast-forward e commit di merge
+2zrmq1	Se main non è cambiato da quando hai creato il branch, Git sposta semplicemente avanti main (fast-forward). Se ci sono nuovi commit su entrambi i lati, Git crea un commit di merge che unisce le due linee.
+y13bak	Sei su main. Come porti dentro il branch login?
+1p8pbc	Merge porta il branch indicato in quello attuale.
+gkky69	Su quale branch devi essere per unire dark-mode in main?
+1jtdpwa	è indifferente
+m7c8wf	su un nuovo branch
+1yodtss	Unisci sempre nel branch su cui ti trovi.
+aj6qaf	Come cancelli il branch menu già unito?
+2179vc	-d cancella solo se il branch è già stato unito; questo protegge dalle perdite.
+mxnwer	Quando fa Git un fast-forward?
+rom7c8	Quando c’è un conflitto
+eev1p3	Quando il branch è cancellato
+1b2sddg	Quando main non ha ricevuto nuovi commit dalla creazione del branch
+173od22	Allora non c’è nulla da unire, main avanza semplicemente.
+7z7v26	portare dentro il branch x
+1oz7lcm	cancellare il branch x
+wxu4lx	main avanza semplicemente
+d41n2r	unisce due linee
+1llpm36	Unire, mettere in ordine, proseguire.
+1ngayoi	Perché puoi cancellare senza paura un branch già unito?
+knfb50	I suoi commit sono già in main; sparisce solo l’etichetta con il nome
+3qjes3	Git fa prima un backup su chiavetta USB
+d56t5k	I branch cancellati tornano dopo un’ora
+y005qb	Non si può
+19je5ur	Un branch è solo un puntatore a un commit.
+l8mxqs	Conflitti di merge
+1mmjf8m	Leggere e risolvere i conflitti
+1myt0i1	Quando due persone cambiano la stessa riga
+wzeks6	Se entrambi i branch hanno cambiato la stessa riga in modo diverso, Git non sa quale versione sia giusta. Si ferma e segna il punto nel file. È normale e non c’è motivo di andare nel panico.
+xshmpr	Risolvere un conflitto
+1c4bdsb	Sopra (fino a =======) c’è la tua versione, sotto quella dell’altro branch. Modifichi il file perché sia come deve essere alla fine, cancelli i segni, poi git add e git commit.
+zx2dmu	# Sistema il file a mano, poi:\ngit add index.html\ngit commit
+ziwmjj	Quale versione appartiene al tuo branch attuale (HEAD)?
+12622ef	Tra <<<<<<< HEAD e ======= c’è la tua parte.
+1r88hi4	Quando nasce un conflitto di merge?
+138zztv	A ogni merge
+mqe8ma	Quando un file è nuovo
+14fnwy9	Quando il branch è troppo vecchio
+1vb99rb	Quando entrambi i branch hanno cambiato lo stesso punto in modo diverso
+nbhy8m	Punti diversi Git li sa unire da solo.
+1tdpcmi	Metti in ordine i passaggi per risolvere un conflitto.
+gk4v7g	Aprire il file e ottenere la versione giusta
+1tctkzh	Cancellare i segni <<<<<<< ======= >>>>>>>
+gqmorc	git commit
+12hl944	Il commit completa il merge.
+7twylf	Cosa devi assolutamente togliere dal file prima di git add?
+1k2iry1	I segni di conflitto
+1e45y5h	Tutte le righe vuote
+1xmkk1x	Il nome del file
+17mece6	Altrimenti <<<<<<< e compagnia finiscono nel codice finale.
+1upauol	Hai risolto il conflitto in style.css. Come segni il file come sistemato?
+w86adm	git add dice a Git: ora questo file è a posto.
+zcp9og	Perché merge piccoli e frequenti aiutano contro i conflitti?
+186so6f	Git vieta i merge grandi
+11w69fq	I merge piccoli cancellano i conflitti in automatico
+15trli5	I conflitti capitano solo di notte
+yr6brs	Meno i branch si allontanano, più è raro che entrambi cambino lo stesso punto
+1aze7kx	I branch di breve durata sono un trucco di squadra collaudato.
+1dsmr39	Repository remoti
+2s4mhz	clone e origin
+84ovcd	Copie sul server
+1s53d1m	Un remoto è una copia del repository su un server, per esempio su GitHub. git clone scarica un repository con tutta la cronologia. Il nome standard di quel server è origin.
+13fy48s	Vedere i remoti
+1dlebii	git remote -v mostra quali server sono collegati. Colleghi un repository locale con git remote add origin URL. Ogni copia ha la cronologia completa; per questo Git si dice “distribuito”.
+90afcy	Come scarichi il repository https://github.com/ada/rakete.git?
+12kyymr	clone copia tutto, cronologia compresa.
+l1roaa	Che cos’è origin?
+1ro85e4	Un branch
+1jg7sl1	Il proprietario del repository
+1dsx7vd	Il nome abituale del repository remoto da cui hai clonato
+11xk633	origin è solo un soprannome per un URL.
+63mjvz	Come vedi a quali server è collegato il tuo repository?
+1dy90rs	-v mostra anche gli URL.
+11qk3t9	Cosa ottieni con git clone?
+11w3b2s	Tutti i file e la cronologia completa
+1o26a23	Solo la versione più recente dei file
+xg4ivv	Solo i messaggi di commit
+uc0fb	Un file ZIP
+13ucvdh	Per questo puoi usare git log anche offline.
+1mgda8a	scaricare un repository
+gbhsr3	mostrare i server collegati
+9d3orh	collegare un server
+16a51m8	nome standard del server
+1u5f5dw	Lavora in locale, condividi tramite il remoto.
+1c3lktq	Perché è un vantaggio che ogni copia abbia tutta la cronologia?
+y8r9mz	Così non serve mai più internet
+pfv7d6	Non è un vantaggio
+13fzxb8	Se il server si guasta non si perde nulla, e puoi lavorare offline
+fv9rtb	I file diventano più piccoli
+8lr1br	Ogni copia è un backup completo.
+99rg1p	Inviare e ricevere
+jarw6b	push, pull e fetch
+be61mo	Inviare con push
+1ei6916	git push invia i tuoi nuovi commit al remoto. La prima volta colleghi il branch con -u, poi basta git push. Senza commit non c’è nulla da inviare.
+195p3aw	Ricevere con pull e fetch
+he8cdb	git pull prende i nuovi commit dal remoto e li unisce subito nel tuo branch. git fetch li scarica soltanto, senza cambiare nulla, così puoi prima vedere cosa c’è di nuovo.
+1u7od5a	Come invii i tuoi nuovi commit al server (il branch è già collegato)?
+aaj877	push = spingere, inviare.
+hwtjsv	Come prendi i nuovi commit della tua squadra e li unisci subito?
+1box7ie	pull = fetch + merge.
+74ztg0	Qual è la differenza tra fetch e pull?
+mnz2oz	fetch invia, pull scarica
+1ksgmgw	pull cancella le modifiche locali
+1xqyt3i	fetch scarica soltanto, pull scarica e unisce
+otn8e3	fetch è l’opzione prudente.
+qn83g2	git push dice “rejected … fetch first”. Cosa è successo?
+rf9ol0	La tua password è sbagliata
+14t96vs	Il repository è stato cancellato
+3qzkvo	Hai troppi file
+4c2gtk	Sul server ci sono nuovi commit che tu non hai ancora
+14xs49l	Prima git pull, poi di nuovo push.
+1g9b24a	La tua giornata di lavoro in squadra. Metti in ordine i passaggi.
+8eraf	git pull: prendere le ultime modifiche
+bzkny1	Modificare e provare il codice
+s799bu	git add e git commit
+ble78o	git push: condividere i commit
+1octdaf	Prima prendere, poi lavorare, poi condividere.
+1wgnu21	Perché conviene fare git pull prima di iniziare a lavorare?
+1acercy	Perché altrimenti il push verrebbe cancellato
+1b78ild	Lavori sullo stato più recente ed eviti conflitti inutili
+1nh6wha	Altrimenti l’editor non funziona
+qh4q9g	pull rende il computer più veloce
+2pfkiz	Più il tuo stato è aggiornato, più liscio sarà il merge dopo.
+xn6kss	Pull requests
+iq2eyq	GitHub, fork e revisioni del codice
+1dfs3xu	GitHub
+1vg6m87	GitHub è una piattaforma che ospita repository. In più offre strumenti per le squadre: issue per compiti e bug, pull request per modifiche e revisioni. Git è lo strumento, GitHub uno dei vari posti dove usarlo (come GitLab).
+1hc8fom	git push -u origin dark-mode\n# → su GitHub: “Compare & pull request”
+xem2ra	La pull request
+1uw4p2c	Una pull request (PR) è la richiesta: “Per favore, unisci il mio branch in main.” Altre persone leggono il codice, commentano e lo approvano. Nei progetti altrui fai prima un fork, cioè copi il repository nel tuo account.
+14vhikt	Che cos’è una pull request?
+1rw52l0	Un comando che scarica file
+jt2uso	Una segnalazione di bug
+csm5ve	Un backup
+12dquss	Una richiesta di rivedere un branch e unirlo in main
+ok4i2k	La PR è il posto per discussione e revisione.
+1cntj1z	Che cos’è un fork?
+1885chi	La tua copia del repository di qualcun altro nel tuo account
+2q4ud7	Un branch cancellato
+2dui4a	Un conflitto di merge
+1751dv3	Nel tuo fork puoi fare push, nell’originale no.
+108868v	Abbina i termini di GitHub.
+124ib2z	compito o segnalazione di bug
+13oxzby	proporre una modifica da unire
+imverh	rivedere e commentare il codice
+154111l	copia nel tuo account
+1xp7atg	È così che i progetti open source organizzano il lavoro.
+zc8asj	Vuoi contribuire a un progetto open source. Metti in ordine i passaggi.
+1vuoj1e	Fare un fork del repository
+1nq6g9z	Clonare il fork e creare un branch
+c1md6g	Modificare, fare commit, fare push
+uw8o3g	Aprire una pull request
+18f4m35	Poi chi mantiene il progetto rivede la tua PR.
+1323es4	Qual è la differenza tra Git e GitHub?
+116mbp4	Sono la stessa cosa
+1s4ztz4	GitHub è la nuova versione di Git
+1ae0a9m	Git funziona solo con GitHub
+80w6ut	Git è lo strumento di versione, GitHub una piattaforma che ospita repository
+wlq98y	Git funziona benissimo anche senza GitHub.
+1ed23vs	Perché le squadre fanno rivedere il codice tramite pull request invece di fare push direttamente su main?
+1h6d2ho	Quattro occhi trovano i bug prima, e tutti conoscono il codice
+928ku	Fare push direttamente è tecnicamente impossibile
+1lc83yj	Le pull request rendono il codice più veloce
+mbjxop	Così ci vuole più tempo
+10utefo	Le revisioni sono tra le misure di qualità più efficaci.
+tuaxoe	Annullare le cose
+18ysfmh	restore, revert, reset, amend
+1g9vkxt	Scartare le modifiche locali
+gsjw4u	git restore file riporta un file all’ultimo commit; le modifiche non salvate vanno perse. git restore --staged file lo toglie solo dall’area di staging. git commit --amend corregge l’ultimo commit, per esempio un errore di battitura nel messaggio.
+1np96s0	revert o reset?
+ttv67d	git revert ID crea un nuovo commit che annulla uno vecchio; la cronologia resta onesta ed è sicuro per i branch condivisi. git reset sposta indietro il branch e riscrive la cronologia, solo per commit che non hai ancora inviato.
+1fv8fvf	Come scarti le tue modifiche non salvate in app.js?
+8jeyk1	Attenzione: dopo queste modifiche sono perse.
+k0g296	Un commit 4c7d0b8 già inviato ha introdotto un bug. Come lo annulli in sicurezza?
+67pvld	revert aggiunge un contro-commit invece di cancellare la cronologia.
+1cr6n1x	A cosa serve git commit --amend?
+1994fix	Correggere l’ultimo commit, per es. il messaggio
+u2yhmv	Cancellare tutti i commit
+1qglmbq	Creare un branch
+6qwp8i	Inviare al server
+72r0gf	Solo per commit non ancora inviati.
+1f67zua	scartare le modifiche non salvate
+7zhrro	togliere dall’area di staging
+1sd52mg	creare un contro-commit
+1j9s9ku	correggere l’ultimo commit
+p3ewm5	Quasi tutto in Git si può annullare.
+gkvyzp	La tua squadra lavora già con i commit che hai inviato. Cosa usi per annullare?
+xw0gqr	cancellare il repository
+p1hij4	reset metterebbe in disordine la cronologia di tutti gli altri.
+140l2x3	Perché git revert è più sicuro di git reset per i branch condivisi?
+affj8f	reset funziona solo offline
+qzkbzq	revert è più veloce
+1yctpy1	reset cancella il repository
+1gijiwr	revert aggiunge solo un commit; reset rimuove commit che gli altri hanno già
+vbei5f	Riscrivere una cronologia condivisa crea caos al prossimo pull.
+1oifgsv	Tenere in ordine
+rrjaid	.gitignore e segreti
+1f02eo5	.gitignore
+254zs1	Nel file .gitignore scrivi i modelli dei file che Git non deve mai tracciare: cartelle di build, dipendenze come node_modules, file di sistema e soprattutto segreti come .env con le password.
+foyr91	I segreti non vanno nel repository
+f6jum2	Ciò che è stato messo in un commit e inviato resta nella cronologia, anche se poi cancelli il file. Se è sfuggita una password o una chiave API, devi cambiarla subito presso il fornitore, non solo rimuovere il file.
+1i125vf	// config.js – solo valori pubblici\nconst API_URL = "https://api.example.com";\n// i segreti vanno in .env (elencato in .gitignore)
+13q88zp	Quale file non deve mai finire nel repository?
+l1g3an	style.css
+1j3aw2e	.env con le password
+1uk6a76	index.html
+6wwj4y	README.md
+1byyl5a	I segreti vanno in .gitignore.
+y194ba	Cosa fa la riga *.log in .gitignore?
+2xvngz	I log vengono cancellati
+13wmec8	Git scrive un registro
+1fu5w8r	Vengono ignorati tutti i file che finiscono con .log
+10s9qem	Viene ignorato solo il file *.log
+106vpkr	* sta per un numero qualsiasi di caratteri.
+1lt3wu6	Come si chiama il file in cui stabilisci cosa deve ignorare Git?
+1yiqlyu	Con un punto all’inizio, nella cartella principale del progetto.
+1b6t7n6	Hai inviato per sbaglio una chiave API. Cosa conta di più?
+1evh2b4	Revocare subito la chiave presso il fornitore e crearne una nuova
+9demup	Cancellare il file e rifare un commit
+mg4rd1	Niente, nessuno se ne accorgerà
+pvtae8	Cambiare il messaggio del commit
+rmc6m3	La vecchia chiave resta nella cronologia e i bot la troveranno.
+1l6ial9	Cosa va in .gitignore e cosa nel repository?
+1ovnu9n	.gitignore, si può reinstallare
+10lf1ix	.gitignore, contiene segreti
+164ynrn	repository, codice tuo
+1lyhqw5	repository, descrizione
+a1d9j3	Nel repository va ciò che non si può generare in automatico e non è segreto.
+al6x73	Perché non basta cancellare una password finita per errore in un commit?
+7r2u2j	Cancellare richiede troppo tempo
+yhk9hx	Sì, basta
+6pbnnd	Resta nei commit precedenti e chiunque abbia accesso può leggerla
+11lh5cw	Git vieta di cancellare
+1qap632	Quindi: non mettere mai segreti in un commit.
+5i5w4i	Flussi da professionisti
+1cdrzcw	stash, tag e feature branch
+1hts1so	Mettere da parte il lavoro con stash
+ebrwx6	Sei a metà di una modifica ma devi correggere in fretta un bug su main? git stash mette da parte le modifiche incomplete, git stash pop le riporta dopo.
+1ejb7fl	git stash\ngit switch main\n# … correggere il bug, fare commit …\ngit switch dark-mode\ngit stash pop
+s4sjcl	Segnare le versioni
+1gf1mlz	git tag v1.0 dà a un commit un nome fisso, per esempio per una versione pubblicata. Molte squadre usano il flusso a feature branch: ogni compito ha il suo branch, viene rivisto con una pull request e poi unito in main.
+rthzvs	Come metti da parte per un momento le modifiche incomplete?
+1srkciz	stash = nascondiglio.
+a5go6z	Come recuperi le modifiche messe da parte?
+17zf3zy	pop le riporta e le toglie dal nascondiglio.
+846myg	Come segni il commit attuale come versione v2.0?
+1yvjsft	I tag sono nomi fissi che non si spostano.
+19zoknt	Qual è la differenza tra un tag e un branch?
+3hb5al	I tag non si possono inviare
+1gf7tkk	Un branch è solo un commento
+xpqyso	Un tag resta su un commit, un branch avanza con i nuovi commit
+1erruzs	Per questo i tag vanno bene per i numeri di versione.
+5vsdbb	Flusso a feature branch: metti in ordine i passaggi.
+2hfq4o	Creare una issue per il compito
+1fuev8y	Creare un branch e lavorarci
+1gpqc63	Aprire una pull request e attendere la revisione
+1nyf89x	Unire in main e cancellare il branch
+1lysyri	Così main funziona sempre.
+1lwekb8	Perché le squadre usano un flusso fisso come i feature branch con pull request?
+rpktib	È pura abitudine senza utilità
+1tsvmg1	Tutti sanno dove si lavora, e niente di non rivisto arriva in main
+flrk1	Perché altrimenti Git non parte
+16hm5fn	Per creare meno commit
+jmn5ss	Regole chiare fanno risparmiare alla squadra molto coordinamento.

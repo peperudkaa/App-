@@ -3618,3 +3618,411 @@ gqtf	Profesyoneller için fonksiyonlar
 1h3ywbz	*args, lambda, özyineleme, raise
 11tjycv	Derinlemesine nesneler
 ueaggx	Kalıtım, sihirli metotlar, proje
+4pqp30	Git & GitHub
+wmm5xb	Sürümleri yönet ve ekip olarak çalış
+1r0fpdw	Depo, commit, geçmiş
+10dqi2x	Branch’ler
+hir22h	Branch açmak, birleştirmek, çakışmalar
+1cg81ue	Ekip çalışması
+1o80izj	Remote, push, pull, pull request
+1hfcyul	Geri almak, .gitignore, iş akışları
+gwpfgo	Kod için bir zaman makinesi
+18z4ma5	Neden sürüm kontrolü?
+nfgplq	Kopyalar yerine anlık görüntüler
+wdpuhl	“proje_son_v3_gercekten.zip” yerine Git, projenin her durumunu bir anlık görüntü, yani commit olarak kaydeder. İstediğin zaman eski bir duruma dönebilir, kimin neyi ne zaman değiştirdiğini görebilirsin.
+s27ms8	Depo (repository)
+78gh6t	git init bir klasörü depoya dönüştürür: Git, bütün geçmişi tutan gizli .git klasörünü oluşturur. git status, son commit’ten bu yana neyin değiştiğini her an gösterir.
+1oz9o5w	Commit nedir?
+1luze9n	Bir hata mesajı
+10edo7h	Sunucudaki bir klasör
+1vfi3z8	Projenin kaydedilmiş bir anlık görüntüsü
+y7i5xj	Her commit geri dönebileceğin bir durumdur.
+xevypx	Hangi komut mevcut klasörü bir Git deposuna dönüştürür?
+15xvok3	init = başlatmak.
+1bq2mjt	Hangi komut neyin değiştiğini gösterir?
+h8ee5z	git status en sık yazacağın komuttur.
+18ov2y7	Git projenin geçmişini nerede saklar?
+1rq6z5h	Yalnızca bellekte
+ot1aw8	README.md dosyasında
+1frha9p	Gizli .git klasöründe
+13ixit1	Bir e-postada
+8j7gjn	.git’i silersen geçmiş gider; dosyaların kalır.
+awrpm6	geçmişi olan proje klasörü
+1new7eh	kaydedilmiş bir durum
+1locnty	depo oluşturmak
+p32lit	değişiklikleri göstermek
+rs4f2c	Bu dört kavrama artık sürekli ihtiyacın olacak.
+1mhq328	Git neden “proje_v2”, “proje_v3” gibi kopyalardan daha iyidir?
+2di6ne	Her durum adlandırılmış, karşılaştırılabilir ve geri yüklenebilir; klasör karmaşası yok
+wwuyqv	Kopyalar yasaktır
+1cg501n	Git dosyaları küçültür
+lwlxdk	Git’in depolama alanına ihtiyacı yok
+1w7my15	İki durum arasında tam olarak neyin değiştiğini görürsün.
+1tqjwob	İlk commit
+15b86fn	add, commit ve hazırlık alanı
+1k5ez3t	Üç alan
+1pzscbm	Dosyaların çalışma dizininde durur. git add ile değişiklikleri bir tür bavul listesi olan hazırlık alanına (staging area) koyarsın. git commit bu listedeki her şeyi depoda yeni bir commit olarak kaydeder.
+1dyw3tu	git add index.html\ngit commit -m "Ana sayfayı oluştur"
+zqmgjb	İyi commit mesajları
+lt2ot7	-m commit’e kısa bir mesaj verir. Mesaj commit’in ne yaptığını anlatır: “değişiklikler” yerine “Giriş düğmesi ekle”. git add . klasördeki değişmiş bütün dosyaları tek seferde hazırlar.
+1c28mw9	git add .\ngit commit -m "Giriş düğmesi ekle"
+18mefsj	Bir commit için adımları doğru sıraya koy.
+14jrw0k	Bir dosyayı düzenle
+ll8yi6	git add dosya
+bb953k	git commit -m "…"
+bxsmhu	Değiştir, hazırla, kaydet.
+cors7a	Klasördeki bütün değişiklikleri nasıl hazırlarsın?
+1n7ctmq	Nokta “bu klasör” demektir.
+exok8a	Mesajı Logo olan bir commit için komutu yaz.
+1atox4e	-m, message (mesaj) demektir.
+j1ts4l	Hazırlık alanı nedir?
+13yxiz5	Branch’in başka bir adı
+tgi944	Bir sonraki commit’e girecek değişikliklerin listesi
+1r0wknr	GitHub’daki bir sunucu
+2u2tdb	Git’in çöp kutusu
+1x741db	Böylece bir commit’e tam olarak neyin gireceğine sen karar verirsin.
+15ot3zq	Hangi commit mesajı en faydalı?
+2f7x3r	asdf
+1g69g0i	Cuma
+tqm2t7	Girişte parola kontrolünü düzelt
+z69n1m	Değişiklikler
+r9o0cu	Mesaj, bir yıl sonra bile commit’in ne yaptığını söyler.
+13kxilw	Her şeyi doğrudan commit etmek yerine neden bir hazırlık alanı var?
+1d3tltf	Yoksa Git çok hızlı olurdu
+1lxy4mu	Dosyalar silinsin diye
+kdlhzn	Çünkü GitHub bunu şart koşar
+1x2bq4v	Değişiklikleri anlamlı, küçük commit’lere bölebilirsin
+1m3b18x	Fikir başına bir commit, geçmişi okunur tutar.
+1qyy0ew	Geçmişi okumak
+1yc8ido	log, diff ve show
+yzhgwd	git log
+l4ugto	git log bütün commit’leri gösterir, en yenisi en üstte. Her commit’in a1b2c3d gibi benzersiz bir kimliği, yani hash’i vardır. --oneline ile her commit için tek satırlık özet alırsın.
+g72oe2	git log --oneline\n# 9f3e2a1 Giriş düğmesi ekle\n# 4c7d0b8 Ana sayfayı oluştur
+1rslthk	Farkları görmek
+b7f4g1	git diff, henüz hazırlık alanında olmayan değişiklikleri gösterir: + ile başlayan satırlar eklendi, − ile başlayanlar kaldırıldı. git show 4c7d0b8 belirli bir commit’te ne olduğunu gösterir.
+l986as	Geçmişi her commit için tek satır olacak şekilde nasıl kısaca gösterirsin?
+1f0fa32	--oneline her commit’i tek satıra indirir.
+53rv4f	Bu çıktı kaç commit gösteriyor ve en yenisi hangisi?
+4dsx4h	1, “Create home page”
+1h76exo	2, “Add menu”
+115jh6v	3, “Add menu”
+11xsxfw	3, “First commit”
+1qpifxx	git log en yeni commit’i en üstte listeler.
+vyhdj2	git diff’teki + ne anlama gelir?
+dncpnd	Bu satır silindi
+1rdjmtw	Dosya önemlidir
+153rue	Bu satır eklendi
+2urmbs	− kaldırıldı, + eklendi: light yerine dark geldi.
+126qoj3	Henüz hazırlanmamış değişiklikleri nasıl görürsün?
+19qu9oj	git diff çalışma dizinini ve hazırlık alanını karşılaştırır.
+n8u5i4	Her komutu eşleştir.
+dubyj7	bütün commit’lerin listesi
+1qs5izo	kaydedilmemiş değişiklikler
+1x7q6f9	bir commit’in içeriği
+1twhmwx	durumun özeti
+13yhp2u	Okumak bedava: bu komutlar hiçbir şeyi değiştirmez.
+1qbb4tf	Her commit’in neden 1, 2, 3 gibi bir numara yerine uzun bir kimliği (hash) var?
+vb1njp	Git’te numaralar yasaktır
+ihumfa	Hash kodu şifreler
+1bf34du	Birçok kişi aynı anda commit yapar; hash yine de her yerde benzersizdir
+1p1zspg	Hash’ler daha kolay akılda kalır
+lvgk7e	Hash içerikten hesaplanır, merkezi bir yerin saymasına gerek yoktur.
+1y2n83q	Dal açmak
+1pnhrcl	Branch oluşturmak ve branch değiştirmek
+1nvcmzf	Branch nedir?
+1pr4trl	Branch ayrı bir geliştirme hattıdır. main’de çalışan sürüm durur; yeni bir özellik için ayrı bir branch açar ve main’i rahatsız etmeden orada çalışırsın.
+1jth0fo	Branch değiştirmek ve HEAD
+x8hpjq	git branch bütün branch’leri listeler, mevcut olanın yanında * vardır. git switch main seni geri götürür. HEAD, Git’in “şu an buradasın” işaretçisidir. Branch değiştirince klasördeki dosyalar o branch’e göre değişir.
+18ltgi9	menu adlı branch’i nasıl oluşturup hemen ona geçersin?
+mol4zf	-c, create (oluştur) demektir.
+1iyiqct	main’e nasıl geri dönersin?
+1jlj501	switch branch’i değiştirir.
+ydt2i3	Şu an hangi branch’tesin?
+12gnu6	hepsinde
+1sndq08	* mevcut branch’i işaretler.
+j4iacm	HEAD nedir?
+1sn0275	Ekibin şefi
+mva5hz	README.md dosyası
+tk9yf	Şu an bulunduğun commit’i veya branch’i gösteren işaretçi
+7jic8z	Branch değiştirdiğinde ya da commit yaptığında HEAD de ilerler.
+6b3ta1	Yeni bir özellik geliştiriyorsun. Adımları sıraya koy.
+1rl0oi8	Yeni bir branch oluştur
+145wqsk	Branch üzerinde çalış ve commit yap
+cibpzq	main’e geri dön
+1gh0zwb	Branch’i main ile birleştir
+5zttnv	Çoğu ekip tam olarak böyle çalışır.
+1hg1guw	Yeni özellikler neden ayrı bir branch’te geliştirilir?
+b0ryf2	Kimse kodu görmesin diye
+18dbg74	Yeni özellik yarım haldeyken main çalışmaya devam eder
+1t2bt6o	Branch’ler daha hızlıdır
+165cqbz	main’e commit yapmak yasaktır
+sfg0d2	Böylece yarım kalmış kod kimseyi rahatsız etmez.
+1mz30s0	Birleştirmek
+1o0dhu3	git merge
+fgn3rd	Branch’leri birleştirmek
+mist1t	Özellik hazır olunca main’e geç ve git merge ile içeri al. Sonra biten branch’i git branch -d ile silebilirsin; commit’ler main’de kalır.
+zo6oaf	Fast-forward ve merge commit’i
+2zrmq1	Branch açtığından beri main değişmediyse Git main’i sadece ileri kaydırır (fast-forward). Her iki tarafta da yeni commit’ler varsa Git, iki hattı birleştiren bir merge commit’i oluşturur.
+y13bak	main’desin. login branch’ini nasıl içeri alırsın?
+1p8pbc	Merge, adı verilen branch’i mevcut branch’e alır.
+gkky69	dark-mode’u main ile birleştirmek için hangi branch’te olmalısın?
+1jtdpwa	fark etmez
+m7c8wf	yeni bir branch’te
+1yodtss	Her zaman bulunduğun branch’e birleştirirsin.
+aj6qaf	Birleştirilmiş menu branch’ini nasıl silersin?
+2179vc	-d yalnızca branch zaten birleştirildiyse siler; bu da kayba karşı korur.
+mxnwer	Git ne zaman fast-forward yapar?
+rom7c8	Bir çakışma olduğunda
+eev1p3	Branch silindiğinde
+1b2sddg	Branch açıldığından beri main yeni commit almadığında
+173od22	O zaman birleştirilecek bir şey yoktur, main sadece ilerler.
+7z7v26	x branch’ini içeri al
+1oz7lcm	x branch’ini sil
+wxu4lx	main sadece ilerler
+d41n2r	iki hattı birleştirir
+1llpm36	Birleştir, topla, devam et.
+1ngayoi	Birleştirilmiş bir branch’i neden gönül rahatlığıyla silebilirsin?
+knfb50	Commit’leri zaten main’de; yalnızca isim etiketi kaybolur
+3qjes3	Git önce USB belleğe yedek alır
+d56t5k	Silinen branch’ler bir saat sonra geri gelir
+y005qb	Silemezsin
+19je5ur	Branch, bir commit’i gösteren bir işaretçiden ibarettir.
+l8mxqs	Merge çakışmaları
+1mmjf8m	Çakışmaları okumak ve çözmek
+1myt0i1	İki kişi aynı satırı değiştirince
+wzeks6	İki branch aynı satırı farklı şekilde değiştirdiyse Git hangi sürümün doğru olduğunu bilemez. Durur ve dosyada o yeri işaretler. Bu normaldir, paniğe gerek yok.
+xshmpr	Çakışmayı çözmek
+1c4bdsb	Üstte (======= satırına kadar) senin sürümün, altta diğer branch’inki var. Dosyayı sonunda olması gereken hale getirir, işaretleri siler, sonra git add ve git commit yaparsın.
+zx2dmu	# Dosyayı elle düzelt, sonra:\ngit add index.html\ngit commit
+ziwmjj	Hangi sürüm mevcut branch’ine (HEAD) ait?
+12622ef	<<<<<<< HEAD ile ======= arasında senin tarafın var.
+1r88hi4	Merge çakışması ne zaman olur?
+138zztv	Her merge’de
+mqe8ma	Bir dosya yeni olduğunda
+14fnwy9	Branch çok eski olduğunda
+1vb99rb	İki branch aynı yeri farklı şekilde değiştirdiğinde
+nbhy8m	Farklı yerleri Git kendi başına birleştirebilir.
+1tdpcmi	Bir çakışmayı çözme adımlarını sıraya koy.
+gk4v7g	Dosyayı aç ve doğru sürümü oluştur
+1tctkzh	<<<<<<< ======= >>>>>>> işaretlerini sil
+gqmorc	git commit
+12hl944	Commit, merge’ü tamamlar.
+7twylf	git add’den önce dosyadan neyi mutlaka kaldırmalısın?
+1k2iry1	Çakışma işaretlerini
+1e45y5h	Bütün boş satırları
+1xmkk1x	Dosya adını
+17mece6	Yoksa <<<<<<< ve benzerleri bitmiş koda girer.
+1upauol	style.css’teki çakışmayı çözdün. Dosyayı çözüldü olarak nasıl işaretlersin?
+w86adm	git add, Git’e “bu dosya artık tamam” der.
+zcp9og	Küçük ve sık merge’ler çakışmalara karşı neden işe yarar?
+186so6f	Git büyük merge’leri yasaklar
+11w69fq	Küçük merge’ler çakışmaları otomatik siler
+15trli5	Çakışmalar yalnızca gece olur
+yr6brs	Branch’ler birbirinden ne kadar az uzaklaşırsa ikisinin aynı yeri değiştirmesi o kadar nadir olur
+1aze7kx	Kısa ömürlü branch’ler kanıtlanmış bir ekip taktiğidir.
+1dsmr39	Uzak depolar
+2s4mhz	clone ve origin
+84ovcd	Sunucudaki kopyalar
+1s53d1m	Remote, deponun bir sunucudaki kopyasıdır, örneğin GitHub’da. git clone bir depoyu bütün geçmişiyle indirir. Bu sunucunun varsayılan adı origin’dir.
+13fy48s	Remote’lara bakmak
+1dlebii	git remote -v hangi sunucuların bağlı olduğunu gösterir. Yerel bir depoyu git remote add origin URL ile bağlarsın. Her kopyada tüm geçmiş vardır; bu yüzden Git’e “dağıtık” denir.
+90afcy	https://github.com/ada/rakete.git deposunu nasıl indirirsin?
+12kyymr	clone geçmiş dahil her şeyi kopyalar.
+l1roaa	origin nedir?
+1ro85e4	Bir branch
+1jg7sl1	Deponun sahibi
+1dsx7vd	Klonladığın uzak deponun alışılmış adı
+11xk633	origin bir URL için sadece bir takma addır.
+63mjvz	Deponun hangi sunuculara bağlı olduğunu nasıl görürsün?
+1dy90rs	-v URL’leri de gösterir.
+11qk3t9	git clone ile ne elde edersin?
+11w3b2s	Bütün dosyaları ve tüm geçmişi
+1o26a23	Dosyaların yalnızca en yeni sürümünü
+xg4ivv	Yalnızca commit mesajlarını
+uc0fb	Bir ZIP dosyasını
+13ucvdh	Bu yüzden git log’u çevrimdışı da kullanabilirsin.
+1mgda8a	depo indirmek
+gbhsr3	bağlı sunucuları göstermek
+9d3orh	sunucu bağlamak
+16a51m8	sunucunun varsayılan adı
+1u5f5dw	Yerelde çalış, remote üzerinden paylaş.
+1c3lktq	Her kopyada tüm geçmişin olması neden bir avantajdır?
+y8r9mz	Böylece bir daha hiç internete gerek kalmaz
+pfv7d6	Avantaj değildir
+13fzxb8	Sunucu çökerse hiçbir şey kaybolmaz ve çevrimdışı çalışabilirsin
+fv9rtb	Dosyalar küçülür
+8lr1br	Her kopya tam bir yedektir.
+99rg1p	Göndermek ve almak
+jarw6b	push, pull ve fetch
+be61mo	push ile yüklemek
+1ei6916	git push yeni commit’lerini remote’a gönderir. İlk seferde branch’i -u ile bağlarsın, sonra git push yeterlidir. Commit yoksa gönderilecek bir şey de yoktur.
+195p3aw	pull ve fetch ile almak
+he8cdb	git pull remote’taki yeni commit’leri alır ve hemen branch’inle birleştirir. git fetch ise hiçbir şeyi değiştirmeden yalnızca indirir; böylece önce nelerin yeni olduğuna bakabilirsin.
+1u7od5a	Yeni commit’lerini sunucuya nasıl gönderirsin (branch zaten bağlı)?
+aaj877	push = itmek, yüklemek.
+hwtjsv	Ekibinin yeni commit’lerini nasıl alıp hemen birleştirirsin?
+1box7ie	pull = fetch + merge.
+74ztg0	fetch ile pull arasındaki fark nedir?
+mnz2oz	fetch yükler, pull indirir
+1ksgmgw	pull yerel değişiklikleri siler
+1xqyt3i	fetch yalnızca indirir, pull indirir ve birleştirir
+otn8e3	fetch daha temkinli seçenektir.
+qn83g2	git push “rejected … fetch first” diyor. Ne oldu?
+rf9ol0	Parolan yanlış
+14t96vs	Depo silindi
+3qzkvo	Çok fazla dosyan var
+4c2gtk	Sunucuda senin henüz sahip olmadığın yeni commit’ler var
+14xs49l	Önce git pull, sonra yeniden push.
+1g9b24a	Ekipte iş günün. Adımları sıraya koy.
+8eraf	git pull: en son değişiklikleri al
+bzkny1	Kodu değiştir ve test et
+s799bu	git add ve git commit
+ble78o	git push: commit’leri paylaş
+1octdaf	Önce al, sonra çalış, sonra paylaş.
+1wgnu21	Çalışmaya başlamadan önce neden git pull yapmalısın?
+1acercy	Çünkü yoksa push silinirdi
+1b78ild	En güncel durum üzerinde çalışır, gereksiz çakışmalardan kaçınırsın
+1nh6wha	Yoksa editör çalışmaz
+qh4q9g	pull bilgisayarı hızlandırır
+2pfkiz	Durumun ne kadar güncelse sonraki merge o kadar sorunsuz olur.
+xn6kss	Pull requests
+iq2eyq	GitHub, fork’lar ve kod incelemeleri
+1dfs3xu	GitHub
+1vg6m87	GitHub, depoları barındıran bir platformdur. Üstüne ekip araçları ekler: görevler ve hatalar için issue’lar, değişiklikler ve incelemeler için pull request’ler. Git araçtır, GitHub ise onun için kullanılan birkaç yerden biridir (GitLab gibi).
+1hc8fom	git push -u origin dark-mode\n# → GitHub’da: “Compare & pull request”
+xem2ra	Pull request
+1uw4p2c	Pull request (PR) şu ricadır: “Lütfen branch’imi main ile birleştir.” Başkaları kodu okur, yorum yapar ve onaylar. Başkalarının projelerinde önce fork yaparsın, yani depoyu kendi hesabına kopyalarsın.
+14vhikt	Pull request nedir?
+1rw52l0	Dosya indiren bir komut
+jt2uso	Bir hata raporu
+csm5ve	Bir yedek
+12dquss	Bir branch’in incelenip main ile birleştirilmesi ricası
+ok4i2k	PR tartışma ve inceleme yeridir.
+1cntj1z	Fork nedir?
+1885chi	Başka birinin deposunun kendi hesabındaki kopyası
+2q4ud7	Silinmiş bir branch
+2dui4a	Bir merge çakışması
+1751dv3	Kendi fork’una push yapabilirsin, orijinale yapamazsın.
+108868v	GitHub kavramlarını eşleştir.
+124ib2z	görev ya da hata raporu
+13oxzby	birleştirme için değişiklik önermek
+imverh	kodu incelemek ve yorumlamak
+154111l	kendi hesabındaki kopya
+1xp7atg	Açık kaynak projeler işlerini böyle düzenler.
+zc8asj	Bir açık kaynak projeye katkı vermek istiyorsun. Adımları sıraya koy.
+1vuoj1e	Depoyu fork’la
+1nq6g9z	Fork’u klonla ve branch oluştur
+c1md6g	Değiştir, commit yap, push yap
+uw8o3g	Pull request aç
+18f4m35	Ardından projenin bakımını yapanlar PR’ını inceler.
+1323es4	Git ile GitHub arasındaki fark nedir?
+116mbp4	İkisi aynı şey
+1s4ztz4	GitHub, Git’in yeni sürümüdür
+1ae0a9m	Git yalnızca GitHub ile çalışır
+80w6ut	Git sürüm kontrol aracıdır, GitHub ise depoları barındıran bir platform
+wlq98y	Git, GitHub olmadan da gayet iyi çalışır.
+1ed23vs	Ekipler kodu neden doğrudan main’e push yapmak yerine pull request ile inceletir?
+1h6d2ho	Dört göz hataları daha erken bulur ve herkes kodu tanır
+928ku	Doğrudan push yapmak teknik olarak imkansızdır
+1lc83yj	Pull request’ler kodu hızlandırır
+mbjxop	Daha uzun sürsün diye
+10utefo	İncelemeler en etkili kalite önlemlerinden biridir.
+tuaxoe	Geri almak
+18ysfmh	restore, revert, reset, amend
+1g9vkxt	Yerel değişiklikleri atmak
+gsjw4u	git restore dosya, bir dosyayı son commit’teki haline döndürür; kaydedilmemiş değişiklikler gider. git restore --staged dosya onu yalnızca hazırlık alanından çıkarır. git commit --amend son commit’i düzeltir, örneğin mesajdaki bir yazım hatasını.
+1np96s0	revert mi, reset mi?
+ttv67d	git revert ID eski bir commit’i geri alan yeni bir commit oluşturur; geçmiş dürüst kalır ve paylaşılan branch’ler için güvenlidir. git reset branch’i geri taşır ve geçmişi yeniden yazar; yalnızca henüz push yapmadığın commit’ler için.
+1fv8fvf	app.js’teki kaydedilmemiş değişikliklerini nasıl atarsın?
+8jeyk1	Dikkat: bu değişiklikler sonra kaybolur.
+k0g296	Push edilmiş 4c7d0b8 commit’i bir hata getirdi. Onu güvenle nasıl geri alırsın?
+67pvld	revert geçmişi silmek yerine karşı bir commit ekler.
+1cr6n1x	git commit --amend ne işe yarar?
+1994fix	Son commit’i düzeltmek, örneğin mesajını
+u2yhmv	Bütün commit’leri silmek
+1qglmbq	Branch oluşturmak
+6qwp8i	Sunucuya göndermek
+72r0gf	Yalnızca henüz push edilmemiş commit’ler için.
+1f67zua	kaydedilmemiş değişiklikleri atmak
+7zhrro	hazırlık alanından çıkarmak
+1sd52mg	karşı commit oluşturmak
+1j9s9ku	son commit’i düzeltmek
+p3ewm5	Git’te neredeyse her şey geri alınabilir.
+gkvyzp	Ekibin push ettiğin commit’lerle çalışıyor bile. Geri almak için ne kullanırsın?
+xw0gqr	depoyu silmek
+p1hij4	reset herkesin geçmişini karıştırırdı.
+140l2x3	Paylaşılan branch’lerde git revert neden git reset’ten daha güvenlidir?
+affj8f	reset yalnızca çevrimdışı çalışır
+qzkbzq	revert daha hızlıdır
+1yctpy1	reset depoyu siler
+1gijiwr	revert yalnızca bir commit ekler; reset başkalarında zaten olan commit’leri kaldırır
+vbei5f	Paylaşılan geçmişi yeniden yazmak bir sonraki pull’da kaosa yol açar.
+1oifgsv	Düzeni korumak
+rrjaid	.gitignore ve gizli bilgiler
+1f02eo5	.gitignore
+254zs1	.gitignore dosyasına Git’in asla takip etmemesi gereken dosyaların kalıplarını yazarsın: derleme klasörleri, node_modules gibi bağımlılıklar, sistem dosyaları ve özellikle parolalar içeren .env gibi gizli bilgiler.
+foyr91	Gizli bilgiler depoya girmez
+f6jum2	Commit edilip push edilen her şey, dosyayı sonradan silsen bile geçmişte kalır. Bir parola veya API anahtarı sızdıysa yalnızca dosyayı kaldırmak yetmez, onu hemen sağlayıcıda değiştirmelisin.
+1i125vf	// config.js – yalnızca herkese açık değerler\nconst API_URL = "https://api.example.com";\n// gizli bilgiler .env’ye (.gitignore’da listeli)
+13q88zp	Hangi dosya asla depoya girmemeli?
+l1g3an	style.css
+1j3aw2e	Parolalar içeren .env
+1uk6a76	index.html
+6wwj4y	README.md
+1byyl5a	Gizli bilgiler .gitignore’a yazılır.
+y194ba	.gitignore’daki *.log satırı ne yapar?
+2xvngz	Log’lar silinir
+13wmec8	Git bir kayıt yazar
+1fu5w8r	.log ile biten bütün dosyalar yok sayılır
+10s9qem	Yalnızca *.log adlı dosya yok sayılır
+106vpkr	* herhangi sayıda karakter anlamına gelir.
+1lt3wu6	Git’in neyi yok sayacağını belirlediğin dosyanın adı nedir?
+1yiqlyu	Başında nokta ile, projenin ana klasöründe.
+1b6t7n6	Yanlışlıkla bir API anahtarını push ettin. En önemli şey ne?
+1evh2b4	Anahtarı hemen sağlayıcıda geçersiz kılıp yenisini oluşturmak
+9demup	Dosyayı silip yeniden commit yapmak
+mg4rd1	Hiçbir şey, kimse fark etmez
+pvtae8	Commit mesajını değiştirmek
+rmc6m3	Eski anahtar geçmişte durur ve botlar onu bulur.
+1l6ial9	.gitignore’a ne girer, depoya ne girer?
+1ovnu9n	.gitignore, yeniden kurulabilir
+10lf1ix	.gitignore, gizli bilgi içerir
+164ynrn	depo, kendi kodun
+1lyhqw5	depo, açıklama
+a1d9j3	Depoya otomatik üretilemeyen ve gizli olmayan şeyler girer.
+al6x73	Yanlışlıkla commit edilmiş bir parolayı silmek neden yetmez?
+7r2u2j	Silmek çok uzun sürer
+yhk9hx	Evet, yeter
+6pbnnd	Eski commit’lerde kalır ve erişimi olan herkes okuyabilir
+11lh5cw	Git silmeyi yasaklar
+1qap632	Bu yüzden: gizli bilgileri asla commit etme.
+5i5w4i	Profesyonel iş akışları
+1cdrzcw	stash, tag’ler ve özellik branch’leri
+1hts1so	stash ile işi kenara koymak
+ebrwx6	Bir değişikliğin ortasındasın ama main’deki bir hatayı hemen düzeltmen mi gerekiyor? git stash yarım kalmış değişikliklerini kenara koyar, git stash pop onları sonra geri getirir.
+1ejb7fl	git stash\ngit switch main\n# … hatayı düzelt, commit yap …\ngit switch dark-mode\ngit stash pop
+s4sjcl	Sürümleri işaretlemek
+1gf1mlz	git tag v1.0 bir commit’e sabit bir ad verir, örneğin yayımlanmış bir sürüm için. Birçok ekip özellik branch’i akışını kullanır: her görev kendi branch’ini alır, pull request ile incelenir ve sonra main ile birleştirilir.
+rthzvs	Yarım kalmış değişikliklerini kısa süreliğine nasıl kenara koyarsın?
+1srkciz	stash = saklama yeri.
+a5go6z	Kenara koyduğun değişiklikleri nasıl geri getirirsin?
+17zf3zy	pop onları geri getirir ve saklama yerinden çıkarır.
+846myg	Mevcut commit’i v2.0 sürümü olarak nasıl işaretlersin?
+1yvjsft	Tag’ler ilerlemeyen sabit adlardır.
+19zoknt	Tag ile branch arasındaki fark nedir?
+3hb5al	Tag’ler push edilemez
+1gf7tkk	Branch yalnızca bir yorumdur
+xpqyso	Tag bir commit’te kalır, branch yeni commit’lerle ilerler
+1erruzs	Bu yüzden tag’ler sürüm numaraları için uygundur.
+5vsdbb	Özellik branch’i akışı: adımları sıraya koy.
+2hfq4o	Görev için bir issue oluştur
+1fuev8y	Branch oluştur ve üzerinde çalış
+1gpqc63	Pull request aç ve incelemeyi bekle
+1nyf89x	main ile birleştir ve branch’i sil
+1lysyri	Böylece main her zaman çalışır durumda kalır.
+1lwekb8	Ekipler neden pull request’li özellik branch’leri gibi sabit bir akış kullanır?
+rpktib	Faydası olmayan bir alışkanlıktan ibarettir
+1tsvmg1	Herkes işin nerede yapıldığını bilir ve incelenmemiş hiçbir şey main’e girmez
+flrk1	Çünkü yoksa Git başlamaz
+16hm5fn	Daha az commit oluşsun diye
+jmn5ss	Açık kurallar ekibe çok fazla koordinasyon tasarrufu sağlar.

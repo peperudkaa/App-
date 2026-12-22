@@ -3618,3 +3618,411 @@ gqtf	Funciones para profesionales
 1h3ywbz	*args, lambda, recursión, raise
 11tjycv	Objetos a fondo
 ueaggx	Herencia, métodos mágicos, proyecto
+4pqp30	Git & GitHub
+wmm5xb	Gestiona versiones y trabaja en equipo
+1r0fpdw	Repositorio, commit, historial
+10dqi2x	Ramas
+hir22h	Crear ramas, fusionar, conflictos
+1cg81ue	Colaboración
+1o80izj	Remoto, push, pull, pull requests
+1hfcyul	Deshacer, .gitignore, flujos de trabajo
+gwpfgo	Una máquina del tiempo para el código
+18z4ma5	¿Por qué control de versiones?
+nfgplq	Instantáneas en lugar de copias
+wdpuhl	En lugar de «proyecto_final_v3_ahora_si.zip», Git guarda cada estado de tu proyecto como una instantánea, un commit. Puedes volver a un estado antiguo en cualquier momento y ver quién cambió qué y cuándo.
+s27ms8	El repositorio
+78gh6t	git init convierte una carpeta en un repositorio: Git crea la carpeta oculta .git, que contiene todo el historial. git status te muestra en cualquier momento qué ha cambiado desde el último commit.
+1oz9o5w	¿Qué es un commit?
+1luze9n	Un mensaje de error
+10edo7h	Una carpeta en el servidor
+1vfi3z8	Una instantánea guardada del proyecto
+y7i5xj	Cada commit es un estado al que puedes volver.
+xevypx	¿Qué comando convierte la carpeta actual en un repositorio Git?
+15xvok3	init = inicializar.
+1bq2mjt	¿Qué comando te muestra qué ha cambiado?
+h8ee5z	git status es el comando que más vas a escribir.
+18ov2y7	¿Dónde guarda Git el historial de tu proyecto?
+1rq6z5h	Solo en la memoria
+ot1aw8	En el archivo README.md
+1frha9p	En la carpeta oculta .git
+13ixit1	En un correo electrónico
+8j7gjn	Si borras .git, el historial desaparece; tus archivos se quedan.
+awrpm6	carpeta del proyecto con historial
+1new7eh	un estado guardado
+1locnty	crear un repositorio
+p32lit	mostrar cambios
+rs4f2c	A partir de ahora necesitarás estos cuatro términos todo el tiempo.
+1mhq328	¿Por qué es Git mejor que copias como «proyecto_v2», «proyecto_v3»?
+2di6ne	Cada estado está etiquetado, se puede comparar y restaurar, sin caos de carpetas
+wwuyqv	Las copias están prohibidas
+1cg501n	Git hace los archivos más pequeños
+lwlxdk	Git no necesita almacenamiento
+1w7my15	Ves exactamente qué cambió entre dos estados.
+1tqjwob	El primer commit
+15b86fn	add, commit y el área de preparación
+1k5ez3t	Tres zonas
+1pzscbm	Tus archivos están en el directorio de trabajo. Con git add pones cambios en el área de preparación (staging area), una especie de lista de equipaje. git commit guarda todo lo que hay en esa lista como un nuevo commit en el repositorio.
+1dyw3tu	git add index.html\ngit commit -m "Crear página de inicio"
+zqmgjb	Buenos mensajes de commit
+lt2ot7	-m le da al commit un mensaje corto. Describe lo que hace el commit: «Añadir botón de inicio de sesión» en lugar de «cambios». git add . prepara de una vez todos los archivos modificados de la carpeta.
+1c28mw9	git add .\ngit commit -m "Añadir botón de inicio de sesión"
+18mefsj	Ordena los pasos para hacer un commit.
+14jrw0k	Editar un archivo
+ll8yi6	git add archivo
+bb953k	git commit -m "…"
+bxsmhu	Cambiar, preparar, guardar.
+cors7a	¿Cómo preparas todos los cambios de la carpeta?
+1n7ctmq	El punto significa «esta carpeta».
+exok8a	Escribe el comando para un commit con el mensaje Logo.
+1atox4e	-m significa message (mensaje).
+j1ts4l	¿Qué es el área de preparación?
+13yxiz5	Otra palabra para rama
+tgi944	Una lista de cambios que entran en el próximo commit
+1r0wknr	Un servidor de GitHub
+2u2tdb	La papelera de Git
+1x741db	Así decides exactamente qué pertenece a un commit.
+15ot3zq	¿Qué mensaje de commit es más útil?
+2f7x3r	asdf
+1g69g0i	Viernes
+tqm2t7	Corregir la comprobación de contraseña al iniciar sesión
+z69n1m	Cambios
+r9o0cu	El mensaje dice lo que hace el commit, incluso dentro de un año.
+13kxilw	¿Por qué existe el área de preparación en lugar de hacer commit de todo directamente?
+1d3tltf	Si no, Git sería demasiado rápido
+1lxy4mu	Para que se borren archivos
+kdlhzn	Porque GitHub lo exige
+1x2bq4v	Puedes dividir los cambios en commits pequeños y con sentido
+1m3b18x	Un commit por idea mantiene el historial legible.
+1qyy0ew	Leer el historial
+1yc8ido	log, diff y show
+yzhgwd	git log
+l4ugto	git log muestra todos los commits, el más reciente arriba. Cada commit tiene un ID único, un hash como a1b2c3d. Con --oneline obtienes una línea compacta por commit.
+g72oe2	git log --oneline\n# 9f3e2a1 Añadir botón de inicio de sesión\n# 4c7d0b8 Crear página de inicio
+1rslthk	Ver diferencias
+b7f4g1	git diff muestra cambios que aún no están en el área de preparación: las líneas con + se añadieron y las líneas con − se eliminaron. git show 4c7d0b8 muestra qué pasó en un commit concreto.
+l986as	¿Cómo muestras el historial de forma compacta, una línea por commit?
+1f0fa32	--oneline reduce cada commit a una línea.
+53rv4f	¿Cuántos commits muestra esta salida y cuál es el más reciente?
+4dsx4h	1, «Create home page»
+1h76exo	2, «Add menu»
+115jh6v	3, «Add menu»
+11xsxfw	3, «First commit»
+1qpifxx	git log muestra el commit más reciente arriba.
+vyhdj2	¿Qué significa el + en git diff?
+dncpnd	Esta línea se eliminó
+1rdjmtw	El archivo es importante
+153rue	Esta línea se añadió
+2urmbs	− eliminado, + añadido: light se sustituyó por dark.
+126qoj3	¿Cómo ves los cambios que aún no están preparados?
+19qu9oj	git diff compara el directorio de trabajo y el área de preparación.
+n8u5i4	Relaciona cada comando.
+dubyj7	lista de todos los commits
+1qs5izo	cambios sin guardar
+1x7q6f9	contenido de un commit
+1twhmwx	resumen del estado
+13yhp2u	Leer es gratis: estos comandos nunca cambian nada.
+1qbb4tf	¿Por qué cada commit tiene un ID largo (hash) en lugar de un número 1, 2, 3?
+vb1njp	Los números están prohibidos en Git
+ihumfa	El hash cifra el código
+1bf34du	Mucha gente hace commits a la vez; aun así, un hash es único en todas partes
+1p1zspg	Los hashes son más fáciles de recordar
+lvgk7e	El hash se calcula a partir del contenido; ningún lugar central tiene que contar.
+1y2n83q	Crear una rama
+1pnhrcl	Crear ramas y cambiar entre ellas
+1nvcmzf	¿Qué es una rama?
+1pr4trl	Una rama es una línea de desarrollo propia. En main está el estado que funciona; para una nueva función creas una rama y trabajas ahí sin molestar a main.
+1jth0fo	Cambiar de rama y HEAD
+x8hpjq	git branch lista todas las ramas; la actual lleva un *. git switch main vuelve atrás. HEAD es el puntero de Git que dice «estás aquí». Al cambiar de rama, los archivos de la carpeta cambian según la rama.
+18ltgi9	¿Cómo creas la rama menu y te cambias a ella enseguida?
+mol4zf	-c significa create (crear).
+1iyiqct	¿Cómo vuelves a main?
+1jlj501	switch cambia de rama.
+ydt2i3	¿En qué rama estás ahora mismo?
+12gnu6	en todas
+1sndq08	El * marca la rama actual.
+j4iacm	¿Qué es HEAD?
+1sn0275	El jefe del equipo
+mva5hz	El archivo README.md
+tk9yf	El puntero al commit o a la rama en la que estás ahora
+7jic8z	HEAD se mueve contigo cuando cambias de rama o haces commit.
+6b3ta1	Construyes una nueva función. Ordena los pasos.
+1rl0oi8	Crear una rama nueva
+145wqsk	Trabajar y hacer commits en la rama
+cibpzq	Volver a main
+1gh0zwb	Fusionar la rama en main
+5zttnv	Así trabajan la mayoría de los equipos.
+1hg1guw	¿Por qué se desarrollan las nuevas funciones en una rama propia?
+b0ryf2	Para que nadie vea el código
+18dbg74	main sigue funcionando mientras la nueva función está a medias
+1t2bt6o	Las ramas son más rápidas
+165cqbz	En main no se puede hacer commit
+sfg0d2	Así el código a medias no molesta a nadie.
+1mz30s0	Fusionar
+1o0dhu3	git merge
+fgn3rd	Unir ramas
+mist1t	Cuando la función está lista, cambias a main y la traes con git merge. Después puedes borrar la rama terminada con git branch -d; los commits se quedan en main.
+zo6oaf	Fast-forward y commit de fusión
+2zrmq1	Si main no ha cambiado desde que creaste la rama, Git simplemente adelanta main (fast-forward). Si hay commits nuevos en ambos lados, Git crea un commit de fusión que une las dos líneas.
+y13bak	Estás en main. ¿Cómo traes la rama login?
+1p8pbc	Merge trae la rama indicada a la rama actual.
+gkky69	¿En qué rama tienes que estar para fusionar dark-mode en main?
+1jtdpwa	da igual
+m7c8wf	en una rama nueva
+1yodtss	Siempre fusionas en la rama en la que estás.
+aj6qaf	¿Cómo borras la rama menu ya fusionada?
+2179vc	-d solo borra si la rama ya está fusionada; eso protege contra pérdidas.
+mxnwer	¿Cuándo hace Git un fast-forward?
+rom7c8	Cuando hay un conflicto
+eev1p3	Cuando la rama está borrada
+1b2sddg	Cuando main no recibió commits nuevos desde que se creó la rama
+173od22	Entonces no hay nada que unir; main simplemente avanza.
+7z7v26	traer la rama x
+1oz7lcm	borrar la rama x
+wxu4lx	main simplemente avanza
+d41n2r	une dos líneas
+1llpm36	Fusionar, ordenar, seguir.
+1ngayoi	¿Por qué puedes borrar sin miedo una rama fusionada?
+knfb50	Sus commits ya están en main; solo desaparece la etiqueta con el nombre
+3qjes3	Git hace antes una copia en un USB
+d56t5k	Las ramas borradas vuelven al cabo de una hora
+y005qb	No se puede
+19je5ur	Una rama es solo un puntero a un commit.
+l8mxqs	Conflictos de fusión
+1mmjf8m	Leer y resolver conflictos
+1myt0i1	Cuando dos personas cambian la misma línea
+wzeks6	Si ambas ramas cambiaron la misma línea de forma distinta, Git no sabe qué versión es la correcta. Se detiene y marca el lugar en el archivo. Es normal y no hay motivo para el pánico.
+xshmpr	Resolver un conflicto
+1c4bdsb	Arriba (hasta =======) está tu versión, abajo la de la otra rama. Editas el archivo para que quede como debe quedar al final, borras las marcas y luego git add y git commit.
+zx2dmu	# Arregla el archivo a mano y luego:\ngit add index.html\ngit commit
+ziwmjj	¿Qué versión pertenece a tu rama actual (HEAD)?
+12622ef	Entre <<<<<<< HEAD y ======= está tu lado.
+1r88hi4	¿Cuándo surge un conflicto de fusión?
+138zztv	En cada fusión
+mqe8ma	Cuando un archivo es nuevo
+14fnwy9	Cuando la rama es demasiado antigua
+1vb99rb	Cuando ambas ramas cambiaron el mismo lugar de forma distinta
+nbhy8m	Los lugares distintos Git los puede fusionar solo.
+1tdpcmi	Ordena los pasos para resolver un conflicto.
+gk4v7g	Abrir el archivo y dejar la versión correcta
+1tctkzh	Borrar las marcas <<<<<<< ======= >>>>>>>
+gqmorc	git commit
+12hl944	El commit completa la fusión.
+7twylf	¿Qué tienes que quitar del archivo antes de git add?
+1k2iry1	Las marcas de conflicto
+1e45y5h	Todas las líneas vacías
+1xmkk1x	El nombre del archivo
+17mece6	Si no, <<<<<<< y compañía acaban en el código final.
+1upauol	Has resuelto el conflicto en style.css. ¿Cómo marcas el archivo como resuelto?
+w86adm	git add le dice a Git: este archivo ya está bien.
+zcp9og	¿Por qué las fusiones pequeñas y frecuentes ayudan contra los conflictos?
+186so6f	Git prohíbe las fusiones grandes
+11w69fq	Las fusiones pequeñas borran conflictos automáticamente
+15trli5	Los conflictos solo ocurren de noche
+yr6brs	Cuanto menos se separan las ramas, menos veces cambian ambas el mismo lugar
+1aze7kx	Las ramas de corta duración son un truco probado en equipo.
+1dsmr39	Repositorios remotos
+2s4mhz	clone y origin
+84ovcd	Copias en el servidor
+1s53d1m	Un remoto es una copia del repositorio en un servidor, por ejemplo en GitHub. git clone descarga un repositorio con todo su historial. El nombre estándar de ese servidor es origin.
+13fy48s	Ver los remotos
+1dlebii	git remote -v muestra qué servidores están conectados. Conectas un repositorio local con git remote add origin URL. Cada copia tiene el historial completo; por eso se dice que Git es «distribuido».
+90afcy	¿Cómo descargas el repositorio https://github.com/ada/rakete.git?
+12kyymr	clone lo copia todo, incluido el historial.
+l1roaa	¿Qué es origin?
+1ro85e4	Una rama
+1jg7sl1	El dueño del repositorio
+1dsx7vd	El nombre habitual del repositorio remoto del que clonaste
+11xk633	origin es solo un apodo para una URL.
+63mjvz	¿Cómo ves con qué servidores está conectado tu repositorio?
+1dy90rs	-v también muestra las URL.
+11qk3t9	¿Qué obtienes con git clone?
+11w3b2s	Todos los archivos y el historial completo
+1o26a23	Solo la versión más reciente de los archivos
+xg4ivv	Solo los mensajes de commit
+uc0fb	Un archivo ZIP
+13ucvdh	Por eso puedes usar git log incluso sin conexión.
+1mgda8a	descargar un repositorio
+gbhsr3	mostrar servidores conectados
+9d3orh	conectar un servidor
+16a51m8	nombre estándar del servidor
+1u5f5dw	Trabaja en local, comparte a través del remoto.
+1c3lktq	¿Por qué es una ventaja que cada copia tenga todo el historial?
+y8r9mz	Así ya nunca necesitas internet
+pfv7d6	No es ninguna ventaja
+13fzxb8	Si el servidor falla no se pierde nada, y puedes trabajar sin conexión
+fv9rtb	Los archivos se hacen más pequeños
+8lr1br	Cada copia es una copia de seguridad completa.
+99rg1p	Enviar y recibir
+jarw6b	push, pull y fetch
+be61mo	Subir con push
+1ei6916	git push envía tus commits nuevos al remoto. La primera vez enlazas la rama con -u; después basta con git push. Sin commit no hay nada que enviar.
+195p3aw	Recibir cambios con pull y fetch
+he8cdb	git pull trae commits nuevos del remoto y los fusiona enseguida en tu rama. git fetch solo los descarga sin cambiar nada, para que primero puedas ver qué hay de nuevo.
+1u7od5a	¿Cómo envías tus commits nuevos al servidor (la rama ya está enlazada)?
+aaj877	push = empujar, subir.
+hwtjsv	¿Cómo traes los commits nuevos de tu equipo y los fusionas enseguida?
+1box7ie	pull = fetch + merge.
+74ztg0	¿Cuál es la diferencia entre fetch y pull?
+mnz2oz	fetch sube, pull descarga
+1ksgmgw	pull borra los cambios locales
+1xqyt3i	fetch solo descarga, pull descarga y fusiona
+otn8e3	fetch es la opción prudente.
+qn83g2	git push dice «rejected … fetch first». ¿Qué ha pasado?
+rf9ol0	Tu contraseña es incorrecta
+14t96vs	El repositorio fue borrado
+3qzkvo	Tienes demasiados archivos
+4c2gtk	En el servidor hay commits nuevos que tú aún no tienes
+14xs49l	Primero git pull y luego vuelve a hacer push.
+1g9b24a	Tu jornada en equipo. Ordena los pasos.
+8eraf	git pull: traer los últimos cambios
+bzkny1	Cambiar y probar el código
+s799bu	git add y git commit
+ble78o	git push: compartir los commits
+1octdaf	Primero traer, luego trabajar, luego compartir.
+1wgnu21	¿Por qué deberías hacer git pull antes de empezar a trabajar?
+1acercy	Porque si no, se borraría el push
+1b78ild	Trabajas sobre el estado más reciente y evitas conflictos innecesarios
+1nh6wha	Si no, el editor no funciona
+qh4q9g	pull hace el ordenador más rápido
+2pfkiz	Cuanto más actual tu estado, más fácil la fusión posterior.
+xn6kss	Pull requests
+iq2eyq	GitHub, forks y revisiones de código
+1dfs3xu	GitHub
+1vg6m87	GitHub es una plataforma que aloja repositorios. Además añade herramientas para equipos: issues para tareas y errores, pull requests para cambios y revisiones. Git es la herramienta, GitHub uno de varios lugares para usarla (como GitLab).
+1hc8fom	git push -u origin dark-mode\n# → en GitHub: «Compare & pull request»
+xem2ra	El pull request
+1uw4p2c	Un pull request (PR) es la petición: «Por favor, fusiona mi rama en main». Otras personas leen el código, comentan y lo aprueban. En proyectos ajenos primero haces un fork, es decir, copias el repositorio a tu cuenta.
+14vhikt	¿Qué es un pull request?
+1rw52l0	Un comando que descarga archivos
+jt2uso	Un informe de error
+csm5ve	Una copia de seguridad
+12dquss	Una petición para revisar una rama y fusionarla en main
+ok4i2k	El PR es el lugar para la discusión y la revisión.
+1cntj1z	¿Qué es un fork?
+1885chi	Tu propia copia del repositorio de otra persona en tu cuenta
+2q4ud7	Una rama borrada
+2dui4a	Un conflicto de fusión
+1751dv3	En tu fork puedes hacer push; en el original, no.
+108868v	Relaciona los términos de GitHub.
+124ib2z	tarea o informe de error
+13oxzby	proponer un cambio para fusionar
+imverh	revisar y comentar el código
+154111l	copia en tu propia cuenta
+1xp7atg	Así organizan su trabajo los proyectos de código abierto.
+zc8asj	Quieres colaborar en un proyecto de código abierto. Ordena los pasos.
+1vuoj1e	Hacer un fork del repositorio
+1nq6g9z	Clonar el fork y crear una rama
+c1md6g	Cambiar, hacer commit, hacer push
+uw8o3g	Abrir un pull request
+18f4m35	Después, las personas que mantienen el proyecto revisan tu PR.
+1323es4	¿Cuál es la diferencia entre Git y GitHub?
+116mbp4	Son lo mismo
+1s4ztz4	GitHub es la nueva versión de Git
+1ae0a9m	Git solo funciona con GitHub
+80w6ut	Git es la herramienta de versiones; GitHub, una plataforma que aloja repositorios
+wlq98y	Git también funciona perfectamente sin GitHub.
+1ed23vs	¿Por qué los equipos revisan el código con pull requests en lugar de hacer push directamente a main?
+1h6d2ho	Cuatro ojos encuentran errores antes, y todos conocen el código
+928ku	Hacer push directamente es técnicamente imposible
+1lc83yj	Los pull requests hacen el código más rápido
+mbjxop	Para que tarde más
+10utefo	Las revisiones son una de las medidas de calidad más eficaces.
+tuaxoe	Deshacer cosas
+18ysfmh	restore, revert, reset, amend
+1g9vkxt	Descartar cambios locales
+gsjw4u	git restore archivo devuelve un archivo al último commit; los cambios sin guardar se pierden. git restore --staged archivo solo lo saca del área de preparación. git commit --amend corrige el último commit, por ejemplo una errata en el mensaje.
+1np96s0	¿revert o reset?
+ttv67d	git revert ID crea un commit nuevo que deshace uno antiguo; el historial sigue siendo honesto y es seguro para ramas compartidas. git reset mueve la rama hacia atrás y reescribe el historial, solo para commits que aún no has enviado.
+1fv8fvf	¿Cómo descartas tus cambios sin guardar en app.js?
+8jeyk1	Cuidado: después esos cambios desaparecen.
+k0g296	Un commit 4c7d0b8 ya enviado introdujo un error. ¿Cómo lo deshaces de forma segura?
+67pvld	revert añade un contra-commit en lugar de borrar historial.
+1cr6n1x	¿Para qué sirve git commit --amend?
+1994fix	Corregir el último commit, p. ej. su mensaje
+u2yhmv	Borrar todos los commits
+1qglmbq	Crear una rama
+6qwp8i	Enviar al servidor
+72r0gf	Solo para commits que aún no se han enviado.
+1f67zua	descartar cambios sin guardar
+7zhrro	sacar del área de preparación
+1sd52mg	crear un contra-commit
+1j9s9ku	corregir el último commit
+p3ewm5	Casi todo en Git se puede deshacer.
+gkvyzp	Tu equipo ya trabaja con tus commits enviados. ¿Qué usas para deshacer?
+xw0gqr	borrar el repositorio
+p1hij4	reset desordenaría el historial de todos los demás.
+140l2x3	¿Por qué git revert es más seguro que git reset en ramas compartidas?
+affj8f	reset solo funciona sin conexión
+qzkbzq	revert es más rápido
+1yctpy1	reset borra el repositorio
+1gijiwr	revert solo añade un commit; reset quita commits que otros ya tienen
+vbei5f	Reescribir historial compartido provoca caos en el siguiente pull.
+1oifgsv	Mantener el orden
+rrjaid	.gitignore y secretos
+1f02eo5	.gitignore
+254zs1	En el archivo .gitignore escribes patrones para archivos que Git nunca debe registrar: carpetas de compilación, dependencias como node_modules, archivos del sistema y, sobre todo, secretos como .env con contraseñas.
+foyr91	Los secretos no van en el repositorio
+f6jum2	Lo que se ha hecho commit y push se queda en el historial, aunque borres el archivo después. Si se coló una contraseña o una clave de API, tienes que cambiarla enseguida en el proveedor, no solo quitar el archivo.
+1i125vf	// config.js – solo valores públicos\nconst API_URL = "https://api.example.com";\n// los secretos van en .env (incluido en .gitignore)
+13q88zp	¿Qué archivo no debe ir nunca en el repositorio?
+l1g3an	style.css
+1j3aw2e	.env con contraseñas
+1uk6a76	index.html
+6wwj4y	README.md
+1byyl5a	Los secretos van en .gitignore.
+y194ba	¿Qué hace la línea *.log en .gitignore?
+2xvngz	Se borran los logs
+13wmec8	Git escribe un registro
+1fu5w8r	Se ignoran todos los archivos que terminan en .log
+10s9qem	Solo se ignora el archivo *.log
+106vpkr	* significa cualquier cantidad de caracteres.
+1lt3wu6	¿Cómo se llama el archivo donde defines qué debe ignorar Git?
+1yiqlyu	Con un punto al principio, en la carpeta raíz del proyecto.
+1b6t7n6	Has enviado sin querer una clave de API. ¿Qué es lo más importante?
+1evh2b4	Invalidar la clave enseguida en el proveedor y crear una nueva
+9demup	Borrar el archivo y hacer commit de nuevo
+mg4rd1	Nada, nadie se dará cuenta
+pvtae8	Cambiar el mensaje del commit
+rmc6m3	La clave antigua sigue en el historial y los bots la encontrarán.
+1l6ial9	¿Qué va en .gitignore y qué en el repositorio?
+1ovnu9n	.gitignore, se puede reinstalar
+10lf1ix	.gitignore, contiene secretos
+164ynrn	repositorio, código propio
+1lyhqw5	repositorio, descripción
+a1d9j3	En el repositorio va lo que no se puede generar automáticamente y no es secreto.
+al6x73	¿Por qué no basta con borrar una contraseña que se subió por error?
+7r2u2j	Borrar tarda demasiado
+yhk9hx	Sí, eso basta
+6pbnnd	Sigue en commits anteriores y la puede leer cualquiera con acceso
+11lh5cw	Git prohíbe borrar
+1qap632	Por eso: no hagas nunca commit de secretos.
+5i5w4i	Flujos de trabajo profesionales
+1cdrzcw	stash, tags y ramas de funciones
+1hts1so	Apartar trabajo con stash
+ebrwx6	¿Estás a mitad de un cambio pero tienes que corregir rápido un error en main? git stash aparta tus cambios a medias y git stash pop los recupera después.
+1ejb7fl	git stash\ngit switch main\n# … corregir el error, hacer commit …\ngit switch dark-mode\ngit stash pop
+s4sjcl	Marcar versiones
+1gf1mlz	git tag v1.0 da a un commit un nombre fijo, por ejemplo para una versión publicada. Muchos equipos usan el flujo de ramas de funciones: cada tarea tiene su rama, se revisa con un pull request y luego se fusiona en main.
+rthzvs	¿Cómo apartas un momento tus cambios a medias?
+1srkciz	stash = escondite.
+a5go6z	¿Cómo recuperas los cambios apartados?
+17zf3zy	pop los recupera y los quita del escondite.
+846myg	¿Cómo marcas el commit actual como versión v2.0?
+1yvjsft	Los tags son nombres fijos que no avanzan.
+19zoknt	¿Cuál es la diferencia entre un tag y una rama?
+3hb5al	Los tags no se pueden enviar
+1gf7tkk	Una rama es solo un comentario
+xpqyso	Un tag se queda en un commit; una rama avanza con los commits nuevos
+1erruzs	Por eso los tags sirven para números de versión.
+5vsdbb	Flujo de ramas de funciones: ordena los pasos.
+2hfq4o	Crear un issue para la tarea
+1fuev8y	Crear una rama y trabajar en ella
+1gpqc63	Abrir un pull request y esperar la revisión
+1nyf89x	Fusionar en main y borrar la rama
+1lysyri	Así main siempre sigue funcionando.
+1lwekb8	¿Por qué los equipos usan un flujo fijo como ramas de funciones con pull requests?
+rpktib	Es pura costumbre sin utilidad
+1tsvmg1	Todos saben dónde se trabaja, y nada sin revisar llega a main
+flrk1	Porque si no, Git no arranca
+16hm5fn	Para crear menos commits
+jmn5ss	Las reglas claras ahorran mucha coordinación al equipo.
