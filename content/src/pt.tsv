@@ -2086,3 +2086,382 @@ wpthgk	1 XOR 1 = 0, 1 AND 1 = 1.
 8urp3q	Ele tem entradas demais
 q8ubvr	Ele é lento demais
 6wlqbp	A partir da segunda posição, três bits se juntam: A, B e o “vai um”.
+wrzae8	CSS
+8jfwfq	Estilize páginas web: cores, espaçamentos, layout
+1tj4i18	Regras, seletores, cascata
+w2ptqc	O modelo de caixa
+1bnumgt	Espaçamentos, bordas, tamanhos
+1woj3tr	Layout
+1k6wp28	Flexbox, grid, posicionamento
+1mkx3ln	Responsivo e efeitos
+3glk2w	Media queries, variáveis, transições
+1vbvvxm	Sua primeira regra
+1f8b9oi	Seletor, propriedade, valor
+y6d9kr	O CSS estiliza o HTML
+nf5lbs	O HTML decide o que está na página. O CSS decide como ela fica: cores, fontes, espaçamentos e disposição. Uma regra CSS tem um seletor (quais elementos?) e declarações (o que mudar?).
+1fkpym4	Anatomia de uma declaração
+oec8vx	Cada declaração é um par de propriedade e valor, separados por dois-pontos e terminados com ponto e vírgula. Todas as declarações de uma regra ficam entre chaves. O CSS normalmente é incluído com <link rel="stylesheet" href="style.css"> no <head>.
+9kld73	p { color: navy; }\n/* seletor { propriedade: valor; } */
+588zlz	Associe cada parte da regra p { color: red; }.
+1n4ftb0	Seletor
+msefhk	Propriedade
+1m2g8kq	Valor
+12ydplx	O seletor escolhe, a propriedade diz o quê e o valor diz como.
+4i8hlh	Que caractere falta entre a propriedade e o valor?
+xzhdnw	Propriedade e valor são separados por dois-pontos.
+s9oe85	Onde normalmente se inclui uma folha de estilo?
+1wa0ut7	Em lugar nenhum, o CSS carrega sozinho
+11rv6ed	Com <link> no <head>
+11jnv3w	Com <img> no <body>
+17py3yd	Com <a> no <footer>
+1vzppqy	<link rel="stylesheet" href="…"> fica no cabeçalho da página.
+tlt0r2	Qual regra deixa todos os parágrafos azuis?
+ugxmvd	Seletor p, propriedade color, valor blue.
+h69a0y	Coloque as partes de uma regra CSS na ordem certa.
+3uzj14	Seletor: h2
+681sp	Chave de abertura {
+1hwccul	Declaração: color: teal;
+anta08	Chave de fechamento }
+sy26v7	Seletor e depois as declarações entre chaves.
+1omp4d9	Por que separar conteúdo (HTML) e aparência (CSS)?
+130zxlk	Um único arquivo CSS pode mudar a aparência de muitas páginas de uma vez
+rirft	O HTML não consegue mostrar cores
+3946t8	Os navegadores exigem isso
+rd9w4v	O CSS deixa as páginas mais rápidas automaticamente
+9t2ihj	Mude uma regra e todas as páginas que usam a folha de estilo mudam.
+1q52bp9	Seletores
+15s6h8k	Elemento, classe, ID
+wcjxfm	Três seletores essenciais
+7h4vy8	Um seletor de elemento como p atinge todos os parágrafos. Um seletor de classe .card atinge todos os elementos com class="card". Um seletor de ID #logo atinge o único elemento com id="logo". Você pode reutilizar classes quantas vezes quiser; um ID, só uma vez por página.
+cwwtk0	p     { … }  /* todos os <p> */\n.card { … }  /* class="card" */\n#logo { … }  /* id="logo" */
+lmpb2l	Combinar
+445das	Um espaço seleciona descendentes: nav a só atinge links dentro de <nav>. Uma vírgula dá a mesma regra a vários seletores: h1, h2 { … }. Pseudoclasses como :hover só valem em um certo estado, por exemplo quando o mouse está em cima.
+t6uprf	Qual seletor corresponde a <div class="info">?
+sv12fg	Classes são escritas com ponto.
+1lutu2i	Qual seletor corresponde a <h1 id="title">?
+ydpgkd	.title
+6tkxoi	h1.title
+16a95ah	title
+1fc560k	#title
+5dcyca	IDs são escritos com cerquilha #.
+ulxqbf	Associe cada seletor ao que ele seleciona.
+1c11bur	todos os elementos <li>
+1pa2hzd	todos os elementos com class="neu"
+qouprh	o elemento com id="menu"
+8ashm7	links dentro de <nav>
+lue2hj	Ponto = classe, cerquilha = ID, espaço = dentro de.
+sqd18e	Deixe um botão dourado enquanto o mouse está em cima dele.
+1pxgvbg	:hover é a pseudoclasse para “mouse em cima”.
+ib9gkk	O que faz h1, h2 { color: red; }?
+ixjx6y	Só o primeiro h1 fica vermelho
+1ld2lcp	É um erro
+tq65jz	Todos os h1 e todos os h2 ficam vermelhos
+1x3kxbz	Só o h2 dentro do h1 fica vermelho
+8rgy1h	A vírgula significa: esta regra vale para os dois seletores.
+1bg42k1	Por que normalmente se estiliza com classes em vez de IDs?
+1b3ygxc	IDs não funcionam em CSS
+1402mxy	Classes carregam mais rápido
+vzuwt2	IDs servem só para imagens
+yy0ogv	Classes podem ser aplicadas a muitos elementos e reutilizadas
+1hhq0dt	Um ID é único; uma classe descreve um estilo reutilizável.
+1t17a4i	Cores e fontes
+b9p25l	color, background, font
+oyp07x	Indicar cores
+b01mvb	Você pode escrever cores como nomes (red), códigos hex (#ff0000) ou rgb(255, 0, 0). color muda a cor do texto, background-color a cor de fundo. Garanta contraste suficiente para que todos consigam ler o texto.
+1hyp8r8	Estilizar o texto
+jco74o	font-family escolhe a fonte, com alternativas separadas por vírgulas. font-size define o tamanho, font-weight a espessura (bold ou 400, 700). text-align alinha o texto à esquerda, ao centro ou à direita. line-height controla o espaçamento entre linhas.
+1idseyt	Qual propriedade muda a cor do texto?
+1tlskp5	Em CSS a cor do texto se chama simplesmente color.
+1axskr4	Centralize o texto do título.
+pyk2xl	text-align alinha o texto: left, center, right.
+1exv4kd	Que cor dá rgb(0, 0, 0)?
+s0a7ny	Os três canais desligados significam preto.
+1jfpu32	Associe cada propriedade à sua função.
+dljeys	Fonte
+dya58h	Tamanho da fonte
+ipcwz4	Espessura da fonte
+1oh2dwe	Espaçamento entre linhas
+4ws657	Todas as propriedades font estilizam o texto.
+1i6yfo2	O que significa font-family: Georgia, serif;?
+1931kcg	Mostrar as duas fontes lado a lado
+wp2odn	Use Georgia; se ela faltar, qualquer fonte serifada
+14740ma	Misturar as duas fontes
+77y2jg	Usar primeiro serif e depois Georgia
+1o9ovzq	A lista é testada da esquerda para a direita.
+1xv7e22	Texto cinza-claro sobre fundo branco. Por que isso é um problema?
+fcy8x0	O navegador não mostra nada
+1mi01mm	Branco não é uma cor válida
+1nfcfpv	Pouco contraste: muitas pessoas têm dificuldade para ler o texto
+x8joxx	Cinza é proibido no CSS
+1fuc6i2	Um bom contraste deixa as páginas legíveis para todos, também no sol ou com baixa visão.
+1vwtru6	A cascata
+1tn2iw8	Qual regra vence?
+1mxels8	A última vence
+pxidhm	Quando duas regras com seletores igualmente fortes definem a mesma propriedade, vence a que está mais abaixo. Por isso CSS se chama “Cascading” Style Sheets: as regras fluem de cima para baixo.
+1quioyf	p { color: red; }\np { color: blue; }  /* vence */
+16aatyn	Especificidade
+1pg6q8w	Um seletor mais específico vence um mais geral, onde quer que esteja. Ordem de força: elemento (p) < classe (.info) < ID (#start) < estilo inline (style="…"). Algumas propriedades como color e font também são herdadas pelos elementos filhos.
+l6k8tp	#start { color: green; }  /* vence */\n.info  { color: blue; }\np      { color: red; }
+1p4j3q6	De que cor é o parágrafo? (nome da cor em inglês)
+bpcjeh	Seletores igualmente fortes: vence a regra posterior.
+qkon9s	<p class="info">: de que cor é o texto? (nome da cor em inglês)
+1hifj07	A classe é mais específica que o elemento, mesmo que p venha depois.
+1w8kku2	Ordene os seletores do mais fraco ao mais forte.
+9d8kzj	Elemento: p
+eerzwh	Classe: .info
+a13azt	ID: #start
+1oxox3c	Inline: style="…"
+7hkk7g	Quanto mais específico, mais forte.
+1n4teb5	body { color: navy; } – de que cor é um <p> dentro do body sem regra própria?
+o0md2c	preto
+1c6lasb	nenhuma
+5muwyq	aleatória
+4mrl0w	color é herdado pelos elementos filhos.
+tmx33a	<h1 id="top" class="big">: qual é o tamanho da fonte?
+c0loi6	#top { font-size: 50px; }\n.big { font-size: 30px; }\nh1   { font-size: 20px; }
+1ljxvo9	O ID é o mais específico.
+1b39sjc	Sua regra p { color: red; } não tem efeito porque .text { color: blue; } vence. Qual é a melhor solução?
+1mrfwnz	Reiniciar o navegador
+1ldqbr8	Ajustar a regra de .text ou usar um seletor igualmente específico
+1cy1i7z	Escrever !important em todo lugar
+bmvudy	Incluir o arquivo duas vezes
+185tkqi	Quem entende especificidade quase nunca precisa de !important.
+x4pljr	Conteúdo, padding, borda, margin
+anx7ua	Todo elemento é uma caixa
+15pl42i	Todo elemento tem quatro camadas: dentro o conteúdo, em volta o padding (espaçamento interno), depois a borda (border) e por fora o margin (espaçamento externo). O padding fica dentro da borda e tem a cor de fundo; o margin fica fora e é transparente.
+z8l63d	.card {\n  padding: 16px;\n  border: 2px solid gold;\n  margin: 24px;\n}
+1g6vxi1	Atalhos
+12xzygi	padding: 10px; vale para os quatro lados. padding: 10px 20px; significa em cima/embaixo 10px, esquerda/direita 20px. Com quatro valores segue o sentido horário: cima, direita, baixo, esquerda. Lados isolados se definem com padding-top, margin-left etc.
+tjiin9	margin: 10px 20px 30px 40px;\n/* cima direita baixo esquerda */
+1rfhvzg	Ordene as camadas do modelo de caixa de dentro para fora.
+1hnv6ua	Conteúdo
+20282e	Padding
+3imqtz	Borda
+1ilrmvv	Margin
+d8ezvp	Conteúdo, espaçamento interno, borda, espaçamento externo.
+1mxlb8o	Qual espaçamento recebe a cor de fundo do elemento?
+1t2fhya	ambos
+16hwwbs	nenhum
+5r8d6u	O padding fica dentro da borda, o margin fora.
+vacjtb	Qual é o tamanho do padding à direita?
+9t5nbp	Dois valores: cima/baixo, depois esquerda/direita.
+h56p4j	Qual é o tamanho do margin embaixo?
+jo0dem	Quatro valores no sentido horário: cima 5, direita 10, baixo 15, esquerda 20.
+5cpu6w	Dê ao cartão uma borda dourada, contínua, de 2px.
+5nuj9o	.card { ___: 2px solid gold; }
+1vuli80	border: espessura estilo cor.
+1xjvang	Dois botões estão grudados. O que ajuda, e por quê?
+12naf8c	margin, porque cria espaço fora da caixa
+1w4lp5u	padding, porque aumenta o texto
+13gyy71	color, porque separa os botões
+iychqo	font-size, porque os botões ficam menores
+3b8ere	Espaço entre elementos é espaçamento externo, ou seja, margin.
+19eo0eo	Tamanhos e unidades
+1tfra9q	px, %, rem, box-sizing
+ur18vw	Unidades
+1hqdye	px é um tamanho fixo. % se refere ao elemento pai: width: 50% é metade da largura do contêiner. rem se refere ao tamanho da fonte da página (geralmente 16px), então 2rem costuma ser 32px. vw e vh são porcentagens da largura e da altura da janela.
+aerwpj	box-sizing
+163fcsq	Por padrão, padding e borda são somados à largura: width: 200px com 20px de padding à esquerda e à direita dá 240px. Com box-sizing: border-box a caixa fica com exatamente 200px e o conteúdo fica mais estreito. Por isso muitos sites aplicam isso a todos os elementos.
+wz7dsf	A página tem o tamanho de fonte padrão de 16px. Quantos px são 2rem?
+dlc6k5	2 · 16 = 32.
+1qsqz4	Sem box-sizing: qual é a largura total da caixa em px (sem margin)?
+1xzluho	200 + 2 · 20 + 2 · 5 = 250.
+19bkjs9	Mesma caixa, mas com box-sizing: border-box. Qual é a largura agora em px?
+1otjc96	Com border-box, padding e borda já fazem parte da largura.
+19yttjw	O contêiner tem 800px de largura. Qual é a largura em px de um filho com width: 25%?
+b1m2ap	25% de 800 = 200.
+11fejuv	Associe cada unidade àquilo a que ela se refere.
+152e5dm	tamanho fixo em pixels
+10eoycy	tamanho do elemento pai
+194l4yw	tamanho da fonte da página
+1m0ks4h	largura da janela
+7o7zs	Unidades relativas se adaptam, px fica fixo.
+9zghck	Por que se usa muitas vezes rem em vez de px para tamanhos de fonte?
+1nvp7qf	rem carrega mais rápido
+8e2odu	px não funciona no celular
+vjgkwj	rem é sempre exatamente 10px
+qnqhks	Se alguém aumenta a fonte no navegador, os textos também crescem
+1lz3eqn	rem segue o tamanho de fonte base e, portanto, as configurações do usuário.
+j9ctud	display
+6gnzht	Block, inline, none
+lbsz24	Block e inline
+1a2c7o4	Elementos de bloco como <div>, <p> e <h1> começam em uma nova linha e ocupam toda a largura. Elementos inline como <a>, <span> e <strong> fluem com o texto e só têm a largura do seu conteúdo. width e height não têm efeito em elementos inline.
+19o5o3s	Mudar o display
+ip4895	display muda o comportamento: display: block transforma um link em uma caixa, display: inline-block flui com o texto mas permite width e height. display: none esconde um elemento por completo; ele deixa de ocupar espaço.
+17x8amm	a.button { display: inline-block; padding: 8px 16px; }\n.hidden { display: none; }
+1d5mgw1	Qual elemento é de bloco por padrão?
+juw7wx	Parágrafos sempre começam em uma nova linha.
+bkhws5	O que acontece com display: none?
+15epvvj	O elemento fica vermelho
+1wecjdt	O elemento desaparece e não ocupa espaço
+fv22r	O elemento fica transparente, o espaço continua
+18mbg9u	display: none tira o elemento do layout.
+1ub5r4i	Associe cada valor de display ao seu comportamento.
+1mfl3tk	nova linha, largura total
+ugvyga	flui no texto, sem largura
+741msr	flui no texto, largura permitida
+1wa75fd	escondido
+b2munn	Esses são os valores mais importantes de display.
+1sziodt	Um link deve ficar no texto, mas ter uma largura fixa.
+1r6j0dj	inline-block permite width e fica na linha.
+gwwlwy	Você coloca width: 300px em um <span>. Por que nada muda?
+5nggcz	Precisa de !important
+67fcdo	<span> é inline, e ali width não tem efeito
+cuqnab	300px é grande demais
+100by2	width não existe
+pd24l0	width só funciona com display: block ou inline-block.
+rc5ffo	Por que display: none é melhor do que texto branco no branco para esconder algo?
+1mh3vyc	display: none é mais curto de escrever
+wp1vmh	Não há diferença
+bxvqzm	O elemento some de verdade, também para leitores de tela e para o layout
+gvjd0r	Branco não é permitido
+xb0euf	Texto invisível continua no layout e ainda é lido em voz alta.
+vqghqn	Flexbox
+x6jsak	Organizar itens em uma linha
+8rscn4	Um contêiner flexível
+13r3awe	display: flex transforma um elemento em contêiner flex. Os filhos diretos ficam lado a lado em uma linha. flex-direction: column os empilha um embaixo do outro. gap define o espaço entre os filhos.
+7s42c8	.bar {\n  display: flex;\n  gap: 12px;\n}
+rgcuz6	Alinhar
+1iqeppr	justify-content distribui os filhos ao longo do eixo principal (em uma linha: na horizontal): flex-start, center, space-between. align-items os alinha no eixo transversal (em uma linha: na vertical). Com os dois em center, você centraliza algo perfeitamente. flex: 1 faz um filho preencher o espaço livre.
+1tmygs0	.middle {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}
+1kml9ff	Transforme a barra em um contêiner flex.
+1kvcmjg	.bar { display: ___; }
+145nvrh	display: flex ativa o flexbox.
+wnl6ul	Qual propriedade distribui os filhos flex na horizontal em uma linha?
+1mpqsxt	justify-content atua ao longo do eixo principal.
+12j7te1	Logo à esquerda, menu à direita, espaço livre no meio. Qual valor serve?
+p078ta	space-between empurra o primeiro filho para a extrema esquerda e o último para a extrema direita.
+11op26	Um contêiner flex tem 500px de largura e 3 filhos de 100px cada, com gap: 20px. Quantos px sobram livres?
+inqk2t	3 · 100 + 2 · 20 = 340; 500 − 340 = 160.
+mqw8yj	Centralize um elemento no contêiner. Coloque os passos em uma ordem lógica.
+lubw51	Contêiner: display: flex
+zsxdve	Horizontal: justify-content: center
+o6mv10	Vertical: align-items: center
+o97s9t	Conferir no navegador
+1qdo35f	Primeiro ative o flexbox, depois alinhe os dois eixos.
+1tiflvv	Por que o flexbox é tão prático para uma barra de navegação?
+1usrnlx	O flexbox carrega imagens mais rápido
+1j4151k	Os itens se alinham sozinhos e podem ser distribuídos e alinhados com poucas linhas
+1d64ct8	O flexbox deixa os links azuis automaticamente
+rq03cz	Sem flexbox não existem links
+12eie21	O flexbox foi feito exatamente para linhas e colunas de itens.
+d8gwxd	Grid
+2g2lre	Layouts bidimensionais
+g44gta	Linhas e colunas
+1qyauwt	display: grid cria uma grade. grid-template-columns define as colunas: 200px 1fr significa uma coluna fixa de 200px e outra que preenche o resto. fr significa “fraction”, uma fração do espaço livre. repeat(3, 1fr) cria três colunas de mesma largura.
+1ez888m	.gallery {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 16px;\n}
+k4ta4h	Flexbox ou grid?
+1769g66	O flexbox organiza itens em uma direção: uma linha ou uma coluna. O grid pensa em duas direções ao mesmo tempo: linhas e colunas. Flexbox serve para uma barra de menu; grid, para uma galeria de imagens ou o layout de uma página inteira.
+1rml4fc	.page {\n  display: grid;\n  grid-template-columns: 220px 1fr;\n}
+11686y8	Quantas colunas este código cria?
+wzgwjx	repeat(4, 1fr) significa quatro colunas iguais.
+1fbbc7l	O contêiner tem 900px de largura, sem gap. Qual é a largura da segunda coluna em px?
+3v58cy	1fr preenche o resto: 900 − 300 = 600.
+dj2qyu	O contêiner tem 600px de largura, sem gap. Qual é a largura da primeira coluna em px?
+1b8h8mk	3 partes: 600 : 3 = 200; a primeira coluna tem 2 partes = 400.
+vzn99j	O que significa fr no grid?
+bc0use	Pixels fixos
+ylzq91	Francês
+x0pm7h	Uma fração do espaço livre
+q7q9fq	Moldura
+12avbd3	fr = fraction, uma fração do espaço disponível.
+3ow2ic	Associe cada tarefa à técnica certa.
+dvs4cq	Barra de menu em uma linha
+bwqj2z	Galeria de imagens com linhas e colunas
+1w76cwk	Esconder um elemento
+18sjv20	Espaço fora de uma caixa
+ksetmg	Flexbox = uma direção, grid = duas direções.
+1m9x8t5	Por que o grid serve melhor que o flexbox para um layout com barra lateral, cabeçalho e conteúdo?
+ggj9bp	O grid controla linhas e colunas ao mesmo tempo
+6eupnm	O flexbox só funciona com texto
+mpy2qm	O grid é mais novo e por isso sempre melhor
+1v54y9e	O flexbox não consegue fazer espaçamentos
+1celmsh	Um layout de página é bidimensional, exatamente para isso existe o grid.
+32fv9y	Posicionamento
+12uh4op	relative, absolute, fixed, sticky
+fg3fe1	position move elementos
+16x0dhk	Normalmente os elementos ficam no “fluxo” da página. position: relative desloca um elemento com top/left a partir do seu lugar normal, sem atrapalhar os outros. position: absolute o tira do fluxo e o posiciona em relação ao ancestral mais próximo que tenha position.
+1xbq7lc	.card { position: relative; }\n.badge {\n  position: absolute;\n  top: 8px;\n  right: 8px;\n}
+9k44ac	fixed, sticky e z-index
+1cjekr5	position: fixed gruda na janela e não se move ao rolar, por exemplo um botão de chat no canto inferior direito. position: sticky rola normalmente até chegar a uma borda e depois fica preso, típico de cabeçalhos. Quando elementos se sobrepõem, fica por cima o de maior z-index.
+z8608f	Um botão de chat deve ficar sempre no canto inferior direito da janela ao rolar. Qual valor serve?
+1utijds	fixed se refere à janela e não rola.
+eicrym	Um selo deve ficar no canto de um cartão. Do que o cartão precisa?
+1jg9ckt	absolute se posiciona em relação ao ancestral mais próximo com position.
+1466kh	Dois elementos se sobrepõem: A tem z-index: 5, B tem z-index: 12. Qual fica por cima? (A ou B)
+6ga4p0	O maior z-index fica por cima.
+z6w43p	Associe cada valor de position ao seu comportamento.
+1ox1ibj	deslocado do próprio lugar
+aelec1	fora do fluxo, posicionado num ancestral
+1ualz0a	grudado na janela
+1vj4mww	rola e depois fica preso na borda
+us9vbr	Quatro jeitos de posicionar elementos de propósito.
+1sp396b	Qual propriedade faz um cabeçalho ficar preso no topo quando chega à borda ao rolar?
+lfrezv	sticky = primeiro rola, depois gruda.
+ytlqek	Por que não usar position: absolute para o layout da página inteira?
+17aa2c8	absolute está ultrapassado
+19ax3um	absolute só funciona com imagens
+y9wlpl	O navegador só permite um elemento absoluto
+1vjs9wq	Os elementos saem do fluxo e não se adaptam mais ao conteúdo e à tela
+5zqc5t	Layouts são o papel do flexbox e do grid; absolute é para casos especiais.
+1xeooi3	Design responsivo
+252iwy	Media queries e mobile first
+aty6e	Uma página para todas as telas
+1mc85w4	Responsivo significa que a mesma página se adapta a celular, tablet e monitor. Para isso o <head> precisa da linha <meta name="viewport" content="width=device-width, initial-scale=1">. Unidades flexíveis como %, fr e max-width: 100% em imagens também ajudam.
+12iyd9j	Media queries
+bio60j	Uma media query só vale quando uma condição é verdadeira. Com “mobile first” você escreve primeiro as regras para o celular e depois acrescenta regras para telas maiores com @media (min-width: …).
+1obe529	.gallery { grid-template-columns: 1fr; }\n\n@media (min-width: 700px) {\n  .gallery { grid-template-columns: repeat(3, 1fr); }\n}
+jjrim5	A janela tem 500px de largura. Quantas colunas a galeria tem?
+l0kfcb	.gallery { grid-template-columns: 1fr; }\n@media (min-width: 700px) {\n  .gallery { grid-template-columns: repeat(3, 1fr); }\n}
+14mbn3m	500 é menor que 700, então a media query não vale.
+9l70bu	Mesmo código, a janela tem 1000px de largura. Quantas colunas a galeria tem agora?
+1cdtbjf	1000 ≥ 700: a regra da media query vale e vem depois.
+z10z8k	As imagens nunca devem ficar mais largas que o seu contêiner.
+2u7b1v	max-width: 100% deixa as imagens encolherem, mas nunca crescerem.
+1ycp4vd	O que significa “mobile first”?
+1ng0g8a	Primeiro as regras para celular, depois ampliar para telas maiores com min-width
+4ger63	A página só funciona no celular
+rsgx00	Primeiro o app, depois o site
+xh6gys	Os celulares carregam a página primeiro
+4jduzm	Começa-se pequeno e acrescentam-se regras quando há mais espaço.
+9oub0r	O que falta quando uma página parece minúscula e afastada no celular?
+amfosb	Um z-index
+wkfi0r	A metatag viewport no <head>
+1l6z82h	Uma fonte maior
+14i0nq7	Um display: flex
+1dczbia	Sem a tag viewport, o celular finge ser um monitor largo.
+12d6nq9	Por que o design responsivo é obrigatório hoje?
+o9rko3	Deixa as páginas mais coloridas
+oxvkov	Media queries são mais rápidas que CSS normal
+1711z98	A maioria das pessoas navega no celular, com tamanhos de tela muito diferentes
+109grs6	Os navegadores exigem isso desde 2020
+1von599	Uma página que só funciona no monitor exclui muita gente.
+7752gg	Variáveis e transições
+fpaao	Propriedades personalizadas, transition, movimento reduzido
+lu4r49	Variáveis CSS
+1tdffqf	Propriedades que começam com dois hífens são variáveis. Normalmente são definidas em :root e usadas com var(). Para mudar a cor principal, você muda só uma linha.
+1j98v59	:root { --accent: #ffb000; }\n\nbutton { background: var(--accent); }\na      { color: var(--accent); }
+1lew3tn	Transições suaves
+6ztb1l	transition faz as mudanças acontecerem suavemente em vez de aos saltos, por exemplo no hover. Diga qual propriedade muda e quanto tempo leva. Algumas pessoas não toleram bem movimento: com @media (prefers-reduced-motion: reduce) você desliga as animações para elas.
+1ddt5no	Use a variável --accent como fundo.
+5i3r0s	button { background: ___(--accent); }
+dp8smt	Variáveis são lidas com var(--nome).
+12pp39q	De que cor é o link? (código hex)
+1ykwaxt	:root { --accent: #ffb000; }\n:root { --accent: #00c2ff; }\na { color: var(--accent); }
+13fuvzx	A variável é sobrescrita depois, como qualquer outra propriedade.
+1dtazyo	Onde normalmente se definem variáveis CSS globais?
+12n97xj	:root é o elemento mais alto; todos os outros herdam dele.
+1x5y7j6	O que faz transition: background 0.3s;?
+rq85xs	O fundo é removido depois de 0,3 segundo
+bb1vwz	O elemento se move 0,3 px
+hber3m	A página carrega 0,3 segundo depois
+15r7kby	A cor de fundo muda suavemente em 0,3 segundo
+19tnuz5	transition diz: esta propriedade, por este tempo.
+9zy7cl	Qual media query respeita pessoas a quem o movimento faz mal?
+1y42m6k	Muitos sistemas têm a opção “reduzir movimento”. O CSS pode consultá-la.
+spovt9	Por que variáveis CSS valem a pena para as cores de um site?
+1hhqhlz	As variáveis baixam mais rápido
+gnf0rt	Uma mudança em um só lugar vale em todo lugar, por exemplo para um tema escuro
+1ldgr18	As variáveis deixam as cores mais claras
+t98gg2	Sem variáveis não dá para usar cores
+149bmum	Para um tema escuro, basta trocar os valores das variáveis.

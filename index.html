@@ -769,6 +769,7 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 <script src="python.js?v=2612220800"></script>
 <script src="launchpad.js?v=2612220800"></script>
 <script src="digital.js?v=2612220800"></script>
+<script src="css.js?v=2612220800"></script>
 <script src="checks.js?v=2612220800"></script>
 <script src="universe.js?v=2612220800"></script>
 <script src="planets.js?v=2612220800"></script>
@@ -944,7 +945,7 @@ const friendlyErr=err=>{const m=String(err||'').match(/\b([A-Z][a-zA-Z]*Error)\b
 /* ---------- Stufen & Vorwissen ---------- */
 const TIERS=window.TIERS,EXTRA=window.EXTRA;
 const tierOf=id=>{const i=TIERS.findIndex(x=>x.includes(id));if(i>=0)return i+1;const e=EXTRA.find(e=>e[0]===id);return e?e[2]:1};
-const KNOWN=()=>[...TIERS.flat().filter(id=>id!=='hw').map(id=>[id,tr(byId(id).name)]),...EXTRA.map(e=>[e[0],e[1]])];
+const KNOWN=()=>[...TIERS.flat().filter(id=>id!=='hw'&&id!=='digfund').map(id=>[id,tr(byId(id).name)]),...EXTRA.map(e=>[e[0],e[1]])];
 const knownName=id=>C.find(c=>c.id===id)?tr(byId(id).name):(EXTRA.find(e=>e[0]===id)||[0,id])[1];
 const complete=id=>(S.done[id]||[]).length>=byId(id).L.length;
 const chDone=(c,ch)=>{const d=S.done[c.id]||[];return c.L.every((l,i)=>l.ch!==ch||d.includes(i))};
@@ -1652,7 +1653,7 @@ function ask(){
  if(Q.k==='o')L.sh=Q.steps?shuf(Q.steps.map((_,i)=>i)):shuf(Q.t);
  if(Q.k==='m'){L.mr=shuf(Q.m.map((_,i)=>i));L.mp={};L.mSel=null}
  $('prog').style.width=(L.right/L.n*100)+'%';$('hp').textContent=L.hp;
- const kk=Q.k==='w'&&Q.fix?'x':Q.why?'y':Q.k==='o'&&Q.steps?'s':Q.k==='t'&&!Q.code?'a':Q.k;
+ const kk=Q.k==='w'&&Q.fix?'x':Q.why?'y':Q.k==='o'&&Q.steps?'s':Q.k==='t'&&(!Q.code||Q.ans)?'a':Q.k;
  const kind=L.meta.kc?t('kcK',{i:L.n-L.queue.length+1,n:L.n,u:tr(byId(L.meta.c).L[L.meta.kc.unit[L.keys[L.queue[0]]]].t)}):L.meta.place?t('placeK',{i:L.n-L.queue.length+1,n:L.n}):t({c:'kC',f:'kF',o:'kO',w:'kW',x:'kX',t:'kT',a:'kA',m:'kM',y:'kY',s:'kS'}[kk]);
  let h=`${tipBanner()}<p class="kind">${esc(kind)}</p><h3>${esc(tr(Q.q))}</h3>${L.meta.place?'':`<p class="how">${esc(t('how'+kk,{b:t('check')}))}</p>`}`;
  if(Q.code){let s=esc(tr(Q.code));if(Q.k==='f')s=s.replace('___','<span class="gap" id="gap">&nbsp;</span>');h+=`<pre class="code">${s}</pre>`}
@@ -1662,7 +1663,7 @@ function ask(){
   h+=reqLine(Q);
   if(Q.hint&&sst===0&&!L.meta.chal&&!L.meta.review)h+=`<p class="whint">💡 ${esc(tr(Q.hint))}</p>`;
   h+=`<div id="wEd"></div><div class="wbar"><button class="ghost px sm" id="wRun">▶ ${esc(t('wRun'))}</button><button class="lnk" id="wSave">${esc(t('wSave'))}</button><button class="lnk" id="wSol" hidden>${esc(t('wSol'))}</button></div><div class="wout" id="wOut" hidden></div>`}
- else if(Q.k==='t')h+=`<input id="tIn" class="tin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${esc(t(Q.code?'tPh':'aPh'))}" aria-label="${esc(t(Q.code?'tPh':'aPh'))}">`;
+ else if(Q.k==='t')h+=`<input id="tIn" class="tin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${esc(t(Q.code&&!Q.ans?'tPh':'aPh'))}" aria-label="${esc(t(Q.code&&!Q.ans?'tPh':'aPh'))}">`;
  else if(Q.k==='o')h+=`<div class="slot ${Q.steps?'steps':''}" id="slot"></div><div class="bank ${Q.steps?'steps':''}">${L.sh.map((x,i)=>`<button class="tok px" data-t="${i}">${esc(tokTxt(x))}</button>`).join('')}</div>`;
  else if(Q.k==='m')h+=`<div class="match" id="match"></div>`;
  else h+=`<div class="opts">${Q.o.map((o,i)=>`<button class="opt px" data-o="${i}" aria-pressed="false"><kbd>${i+1}</kbd><code>${esc(tr(o))}</code></button>`).join('')}</div>`;

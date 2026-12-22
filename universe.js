@@ -34,7 +34,7 @@ const G=[
  sys:[
   {n:['Frontend','Frontend','Frontend','Frontend','Frontend','Frontend','Ön yüz'],p:[
    {id:'html',n:'HTML',c:'html',t:1,s:{b:0,a:3,size:'l',g:6,atmo:1}},
-   {id:'css',n:'CSS',t:1,s:{b:4,a:2,size:'m',g:4,dots:1,ring:'thin'}},
+   {id:'css',n:'CSS',c:'css',t:1,s:{b:4,a:2,size:'m',g:4,dots:1,ring:'thin'}},
    {id:'jsweb',n:['JavaScript im Browser','JavaScript for the web','JavaScript para la web','JavaScript pour le web','JavaScript para a web','JavaScript per il web','Web için JavaScript'],t:2,s:{b:5,a:4,size:'m',g:5,moon:1}},
    {id:'tsweb',n:'TypeScript',link:'ts',t:3,s:{b:4,a:3,size:'s',g:3,dots:1}},
    {id:'react',n:'React',t:3,s:{b:2,a:3,size:'m',g:7,ring:'double'}}]},

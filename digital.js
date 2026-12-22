@@ -137,6 +137,8 @@ const course={id:'digfund',c:'#5ddcff',
   {k:'c',q:['Ein Halbaddierer bekommt A = 1 und B = 1. Was liefert er?','A half adder gets A = 1 and B = 1. What does it output?'],o:[['Summe 0, Übertrag 1','Sum 0, carry 1'],['Summe 1, Übertrag 0','Sum 1, carry 0'],['Summe 1, Übertrag 1','Sum 1, carry 1'],['Summe 0, Übertrag 0','Sum 0, carry 0']],a:0,e:['1 XOR 1 = 0, 1 AND 1 = 1.','1 XOR 1 = 0, 1 AND 1 = 1.']},
   {k:'c',why:1,q:['Warum reicht ein Halbaddierer nicht, um längere Zahlen zu addieren?','Why is a half adder not enough to add longer numbers?'],o:[['Er kann den Übertrag aus der Stelle rechts nicht mitrechnen','It cannot include the carry from the position on the right'],['Er kann nur Dezimalzahlen addieren','It can only add decimal numbers'],['Er hat zu viele Eingänge','It has too many inputs'],['Er ist zu langsam','It is too slow']],a:0,e:['Ab der zweiten Stelle kommen drei Bits zusammen: A, B und der Übertrag.','From the second position on, three bits meet: A, B and the carry.']}]}
  ]};
+/* Antwortpositionen mischen (fest, damit Fortschritt und Übersetzungen gleich bleiben) */
+course.L.forEach((l,li)=>l.Q.forEach((q,qi)=>{if(q.k==='t')q.ans=1;if(!q.o||q.a==null)return;const n=q.o.length,r=(li*5+qi*3+1)%n;q.o=q.o.slice(r).concat(q.o.slice(0,r));q.a=(q.a-r+n)%n}));
 window.COURSES.push(course);
 if(window.TIERS&&!window.TIERS[0].includes('digfund'))window.TIERS[0].push('digfund');
 })();

@@ -2086,3 +2086,382 @@ wpthgk	1 XOR 1 = 0, 1 AND 1 = 1.
 8urp3q	Çok fazla girişi vardır
 q8ubvr	Çok yavaştır
 6wlqbp	İkinci basamaktan itibaren üç bit buluşur: A, B ve elde.
+wrzae8	CSS
+8jfwfq	Web sayfalarına stil ver: renkler, boşluklar, yerleşim
+1tj4i18	Kurallar, seçiciler, kaskad
+w2ptqc	Kutu modeli
+1bnumgt	Boşluklar, kenarlıklar, boyutlar
+1woj3tr	Yerleşim
+1k6wp28	Flexbox, grid, konumlandırma
+1mkx3ln	Duyarlı tasarım ve efektler
+3glk2w	Media query, değişkenler, geçişler
+1vbvvxm	İlk kuralın
+1f8b9oi	Seçici, özellik, değer
+y6d9kr	CSS, HTML’e stil verir
+nf5lbs	HTML sayfada ne olduğunu belirler. CSS nasıl göründüğünü belirler: renkler, yazı tipleri, boşluklar ve düzen. Bir CSS kuralı bir seçiciden (hangi öğeler?) ve bildirimlerden (ne değişsin?) oluşur.
+1fkpym4	Bir bildirimin yapısı
+oec8vx	Her bildirim, iki nokta üst üste ile ayrılan ve noktalı virgülle biten bir özellik–değer çiftidir. Bir kuralın tüm bildirimleri süslü parantez içinde durur. CSS genellikle <head> içinde <link rel="stylesheet" href="style.css"> ile eklenir.
+9kld73	p { color: navy; }\n/* seçici { özellik: değer; } */
+588zlz	p { color: red; } kuralının her parçasını eşleştir.
+1n4ftb0	Seçici
+msefhk	Özellik
+1m2g8kq	Değer
+12ydplx	Seçici seçer, özellik neyi, değer nasıl olacağını söyler.
+4i8hlh	Özellik ile değer arasında hangi karakter eksik?
+xzhdnw	Özellik ve değer iki nokta üst üste ile ayrılır.
+s9oe85	Bir stil dosyası genellikle nereye eklenir?
+1wa0ut7	Hiçbir yere, CSS kendiliğinden yüklenir
+11rv6ed	<head> içinde <link> ile
+11jnv3w	<body> içinde <img> ile
+17py3yd	<footer> içinde <a> ile
+1vzppqy	<link rel="stylesheet" href="…"> sayfanın başlık kısmına yazılır.
+tlt0r2	Hangi kural tüm paragrafları mavi yapar?
+ugxmvd	Seçici p, özellik color, değer blue.
+h69a0y	Bir CSS kuralının parçalarını doğru sıraya koy.
+3uzj14	Seçici: h2
+681sp	Açılış parantezi {
+1hwccul	Bildirim: color: teal;
+anta08	Kapanış parantezi }
+sy26v7	Önce seçici, sonra süslü parantez içinde bildirimler.
+1omp4d9	İçerik (HTML) ile görünüm (CSS) neden ayrılır?
+130zxlk	Tek bir CSS dosyası birçok sayfanın görünümünü aynı anda değiştirebilir
+rirft	HTML renk gösteremez
+3946t8	Tarayıcılar bunu zorunlu kılar
+rd9w4v	CSS sayfaları otomatik olarak hızlandırır
+9t2ihj	Bir kuralı değiştir, stil dosyasını kullanan tüm sayfalar değişir.
+1q52bp9	Seçiciler
+15s6h8k	Öğe, sınıf, ID
+wcjxfm	Üç önemli seçici
+7h4vy8	p gibi bir öğe seçicisi tüm paragrafları seçer. .card gibi bir sınıf seçicisi class="card" olan tüm öğeleri seçer. #logo gibi bir ID seçicisi id="logo" olan tek öğeyi seçer. Sınıfları istediğin kadar tekrar kullanabilirsin, bir ID’yi ise sayfa başına yalnızca bir kez.
+cwwtk0	p     { … }  /* tüm <p> öğeleri */\n.card { … }  /* class="card" */\n#logo { … }  /* id="logo" */
+lmpb2l	Birleştirmek
+445das	Boşluk alt öğeleri seçer: nav a yalnızca <nav> içindeki bağlantıları seçer. Virgül birden çok seçiciye aynı kuralı verir: h1, h2 { … }. :hover gibi sözde sınıflar yalnızca belirli bir durumda geçerlidir, örneğin fare öğenin üzerindeyken.
+t6uprf	Hangi seçici <div class="info"> ile eşleşir?
+sv12fg	Sınıflar nokta ile yazılır.
+1lutu2i	Hangi seçici <h1 id="title"> ile eşleşir?
+ydpgkd	.title
+6tkxoi	h1.title
+16a95ah	title
+1fc560k	#title
+5dcyca	ID’ler # işaretiyle yazılır.
+ulxqbf	Her seçiciyi seçtiği şeyle eşleştir.
+1c11bur	tüm <li> öğeleri
+1pa2hzd	class="neu" olan tüm öğeler
+qouprh	id="menu" olan öğe
+8ashm7	<nav> içindeki bağlantılar
+lue2hj	Nokta = sınıf, # = ID, boşluk = içinde.
+sqd18e	Fare üzerindeyken bir düğmeyi altın rengine boya.
+1pxgvbg	:hover, “fare üzerinde” için kullanılan sözde sınıftır.
+ib9gkk	h1, h2 { color: red; } ne yapar?
+ixjx6y	Yalnızca ilk h1 kırmızı olur
+1ld2lcp	Bu bir hatadır
+tq65jz	Tüm h1 ve tüm h2 öğeleri kırmızı olur
+1x3kxbz	Yalnızca h1 içindeki h2 kırmızı olur
+8rgy1h	Virgül şu demektir: bu kural iki seçici için de geçerlidir.
+1bg42k1	Stil vermek için neden genellikle ID yerine sınıf kullanılır?
+1b3ygxc	ID’ler CSS’te çalışmaz
+1402mxy	Sınıflar daha hızlı yüklenir
+vzuwt2	ID’ler yalnızca görseller içindir
+yy0ogv	Sınıflar birçok öğeye uygulanabilir ve tekrar kullanılabilir
+1hhq0dt	Bir ID benzersizdir; sınıf ise tekrar kullanılabilir bir stili tanımlar.
+1t17a4i	Renkler ve yazı tipleri
+b9p25l	color, background, font
+oyp07x	Renk belirtmek
+b01mvb	Renkleri ad olarak (red), hex kodu olarak (#ff0000) ya da rgb(255, 0, 0) olarak yazabilirsin. color metin rengini, background-color arka plan rengini değiştirir. Herkesin metni okuyabilmesi için yeterli kontrast olmasına dikkat et.
+1hyp8r8	Metne stil vermek
+jco74o	font-family yazı tipini seçer; yedek yazı tipleri virgülle ayrılır. font-size boyutu, font-weight kalınlığı belirler (bold ya da 400, 700). text-align metni sola, ortaya veya sağa hizalar. line-height satır aralığını ayarlar.
+1idseyt	Hangi özellik metin rengini değiştirir?
+1tlskp5	CSS’te metin rengi kısaca color olarak adlandırılır.
+1axskr4	Başlık metnini ortala.
+pyk2xl	text-align metni hizalar: left, center, right.
+1exv4kd	rgb(0, 0, 0) hangi rengi verir?
+s0a7ny	Üç kanalın da kapalı olması siyah demektir.
+1jfpu32	Her özelliği göreviyle eşleştir.
+dljeys	Yazı tipi
+dya58h	Yazı boyutu
+ipcwz4	Yazı kalınlığı
+1oh2dwe	Satır aralığı
+4ws657	Tüm font özellikleri metne stil verir.
+1i6yfo2	font-family: Georgia, serif; ne anlama gelir?
+1931kcg	İki yazı tipini yan yana göster
+wp2odn	Georgia’yı kullan; yoksa herhangi bir tırnaklı yazı tipini
+14740ma	İki yazı tipini karıştır
+77y2jg	Önce serif, sonra Georgia kullan
+1o9ovzq	Liste soldan sağa doğru denenir.
+1xv7e22	Beyaz arka plan üzerinde açık gri metin. Bu neden bir sorundur?
+fcy8x0	Tarayıcı o zaman hiçbir şey göstermez
+1mi01mm	Beyaz geçerli bir renk değildir
+1nfcfpv	Kontrast çok düşük: birçok kişi metni zor okur
+x8joxx	Gri CSS’te yasaktır
+1fuc6i2	İyi kontrast, sayfaları güneşte veya az görenler için de herkes için okunur kılar.
+1vwtru6	Kaskad
+1tn2iw8	Hangi kural kazanır?
+1mxels8	Sonraki kazanır
+pxidhm	Eşit güçte seçicilere sahip iki kural aynı özelliği belirlerse, daha aşağıda olan kazanır. CSS’in “Cascading” Style Sheets olarak adlandırılmasının nedeni budur: kurallar yukarıdan aşağıya akar.
+1quioyf	p { color: red; }\np { color: blue; }  /* kazanır */
+16aatyn	Özgüllük
+1pg6q8w	Daha özgül bir seçici, nerede olursa olsun daha genel olanı yener. Güç sırası: öğe (p) < sınıf (.info) < ID (#start) < satır içi stil (style="…"). color ve font gibi bazı özellikler ayrıca alt öğelere miras kalır.
+l6k8tp	#start { color: green; }  /* kazanır */\n.info  { color: blue; }\np      { color: red; }
+1p4j3q6	Paragraf hangi renkte? (İngilizce renk adı)
+bpcjeh	Eşit güçte seçiciler: sonraki kural kazanır.
+qkon9s	<p class="info">: metin hangi renkte? (İngilizce renk adı)
+1hifj07	p sonra gelse de sınıf, öğeden daha özgüldür.
+1w8kku2	Seçicileri zayıftan güçlüye sırala.
+9d8kzj	Öğe: p
+eerzwh	Sınıf: .info
+a13azt	ID: #start
+1oxox3c	Satır içi: style="…"
+7hkk7g	Ne kadar özgülse o kadar güçlü.
+1n4teb5	body { color: navy; } – body içinde kendi kuralı olmayan bir <p> hangi renktedir?
+o0md2c	siyah
+1c6lasb	hiçbiri
+5muwyq	rastgele
+4mrl0w	color alt öğelere miras kalır.
+tmx33a	<h1 id="top" class="big">: yazı boyutu nedir?
+c0loi6	#top { font-size: 50px; }\n.big { font-size: 30px; }\nh1   { font-size: 20px; }
+1ljxvo9	En özgül olan ID’dir.
+1b39sjc	p { color: red; } kuralın işe yaramıyor, çünkü .text { color: blue; } kazanıyor. En iyi çözüm nedir?
+1mrfwnz	Tarayıcıyı yeniden başlatmak
+1ldqbr8	.text kuralını değiştirmek veya aynı özgüllükte bir seçici kullanmak
+1cy1i7z	Her yere !important yazmak
+bmvudy	Dosyayı iki kez eklemek
+185tkqi	Özgüllüğü anlayan, !important’a nadiren ihtiyaç duyar.
+x4pljr	İçerik, padding, kenarlık, margin
+anx7ua	Her öğe bir kutudur
+15pl42i	Her öğe dört katmandan oluşur: içte içerik, çevresinde padding (iç boşluk), sonra kenarlık (border) ve en dışta margin (dış boşluk). Padding kenarlığın içindedir ve arka plan rengini alır; margin dışarıdadır ve saydamdır.
+z8l63d	.card {\n  padding: 16px;\n  border: 2px solid gold;\n  margin: 24px;\n}
+1g6vxi1	Kısa yazımlar
+12xzygi	padding: 10px; dört kenara da uygulanır. padding: 10px 20px; üst/alt 10px, sol/sağ 20px demektir. Dört değerle saat yönünde ilerler: üst, sağ, alt, sol. Tek kenarlar padding-top, margin-left gibi özelliklerle ayarlanır.
+tjiin9	margin: 10px 20px 30px 40px;\n/* üst sağ alt sol */
+1rfhvzg	Kutu modelinin katmanlarını içten dışa sırala.
+1hnv6ua	İçerik
+20282e	Padding
+3imqtz	Kenarlık
+1ilrmvv	Margin
+d8ezvp	İçerik, iç boşluk, kenarlık, dış boşluk.
+1mxlb8o	Hangi boşluk öğenin arka plan rengini alır?
+1t2fhya	ikisi de
+16hwwbs	hiçbiri
+5r8d6u	Padding kenarlığın içinde, margin dışındadır.
+vacjtb	Sağdaki padding ne kadar?
+9t5nbp	İki değer: üst/alt, sonra sol/sağ.
+h56p4j	Alttaki margin ne kadar?
+jo0dem	Saat yönünde dört değer: üst 5, sağ 10, alt 15, sol 20.
+5cpu6w	Karta 2px kalınlığında, düz, altın renkli bir kenarlık ver.
+5nuj9o	.card { ___: 2px solid gold; }
+1vuli80	border: kalınlık stil renk.
+1xjvang	İki düğme birbirine yapışık. Ne yardımcı olur ve neden?
+12naf8c	margin, çünkü kutunun dışında boşluk oluşturur
+1w4lp5u	padding, çünkü metni büyütür
+13gyy71	color, çünkü düğmeleri ayırır
+iychqo	font-size, çünkü düğmeler küçülür
+3b8ere	Öğeler arasındaki boşluk dış boşluktur, yani margin.
+19eo0eo	Boyutlar ve birimler
+1tfra9q	px, %, rem, box-sizing
+ur18vw	Birimler
+1hqdye	px sabit bir boyuttur. % üst öğeye göredir: width: 50% kapsayıcının genişliğinin yarısıdır. rem sayfanın yazı boyutuna göredir (genellikle 16px), yani 2rem genellikle 32px’tir. vw ve vh pencere genişliğinin ve yüksekliğinin yüzdesidir.
+aerwpj	box-sizing
+163fcsq	Varsayılan olarak padding ve kenarlık genişliğe eklenir: width: 200px ile sağda ve solda 20px padding 240px eder. box-sizing: border-box ile kutu tam 200px kalır, içerik daralır. Bu yüzden birçok site bunu tüm öğelere uygular.
+wz7dsf	Sayfanın varsayılan yazı boyutu 16px. 2rem kaç px eder?
+dlc6k5	2 · 16 = 32.
+1qsqz4	box-sizing olmadan: kutunun toplam genişliği kaç px (margin hariç)?
+1xzluho	200 + 2 · 20 + 2 · 5 = 250.
+19bkjs9	Aynı kutu, ama box-sizing: border-box ile. Şimdi kaç px genişliğinde?
+1otjc96	border-box ile padding ve kenarlık zaten genişliğin parçasıdır.
+19yttjw	Kapsayıcı 800px genişliğinde. width: 25% olan bir alt öğe kaç px genişliğindedir?
+b1m2ap	800’ün %25’i = 200.
+11fejuv	Her birimi neye göre olduğuyla eşleştir.
+152e5dm	sabit piksel boyutu
+10eoycy	üst öğenin boyutu
+194l4yw	sayfanın yazı boyutu
+1m0ks4h	pencerenin genişliği
+7o7zs	Göreli birimler uyum sağlar, px sabit kalır.
+9zghck	Yazı boyutları için neden çoğu zaman px yerine rem kullanılır?
+1nvp7qf	rem daha hızlı yüklenir
+8e2odu	px telefonlarda çalışmaz
+vjgkwj	rem her zaman tam 10px’tir
+qnqhks	Biri tarayıcıda daha büyük yazı seçerse metinler de büyür
+1lz3eqn	rem temel yazı boyutunu, dolayısıyla kullanıcının ayarlarını izler.
+j9ctud	display
+6gnzht	Block, inline, none
+lbsz24	Block ve inline
+1a2c7o4	<div>, <p> ve <h1> gibi blok öğeler yeni bir satırda başlar ve tüm genişliği kaplar. <a>, <span> ve <strong> gibi satır içi öğeler metinle birlikte akar ve yalnızca içerikleri kadar geniştir. width ve height satır içi öğelerde etkili olmaz.
+19o5o3s	display’i değiştirmek
+ip4895	display davranışı değiştirir: display: block bir bağlantıyı kutuya dönüştürür, display: inline-block metinle akar ama width ve height’e izin verir. display: none bir öğeyi tamamen gizler; artık yer kaplamaz.
+17x8amm	a.button { display: inline-block; padding: 8px 16px; }\n.hidden { display: none; }
+1d5mgw1	Hangi öğe varsayılan olarak blok öğedir?
+juw7wx	Paragraflar her zaman yeni bir satırda başlar.
+bkhws5	display: none ile ne olur?
+15epvvj	Öğe kırmızı olur
+1wecjdt	Öğe kaybolur ve yer kaplamaz
+fv22r	Öğe saydam olur, yeri kalır
+18mbg9u	display: none öğeyi yerleşimden çıkarır.
+1ub5r4i	Her display değerini davranışıyla eşleştir.
+1mfl3tk	yeni satır, tam genişlik
+ugvyga	metinle akar, genişlik yok
+741msr	metinle akar, genişlik ayarlanabilir
+1wa75fd	gizli
+b2munn	Bunlar display’in en önemli değerleridir.
+1sziodt	Bir bağlantı metnin içinde kalmalı ama sabit bir genişlik almalı.
+1r6j0dj	inline-block width’e izin verir ve satırda kalır.
+gwwlwy	Bir <span> öğesine width: 300px veriyorsun. Neden hiçbir şey değişmiyor?
+5nggcz	!important gerekir
+67fcdo	<span> satır içidir, orada width etkili olmaz
+cuqnab	300px çok büyük
+100by2	width diye bir şey yok
+pd24l0	width yalnızca display: block veya inline-block ile çalışır.
+rc5ffo	Bir şeyi gizlemek için display: none neden beyaz üstüne beyaz metinden daha iyidir?
+1mh3vyc	display: none yazması daha kısa
+wp1vmh	Hiçbir fark yok
+bxvqzm	Öğe gerçekten kaybolur; ekran okuyucular ve yerleşim için de
+gvjd0r	Beyaz yasak
+xb0euf	Görünmez metin yerleşimde kalır ve yine de sesli okunur.
+vqghqn	Flexbox
+x6jsak	Öğeleri bir satırda dizmek
+8rscn4	Esnek bir kapsayıcı
+13r3awe	display: flex bir öğeyi flex kapsayıcıya dönüştürür. Doğrudan alt öğeleri bir satırda yan yana dizilir. flex-direction: column onları alt alta dizer. gap alt öğeler arasındaki boşluğu belirler.
+7s42c8	.bar {\n  display: flex;\n  gap: 12px;\n}
+rgcuz6	Hizalamak
+1iqeppr	justify-content alt öğeleri ana eksen boyunca dağıtır (bir satırda: yatay olarak): flex-start, center, space-between. align-items onları çapraz eksende hizalar (bir satırda: dikey olarak). İkisini de center yaparsan bir şeyi tam ortalarsın. flex: 1 bir alt öğenin boş alanı doldurmasını sağlar.
+1tmygs0	.middle {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}
+1kml9ff	Çubuğu bir flex kapsayıcıya dönüştür.
+1kvcmjg	.bar { display: ___; }
+145nvrh	display: flex, flexbox’ı açar.
+wnl6ul	Hangi özellik flex alt öğelerini bir satırda yatay olarak dağıtır?
+1mpqsxt	justify-content ana eksen boyunca çalışır.
+12j7te1	Logo solda, menü sağda, arada boş alan. Hangi değer uygundur?
+p078ta	space-between ilk alt öğeyi en sola, sonuncuyu en sağa iter.
+11op26	Bir flex kapsayıcı 500px genişliğinde ve her biri 100px olan 3 alt öğesi var, gap: 20px. Kaç px boş kalır?
+inqk2t	3 · 100 + 2 · 20 = 340; 500 − 340 = 160.
+mqw8yj	Bir öğeyi kapsayıcısında ortala. Adımları mantıklı bir sıraya koy.
+lubw51	Kapsayıcı: display: flex
+zsxdve	Yatay: justify-content: center
+o6mv10	Dikey: align-items: center
+o97s9t	Tarayıcıda kontrol et
+1qdo35f	Önce flexbox’ı aç, sonra iki ekseni hizala.
+1tiflvv	Flexbox bir gezinme çubuğu için neden bu kadar kullanışlıdır?
+1usrnlx	Flexbox görselleri daha hızlı yükler
+1j4151k	Öğeler kendiliğinden sıralanır ve birkaç satırla dağıtılıp hizalanabilir
+1d64ct8	Flexbox bağlantıları otomatik olarak mavi yapar
+rq03cz	Flexbox olmadan bağlantı olmaz
+12eie21	Flexbox tam olarak öğe satırları ve sütunları için yapıldı.
+d8gwxd	Grid
+2g2lre	İki boyutlu yerleşimler
+g44gta	Satırlar ve sütunlar
+1qyauwt	display: grid bir ızgara oluşturur. grid-template-columns sütunları belirler: 200px 1fr, 200px’lik sabit bir sütun ve kalan alanı dolduran bir sütun demektir. fr, “fraction” yani boş alandan bir pay anlamına gelir. repeat(3, 1fr) eşit genişlikte üç sütun oluşturur.
+1ez888m	.gallery {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 16px;\n}
+k4ta4h	Flexbox mı grid mi?
+1769g66	Flexbox öğeleri tek yönde, yani bir satırda veya bir sütunda dizer. Grid aynı anda iki yönde, yani satır ve sütunlarla düşünür. Menü çubuğu için flexbox, görsel galerisi veya tüm sayfa yerleşimi için grid uygundur.
+1rml4fc	.page {\n  display: grid;\n  grid-template-columns: 220px 1fr;\n}
+11686y8	Bu kod kaç sütun oluşturur?
+wzgwjx	repeat(4, 1fr) dört eşit sütun demektir.
+1fbbc7l	Kapsayıcı 900px genişliğinde, gap yok. İkinci sütun kaç px genişliğinde?
+3v58cy	1fr kalanı doldurur: 900 − 300 = 600.
+dj2qyu	Kapsayıcı 600px genişliğinde, gap yok. İlk sütun kaç px genişliğinde?
+1b8h8mk	3 pay: 600 : 3 = 200; ilk sütunun 2 payı var = 400.
+vzn99j	Grid’de fr ne anlama gelir?
+bc0use	Sabit pikseller
+ylzq91	Fransızca
+x0pm7h	Boş alandan bir pay
+q7q9fq	Çerçeve
+12avbd3	fr = fraction, kullanılabilir alandan bir pay.
+3ow2ic	Her görevi doğru teknikle eşleştir.
+dvs4cq	Tek satırda menü çubuğu
+bwqj2z	Satır ve sütunlu görsel galerisi
+1w76cwk	Bir öğeyi gizlemek
+18sjv20	Kutunun dışındaki boşluk
+ksetmg	Flexbox = tek yön, grid = iki yön.
+1m9x8t5	Kenar çubuğu, başlık ve içerikli bir sayfa yerleşiminde grid neden flexbox’tan daha uygundur?
+ggj9bp	Grid satırları ve sütunları aynı anda kontrol eder
+6eupnm	Flexbox yalnızca metinle çalışır
+mpy2qm	Grid daha yeni, bu yüzden her zaman daha iyi
+1v54y9e	Flexbox boşluk ayarlayamaz
+1celmsh	Sayfa yerleşimi iki boyutludur; grid tam olarak bunun için yapılmıştır.
+32fv9y	Konumlandırma
+12uh4op	relative, absolute, fixed, sticky
+fg3fe1	position öğeleri taşır
+16x0dhk	Normalde öğeler sayfanın “akışında” durur. position: relative bir öğeyi top/left ile normal yerinden kaydırır, diğerlerini bozmadan. position: absolute onu akıştan çıkarır ve kendisi de position’a sahip en yakın üst öğeye göre konumlandırır.
+1xbq7lc	.card { position: relative; }\n.badge {\n  position: absolute;\n  top: 8px;\n  right: 8px;\n}
+9k44ac	fixed, sticky ve z-index
+1cjekr5	position: fixed pencereye yapışır ve kaydırırken yerinde kalır, örneğin sağ alttaki bir sohbet düğmesi. position: sticky bir kenara ulaşana kadar normal kayar, sonra orada kalır; başlıklar için tipiktir. Öğeler üst üste gelirse, z-index’i büyük olan üstte durur.
+z8608f	Bir sohbet düğmesi kaydırırken her zaman pencerenin sağ altında kalmalı. Hangi değer uygundur?
+1utijds	fixed pencereye göredir ve kaymaz.
+eicrym	Bir rozet bir kartın köşesinde durmalı. Kartın neye ihtiyacı var?
+1jg9ckt	absolute, position’a sahip en yakın üst öğeye göre konumlanır.
+1466kh	İki öğe üst üste: A’nın z-index’i 5, B’nin z-index’i 12. Hangisi üstte? (A veya B)
+6ga4p0	Büyük z-index üstte durur.
+z6w43p	Her position değerini davranışıyla eşleştir.
+1ox1ibj	kendi yerinden kaydırılmış
+aelec1	akış dışında, bir üst öğeye göre yerleşmiş
+1ualz0a	pencereye yapışık
+1vj4mww	kayar, sonra kenarda takılı kalır
+us9vbr	Öğeleri bilinçli olarak yerleştirmenin dört yolu.
+1sp396b	Hangi özellik, kaydırırken kenara ulaşan bir başlığın üstte takılı kalmasını sağlar?
+lfrezv	sticky = önce kay, sonra yapış.
+ytlqek	Tüm sayfa yerleşimi için neden position: absolute kullanılmamalı?
+17aa2c8	absolute eskidi
+19ax3um	absolute yalnızca görsellerle çalışır
+y9wlpl	Tarayıcı yalnızca bir absolute öğeye izin verir
+1vjs9wq	Öğeler akıştan çıkar ve artık içeriğe ve ekrana uyum sağlamaz
+5zqc5t	Yerleşimler flexbox ve grid’in işidir; absolute özel durumlar içindir.
+1xeooi3	Duyarlı tasarım
+252iwy	Media query ve mobile first
+aty6e	Her ekran için tek sayfa
+1mc85w4	Duyarlı, aynı sayfanın telefona, tablete ve monitöre uyum sağlaması demektir. Bunun için <head> içinde <meta name="viewport" content="width=device-width, initial-scale=1"> satırı gerekir. %, fr ve görsellerde max-width: 100% gibi esnek birimler de yardımcı olur.
+12iyd9j	Media query
+bio60j	Bir media query yalnızca bir koşul doğruysa geçerlidir. “Mobile first” ile önce telefon kurallarını yazarsın, sonra @media (min-width: …) ile büyük ekranlar için kurallar eklersin.
+1obe529	.gallery { grid-template-columns: 1fr; }\n\n@media (min-width: 700px) {\n  .gallery { grid-template-columns: repeat(3, 1fr); }\n}
+jjrim5	Pencere 500px genişliğinde. Galerinin kaç sütunu var?
+l0kfcb	.gallery { grid-template-columns: 1fr; }\n@media (min-width: 700px) {\n  .gallery { grid-template-columns: repeat(3, 1fr); }\n}
+14mbn3m	500, 700’den küçük; media query geçerli değil.
+9l70bu	Aynı kod, pencere 1000px genişliğinde. Galerinin şimdi kaç sütunu var?
+1cdtbjf	1000 ≥ 700: media query içindeki kural geçerli ve sonra geliyor.
+z10z8k	Görseller hiçbir zaman kapsayıcılarından geniş olmamalı.
+2u7b1v	max-width: 100% görsellerin küçülmesine izin verir ama asla büyümesine izin vermez.
+1ycp4vd	“Mobile first” ne demektir?
+1ng0g8a	Önce telefon kuralları, sonra min-width ile büyük ekranlar için genişletmek
+4ger63	Sayfa yalnızca telefonlarda çalışır
+rsgx00	Önce uygulama, sonra web sitesi
+xh6gys	Telefonlar sayfayı önce yükler
+4jduzm	Küçükten başlanır, daha fazla alan için kurallar eklenir.
+9oub0r	Bir sayfa telefonda küçücük ve uzaklaştırılmış görünüyorsa ne eksiktir?
+amfosb	Bir z-index
+wkfi0r	<head> içindeki viewport meta etiketi
+1l6z82h	Daha büyük bir yazı tipi
+14i0nq7	Bir display: flex
+1dczbia	Viewport etiketi olmadan telefon geniş bir monitörmüş gibi davranır.
+12d6nq9	Duyarlı tasarım bugün neden şarttır?
+o9rko3	Sayfaları daha renkli yapar
+oxvkov	Media query normal CSS’ten daha hızlıdır
+1711z98	İnsanların çoğu çok farklı ekran boyutlarına sahip telefonlarla gezinir
+109grs6	Tarayıcılar 2020’den beri bunu zorunlu kılıyor
+1von599	Yalnızca monitörde çalışan bir sayfa birçok kişiyi dışarıda bırakır.
+7752gg	Değişkenler ve geçişler
+fpaao	Özel özellikler, transition, azaltılmış hareket
+lu4r49	CSS değişkenleri
+1tdffqf	İki tireyle başlayan özellikler değişkendir. Genellikle :root içinde tanımlanır ve var() ile kullanılır. Ana rengi değiştirmek için yalnızca bir satırı değiştirirsin.
+1j98v59	:root { --accent: #ffb000; }\n\nbutton { background: var(--accent); }\na      { color: var(--accent); }
+1lew3tn	Yumuşak geçişler
+6ztb1l	transition değişikliklerin sıçramak yerine yumuşak olmasını sağlar, örneğin fare üzerine geldiğinde. Hangi özelliğin değiştiğini ve ne kadar sürdüğünü belirt. Bazı insanlar hareketi iyi tolere edemez: @media (prefers-reduced-motion: reduce) ile onlar için animasyonları kapatırsın.
+1ddt5no	--accent değişkenini arka plan olarak kullan.
+5i3r0s	button { background: ___(--accent); }
+dp8smt	Değişkenler var(--ad) ile okunur.
+12pp39q	Bağlantı hangi renkte? (hex kodu)
+1ykwaxt	:root { --accent: #ffb000; }\n:root { --accent: #00c2ff; }\na { color: var(--accent); }
+13fuvzx	Değişken, diğer her özellik gibi sonradan üzerine yazılır.
+1dtazyo	Genel CSS değişkenleri genellikle nerede tanımlanır?
+12n97xj	:root en üstteki öğedir; diğer her şey ondan miras alır.
+1x5y7j6	transition: background 0.3s; ne yapar?
+rq85xs	Arka plan 0,3 saniye sonra silinir
+bb1vwz	Öğe 0,3 px kayar
+hber3m	Sayfa 0,3 saniye geç yüklenir
+15r7kby	Arka plan rengi 0,3 saniyede yumuşakça değişir
+19tnuz5	transition şunu söyler: bu özellik, bu kadar sürede.
+9zy7cl	Hareketten rahatsız olan insanları hangi media query dikkate alır?
+1y42m6k	Birçok sistemde “hareketi azalt” ayarı vardır. CSS bunu sorgulayabilir.
+spovt9	Bir sitenin renkleri için CSS değişkenleri neden faydalıdır?
+1hhqhlz	Değişkenler daha hızlı indirilir
+gnf0rt	Tek bir yerdeki değişiklik her yerde geçerli olur, örneğin koyu tema için
+1ldgr18	Değişkenler renkleri açar
+t98gg2	Değişkenler olmadan renk kullanılamaz
+149bmum	Koyu tema için yalnızca değişkenlerin değerlerini değiştirirsin.
