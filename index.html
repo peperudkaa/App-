@@ -768,6 +768,7 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 <script src="courses.js?v=2612220800"></script>
 <script src="python.js?v=2612220800"></script>
 <script src="launchpad.js?v=2612220800"></script>
+<script src="digital.js?v=2612220800"></script>
 <script src="checks.js?v=2612220800"></script>
 <script src="universe.js?v=2612220800"></script>
 <script src="planets.js?v=2612220800"></script>
@@ -1651,8 +1652,8 @@ function ask(){
  if(Q.k==='o')L.sh=Q.steps?shuf(Q.steps.map((_,i)=>i)):shuf(Q.t);
  if(Q.k==='m'){L.mr=shuf(Q.m.map((_,i)=>i));L.mp={};L.mSel=null}
  $('prog').style.width=(L.right/L.n*100)+'%';$('hp').textContent=L.hp;
- const kk=Q.k==='w'&&Q.fix?'x':Q.why?'y':Q.k==='o'&&Q.steps?'s':Q.k;
- const kind=L.meta.kc?t('kcK',{i:L.n-L.queue.length+1,n:L.n,u:tr(byId(L.meta.c).L[L.meta.kc.unit[L.keys[L.queue[0]]]].t)}):L.meta.place?t('placeK',{i:L.n-L.queue.length+1,n:L.n}):t({c:'kC',f:'kF',o:'kO',w:'kW',x:'kX',t:'kT',m:'kM',y:'kY',s:'kS'}[kk]);
+ const kk=Q.k==='w'&&Q.fix?'x':Q.why?'y':Q.k==='o'&&Q.steps?'s':Q.k==='t'&&!Q.code?'a':Q.k;
+ const kind=L.meta.kc?t('kcK',{i:L.n-L.queue.length+1,n:L.n,u:tr(byId(L.meta.c).L[L.meta.kc.unit[L.keys[L.queue[0]]]].t)}):L.meta.place?t('placeK',{i:L.n-L.queue.length+1,n:L.n}):t({c:'kC',f:'kF',o:'kO',w:'kW',x:'kX',t:'kT',a:'kA',m:'kM',y:'kY',s:'kS'}[kk]);
  let h=`${tipBanner()}<p class="kind">${esc(kind)}</p><h3>${esc(tr(Q.q))}</h3>${L.meta.place?'':`<p class="how">${esc(t('how'+kk,{b:t('check')}))}</p>`}`;
  if(Q.code){let s=esc(tr(Q.code));if(Q.k==='f')s=s.replace('___','<span class="gap" id="gap">&nbsp;</span>');h+=`<pre class="code">${s}</pre>`}
  if(Q.k==='w'){L.wf=0;L.wShown=false;L.wBusy=false;
@@ -1661,7 +1662,7 @@ function ask(){
   h+=reqLine(Q);
   if(Q.hint&&sst===0&&!L.meta.chal&&!L.meta.review)h+=`<p class="whint">💡 ${esc(tr(Q.hint))}</p>`;
   h+=`<div id="wEd"></div><div class="wbar"><button class="ghost px sm" id="wRun">▶ ${esc(t('wRun'))}</button><button class="lnk" id="wSave">${esc(t('wSave'))}</button><button class="lnk" id="wSol" hidden>${esc(t('wSol'))}</button></div><div class="wout" id="wOut" hidden></div>`}
- else if(Q.k==='t')h+=`<input id="tIn" class="tin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${esc(t('tPh'))}" aria-label="${esc(t('tPh'))}">`;
+ else if(Q.k==='t')h+=`<input id="tIn" class="tin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${esc(t(Q.code?'tPh':'aPh'))}" aria-label="${esc(t(Q.code?'tPh':'aPh'))}">`;
  else if(Q.k==='o')h+=`<div class="slot ${Q.steps?'steps':''}" id="slot"></div><div class="bank ${Q.steps?'steps':''}">${L.sh.map((x,i)=>`<button class="tok px" data-t="${i}">${esc(tokTxt(x))}</button>`).join('')}</div>`;
  else if(Q.k==='m')h+=`<div class="match" id="match"></div>`;
  else h+=`<div class="opts">${Q.o.map((o,i)=>`<button class="opt px" data-o="${i}" aria-pressed="false"><kbd>${i+1}</kbd><code>${esc(tr(o))}</code></button>`).join('')}</div>`;

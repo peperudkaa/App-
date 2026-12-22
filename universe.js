@@ -117,7 +117,7 @@ const G=[
  pal:{c:['#8a93a6','#3c4250','#5ddcff','#f2f6ff','#4f7dff','#c0c8d8'],glow:'#5ddcff'},style:'circuit',arms:4,tw:3.2,
  sys:[
   {n:['Digitale Grundlagen','Digital basics','Bases digitales','Bases du numérique','Bases digitais','Basi digitali','Dijital temeller'],p:[
-   {id:'digfund',n:['Digitale Grundlagen','Digital fundamentals','Fundamentos digitales','Fondamentaux du numérique','Fundamentos digitais','Fondamenti digitali','Dijital temeller'],t:1,s:{b:0,a:2,a2:3,size:'l',tr:6,atmo:1}},
+   {id:'digfund',c:'digfund',n:['Digitale Grundlagen','Digital fundamentals','Fundamentos digitales','Fondamentaux du numérique','Fundamentos digitais','Fondamenti digitali','Dijital temeller'],t:1,s:{b:0,a:2,a2:3,size:'l',tr:6,atmo:1}},
    {id:'numsys',n:['Zahlensysteme','Number systems','Sistemas numéricos','Systèmes de numération','Sistemas numéricos','Sistemi numerici','Sayı sistemleri'],t:1,s:{b:5,a:4,a2:3,size:'m',tr:9,ring:'thin'}},
    {id:'binhex',n:['Binär & Hexadezimal','Binary & hexadecimal','Binario y hexadecimal','Binaire et hexadécimal','Binário e hexadecimal','Binario ed esadecimale','İkilik ve onaltılık'],t:1,s:{b:1,a:2,a2:3,size:'s',tr:5,moon:1}},
    {id:'datarep',n:['Digitale Datendarstellung','Digital data representation','Representación digital de datos','Représentation numérique des données','Representação digital de dados','Rappresentazione digitale dei dati','Dijital veri gösterimi'],t:2,s:{b:0,a:4,a2:3,size:'m',tr:12,flat:1}}]},

@@ -1776,3 +1776,313 @@ ge1ubq	_ pega todos os outros casos.
 14gvnfo	7 / 2 já é divisão inteira antes de virar double.
 3ylhj	Sem & a função só recebe uma cópia.
 abiubn	Os objetos são destruídos em ordem inversa.
+hhvq8t	Fundamentos digitais
+12879nx	Como os computadores calculam com zeros e uns
+1beezdi	Sistemas de numeração
+1q6eauv	Valor posicional, binário, hexadecimal
+jln6q7	Representar dados
+92fvd8	Intervalos de valores, texto, cores
+u2rarz	Álgebra booleana
+wpd8cr	Tabelas-verdade, XOR, regras
+1qf0rdx	Portas lógicas
+1d48ke	Portas, circuitos, somadores
+877bei	Valores posicionais
+yfjl3e	Por que a posição de um dígito importa
+1rl4uep	Cada posição tem um valor
+tj4chx	Em 347, o 3 significa 3 centenas, o 4 significa 4 dezenas e o 7 significa 7 unidades. Cada posição vale dez vezes mais do que a da direita, porque contamos com 10 dígitos (0 a 9). Isso se chama base 10.
+1ygt58w	Outras bases, a mesma ideia
+nkzmkh	Em binário (base 2) existem apenas 0 e 1. Cada posição vale o dobro da que está à direita: 1, 2, 4, 8, 16, … Por isso “10” em binário não é dez, mas dois.
+13ywb4p	Valores posicionais na base 2: 16  8  4  2  1
+1qrty	Qual é o valor do 4 no número 4096?
+gky9vk	O 4 está na posição dos milhares: 4 · 1000.
+2wdrd6	Quantos dígitos diferentes tem um sistema de numeração de base 8?
+1iamufo	Base 8 significa os dígitos de 0 a 7, ou seja, 8 dígitos.
+1jlnd6s	Em binário, os valores posicionais são 1, 2, 4, … Qual é o valor da 5.ª posição a partir da direita?
+2hern	1, 2, 4, 8, 16: cada posição dobra.
+884opt	Decimal (base 10)
+kvtfzi	Binário (base 2)
+18ez8w8	Octal (base 8)
+18nrhbj	Hexadecimal (base 16)
+15yecnj	Quanto é 2⁵ (2 elevado a 5)?
+1wmt65z	2 · 2 · 2 · 2 · 2 = 32.
+1uyx2ky	Por que “10” significa dois em binário?
+1ss84xm	Porque a segunda posição a partir da direita vale 2
+1qx75lr	Porque os computadores não sabem contar até dez
+qbj2xi	Porque se somam os dígitos: 1 + 0
+ushsrf	Porque 10 dividido por 5 é dois
+1ci2mk0	1 · 2 + 0 · 1 = 2. A posição decide o valor.
+1k1mo2d	Converter binário
+x9pxgk	De binário para decimal e vice-versa
+1m21tc5	Binário → decimal
+1y7hah8	Escreva os valores posicionais acima dos bits e some todas as posições que têm um 1.
+e73dr	Decimal → binário
+1v9iozi	Divida várias vezes por 2 e anote o resto. Quando chegar a 0, leia os restos de baixo para cima. O primeiro resto é a posição das unidades.
+qr5rkr	13 : 2 = 6 resto 1\n 6 : 2 = 3 resto 0\n 3 : 2 = 1 resto 1\n 1 : 2 = 0 resto 1\n→ 1101
+doqj0g	Quanto é o número binário 10110 em decimal?
+it299h	16 + 4 + 2 = 22.
+mt4kcc	Escreva o número decimal 25 em binário.
+13spmj8	25 = 16 + 8 + 1, portanto 11001.
+1eyq0sv	Converta 6 para binário. Coloque os passos na ordem certa.
+18q4gke	6 : 2 = 3, resto 0
+kxj2hq	3 : 2 = 1, resto 1
+12dst9p	1 : 2 = 0, resto 1
+12on2mn	Ler os restos de baixo para cima: 110
+mmaawz	Divida até 0 e depois leia de trás para frente.
+1m0nc7d	Como saber num relance que um número binário é ímpar?
+8pdtoc	O último dígito é 1
+u5k98s	Tem muitos uns
+1ed1wau	O primeiro dígito é 1
+1sh4fp6	Tem mais de 4 dígitos
+q0vdjn	Só a posição das unidades é ímpar; todas as outras posições têm valores pares.
+89wh3y	Quanto é 1111 + 1 em binário?
+8zsghm	15 + 1 = 16, e 16 é 10000.
+11mat3	Por que se leem os restos de baixo para cima ao converter?
+54qz33	O primeiro resto pertence à posição das unidades, a mais à direita
+1kyt3b9	É só uma convenção sem motivo
+qvnanl	Porque os números binários são escritos de trás para frente
+1nrv4kq	Para o número ficar maior
+p9bvrp	Cada divisão avança uma posição para a esquerda.
+1e3may0	Base 16, cores e endereços de memória
+170s364	16 dígitos
+1r4mk6o	O hexadecimal usa os dígitos de 0 a 9 e depois de A a F para 10 a 15. Os valores posicionais são 1, 16, 256, … Muitas vezes se escreve 0x na frente para reconhecer o hexadecimal logo.
+b0w0rs	Um dígito hex = 4 bits
+cga6rx	4 bits têm exatamente 16 valores, então um dígito hexadecimal cabe exatamente em 4 bits. Por isso um byte (8 bits) é escrito com dois dígitos hex. Cores da web como #FF8800 são três bytes: vermelho, verde, azul.
+puodw8	1111 0000 → F0\n#FF8800 → vermelho FF, verde 88, azul 00
+1eod574	Quanto é 0x1A em decimal?
+qp67jf	1 · 16 + 10 = 26.
+j3z68a	Escreva o número binário 1111 0000 em hex (sem 0x).
+1izbfqf	1111 = F, 0000 = 0.
+1ahoh0o	Que cor é #00FF00?
+19d4ccc	Vermelho
+1azd270	Verde
+1svzzzh	Azul
+u7yhom	Branco
+sauaf9	Vermelho 00, verde FF, azul 00: só o verde está no máximo.
+kk1ek9	Escreva 255 em hex (sem 0x).
+fiw1ph	15 · 16 + 15 = 255, portanto FF.
+1b3g0cu	Associe cada número hex ao seu valor decimal.
+1r8803e	A = 10, F = 15, 0x10 = 1 · 16.
+1amrz1x	Por que os programadores preferem escrever bytes em hex em vez de binário?
+pytaiw	É mais curto, e cada dígito hex corresponde exatamente a 4 bits
+1js1kth	Os computadores calculam internamente em hex
+1471mky	Hex ocupa menos memória
+1y9veoz	O binário é impreciso
+1et0ny1	O computador guarda bits; hex é só uma notação prática.
+1eihw6g	Intervalos de valores
+i0nliu	Quanto cabe em n bits
+7vxeya	n bits, 2ⁿ valores
+xnmaa4	Com 1 bit há 2 possibilidades, com 2 bits 4, com 8 bits 256. Em geral: n bits têm 2ⁿ valores diferentes. Sem sinal, vão de 0 a 2ⁿ − 1.
+gwozuz	Overflow
+bhkmmh	O que acontece quando um contador de 8 bits está em 255 e você soma 1? O resultado 256 precisa de 9 bits. O nono bit se perde e sobra 0. Isso se chama overflow (estouro), uma fonte comum de bugs.
+1islk0a	Quantos valores diferentes 4 bits podem representar?
+e2rk4f	2⁴ = 16.
+j4y1q2	Qual é o maior número sem sinal com 10 bits?
+aita02	2¹⁰ − 1 = 1023.
+1288in	Um contador de 8 bits está em 255. Qual é o valor depois de +1?
+1917fyx	Overflow: o nono bit não cabe.
+5davay	Quantos bits você precisa no mínimo para guardar 100 valores diferentes?
+eihe0g	6 bits = 64 valores não bastam, 7 bits = 128 bastam.
+w30b7v	Quantos bytes tem 1 KiB (kibibyte)?
+30hww0	KiB conta em potências de dois: 2¹⁰ = 1024.
+14puuzv	Um jogo de repente mostra 0 depois de 255 pontos. Qual é a causa mais provável?
+f6ffhe	A pontuação é guardada em 8 bits e estoura
+ajloz4	O jogador perdeu pontos
+4dac8t	A tela está quebrada
+f4h4g0	255 é um número proibido
+1kt2hz2	8 bits terminam em 255; depois recomeça do 0.
+vik50	Texto como números
+n5uoxq	ASCII, Unicode e UTF‑8
+773vh9	Cada caractere tem um número
+1ffjgoz	Os computadores não guardam letras, guardam números. Uma tabela define qual número corresponde a qual caractere. Em ASCII, “A” é 65, “B” 66, “a” 97 e o dígito “0” 48. ASCII usa 7 bits, ou seja, 128 caracteres.
+c7qlz2	Unicode para todos os idiomas
+n4us97	128 caracteres não bastam para ü, é, árabe, chinês ou emojis. O Unicode dá um número a cada caractere do mundo. O UTF‑8 guarda esses números em 1 a 4 bytes: caracteres simples como “A” precisam de 1 byte, “é” de 2 e um emoji de 4.
+cho8n4	“A” é 65 em ASCII. Que número é “C”?
+7kzlm	As letras são numeradas em ordem: A 65, B 66, C 67.
+7jdox2	Por que o caractere “7” não é o número 7 na memória?
+117257z	O caractere tem seu próprio código (55)
+12s1ju7	Os dígitos não são guardados
+10295p7	Porque 7 é um número primo
+dw1frz	É a mesma coisa
+119bj4d	'0' é 48, então '7' é 48 + 7 = 55.
+kii06z	Quantos caracteres o ASCII de 7 bits pode representar?
+gv0j2a	2⁷ = 128.
+1qjauwx	Associe cada caractere ao seu código ASCII.
+1hrh82t	Espaço
+t3csn	As maiúsculas começam em 65, as minúsculas em 97, os dígitos em 48.
+1efg8t6	Quantos bytes “é” precisa em UTF‑8?
+1lh4o22	Caracteres fora do ASCII precisam de pelo menos 2 bytes.
+18el66b	Por que o Unicode foi criado?
+az0ckq	O ASCII não tem espaço para os caracteres de todos os idiomas
+1kvudm0	O ASCII era lento demais
+1mlpkg2	Para os textos ficarem menores
+tdtwkz	Porque os computadores agora têm 64 bits
+1vrobe	Um número comum para cada caractere permite trocar textos no mundo inteiro.
+1kj2zxg	Imagens e cores
+1574cqp	Pixels, RGB e tamanho de arquivo
+35t8yo	Uma imagem é uma grade de pixels
+1baqtlh	Cada pixel tem uma cor formada por três valores: vermelho, verde e azul, cada um de 0 a 255. É um byte por cor, ou seja, 3 bytes por pixel. (255, 0, 0) é vermelho, (0, 0, 0) preto, (255, 255, 255) branco.
+1b28zmd	(255, 0, 0)     vermelho\n(255, 255, 0)   amarelo\n(128, 128, 128) cinza
+1b18w2c	O tamanho de uma imagem
+lqs46m	Sem compressão: largura · altura · 3 bytes. Uma foto de 4000 · 3000 pixels tem 36 milhões de bytes, ou seja, 36 MB. Formatos como JPG ou PNG comprimem os dados para o arquivo ficar bem menor.
+1xjr017	Uma imagem sem compressão tem 100 · 100 pixels com 3 bytes por pixel. Quantos bytes são?
+1qoj56u	100 · 100 · 3 = 30 000.
+eyroh2	Que cor é (255, 255, 255)?
+bxogn8	Preto
+e2ujly	Cinza
+1ofl561	Amarelo
+y9fzzh	As três cores no máximo dão branco.
+1mj9pfy	Associe cada valor RGB à sua cor.
+1ohijg6	Vermelho e verde juntos dão amarelo na tela.
+li93wl	Quantas cores diferentes existem com 3 bytes (24 bits) por pixel?
+127o7xr	765
+1ybxghg	16 777 216
+c62f4y	256
+1572qxo	1 000 000
+3lpltz	2²⁴ = 256 · 256 · 256 = 16 777 216.
+lhcpaq	Quantos bytes um pixel precisa se cada uma das 3 cores tem 1 byte?
+19woihe	Vermelho, verde e azul: 1 byte cada.
+uvg030	Por que as fotos quase sempre são guardadas comprimidas?
+1ppoiam	Sem compressão seriam muito grandes
+1p6jv7z	Imagens comprimidas são mais nítidas
+1xhgu2s	As telas só mostram JPG
+b5agp7	Para as cores ficarem mais claras
+1m8h4mg	Largura · altura · 3 bytes vira rapidamente muitos megabytes.
+hds5jb	Tabelas-verdade
+9va8ng	AND, OR e NOT linha por linha
+tx9j48	Todos os casos numa tabela
+1fisrtp	Uma tabela-verdade lista todas as combinações de entradas e o resultado. 1 significa verdadeiro, 0 significa falso. Com 2 entradas há 4 linhas, com n entradas 2ⁿ.
+1tinrf4	Os três blocos básicos
+imprua	AND só é 1 se as duas entradas forem 1. OR é 1 se pelo menos uma entrada for 1. NOT inverte um valor: 1 vira 0, 0 vira 1.
+f5lfnh	Quantas linhas tem uma tabela-verdade com 3 entradas?
+1q4n36v	2³ = 8 combinações.
+kezg4k	AND precisa de dois uns.
+vmki68	Para OR basta um 1.
+1yukao8	1 AND 0 é 0, NOT transforma em 1.
+14u3b5c	Associe cada operador à sua regra.
+12a2m3d	1 só se ambos forem 1
+xierfs	1 se pelo menos um for 1
+10ci8yd	inverte o valor
+1vxrp62	São os três blocos básicos da lógica.
+1fkqdzh	Um alarme deve tocar se a porta estiver aberta ou a janela estiver aberta. Por que OR serve?
+1vlof61	Um único ponto aberto já deve disparar o alarme
+m0uak5	Os dois precisam estar abertos ao mesmo tempo
+14if0dt	OR é mais rápido que AND
+1d4exsb	Porque NOT não é permitido
+1acq5ib	OR é verdadeiro assim que pelo menos uma entrada é verdadeira.
+77jbu4	XOR, NAND e NOR
+1anrvx5	Mais operadores
+1727gbg	XOR: exatamente um
+2ceg2e	XOR (ou exclusivo) é 1 quando as duas entradas são diferentes. Se forem iguais, o resultado é 0. Exemplo típico: uma luz de corredor com dois interruptores, em que cada interruptor alterna a luz.
+1jkooaw	NAND e NOR
+qsh96y	NAND é NOT AND: o resultado de AND, invertido. NOR é NOT OR. O curioso: só com portas NAND dá para construir qualquer outra lógica. Por isso muitos chips são feitos em grande parte de NAND.
+5lpxz0	Com entradas iguais, XOR dá 0.
+18fok76	1 AND 1 é 1; invertido é 0.
+1u5j65u	0 OR 0 é 0; invertido é 1.
+19jr5qg	1 XOR 0 é 1, depois 1 XOR 1 é 0.
+1yfhcmw	Uma luz de corredor tem dois interruptores. Cada interruptor deve alternar a luz. Qual operador descreve a luz?
+uudsvs	Quando uma entrada muda, o resultado muda: é exatamente o que XOR faz.
+1cg4ntl	Por que NAND é tão importante para os fabricantes de chips?
+13mqaxo	Só com NAND dá para construir qualquer outra lógica
+1u3k8jb	NAND é a única porta com duas entradas
+10si0dr	NAND não precisa de energia
+df8yyg	NAND é sempre 1
+1k4ujxr	Um único tipo de bloco simplifica a fabricação.
+otuqwp	Simplificar expressões
+xe4ci0	Regras e De Morgan
+fw7fbr	Regras da lógica
+jk8ejz	Como na matemática, existem regras que deixam as expressões mais curtas. Expressões mais curtas precisam de menos portas e são mais fáceis de ler no código.
+1ek4fz2	De Morgan
+nb4m2i	Quando se leva um NOT para dentro de um parêntese, AND vira OR e vice-versa. “Não (chuva e frio)” significa o mesmo que “sem chuva ou sem frio”.
+13pp2og	Quanto dá A AND 0, seja qual for o valor de A?
+1mcsn8z	AND com 0 é sempre 0.
+uvh2pp	Quanto dá A OR 1?
+1dcoqvh	OR com 1 é sempre 1.
+72etla	Qual expressão é igual a NOT (A OR B)?
+1l79gk5	De Morgan: o NOT entra no parêntese e OR vira AND.
+1h3lp4z	O que é NOT NOT A?
+g4uaoz	Inverter duas vezes dá o valor original.
+x68bbf	Um programa verifica: não (bateria vazia e sem cabo). Qual condição é equivalente?
+1l8968d	Bateria não vazia ou cabo conectado
+1mgy1sh	Bateria não vazia e cabo conectado
+1vcamgi	Bateria vazia ou sem cabo
+1ocpjlo	Bateria vazia e cabo conectado
+1ucx1x7	De Morgan: NOT (A AND B) = NOT A OR NOT B.
+1tp89f6	Por que vale a pena simplificar expressões lógicas?
+1fjwzye	Menos portas no chip e código mais claro
+a71xso	O resultado fica mais correto
+v6uj5s	Os computadores não conseguem avaliar expressões longas
+1itzrcf	É obrigatório em todas as linguagens
+14vnnv3	O resultado é o mesmo e o esforço diminui.
+w9lq37	Portas como blocos
+15zvje8	Dos transistores à lógica
+q6pbuf	Uma porta é um circuito minúsculo
+4c8ql9	Uma porta lógica tem uma ou mais entradas e uma saída. Corrente ligada significa 1, desligada significa 0. Nos chips, as portas são feitas de alguns transistores, que são minúsculos interruptores elétricos.
+1nkyccz	Ligar portas
+3g6lz3	A saída de uma porta pode ser a entrada da seguinte. Assim, blocos simples viram circuitos que calculam, comparam e armazenam. Um processador moderno contém bilhões deles.
+1vge6bg	A ─┐\n   AND ─┐\nB ─┘    OR ── saída\nC ──────┘
+5zl7my	Qual porta dá 0 para as entradas 1 e 1?
+85vcja	nenhuma
+omwb5j	XOR só é 1 quando as entradas são diferentes.
+usaq1l	Uma porta NOT recebe um 0. O que ela devolve?
+ovw7da	NOT inverte o valor.
+1nvalza	Do que são feitas as portas lógicas num chip?
+1jullvj	De transistores
+1k1929c	De software
+42s2st	De ondas de luz
+1hqymys	De ímãs
+cuyrwn	Os transistores ligam ou desligam a corrente, ou seja, 1 ou 0.
+1ga9hv8	Uma porta de duas entradas dá 1 só quando as duas entradas são 0. Qual é?
+13u2972	NOR = NOT OR: só 0 OR 0 é 0; invertido é 1.
+sr5qnl	Associe cada porta à entrada em que ela dá 1.
+e2di0f	Cada porta tem o seu próprio padrão.
+v88bcf	Como um computador consegue fazer tanto com blocos tão simples?
+lgpoqe	Bilhões de portas são combinadas em circuitos cada vez maiores
+1ic9b6d	Cada porta é na verdade um pequeno computador
+chq5m2	O software substitui as portas
+81dk7u	As portas conseguem se reconstruir sozinhas
+4pga6p	O complexo nasce da combinação de coisas simples.
+1b6hz2p	Ler circuitos
+zxsk8d	Avaliar expressões passo a passo
+6x4taa	De dentro para fora
+14ebz5a	Um circuito pode ser escrito como uma expressão. Avalia-se como na matemática: primeiro os parênteses, depois o resto. Substitua os valores de entrada e calcule porta por porta.
+lc73le	Transformar frases em circuitos
+44r8jr	“A lâmpada acende se o interruptor A estiver ligado e B ou C estiver ligado” vira A AND (B OR C). Preste atenção na palavra “e” entre as partes e no agrupamento.
+o4h1ep	1 AND 0 = 0, depois 0 OR 1 = 1.
+isnep3	A OR B = 1, NOT C = 0, 1 AND 0 = 0.
+pvb4es	1 AND 1 = 1, invertido 0.
+bbumdp	Quantas combinações de entrada você precisa testar para verificar totalmente (A AND B) OR C?
+zjt9gb	3 entradas: 2³ = 8 combinações.
+fizx2v	“A lâmpada acende se A estiver ligado e, além disso, B ou C estiver ligado.” Qual expressão serve?
+1kddc0o	A precisa estar ligado e basta um de B e C.
+1gncycs	Avalie NOT (A OR B) AND C para A = 0, B = 0, C = 1. Coloque os passos na ordem certa.
+3zninz	Parêntese: 0 OR 0 = 0
+nvvjgt	NOT: 0 vira 1
+fursxe	AND com C: 1 AND 1 = 1
+kv1e1s	Primeiro o parêntese, depois NOT, depois AND.
+i98g0l	O meio-somador
+q4lm3y	Como as portas somam
+1qwuq48	Somar em binário
+78epn3	Em binário se soma como na conta armada em decimal, só que com dois dígitos: 0 + 0 = 0, 0 + 1 = 1 e 1 + 1 = 10. Então 1 + 1 dá um 0 e um “vai um” para a próxima posição.
+48hufb	Duas portas, um somador
+1wkp9pe	Um meio-somador soma dois bits. O bit de soma é A XOR B, o “vai um” é A AND B. Um somador completo também inclui o “vai um” vindo da direita. Encadeados, somadores completos somam números inteiros: é assim que a ULA do processador calcula.
+1z0nyl9	A B | soma vai-um\n0 0 |  0     0\n0 1 |  1     0\n1 0 |  1     0\n1 1 |  0     1
+14m9b5p	Quanto é 1 + 1 em binário?
+ab81mb	Dois é 10 em binário: soma 0, vai um 1.
+v8g6x9	Some em binário: 101 + 011
+12sfsld	5 + 3 = 8, e 8 é 1000.
+qpf67k	Qual porta calcula o bit de soma num meio-somador?
+1qlo3k1	A soma é 1 quando exatamente uma entrada é 1.
+1m37qn5	Qual porta calcula o “vai um” num meio-somador?
+jdbroz	Só há “vai um” com 1 + 1.
+psnmpy	Um meio-somador recebe A = 1 e B = 1. O que ele devolve?
+19ae5vc	Soma 0, vai um 1
+128t7cy	Soma 1, vai um 0
+12ist1x	Soma 1, vai um 1
+19kdrkb	Soma 0, vai um 0
+wpthgk	1 XOR 1 = 0, 1 AND 1 = 1.
+1uabrmi	Por que um meio-somador não basta para somar números mais longos?
+14mj60b	Ele não consegue incluir o “vai um” da posição da direita
+1w8hr8e	Ele só soma números decimais
+8urp3q	Ele tem entradas demais
+q8ubvr	Ele é lento demais
+6wlqbp	A partir da segunda posição, três bits se juntam: A, B e o “vai um”.

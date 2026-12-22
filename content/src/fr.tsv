@@ -1776,3 +1776,313 @@ ge1ubq	_ attrape tous les autres cas.
 14gvnfo	7 / 2 est déjà une division entière avant de devenir un double.
 3ylhj	Sans &, la fonction ne reçoit qu’une copie.
 abiubn	Les objets sont détruits dans l’ordre inverse.
+hhvq8t	Fondamentaux du numérique
+12879nx	Comment les ordinateurs calculent avec des zéros et des uns
+1beezdi	Systèmes de numération
+1q6eauv	Valeur de position, binaire, hexadécimal
+jln6q7	Représenter les données
+92fvd8	Plages de valeurs, texte, couleurs
+u2rarz	Algèbre de Boole
+wpd8cr	Tables de vérité, XOR, règles
+1qf0rdx	Portes logiques
+1d48ke	Portes, circuits, additionneurs
+877bei	Valeurs de position
+yfjl3e	Pourquoi la position d’un chiffre compte
+1rl4uep	Chaque position a une valeur
+tj4chx	Dans 347, le 3 vaut 3 centaines, le 4 vaut 4 dizaines et le 7 vaut 7 unités. Chaque position vaut dix fois plus que celle de droite, car nous comptons avec 10 chiffres (0 à 9). C’est la base 10.
+1ygt58w	Autres bases, même idée
+nkzmkh	En binaire (base 2), il n’y a que 0 et 1. Chaque position vaut le double de celle de droite : 1, 2, 4, 8, 16, … C’est pourquoi « 10 » en binaire ne vaut pas dix, mais deux.
+13ywb4p	Valeurs de position en base 2 : 16  8  4  2  1
+1qrty	Quelle est la valeur du 4 dans le nombre 4096 ?
+gky9vk	Le 4 est à la position des milliers : 4 · 1000.
+2wdrd6	Combien de chiffres différents a un système de numération en base 8 ?
+1iamufo	Base 8 signifie les chiffres de 0 à 7, soit 8 chiffres.
+1jlnd6s	En binaire, les valeurs de position sont 1, 2, 4, … Quelle est la valeur de la 5ᵉ position en partant de la droite ?
+2hern	1, 2, 4, 8, 16 : chaque position double.
+884opt	Décimal (base 10)
+kvtfzi	Binaire (base 2)
+18ez8w8	Octal (base 8)
+18nrhbj	Hexadécimal (base 16)
+15yecnj	Combien vaut 2⁵ (2 puissance 5) ?
+1wmt65z	2 · 2 · 2 · 2 · 2 = 32.
+1uyx2ky	Pourquoi « 10 » vaut-il deux en binaire ?
+1ss84xm	Parce que la deuxième position en partant de la droite vaut 2
+1qx75lr	Parce que les ordinateurs ne savent pas compter jusqu’à dix
+qbj2xi	Parce qu’on additionne les chiffres : 1 + 0
+ushsrf	Parce que 10 divisé par 5 fait deux
+1ci2mk0	1 · 2 + 0 · 1 = 2. C’est la position qui décide de la valeur.
+1k1mo2d	Convertir le binaire
+x9pxgk	Du binaire au décimal et inversement
+1m21tc5	Binaire → décimal
+1y7hah8	Écris les valeurs de position au-dessus des bits et additionne toutes les positions qui contiennent un 1.
+e73dr	Décimal → binaire
+1v9iozi	Divise sans cesse par 2 et note le reste. Quand tu arrives à 0, lis les restes de bas en haut. Le premier reste est la position des unités.
+qr5rkr	13 : 2 = 6 reste 1\n 6 : 2 = 3 reste 0\n 3 : 2 = 1 reste 1\n 1 : 2 = 0 reste 1\n→ 1101
+doqj0g	Combien vaut le nombre binaire 10110 en décimal ?
+it299h	16 + 4 + 2 = 22.
+mt4kcc	Écris le nombre décimal 25 en binaire.
+13spmj8	25 = 16 + 8 + 1, donc 11001.
+1eyq0sv	Convertis 6 en binaire. Mets les étapes dans le bon ordre.
+18q4gke	6 : 2 = 3, reste 0
+kxj2hq	3 : 2 = 1, reste 1
+12dst9p	1 : 2 = 0, reste 1
+12on2mn	Lire les restes de bas en haut : 110
+mmaawz	Divise jusqu’à 0, puis lis à l’envers.
+1m0nc7d	Comment voir d’un coup d’œil qu’un nombre binaire est impair ?
+8pdtoc	Le dernier chiffre est 1
+u5k98s	Il a beaucoup de 1
+1ed1wau	Le premier chiffre est 1
+1sh4fp6	Il a plus de 4 chiffres
+q0vdjn	Seule la position des unités est impaire ; toutes les autres positions ont des valeurs paires.
+89wh3y	Combien font 1111 + 1 en binaire ?
+8zsghm	15 + 1 = 16, et 16 s’écrit 10000.
+11mat3	Pourquoi lit-on les restes de bas en haut lors de la conversion ?
+54qz33	Le premier reste correspond à la position des unités, tout à droite
+1kyt3b9	C’est juste une convention sans raison
+qvnanl	Parce que les nombres binaires s’écrivent à l’envers
+1nrv4kq	Pour que le nombre soit plus grand
+p9bvrp	Chaque division avance d’une position vers la gauche.
+1e3may0	Base 16, couleurs et adresses mémoire
+170s364	16 chiffres
+1r4mk6o	L’hexadécimal utilise les chiffres 0 à 9 puis A à F pour 10 à 15. Les valeurs de position sont 1, 16, 256, … On écrit souvent 0x devant pour reconnaître l’hexadécimal tout de suite.
+b0w0rs	Un chiffre hexa = 4 bits
+cga6rx	4 bits ont exactement 16 valeurs, donc un chiffre hexadécimal tient exactement sur 4 bits. C’est pourquoi un octet (8 bits) s’écrit avec deux chiffres hexa. Les couleurs web comme #FF8800 font trois octets : rouge, vert, bleu.
+puodw8	1111 0000 → F0\n#FF8800 → rouge FF, vert 88, bleu 00
+1eod574	Combien vaut 0x1A en décimal ?
+qp67jf	1 · 16 + 10 = 26.
+j3z68a	Écris le nombre binaire 1111 0000 en hexa (sans 0x).
+1izbfqf	1111 = F, 0000 = 0.
+1ahoh0o	Quelle couleur est #00FF00 ?
+19d4ccc	Rouge
+1azd270	Vert
+1svzzzh	Bleu
+u7yhom	Blanc
+sauaf9	Rouge 00, vert FF, bleu 00 : seul le vert est à fond.
+kk1ek9	Écris 255 en hexa (sans 0x).
+fiw1ph	15 · 16 + 15 = 255, donc FF.
+1b3g0cu	Associe chaque nombre hexa à sa valeur décimale.
+1r8803e	A = 10, F = 15, 0x10 = 1 · 16.
+1amrz1x	Pourquoi les programmeurs préfèrent-ils écrire les octets en hexa plutôt qu’en binaire ?
+pytaiw	Plus court, et chaque chiffre hexa correspond exactement à 4 bits
+1js1kth	Les ordinateurs calculent en interne en hexa
+1471mky	L’hexa prend moins de mémoire
+1y9veoz	Le binaire est imprécis
+1et0ny1	L’ordinateur stocke des bits ; l’hexa n’est qu’une notation pratique.
+1eihw6g	Plages de valeurs
+i0nliu	Ce qui tient dans n bits
+7vxeya	n bits, 2ⁿ valeurs
+xnmaa4	Avec 1 bit il y a 2 possibilités, avec 2 bits 4, avec 8 bits 256. En général : n bits ont 2ⁿ valeurs différentes. Sans signe, elles vont de 0 à 2ⁿ − 1.
+gwozuz	Dépassement
+bhkmmh	Que se passe-t-il quand un compteur 8 bits est à 255 et qu’on ajoute 1 ? Le résultat 256 a besoin de 9 bits. Le neuvième bit est perdu et il reste 0. C’est un dépassement, une source fréquente de bugs.
+1islk0a	Combien de valeurs différentes 4 bits peuvent-ils représenter ?
+e2rk4f	2⁴ = 16.
+j4y1q2	Quel est le plus grand nombre non signé sur 10 bits ?
+aita02	2¹⁰ − 1 = 1023.
+1288in	Un compteur 8 bits est à 255. Quelle est sa valeur après +1 ?
+1917fyx	Dépassement : le neuvième bit ne tient pas.
+5davay	Combien de bits faut-il au minimum pour stocker 100 valeurs différentes ?
+eihe0g	6 bits = 64 valeurs ne suffisent pas, 7 bits = 128 suffisent.
+w30b7v	Combien d’octets font 1 Kio (kibioctet) ?
+30hww0	Kio compte en puissances de deux : 2¹⁰ = 1024.
+14puuzv	Un jeu affiche soudain 0 après 255 points. Quelle est la cause la plus probable ?
+f6ffhe	Le score est stocké sur 8 bits et dépasse
+ajloz4	Le joueur a perdu des points
+4dac8t	L’écran est cassé
+f4h4g0	255 est un nombre interdit
+1kt2hz2	8 bits s’arrêtent à 255 ; ensuite on repart de 0.
+vik50	Le texte en nombres
+n5uoxq	ASCII, Unicode et UTF‑8
+773vh9	Chaque caractère a un numéro
+1ffjgoz	Les ordinateurs ne stockent pas des lettres, mais des nombres. Une table décide quel nombre correspond à quel caractère. En ASCII, « A » vaut 65, « B » 66, « a » 97 et le chiffre « 0 » 48. ASCII utilise 7 bits, soit 128 caractères.
+c7qlz2	Unicode pour toutes les langues
+n4us97	128 caractères ne suffisent pas pour ü, é, l’arabe, le chinois ou les emoji. Unicode donne un numéro à chaque caractère du monde. UTF‑8 stocke ces numéros sur 1 à 4 octets : les caractères simples comme « A » prennent 1 octet, « é » 2 et un emoji 4.
+cho8n4	« A » vaut 65 en ASCII. Quel numéro a « C » ?
+7kzlm	Les lettres sont numérotées dans l’ordre : A 65, B 66, C 67.
+7jdox2	Pourquoi le caractère « 7 » n’est-il pas le nombre 7 en mémoire ?
+117257z	Le caractère a son propre code (55)
+12s1ju7	Les chiffres ne sont pas stockés
+10295p7	Parce que 7 est un nombre premier
+dw1frz	C’est la même chose
+119bj4d	'0' vaut 48, donc '7' vaut 48 + 7 = 55.
+kii06z	Combien de caractères l’ASCII 7 bits peut-il représenter ?
+gv0j2a	2⁷ = 128.
+1qjauwx	Associe chaque caractère à son code ASCII.
+1hrh82t	Espace
+t3csn	Les majuscules commencent à 65, les minuscules à 97, les chiffres à 48.
+1efg8t6	Combien d’octets faut-il pour « é » en UTF‑8 ?
+1lh4o22	Les caractères hors ASCII prennent au moins 2 octets.
+18el66b	Pourquoi Unicode a-t-il été créé ?
+az0ckq	ASCII n’a pas de place pour les caractères de toutes les langues
+1kvudm0	ASCII était trop lent
+1mlpkg2	Pour que les textes soient plus petits
+tdtwkz	Parce que les ordinateurs ont maintenant 64 bits
+1vrobe	Un numéro commun par caractère permet d’échanger des textes dans le monde entier.
+1kj2zxg	Images et couleurs
+1574cqp	Pixels, RVB et taille de fichier
+35t8yo	Une image est une grille de pixels
+1baqtlh	Chaque pixel a une couleur faite de trois valeurs : rouge, vert et bleu, chacune de 0 à 255. Cela fait un octet par couleur, donc 3 octets par pixel. (255, 0, 0) est rouge, (0, 0, 0) noir, (255, 255, 255) blanc.
+1b28zmd	(255, 0, 0)     rouge\n(255, 255, 0)   jaune\n(128, 128, 128) gris
+1b18w2c	La taille d’une image
+lqs46m	Sans compression : largeur · hauteur · 3 octets. Une photo de 4000 · 3000 pixels fait 36 millions d’octets, soit 36 Mo. Des formats comme JPG ou PNG compressent les données pour que le fichier soit beaucoup plus petit.
+1xjr017	Une image non compressée fait 100 · 100 pixels avec 3 octets par pixel. Combien d’octets cela fait-il ?
+1qoj56u	100 · 100 · 3 = 30 000.
+eyroh2	Quelle couleur est (255, 255, 255) ?
+bxogn8	Noir
+e2ujly	Gris
+1ofl561	Jaune
+y9fzzh	Les trois couleurs à fond donnent du blanc.
+1mj9pfy	Associe chaque valeur RVB à sa couleur.
+1ohijg6	Rouge et vert ensemble donnent du jaune sur un écran.
+li93wl	Combien de couleurs différentes y a-t-il avec 3 octets (24 bits) par pixel ?
+127o7xr	765
+1ybxghg	16 777 216
+c62f4y	256
+1572qxo	1 000 000
+3lpltz	2²⁴ = 256 · 256 · 256 = 16 777 216.
+lhcpaq	Combien d’octets faut-il pour un pixel si chacune des 3 couleurs a 1 octet ?
+19woihe	Rouge, vert et bleu : 1 octet chacun.
+uvg030	Pourquoi les photos sont-elles presque toujours enregistrées compressées ?
+1ppoiam	Non compressées, elles seraient très grandes
+1p6jv7z	Les images compressées sont plus nettes
+1xhgu2s	Les écrans ne peuvent afficher que du JPG
+b5agp7	Pour rendre les couleurs plus claires
+1m8h4mg	Largeur · hauteur · 3 octets, cela fait vite beaucoup de mégaoctets.
+hds5jb	Tables de vérité
+9va8ng	AND, OR et NOT ligne par ligne
+tx9j48	Tous les cas dans un tableau
+1fisrtp	Une table de vérité liste chaque combinaison d’entrées et le résultat. 1 signifie vrai, 0 signifie faux. Avec 2 entrées il y a 4 lignes, avec n entrées 2ⁿ.
+1tinrf4	Les trois briques de base
+imprua	AND vaut 1 seulement si les deux entrées valent 1. OR vaut 1 si au moins une entrée vaut 1. NOT inverse une valeur : 1 devient 0, 0 devient 1.
+f5lfnh	Combien de lignes a une table de vérité à 3 entrées ?
+1q4n36v	2³ = 8 combinaisons.
+kezg4k	AND a besoin de deux 1.
+vmki68	Pour OR, un seul 1 suffit.
+1yukao8	1 AND 0 vaut 0, NOT en fait 1.
+14u3b5c	Associe chaque opérateur à sa règle.
+12a2m3d	1 seulement si les deux valent 1
+xierfs	1 si au moins un vaut 1
+10ci8yd	inverse la valeur
+1vxrp62	Ce sont les trois briques de base de la logique.
+1fkqdzh	Une alarme doit se déclencher si la porte est ouverte ou si la fenêtre est ouverte. Pourquoi OR convient-il ?
+1vlof61	Une seule ouverture doit déclencher l’alarme
+m0uak5	Les deux doivent être ouvertes en même temps
+14if0dt	OR est plus rapide que AND
+1d4exsb	Parce que NOT n’est pas autorisé
+1acq5ib	OR est vrai dès qu’au moins une entrée est vraie.
+77jbu4	XOR, NAND et NOR
+1anrvx5	D’autres opérateurs
+1727gbg	XOR : exactement un
+2ceg2e	XOR (ou exclusif) vaut 1 quand les deux entrées sont différentes. Si elles sont identiques, le résultat est 0. Exemple typique : une lumière de couloir avec deux interrupteurs, où chaque interrupteur inverse la lumière.
+1jkooaw	NAND et NOR
+qsh96y	NAND est NOT AND : le résultat de AND, inversé. NOR est NOT OR. Fait remarquable : avec des portes NAND seules, on peut construire n’importe quelle autre logique. C’est pourquoi beaucoup de puces sont en grande partie faites de NAND.
+5lpxz0	Avec des entrées égales, XOR donne 0.
+18fok76	1 AND 1 vaut 1, inversé cela donne 0.
+1u5j65u	0 OR 0 vaut 0, inversé cela donne 1.
+19jr5qg	1 XOR 0 vaut 1, puis 1 XOR 1 vaut 0.
+1yfhcmw	Une lumière de couloir a deux interrupteurs. Chaque interrupteur doit inverser la lumière. Quel opérateur décrit la lumière ?
+uudsvs	Quand une entrée change, le résultat change : c’est exactement ce que fait XOR.
+1cg4ntl	Pourquoi NAND est-il si important pour les fabricants de puces ?
+13mqaxo	Avec NAND seul, on peut construire n’importe quelle autre logique
+1u3k8jb	NAND est la seule porte à deux entrées
+10si0dr	NAND n’a pas besoin d’électricité
+df8yyg	NAND vaut toujours 1
+1k4ujxr	Un seul type de brique simplifie la fabrication.
+otuqwp	Simplifier des expressions
+xe4ci0	Règles et De Morgan
+fw7fbr	Règles de la logique
+jk8ejz	Comme en maths, il existe des règles pour raccourcir les expressions. Des expressions plus courtes demandent moins de portes et sont plus faciles à lire dans le code.
+1ek4fz2	De Morgan
+nb4m2i	Quand on fait entrer un NOT dans une parenthèse, AND devient OR et inversement. « Pas (pluie et froid) » signifie la même chose que « pas de pluie ou pas froid ».
+13pp2og	Que donne A AND 0, quelle que soit la valeur de A ?
+1mcsn8z	AND avec 0 vaut toujours 0.
+uvh2pp	Que donne A OR 1 ?
+1dcoqvh	OR avec 1 vaut toujours 1.
+72etla	Quelle expression est égale à NOT (A OR B) ?
+1l79gk5	De Morgan : le NOT entre dans la parenthèse et OR devient AND.
+1h3lp4z	Que vaut NOT NOT A ?
+g4uaoz	Inverser deux fois redonne la valeur de départ.
+x68bbf	Un programme vérifie : pas (batterie vide et pas de câble). Quelle condition est équivalente ?
+1l8968d	Batterie pas vide ou câble branché
+1mgy1sh	Batterie pas vide et câble branché
+1vcamgi	Batterie vide ou pas de câble
+1ocpjlo	Batterie vide et câble branché
+1ucx1x7	De Morgan : NOT (A AND B) = NOT A OR NOT B.
+1tp89f6	Pourquoi vaut-il la peine de simplifier des expressions logiques ?
+1fjwzye	Moins de portes sur la puce et un code plus clair
+a71xso	Le résultat devient plus juste
+v6uj5s	Les ordinateurs ne savent pas évaluer de longues expressions
+1itzrcf	C’est obligatoire dans tous les langages
+14vnnv3	Le résultat reste le même, l’effort diminue.
+w9lq37	Les portes comme briques
+15zvje8	Des transistors à la logique
+q6pbuf	Une porte est un minuscule circuit
+4c8ql9	Une porte logique a une ou plusieurs entrées et une sortie. Courant présent signifie 1, courant absent signifie 0. Dans les puces, les portes sont faites de quelques transistors, de minuscules interrupteurs électriques.
+1nkyccz	Relier des portes
+3g6lz3	La sortie d’une porte peut être l’entrée de la suivante. Ainsi, des briques simples deviennent des circuits qui calculent, comparent et mémorisent. Un processeur moderne en contient des milliards.
+1vge6bg	A ─┐\n   AND ─┐\nB ─┘    OR ── sortie\nC ──────┘
+5zl7my	Quelle porte donne 0 pour les entrées 1 et 1 ?
+85vcja	aucune
+omwb5j	XOR vaut 1 seulement quand les entrées sont différentes.
+usaq1l	Une porte NOT reçoit un 0. Que donne-t-elle ?
+ovw7da	NOT inverse la valeur.
+1nvalza	De quoi sont faites les portes logiques dans une puce ?
+1jullvj	De transistors
+1k1929c	De logiciel
+42s2st	D’ondes lumineuses
+1hqymys	D’aimants
+cuyrwn	Les transistors allument ou coupent le courant, donc 1 ou 0.
+1ga9hv8	Une porte à deux entrées donne 1 seulement quand les deux entrées valent 0. Laquelle est-ce ?
+13u2972	NOR = NOT OR : seul 0 OR 0 vaut 0, inversé cela donne 1.
+sr5qnl	Associe chaque porte à l’entrée pour laquelle elle donne 1.
+e2di0f	Chaque porte a son propre motif.
+v88bcf	Comment un ordinateur peut-il faire autant avec des briques aussi simples ?
+lgpoqe	Des milliards de portes sont combinées en circuits de plus en plus grands
+1ic9b6d	Chaque porte est en fait un petit ordinateur
+chq5m2	Le logiciel remplace les portes
+81dk7u	Les portes peuvent se reconstruire seules
+4pga6p	La complexité naît de la combinaison de choses simples.
+1b6hz2p	Lire des circuits
+zxsk8d	Évaluer des expressions étape par étape
+6x4taa	De l’intérieur vers l’extérieur
+14ebz5a	Un circuit peut s’écrire sous forme d’expression. On l’évalue comme en maths : d’abord les parenthèses, puis l’extérieur. Remplace les entrées par leurs valeurs et calcule porte par porte.
+lc73le	Transformer des phrases en circuits
+44r8jr	« La lampe s’allume si l’interrupteur A est allumé et que B ou C est allumé » devient A AND (B OR C). Fais attention au mot « et » entre les parties et au regroupement.
+o4h1ep	1 AND 0 = 0, puis 0 OR 1 = 1.
+isnep3	A OR B = 1, NOT C = 0, 1 AND 0 = 0.
+pvb4es	1 AND 1 = 1, inversé 0.
+bbumdp	Combien de combinaisons d’entrées faut-il tester pour vérifier entièrement (A AND B) OR C ?
+zjt9gb	3 entrées : 2³ = 8 combinaisons.
+fizx2v	« La lampe s’allume si A est allumé et qu’en plus B ou C est allumé. » Quelle expression convient ?
+1kddc0o	A doit être allumé, et l’un de B ou C suffit.
+1gncycs	Évalue NOT (A OR B) AND C pour A = 0, B = 0, C = 1. Mets les étapes dans le bon ordre.
+3zninz	Parenthèse : 0 OR 0 = 0
+nvvjgt	NOT : 0 devient 1
+fursxe	AND avec C : 1 AND 1 = 1
+kv1e1s	D’abord la parenthèse, puis NOT, puis AND.
+i98g0l	Le demi-additionneur
+q4lm3y	Comment les portes additionnent
+1qwuq48	Additionner en binaire
+78epn3	On additionne en binaire comme pour une addition posée en décimal, mais avec deux chiffres : 0 + 0 = 0, 0 + 1 = 1 et 1 + 1 = 10. Donc 1 + 1 donne un 0 et une retenue dans la position suivante.
+48hufb	Deux portes, un additionneur
+1wkp9pe	Un demi-additionneur additionne deux bits. Le bit de somme est A XOR B, la retenue est A AND B. Un additionneur complet prend aussi en compte la retenue venant de droite. Enchaînés, les additionneurs complets additionnent des nombres entiers : c’est ainsi que calcule l’UAL du processeur.
+1z0nyl9	A B | somme retenue\n0 0 |   0     0\n0 1 |   1     0\n1 0 |   1     0\n1 1 |   0     1
+14m9b5p	Combien font 1 + 1 en binaire ?
+ab81mb	Deux s’écrit 10 en binaire : somme 0, retenue 1.
+v8g6x9	Additionne en binaire : 101 + 011
+12sfsld	5 + 3 = 8, et 8 s’écrit 1000.
+qpf67k	Quelle porte calcule le bit de somme dans un demi-additionneur ?
+1qlo3k1	La somme vaut 1 quand exactement une entrée vaut 1.
+1m37qn5	Quelle porte calcule la retenue dans un demi-additionneur ?
+jdbroz	Il n’y a de retenue qu’avec 1 + 1.
+psnmpy	Un demi-additionneur reçoit A = 1 et B = 1. Que donne-t-il ?
+19ae5vc	Somme 0, retenue 1
+128t7cy	Somme 1, retenue 0
+12ist1x	Somme 1, retenue 1
+19kdrkb	Somme 0, retenue 0
+wpthgk	1 XOR 1 = 0, 1 AND 1 = 1.
+1uabrmi	Pourquoi un demi-additionneur ne suffit-il pas pour additionner des nombres plus longs ?
+14mj60b	Il ne peut pas prendre en compte la retenue de la position de droite
+1w8hr8e	Il ne peut additionner que des nombres décimaux
+8urp3q	Il a trop d’entrées
+q8ubvr	Il est trop lent
+6wlqbp	À partir de la deuxième position, trois bits se rencontrent : A, B et la retenue.

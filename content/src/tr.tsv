@@ -1776,3 +1776,313 @@ ge1ubq	_ geri kalan tüm durumları yakalar.
 14gvnfo	7 / 2, double olmadan önce zaten tam sayı bölmesidir.
 3ylhj	& olmadan fonksiyon yalnızca bir kopya alır.
 abiubn	Nesneler ters sırada yok edilir.
+hhvq8t	Dijital temeller
+12879nx	Bilgisayarlar sıfır ve birlerle nasıl hesap yapar
+1beezdi	Sayı sistemleri
+1q6eauv	Basamak değeri, ikilik, onaltılık
+jln6q7	Verileri temsil etmek
+92fvd8	Değer aralıkları, metin, renkler
+u2rarz	Boole cebiri
+wpd8cr	Doğruluk tabloları, XOR, kurallar
+1qf0rdx	Mantık kapıları
+1d48ke	Kapılar, devreler, toplayıcılar
+877bei	Basamak değerleri
+yfjl3e	Bir rakamın konumu neden önemlidir
+1rl4uep	Her basamağın bir değeri var
+tj4chx	347 sayısında 3, 3 yüzlük; 4, 4 onluk; 7 ise 7 birlik demektir. Her basamak sağındakinin on katı değerindedir, çünkü 10 rakamla (0–9) sayarız. Buna 10 tabanı denir.
+1ygt58w	Başka tabanlar, aynı fikir
+nkzmkh	İkilik sistemde (2 tabanı) yalnızca 0 ve 1 vardır. Her basamak sağındakinin iki katı değerindedir: 1, 2, 4, 8, 16, … Bu yüzden ikilik sistemde “10” on değil, ikidir.
+13ywb4p	2 tabanında basamak değerleri: 16  8  4  2  1
+1qrty	4096 sayısındaki 4’ün değeri nedir?
+gky9vk	4 binler basamağındadır: 4 · 1000.
+2wdrd6	8 tabanındaki bir sayı sisteminde kaç farklı rakam vardır?
+1iamufo	8 tabanı 0’dan 7’ye kadar olan rakamlar, yani 8 rakam demektir.
+1jlnd6s	İkilik sistemde basamak değerleri 1, 2, 4, … şeklindedir. Sağdan 5. basamağın değeri nedir?
+2hern	1, 2, 4, 8, 16: her basamak iki katına çıkar.
+884opt	Onluk (10 tabanı)
+kvtfzi	İkilik (2 tabanı)
+18ez8w8	Sekizlik (8 tabanı)
+18nrhbj	Onaltılık (16 tabanı)
+15yecnj	2⁵ (2 üssü 5) kaçtır?
+1wmt65z	2 · 2 · 2 · 2 · 2 = 32.
+1uyx2ky	İkilik sistemde “10” neden iki demektir?
+1ss84xm	Çünkü sağdan ikinci basamağın değeri 2’dir
+1qx75lr	Çünkü bilgisayarlar ona kadar sayamaz
+qbj2xi	Çünkü rakamlar toplanır: 1 + 0
+ushsrf	Çünkü 10 bölü 5 ikidir
+1ci2mk0	1 · 2 + 0 · 1 = 2. Değeri konum belirler.
+1k1mo2d	İkilik çevirme
+x9pxgk	İkilikten onluğa ve geri
+1m21tc5	İkilik → onluk
+1y7hah8	Bitlerin üstüne basamak değerlerini yaz ve 1 olan tüm basamakları topla.
+e73dr	Onluk → ikilik
+1v9iozi	Sürekli 2’ye böl ve kalanı not et. 0’a ulaşınca kalanları aşağıdan yukarıya oku. İlk kalan birler basamağıdır.
+qr5rkr	13 : 2 = 6 kalan 1\n 6 : 2 = 3 kalan 0\n 3 : 2 = 1 kalan 1\n 1 : 2 = 0 kalan 1\n→ 1101
+doqj0g	İkilik 10110 sayısı onluk sistemde kaçtır?
+it299h	16 + 4 + 2 = 22.
+mt4kcc	Onluk 25 sayısını ikilik olarak yaz.
+13spmj8	25 = 16 + 8 + 1, yani 11001.
+1eyq0sv	6’yı ikiliğe çevir. Adımları doğru sıraya koy.
+18q4gke	6 : 2 = 3, kalan 0
+kxj2hq	3 : 2 = 1, kalan 1
+12dst9p	1 : 2 = 0, kalan 1
+12on2mn	Kalanları aşağıdan yukarıya oku: 110
+mmaawz	0’a kadar böl, sonra tersten oku.
+1m0nc7d	Bir ikilik sayının tek olduğunu bir bakışta nasıl anlarsın?
+8pdtoc	Son rakamı 1’dir
+u5k98s	Çok sayıda 1 içerir
+1ed1wau	İlk rakamı 1’dir
+1sh4fp6	4 basamaktan uzundur
+q0vdjn	Yalnızca birler basamağı tektir; diğer tüm basamakların değeri çifttir.
+89wh3y	İkilik sistemde 1111 + 1 kaçtır?
+8zsghm	15 + 1 = 16 ve 16, 10000’dir.
+11mat3	Çevirirken kalanlar neden aşağıdan yukarıya okunur?
+54qz33	İlk kalan birler basamağına, yani en sağa aittir
+1kyt3b9	Sebebi olmayan bir alışkanlıktır
+qvnanl	Çünkü ikilik sayılar tersten yazılır
+1nrv4kq	Sayı büyüsün diye
+p9bvrp	Her bölme bir basamak daha sola kayar.
+1e3may0	16 tabanı, renkler ve bellek adresleri
+170s364	16 rakam
+1r4mk6o	Onaltılık sistem 0–9 rakamlarını, ardından 10–15 için A–F harflerini kullanır. Basamak değerleri 1, 16, 256, … şeklindedir. Onaltılığı hemen tanımak için başına çoğu zaman 0x yazılır.
+b0w0rs	Bir hex rakamı = 4 bit
+cga6rx	4 bitin tam olarak 16 değeri vardır, bu yüzden bir onaltılık rakam tam olarak 4 bite karşılık gelir. Bu nedenle bir bayt (8 bit) iki hex rakamıyla yazılır. #FF8800 gibi web renkleri üç bayttır: kırmızı, yeşil, mavi.
+puodw8	1111 0000 → F0\n#FF8800 → kırmızı FF, yeşil 88, mavi 00
+1eod574	0x1A onluk sistemde kaçtır?
+qp67jf	1 · 16 + 10 = 26.
+j3z68a	İkilik 1111 0000 sayısını hex olarak yaz (0x olmadan).
+1izbfqf	1111 = F, 0000 = 0.
+1ahoh0o	#00FF00 hangi renktir?
+19d4ccc	Kırmızı
+1azd270	Yeşil
+1svzzzh	Mavi
+u7yhom	Beyaz
+sauaf9	Kırmızı 00, yeşil FF, mavi 00: yalnızca yeşil tam açık.
+kk1ek9	255’i hex olarak yaz (0x olmadan).
+fiw1ph	15 · 16 + 15 = 255, yani FF.
+1b3g0cu	Her hex sayısını onluk değeriyle eşleştir.
+1r8803e	A = 10, F = 15, 0x10 = 1 · 16.
+1amrz1x	Programcılar baytları neden ikilik yerine hex ile yazmayı tercih eder?
+pytaiw	Daha kısadır ve her hex rakamı tam olarak 4 bite karşılık gelir
+1js1kth	Bilgisayarlar içeride hex ile hesaplar
+1471mky	Hex daha az bellek kullanır
+1y9veoz	İkilik kesin değildir
+1et0ny1	Bilgisayar bit saklar; hex yalnızca kullanışlı bir yazım şeklidir.
+1eihw6g	Değer aralıkları
+i0nliu	n bite ne kadar sığar
+7vxeya	n bit, 2ⁿ değer
+xnmaa4	1 bitte 2 olasılık, 2 bitte 4, 8 bitte 256 olasılık vardır. Genel olarak: n bitin 2ⁿ farklı değeri vardır. İşaretsiz olarak 0’dan 2ⁿ − 1’e kadar uzanır.
+gwozuz	Taşma
+bhkmmh	8 bitlik bir sayaç 255’teyken 1 eklersen ne olur? Sonuç olan 256 için 9 bit gerekir. Dokuzuncu bit kaybolur ve geriye 0 kalır. Buna taşma denir; sık görülen bir hata kaynağıdır.
+1islk0a	4 bit ile kaç farklı değer gösterilebilir?
+e2rk4f	2⁴ = 16.
+j4y1q2	10 bit ile gösterilebilen en büyük işaretsiz sayı nedir?
+aita02	2¹⁰ − 1 = 1023.
+1288in	8 bitlik bir sayaç 255’te. +1’den sonra değeri nedir?
+1917fyx	Taşma: dokuzuncu bit sığmaz.
+5davay	100 farklı değeri saklamak için en az kaç bit gerekir?
+eihe0g	6 bit = 64 değer yetmez, 7 bit = 128 yeter.
+w30b7v	1 KiB (kibibayt) kaç bayttır?
+30hww0	KiB ikinin kuvvetleriyle sayar: 2¹⁰ = 1024.
+14puuzv	Bir oyun 255 puandan sonra aniden 0 gösteriyor. En olası neden nedir?
+f6ffhe	Puan 8 bitte saklanıyor ve taşıyor
+ajloz4	Oyuncu puan kaybetti
+4dac8t	Ekran bozuk
+f4h4g0	255 yasak bir sayı
+1kt2hz2	8 bit 255’te biter; sonra yeniden 0’dan başlar.
+vik50	Sayı olarak metin
+n5uoxq	ASCII, Unicode ve UTF‑8
+773vh9	Her karakterin bir numarası var
+1ffjgoz	Bilgisayarlar harf değil, sayı saklar. Bir tablo hangi sayının hangi karakter olduğunu belirler. ASCII’de “A” 65, “B” 66, “a” 97 ve “0” rakamı 48’dir. ASCII 7 bit, yani 128 karakter kullanır.
+c7qlz2	Tüm diller için Unicode
+n4us97	128 karakter ü, é, Arapça, Çince veya emoji için yetmez. Unicode dünyadaki her karaktere bir numara verir. UTF‑8 bu numaraları 1 ila 4 baytta saklar: “A” gibi basit karakterler 1 bayt, “é” 2 bayt, bir emoji 4 bayt kullanır.
+cho8n4	ASCII’de “A” 65’tir. “C” kaç numaradır?
+7kzlm	Harfler sırayla numaralanır: A 65, B 66, C 67.
+7jdox2	“7” karakteri bellekte neden 7 sayısı değildir?
+117257z	Karakterin kendi kodu vardır (55)
+12s1ju7	Rakamlar saklanmaz
+10295p7	Çünkü 7 asal bir sayıdır
+dw1frz	İkisi aynı şeydir
+119bj4d	'0' 48’dir, yani '7' 48 + 7 = 55’tir.
+kii06z	7 bitlik ASCII kaç karakter gösterebilir?
+gv0j2a	2⁷ = 128.
+1qjauwx	Her karakteri ASCII koduyla eşleştir.
+1hrh82t	Boşluk
+t3csn	Büyük harfler 65’ten, küçük harfler 97’den, rakamlar 48’den başlar.
+1efg8t6	“é” UTF‑8’de kaç bayt gerektirir?
+1lh4o22	ASCII dışındaki karakterler en az 2 bayt gerektirir.
+18el66b	Unicode neden geliştirildi?
+az0ckq	ASCII’de tüm dillerin karakterlerine yer yok
+1kvudm0	ASCII çok yavaştı
+1mlpkg2	Metinler küçülsün diye
+tdtwkz	Çünkü bilgisayarlar artık 64 bitlik
+1vrobe	Her karakter için ortak bir numara, metinleri dünya çapında paylaşılabilir kılar.
+1kj2zxg	Görüntüler ve renkler
+1574cqp	Pikseller, RGB ve dosya boyutu
+35t8yo	Bir görüntü piksellerden oluşan bir ızgaradır
+1baqtlh	Her pikselin rengi üç değerden oluşur: kırmızı, yeşil ve mavi, her biri 0 ile 255 arasında. Bu, renk başına bir bayt, yani piksel başına 3 bayt demektir. (255, 0, 0) kırmızı, (0, 0, 0) siyah, (255, 255, 255) beyazdır.
+1b28zmd	(255, 0, 0)     kırmızı\n(255, 255, 0)   sarı\n(128, 128, 128) gri
+1b18w2c	Bir görüntü ne kadar büyük olur
+lqs46m	Sıkıştırılmadan: genişlik · yükseklik · 3 bayt. 4000 · 3000 piksellik bir fotoğraf 36 milyon bayt, yani 36 MB’tır. JPG veya PNG gibi biçimler verileri sıkıştırır, böylece dosya çok daha küçük olur.
+1xjr017	Sıkıştırılmamış bir görüntü piksel başına 3 baytla 100 · 100 pikseldir. Bu kaç bayt eder?
+1qoj56u	100 · 100 · 3 = 30 000.
+eyroh2	(255, 255, 255) hangi renktir?
+bxogn8	Siyah
+e2ujly	Gri
+1ofl561	Sarı
+y9fzzh	Üç rengin de tam açık olması beyazı verir.
+1mj9pfy	Her RGB değerini rengiyle eşleştir.
+1ohijg6	Ekranda kırmızı ile yeşil birlikte sarıyı verir.
+li93wl	Piksel başına 3 bayt (24 bit) ile kaç farklı renk vardır?
+127o7xr	765
+1ybxghg	16 777 216
+c62f4y	256
+1572qxo	1 000 000
+3lpltz	2²⁴ = 256 · 256 · 256 = 16 777 216.
+lhcpaq	3 rengin her biri 1 bayt ise bir piksel kaç bayt gerektirir?
+19woihe	Kırmızı, yeşil ve mavi: her biri 1 bayt.
+uvg030	Fotoğraflar neden neredeyse her zaman sıkıştırılarak saklanır?
+1ppoiam	Sıkıştırılmasalar çok büyük olurlardı
+1p6jv7z	Sıkıştırılmış görüntüler daha nettir
+1xhgu2s	Ekranlar yalnızca JPG gösterebilir
+b5agp7	Renkler daha parlak olsun diye
+1m8h4mg	Genişlik · yükseklik · 3 bayt hızla megabaytlarca veriye ulaşır.
+hds5jb	Doğruluk tabloları
+9va8ng	Satır satır AND, OR ve NOT
+tx9j48	Tüm durumlar tek tabloda
+1fisrtp	Bir doğruluk tablosu girişlerin her kombinasyonunu ve sonucu listeler. 1 doğru, 0 yanlış demektir. 2 girişte 4 satır, n girişte 2ⁿ satır vardır.
+1tinrf4	Üç temel yapı taşı
+imprua	AND yalnızca iki giriş de 1 ise 1’dir. OR en az bir giriş 1 ise 1’dir. NOT bir değeri tersine çevirir: 1, 0 olur; 0, 1 olur.
+f5lfnh	3 girişli bir doğruluk tablosunun kaç satırı vardır?
+1q4n36v	2³ = 8 kombinasyon.
+kezg4k	AND için iki tane 1 gerekir.
+vmki68	OR için tek bir 1 yeterlidir.
+1yukao8	1 AND 0, 0’dır; NOT onu 1 yapar.
+14u3b5c	Her operatörü kuralıyla eşleştir.
+12a2m3d	yalnızca ikisi de 1 ise 1
+xierfs	en az biri 1 ise 1
+10ci8yd	değeri tersine çevirir
+1vxrp62	Bunlar mantığın üç temel yapı taşıdır.
+1fkqdzh	Kapı açıksa veya pencere açıksa bir alarm çalmalı. Neden OR uygundur?
+1vlof61	Tek bir açık nokta bile alarmı tetiklemeli
+m0uak5	İkisinin aynı anda açık olması gerekir
+14if0dt	OR, AND’den hızlıdır
+1d4exsb	Çünkü NOT’a izin verilmiyor
+1acq5ib	OR, en az bir giriş doğru olduğu anda doğrudur.
+77jbu4	XOR, NAND ve NOR
+1anrvx5	Diğer operatörler
+1727gbg	XOR: tam olarak biri
+2ceg2e	XOR (özel veya), iki giriş farklı olduğunda 1’dir. İkisi aynıysa sonuç 0’dır. Tipik örnek: her anahtarın ışığı değiştirdiği, iki anahtarlı bir koridor lambası.
+1jkooaw	NAND ve NOR
+qsh96y	NAND, NOT AND’dir: AND’in sonucunun tersi. NOR ise NOT OR’dur. İlginç olan: yalnızca NAND kapılarıyla diğer tüm mantık kurulabilir. Bu yüzden birçok çip büyük ölçüde NAND’den oluşur.
+5lpxz0	Girişler eşitse XOR 0 verir.
+18fok76	1 AND 1, 1’dir; tersi 0’dır.
+1u5j65u	0 OR 0, 0’dır; tersi 1’dir.
+19jr5qg	1 XOR 0, 1’dir; sonra 1 XOR 1, 0’dır.
+1yfhcmw	Bir koridor lambasının iki anahtarı var. Her anahtar ışığı değiştirmeli. Lambayı hangi operatör tanımlar?
+uudsvs	Bir giriş değişince sonuç da değişir: XOR tam olarak bunu yapar.
+1cg4ntl	NAND çip üreticileri için neden bu kadar önemlidir?
+13mqaxo	Yalnızca NAND ile diğer tüm mantık kurulabilir
+1u3k8jb	NAND iki girişli tek kapıdır
+10si0dr	NAND elektrik gerektirmez
+df8yyg	NAND her zaman 1’dir
+1k4ujxr	Tek tip bir yapı taşı üretimi kolaylaştırır.
+otuqwp	İfadeleri sadeleştirmek
+xe4ci0	Kurallar ve De Morgan
+fw7fbr	Mantığın kuralları
+jk8ejz	Matematikte olduğu gibi, ifadeleri kısaltan kurallar vardır. Daha kısa ifadeler daha az kapı gerektirir ve kodda daha kolay okunur.
+1ek4fz2	De Morgan
+nb4m2i	Bir NOT’u parantezin içine aldığında AND, OR’a dönüşür; tersi de geçerlidir. “Değil (yağmurlu ve soğuk)”, “yağmursuz veya soğuk değil” ile aynı anlama gelir.
+13pp2og	A’nın değeri ne olursa olsun A AND 0 neyi verir?
+1mcsn8z	0 ile AND her zaman 0’dır.
+uvh2pp	A OR 1 neyi verir?
+1dcoqvh	1 ile OR her zaman 1’dir.
+72etla	Hangi ifade NOT (A OR B)’ye eşittir?
+1l79gk5	De Morgan: NOT içeri girer ve OR, AND olur.
+1h3lp4z	NOT NOT A nedir?
+g4uaoz	İki kez ters çevirmek ilk değeri verir.
+x68bbf	Bir program şunu kontrol ediyor: değil (pil bitmiş ve kablo yok). Hangi koşul eşdeğerdir?
+1l8968d	Pil bitmemiş veya kablo takılı
+1mgy1sh	Pil bitmemiş ve kablo takılı
+1vcamgi	Pil bitmiş veya kablo yok
+1ocpjlo	Pil bitmiş ve kablo takılı
+1ucx1x7	De Morgan: NOT (A AND B) = NOT A OR NOT B.
+1tp89f6	Mantıksal ifadeleri sadeleştirmek neden faydalıdır?
+1fjwzye	Çipte daha az kapı ve daha anlaşılır kod
+a71xso	Sonuç daha doğru olur
+v6uj5s	Bilgisayarlar uzun ifadeleri hesaplayamaz
+1itzrcf	Her dilde zorunludur
+14vnnv3	Sonuç aynı kalır, emek azalır.
+w9lq37	Yapı taşı olarak kapılar
+15zvje8	Transistörlerden mantığa
+q6pbuf	Bir kapı küçücük bir devredir
+4c8ql9	Bir mantık kapısının bir veya daha fazla girişi ve bir çıkışı vardır. Akım var 1, akım yok 0 demektir. Çiplerde kapılar, minicik elektrik anahtarları olan birkaç transistörden oluşur.
+1nkyccz	Kapıları bağlamak
+3g6lz3	Bir kapının çıkışı bir sonrakinin girişi olabilir. Böylece basit yapı taşları hesap yapan, karşılaştıran ve saklayan devrelere dönüşür. Modern bir işlemci milyarlarcasını içerir.
+1vge6bg	A ─┐\n   AND ─┐\nB ─┘    OR ── çıkış\nC ──────┘
+5zl7my	Hangi kapı 1 ve 1 girişlerinde 0 verir?
+85vcja	hiçbiri
+omwb5j	XOR yalnızca girişler farklıysa 1’dir.
+usaq1l	Bir NOT kapısı 0 alıyor. Ne verir?
+ovw7da	NOT değeri tersine çevirir.
+1nvalza	Bir çipteki mantık kapıları neyden yapılır?
+1jullvj	Transistörlerden
+1k1929c	Yazılımdan
+42s2st	Işık dalgalarından
+1hqymys	Mıknatıslardan
+cuyrwn	Transistörler akımı açar veya kapatır, yani 1 veya 0.
+1ga9hv8	İki girişli bir kapı yalnızca iki giriş de 0 olduğunda 1 verir. Hangisidir?
+13u2972	NOR = NOT OR: yalnızca 0 OR 0, 0’dır; tersi 1’dir.
+sr5qnl	Her kapıyı 1 verdiği girişle eşleştir.
+e2di0f	Her kapının kendine özgü bir deseni vardır.
+v88bcf	Bir bilgisayar bu kadar basit yapı taşlarıyla nasıl bu kadar çok şey yapabilir?
+lgpoqe	Milyarlarca kapı giderek büyüyen devrelerde birleştirilir
+1ic9b6d	Her kapı aslında küçük bir bilgisayardır
+chq5m2	Yazılım kapıların yerini alır
+81dk7u	Kapılar kendilerini yeniden kurabilir
+4pga6p	Karmaşıklık, basit şeylerin birleşmesinden doğar.
+1b6hz2p	Devre okumak
+zxsk8d	İfadeleri adım adım hesaplamak
+6x4taa	İçten dışa
+14ebz5a	Bir devre bir ifade olarak yazılabilir. Matematikteki gibi hesaplanır: önce parantezler, sonra dışarısı. Giriş değerlerini yerine koy ve kapı kapı hesapla.
+lc73le	Cümleleri devreye dönüştürmek
+44r8jr	“A anahtarı açıksa ve B veya C açıksa lamba yanar” ifadesi A AND (B OR C) olur. Parçalar arasındaki “ve” kelimesine ve gruplamaya dikkat et.
+o4h1ep	1 AND 0 = 0, sonra 0 OR 1 = 1.
+isnep3	A OR B = 1, NOT C = 0, 1 AND 0 = 0.
+pvb4es	1 AND 1 = 1, tersi 0.
+bbumdp	(A AND B) OR C’yi tam olarak kontrol etmek için kaç giriş kombinasyonu denemelisin?
+zjt9gb	3 giriş: 2³ = 8 kombinasyon.
+fizx2v	“A açıksa ve ayrıca B veya C açıksa lamba yanar.” Hangi ifade uygundur?
+1kddc0o	A açık olmalı; ayrıca B ve C’den biri yeterli.
+1gncycs	A = 0, B = 0, C = 1 için NOT (A OR B) AND C’yi hesapla. Adımları doğru sıraya koy.
+3zninz	Parantez: 0 OR 0 = 0
+nvvjgt	NOT: 0, 1 olur
+fursxe	C ile AND: 1 AND 1 = 1
+kv1e1s	Önce parantez, sonra NOT, sonra AND.
+i98g0l	Yarım toplayıcı
+q4lm3y	Kapılar nasıl toplar
+1qwuq48	İkilik toplama
+78epn3	İkilik sistemde, onluk sistemdeki alt alta toplama gibi toplanır, yalnızca iki rakamla: 0 + 0 = 0, 0 + 1 = 1 ve 1 + 1 = 10. Yani 1 + 1 bir 0 ve bir sonraki basamağa elde verir.
+48hufb	İki kapı, bir toplayıcı
+1wkp9pe	Yarım toplayıcı iki biti toplar. Toplam biti A XOR B, elde ise A AND B’dir. Tam toplayıcı ayrıca sağdan gelen eldeyi de hesaba katar. Arka arkaya bağlanan tam toplayıcılar tam sayıları toplar; işlemcideki ALU tam olarak böyle hesap yapar.
+1z0nyl9	A B | toplam elde\n0 0 |   0     0\n0 1 |   1     0\n1 0 |   1     0\n1 1 |   0     1
+14m9b5p	İkilik sistemde 1 + 1 kaçtır?
+ab81mb	İki, ikilik sistemde 10’dur: toplam 0, elde 1.
+v8g6x9	İkilik topla: 101 + 011
+12sfsld	5 + 3 = 8 ve 8, 1000’dir.
+qpf67k	Yarım toplayıcıda toplam bitini hangi kapı hesaplar?
+1qlo3k1	Tam olarak bir giriş 1 olduğunda toplam 1’dir.
+1m37qn5	Yarım toplayıcıda eldeyi hangi kapı hesaplar?
+jdbroz	Elde yalnızca 1 + 1’de oluşur.
+psnmpy	Bir yarım toplayıcı A = 1 ve B = 1 alıyor. Ne verir?
+19ae5vc	Toplam 0, elde 1
+128t7cy	Toplam 1, elde 0
+12ist1x	Toplam 1, elde 1
+19kdrkb	Toplam 0, elde 0
+wpthgk	1 XOR 1 = 0, 1 AND 1 = 1.
+1uabrmi	Yarım toplayıcı daha uzun sayıları toplamak için neden yetmez?
+14mj60b	Sağdaki basamaktan gelen eldeyi hesaba katamaz
+1w8hr8e	Yalnızca onluk sayıları toplayabilir
+8urp3q	Çok fazla girişi vardır
+q8ubvr	Çok yavaştır
+6wlqbp	İkinci basamaktan itibaren üç bit buluşur: A, B ve elde.
