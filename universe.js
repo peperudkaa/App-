@@ -66,7 +66,7 @@ const G=[
  pal:{c:['#a11a2b','#6a0f1c','#d7263d','#ffb08a','#ff8a4d','#c0c4cc'],glow:'#ff4d5e'},style:'shield',arms:2,tw:6.2,
  sys:[
   {n:['Grundlagen','Foundations','Fundamentos','Fondements','Fundamentos','Fondamenti','Temeller'],p:[
-   {id:'secfund',n:['Cybersecurity-Grundlagen','Cybersecurity fundamentals','Fundamentos de ciberseguridad','Bases de la cybersécurité','Fundamentos de cibersegurança','Fondamenti di cybersicurezza','Siber güvenlik temelleri'],t:1,s:{b:0,a:2,size:'l',core:1,atmo:1}},
+   {id:'secfund',c:'secfund',n:['Cybersecurity-Grundlagen','Cybersecurity fundamentals','Fundamentos de ciberseguridad','Bases de la cybersécurité','Fundamentos de cibersegurança','Fondamenti di cybersicurezza','Siber güvenlik temelleri'],t:1,s:{b:0,a:2,size:'l',core:1,atmo:1}},
    {id:'netsec',n:['Netzwerksicherheit','Network security','Seguridad de redes','Sécurité réseau','Segurança de redes','Sicurezza di rete','Ağ güvenliği'],t:2,s:{b:1,a:4,size:'m',hx:.26,ring:'thin'}},
    {id:'crypto',n:['Kryptografie','Cryptography','Criptografía','Cryptographie','Criptografia','Crittografia','Kriptografi'],t:2,s:{b:0,a:5,size:'m',hx:.4,core:1,moon:1}},
    {id:'auth',n:['Authentifizierung & Zugriff','Authentication & access control','Autenticación y control de acceso','Authentification et contrôle d’accès','Autenticação e controle de acesso','Autenticazione e controllo accessi','Kimlik doğrulama ve erişim'],t:2,s:{b:2,a:5,size:'s',hx:.3,flat:1}}]},

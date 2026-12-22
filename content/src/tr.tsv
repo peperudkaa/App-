@@ -4415,3 +4415,419 @@ a544sl	Döngü daha hızlı çalışsın diye
 tmympo	“Ulaşılamaz” normal bir sonuçtur, çağıran kolayca kontrol edebilir
 1ipimtf	-1 Mars’a olan uzaklıktır
 oagy73	Tıpkı doğrusal aramadaki gibi: -1 “bulunamadı” demektir.
+1c8n60o	Siber güvenlik temelleri
+1tczj0e	Verileri, hesapları ve programları korumak
+5ytkp4	Güvenlik hedefleri, tehditler, oltalama
+17mohpk	Hesapları korumak
+1v8fj13	Parolalar, hash, MFA
+1tv3bkg	Ağ ve şifreleme
+iqrlha	Şifreleme, HTTPS, güvenlik duvarları
+xfbbph	Güvenli geliştirmek
+o0tuwg	Girdi doğrulama, enjeksiyon, olaylar
+456y84	Neyi koruyoruz?
+1iruf23	Gizlilik, bütünlük, erişilebilirlik
+q2ic7y	Üç güvenlik hedefi
+eei4bn	Güvenlik üç şeyi korumak demektir: gizlilik (verileri yalnızca yetkili kişiler okur), bütünlük (kimse onları fark edilmeden değiştirmez) ve erişilebilirlik (ihtiyaç olduğunda oradadırlar). Buna CIA üçlüsü denir.
+4j8plr	# Gizlilik: parola, şifreleme\n# Bütünlük: sağlama toplamları, imzalar\n# Erişilebilirlik: yedekler, yedek sunucular
+t52ybe	Risk = olasılık × etki
+1y1vrcp	Her şeyi kusursuz korumak mümkün değildir. Bu yüzden sorulur: Değerli olan ne, kim saldırabilir, bunun olasılığı ne ve zarar ne kadar büyük olur? En büyük riskler önce ele alınır.
+1qygdz8	Her güvenlik hedefini eşleştir.
+1bi2g89	gizlilik
+c5kktc	yalnızca yetkili kişiler okuyabilir
+vb1xh8	bütünlük
+1a974in	hiçbir şey fark edilmeden değişmez
+o9h2qe	erişilebilirlik
+1h83d7t	veriler gerektiğinde ulaşılabilir
+d67wkn	Birlikte CIA üçlüsünü oluştururlar.
+195u3me	Bir web sitesine aşırı yük yüzünden saatlerce ulaşılamıyor. Hangi hedef ihlal edildi?
+t3xhzw	Bütünlük
+tv0wfq	Erişilebilirlik
+1t828nd	Gizlilik
+higvsv	Veriler güvende ama kimse onlara ulaşamıyor.
+170vg3q	Biri bir veritabanındaki bakiyeyi gizlice değiştiriyor. Hangi hedef ihlal edildi?
+1465uck	Veriler artık doğru değil.
+tc8nek	Risk = olasılık × etki.
+13h7389	Önce neyi güvence altına almalısın?
+1g2hopw	Yalnızca eğlenceli olanı
+71q5h4	Olası olan ve büyük zarar vereni
+120vkca	En ucuz olanı
+1jocttp	Her şeyi aynı anda ve kusursuz
+u7ya4e	Böylece her çalışma saati en fazla korumayı sağlar.
+1d5afyy	Neden yüzde yüz güvenlik diye bir şey yoktur?
+1tejmfe	Çünkü bilgisayarlar çok yavaş
+9nykhy	Aslında vardır
+12l0gy	Her sistemde hatalar ve insanlar vardır, korumak da zaman ve para ister
+1mj2lsg	Çünkü hackerlar sihir yapabilir
+2zkpuv	Amaç, riskleri bilinçli olarak kabul edilebilir bir düzeye indirmektir.
+yx0i94	Tehditleri tanımak
+10h53gm	Kötü amaçlı yazılım, saldırganlar, izler
+n8zqj4	Malware
+1d5h84k	Malware kötü niyetli yazılımdır. Virüsler dosyalara yapışır, solucanlar ağlarda kendi kendine yayılır, truva atları kendini faydalı program gibi gösterir, fidye yazılımı (ransomware) ise verileri şifreleyip fidye ister.
+1lekni3	# Koruma: güncellemeler, virüs tarayıcı,\n# yalnızca güvenilir kaynaklardan yazılım,\n# ransomware’e karşı yedekler
+17mylr6	Log’larda saldırıları fark etmek
+11mjxlp	Savunanlar kayıtları (log) okur. Aynı adresten kısa sürede çok sayıda başarısız giriş, birinin parolaları tek tek denediği bir kaba kuvvet (brute force) saldırısına işaret eder. Böyle adresler engellenebilir.
+1m09ljb	Her kötü amaçlı yazılım türünü eşleştir.
+136zj9e	dosyalara yapışır
+1qn5kvm	Solucan
+1no6u5q	ağda kendi kendine yayılır
+srd3h	Truva atı
+1bikw6t	kendini faydalı program gibi gösterir
+1ygrlkf	verileri şifreler, fidye ister
+bmi3yr	İsimler, kötü amaçlı yazılımın nasıl davrandığını anlatır.
+os9sqd	Ransomware yüzünden her şeyi kaybetmeye karşı en iyi ne korur?
+1st6gpq	Fidyeyi ödemek
+9gmmis	Sürekli bağlı olmayan düzenli yedekler
+dswjw4	Daha uzun bir ekran koruyucu
+1da5rgo	Daha fazla RAM
+1jh9cfw	Ransomware bağlantısı kesilmiş bir yedeği şifreleyemez.
+8b41sx	count bir değerin kaç kez geçtiğini sayar.
+1k2ibla	En az limit kadar başarısız girişi olan bütün adreslerin sıralı listesini döndüren suspicious(log, limit) yaz. Her satır "fail ADRES" ya da "ok ADRES" biçimindedir.
+13u5hya	Her satırı split() ile böl, başarısız denemeleri adres başına bir dict’te say, sonra filtrele ve sırala.
+l2xx5a	Kaba kuvvet saldırılarını engelleyen basit araçlar tam olarak böyle çalışır.
+t946hv	Bir log’da 2 dakikada tek bir adresten 500 başarısız giriş var. Bu muhtemelen nedir?
+1g9eudy	Kaba kuvvet saldırısı
+1akw90x	Unutkan bir ekip üyesi
+1nf5fjh	Elektrik kesintisi
+12kgzwy	Yazılım güncellemesi
+16k0raz	Hiçbir insan bu kadar hızlı yazamaz.
+1u9j87e	Log’lar savunma için neden bu kadar önemlidir?
+1flfcey	Saldırganlar log okumaz
+149fkus	Kayıt olmadan saldırıları fark etmezsin ve sonradan izini süremezsin
+1hgf953	Log’lar sunucuyu hızlandırır
+l8pmyk	Log’lar parolaların yerini alır
+jw8fjf	Fark etmek her savunmanın ilk adımıdır.
+n7s7wl	Sosyal mühendislik
+553exz	Oltalamayı tanımak
+ev45om	Hedefteki insan
+1ibo7im	İnsanları kandırmak çoğu zaman teknolojiyi kırmaktan kolaydır. Oltalamada (phishing) gerçek görünen ve acele ettiren bir mesaj gelir: “Hesabın kilitlenecek, hemen buradan giriş yap!” Bağlantı sahte bir sayfaya götürür.
+14ucfdi	# Uyarı işaretleri:\n# - zaman baskısı ya da tehdit\n# - gönderen ya da bağlantı uyuşmuyor\n# - parola ya da kod isteniyor
+1q3mwn0	Bağlantıları kontrol etmek
+1240jz1	Önemli olan gerçek alan adıdır: ilk tek eğik çizgiden hemen önceki kısım. https://bank.example.com.login-check.net adresindeki sayfa bankaya değil, login-check.net’e aittir. Şüphedeysen adresi kendin yaz.
+1ldi84z	Bir e-posta: “Kargon takıldı! 30 dakika içinde bu bağlantıdan 1,99 € gümrük ücreti öde.” En güçlü uyarı işareti hangisi?
+j282h9	Küçük tutar
+4guqvx	Kargo kelimesi
+1gyf2t	E-postanın saati
+1j23a6e	Zaman baskısı artı bağlantı üzerinden ödeme isteği
+1tpjz5h	Baskı, düşünmeni engellemek içindir.
+9o48a7	Bu bağlantı gerçekte hangi alan adına ait?
+19jwq0e	Önemli olan, ilk eğik çizgiden önceki son kısımlardır.
+n8dm7j	[-1] son kısımdır.
+19qs4yg	“Bankandan” şüpheli bir e-posta aldın. Adımları sıraya koy.
+kz2e2q	Bağlantıya tıklama
+1xhshku	Göndereni ve içeriği sakince kontrol et
+11wxdox	Bankayla bildiğin adres ya da numara üzerinden kendin iletişime geç
+4u7qzh	E-postayı oltalama olarak bildir ve sil
+10q3xpp	İletişimi her zaman kendin kur, asla e-posta üzerinden değil.
+1ay48gp	Biri arıyor, BT desteğinden olduğunu söylüyor ve SMS’teki kodu istiyor. Ne yaparsın?
+ag860q	Kişi kibarsa kodu söylerim
+2hjt5d	Kodun yalnızca yarısını söylerim
+9llult	Kod yerine parolayı söylerim
+1fbfb42	Kodu asla vermem ve telefonu kapatırım
+1mxa8ro	Gerçek destek asla parola ya da kod istemez.
+svkwco	Oltalama neden bu kadar sık işe yarar?
+apc9ck	İnsanlar düşünmesin diye korku, merak ve acele gibi duyguları kullanır
+199ql6i	Çünkü bilgisayarlar oltalamayı gösteremez
+1tufq3v	Çünkü yalnızca yaşlılar kanar
+1rj8biq	Neredeyse hiç işe yaramaz
+v3zf6q	Hileleri bilen daha az kanar.
+fwca3k	Güçlü parolalar
+k5k39k	Uzunluk karmaşıklığı yener
+1j6i83b	Bir parolayı ne güçlü yapar
+1selpvv	Saldırganlar saniyede milyarlarca parola dener, önce bilinen ve sızdırılmış olanlarla başlar. Güçlü parola uzun ve benzersizdir. Dört rastgele kelimeden oluşan bir parola cümlesi, “P@ssw0rd1”den hem daha kolay akılda kalır hem de daha zor kırılır.
+yvyeg8	Kombinasyonları saymak
+1xc16ba	26 küçük harf ve 8 karakterle 26⁸ ≈ 209 milyar olasılık vardır; saniyede bir milyar denemeyle dakikalar içinde denenir. Her ek karakter emeği katlar. Ayrıca: Her hesabın kendi parolası olmalıdır.
+1mqihhd	Hangi parola en güçlüsü?
+1wf0dun	Uzun ve rastgele, kısa ve özel karakterli olanı yener.
+usb4wn	4 haneli bir PIN’in yalnızca 10 000 olasılığı vardır.
+1sxgqq1	strong(pw) yaz: Parola en az 12 karakterse, en az bir rakam içeriyorsa ve common listesinde değilse True, değilse False.
+10x6el4	len(pw) >= 12, pw not in common ve any(ch.isdigit() for ch in pw) koşullarını sırayla kontrol et.
+1o9aj82	Gerçek kontroller milyonlarca sızdırılmış parolayla karşılaştırır.
+1hnqmoi	Her yerde aynı güçlü parolayı kullanıyorsun. Bir mağaza hackleniyor. Sorun ne?
+1t4d4l0	Yalnızca mağaza etkilenir
+1nxhl1l	Saldırganlar onu hemen diğer hesaplarında dener
+1vd8ob7	Sorun yok, parola güçlü
+72e7i9	Mağaza yavaşlar
+9dsrgx	Buna credential stuffing denir.
+1uarlqc	Yalnızca küçük harfli bir parola 8 yerine 12 karakterle ne kadar güçlenir?
+hu7xfd	4 kat
+1hu1hef	aynı güçte
+z902l5	26⁴ ≈ 457 000 kat
+9s8ak3	1,5 kat
+1i90ncw	Her karakter 26 ile çarpar.
+1u1tdfk	Uzunluk neden birkaç özel karakterden daha önemlidir?
+5wgrr7	Özel karakterler yasaktır
+11qe0w8	Uzun parolaları tahmin etmek daha kolaydır
+173528x	Çünkü klavyelerde özel karakter yoktur
+10qp7vc	Her ek karakter olasılıkları katlar; a yerine @ ise saldırganların ilk denediği şeydir
+na1gzt	Tipik değişimler her saldırı listesinde vardır.
+1fmm29b	Hashing
+73gx6r	Parolaları güvenli saklamak
+wnjhwt	Parola yerine parmak izi
+eukxjz	İyi bir web sitesi parolanı asla düz metin olarak saklamaz, yalnızca hash’ini saklar. Hash fonksiyonu her türlü veriyi sabit bir parmak izine dönüştürür. Tek yönlü bir yoldur: Hash’ten parola geri hesaplanamaz.
+zzthyc	Tuz eklemek
+yvxkcj	Aynı parolaların hash’leri de aynı olurdu ve saldırganların bilinen hash’lerden oluşan dev tabloları var. Bu yüzden hash’lemeden önce her hesap için farklı, rastgele bir tuz (salt) eklenir. Gerçek sistemler bcrypt veya Argon2 gibi yavaş yöntemler kullanır.
+hkckti	Tek bir harf değişirse hash’e ne olur?
+chnm16	Uzar
+di65op	Tamamen farklı görünür
+emefuh	Bir karakter değişir
+y6vfv1	Aynı kalır
+muigfu	orbit ve Orbit tamamen farklı hash’ler verir.
+x5nrcy	SHA-256, girdi ne kadar uzun olursa olsun her zaman 256 bit = 64 onaltılık karakterdir.
+j6o2tc	check(password, salt, stored) yaz: salt + password’ün SHA-256 hash’ini (onaltılık metin olarak) hesapla ve stored’a eşitse True döndür.
+uu2u5z	hashlib.sha256((salt + password).encode()).hexdigest() hesapla ve stored ile karşılaştır.
+18f0ir8	Bir sunucu parolanı hiç saklamadan böyle kontrol eder.
+uso1tq	verinin sabit parmak izi
+hxck9s	hesap başına rastgele ek
+dme5ha	düz metin
+inwzvl	okunabilir şekilde saklanan parola
+1xu7jj	bilerek yavaş yapılan parola hash’i
+9ptdxi	Düz metin parolalar ciddi bir hatadır.
+14pn9sl	Her hesap neden kendi tuzuna ihtiyaç duyar?
+jxe8y3	Tuz sadece süstür
+zu25l	Aynı parolalar farklı hash’ler alsın diye
+14jurrv	Parola kısalsın diye
+83pefn	Hash geri çevrilebilsin diye
+3rqswj	Böylece önceden hesaplanmış hash tabloları işe yaramaz.
+p8qebm	Parola hash’leri neden bilerek yavaş olmalıdır?
+147tmgy	Hızlı hash’ler yasaktır
+1ht2o5w	Kullanıcılar sabırlı olmayı öğrensin diye
+1mvhpax	Saniyenin onda biri senin için fark etmez ama saldırganlar çok daha az deneme yapabilir
+7421es	Sunucu enerji tasarrufu yapsın diye
+ug37v7	Burada yavaşlık bir koruma özelliğidir.
+1k8crf2	Birden fazla kilit
+rric3r	MFA ve parola yöneticileri
+1sllpny	Çok faktörlü kimlik doğrulama
+1rgtmrz	MFA’da iki farklı kanıt gerekir: bildiğin bir şey (parola), sahip olduğun bir şey (telefon, güvenlik anahtarı) ya da olduğun bir şey (parmak izi). O zaman çalınmış bir parola tek başına yetmez.
+qq7hod	# MFA ile giriş:\n# 1. parola  (bilmek)\n# 2. uygulamadaki kod  (sahip olmak)
+j2wg0c	Parola yöneticileri
+wm7gc9	Kimse 80 uzun ve benzersiz parolayı aklında tutamaz. Parola yöneticisi onları oluşturur ve şifreli saklar; sen yalnızca güçlü bir ana parolayı hatırlarsın. Birçok yönetici sahte siteleri de tanır, çünkü yalnızca gerçek alan adında doldurur.
+i0pn5s	Her faktörü eşleştir.
+y5varn	bildiğin bir şey
+1jwu8js	güvenlik anahtarı
+k8wwra	sahip olduğun bir şey
+7d7cl7	parmak izi
+k34oki	olduğun bir şey
+18jyynx	Gerçek MFA farklı türleri birleştirir.
+vpiikt	“Parola + güvenlik sorusu” gerçek iki faktörlü doğrulama mıdır?
+1rp3hj2	Yalnızca hafta sonları
+1fey1mj	Hayır, ikisi de bildiğin bir şeydir
+uub535	Evet, iki soru var
+buxmcp	Evet, soru zorsa
+wei96t	İki faktör farklı kategorilerden gelmelidir.
+1wvadz4	secrets güvenli rastgele sayılar üretir, örneğin kodlar için.
+1ra8vp9	Başındaki sıfırlar dahil, 6 haneli bir sayı kodunu metin olarak döndüren make_code() yaz (ör. "004217"). random değil, secrets modülünü kullan.
+10281t7	secrets.randbelow(1000000) 0 ile 999999 arası verir; str(…).zfill(6) ile doldur.
+hc3mzh	Bu da doğru: f"{secrets.randbelow(10**6):06d}".
+170stdz	Güvenlik kodları için neden random yerine secrets kullanılır?
+6dy2si	random tahmin edilebilir, secrets kriptografik olarak güvenli rastgelelik kullanır
+w6qijr	random sayı üretemez
+eqcfq7	secrets daha hızlıdır
+1tmnvq9	random oyunlar içindir, güvenlik için değil.
+1frig4	Parola yöneticisi neden parolaların yazılı olduğu bir kâğıttan daha güvenlidir?
+1tcal3v	Hiçbir şey saklamaz
+tl598e	Her şeyi şifreler, benzersiz parolalar oluşturur ve yalnızca gerçek sitede doldurur
+1saq5ri	Çünkü kâğıt yasaktır
+16jlxr7	Ana parolaya ihtiyaç duymaz
+vfiyty	Kasayı ana parola ve MFA korur.
+1jjth6k	Şifreleme
+1rnmd2p	Simetrik ve asimetrik
+xehtyr	Ortak bir anahtar
+1joeezt	Şifreleme, verileri anahtar olmadan okunamaz hale getirir. Simetrik şifrelemede iki taraf da aynı anahtarı kullanır. Çok eski bir örnek Sezar kaydırmasıdır; bugün kolayca kırılır ama fikri gösterir. AES gibi modern yöntemler pratikte kırılamaz.
+a78g61	Açık ve özel anahtar
+1rs0t0b	Asimetrik şifrelemede herkesin iki anahtarı vardır. Açık anahtarı herkes bilebilir; sana gönderilen mesajlar onunla şifrelenir. Onları yalnızca senin özel anahtarın tekrar açabilir. Böylece iki yabancı güvenle haberleşebilir.
+8z2ewi	# açık anahtar: posta kutusunun yarığı\n# özel anahtar: posta kutusunun anahtarı
+m3j1dk	y → z → a → b: Sonda % 26 başa döner.
+1fo40mi	Küçük harfler için caesar(text, shift) yaz: Her harfi alfabede shift kadar kaydır; diğer karakterler aynı kalır.
+1dhcz9y	Her karakter için: abc içindeyse abc[(abc.index(c) + shift) % 26] al, değilse karakterin kendisini.
+ra0wka	-shift ile tekrar çözülür.
+1d5gmgz	Sezar kaydırması bugün neden güvensizdir?
+188cxr5	Güvenlidir
+1h8bbob	Yalnızca 25 olası anahtar vardır, saniyeler içinde denenir
+1q0jhp0	Çünkü çok uzun sürer
+gp5fkw	Çünkü Python bunu yapamaz
+1whryzl	Modern yöntemlerde evrendeki atomlardan daha fazla anahtar vardır.
+cnx00w	simetrik
+qshl5f	ortak bir anahtar
+9b3vi7	açık anahtar
+jebpa7	sana gönderilecekleri şifrelemek için
+l6zl0j	özel anahtar
+hobugl	yalnızca sende var, şifre çözmek için
+7mkmce	modern simetrik şifreleme
+xd5cfk	Uygulamada iki tür birlikte kullanılır.
+1unq1o6	Şifrelemek ile hash’lemek arasındaki fark nedir?
+1h12vo8	Hash’lemek iki anahtar ister
+1eweuj4	Şifreleme tek yönlüdür
+8tefct	Şifrelenmiş veri anahtarla geri alınabilir, hash ise alınamaz
+10ca84k	Parolalar için hash, mesajlar için şifreleme kullan.
+1irgqmm	Anahtarı gizli tutmak neden yöntemi gizli tutmaktan daha önemlidir?
+1tzqh9c	İyi yöntemler herkesçe incelenir; yalnızca anahtar gizli kaldığı sürece güvenlidir
+cybhmd	Yöntemler gizli tutulamaz
+wxu94e	Anahtarlar daha kısadır
+gcomv2	Tam tersi
+12ftz73	Buna Kerckhoffs ilkesi denir.
+5j53lw	Ağda güvende
+1hch3fs	HTTPS, sertifikalar, Wi-Fi
+dd7pu5	HTTPS’teki S
+1m5i121	HTTPS, tarayıcı ile sunucu arasındaki bağlantıyı TLS ile şifreler. Yoldaki hiç kimse, örneğin herkese açık bir Wi-Fi’de, içeriği okuyamaz veya değiştiremez. Sertifika, gerçekten gösterilen alan adının sunucusuyla konuştuğunu kanıtlar.
+nasinu	HTTPS’in yapamadıkları
+1uenso9	Oltalama sitelerinde de HTTPS vardır. Kilit yalnızca şunu söyler: Bu alan adıyla bağlantı şifreli. Alan adının güvenilir olup olmadığını kendin kontrol etmelisin. Tanımadığın Wi-Fi’lerde HTTPS ve bir VPN verilerini ek olarak korur.
+vwnfs3	# tarayıcıdaki kilit = şifreli\n# kilit ≠ güvenilir
+yqdeq4	Tarayıcıdaki kilit simgesi neyi garanti eder?
+un93zd	Sitede virüs yoktur
+1u1ofy5	Site bir bankaya aittir
+14w5xmz	Bu alan adıyla bağlantı şifrelidir
+sp5676	Site güvenilirdir
+1lxj87n	Şifreli, güvenilir demek değildir.
+tbkuv7	s’siz http: şifresiz.
+14s33wi	safe_login_url(url) yaz: Yalnızca URL https:// ile başlıyorsa ve host tam olarak allowed listesindeyse True.
+rkg97v	Önce startswith("https://") kontrol et, sonra host = url.split("/")[2] ve host in allowed.
+ozi1ww	Kesin bir liste, “orbitcode içeriyor” kontrolünden daha güvenlidir.
+1xtfqp1	Bir kafenin parolasız Wi-Fi’sindesin. En riskli olan ne?
+ykal53	Telefonunda kayıtlı bir fotoğrafa bakmak
+1be7evd	HTTPS’siz bir sitede oturum açmak
+eh64oa	HTTPS’li bir sitede haber okumak
+1od31v7	Saate bakmak
+1yc23v6	Şifreleme olmadan ağdaki başkaları gidip geleni okuyabilir.
+1f7nfir	Bir HTTPS bağlantısı kurulurken ne olur? Sıraya koy.
+p40jdy	Tarayıcı sunucuya bağlanır
+cc72sc	Sunucu sertifikasını gösterir
+1qm2a8h	Tarayıcı sertifikayı kontrol eder
+bmm73e	İkisi ortak bir anahtarda anlaşır
+ig6m2w	Veriler şifreli akar
+15i8cjk	Tanışmak için asimetrik, veriler için simetrik.
+1bvrr8u	safe_login_url neden yalnızca “orbitcode içeriyor” yerine tam alan adını kontrol eder?
+179cbtm	Çünkü Python arama yapamaz
+1a0patm	Fonksiyon kısa olsun diye
+11rc4hl	Fark etmezdi
+b60bov	Saldırganlar kendi alan adlarına istedikleri ismi koyabilir
+p0b42r	orbitcode.example.evil.net “orbitcode” içerir ama evil.net’e aittir.
+nb1z6u	Ağları güvenceye almak
+vj9yhq	Portlar, güvenlik duvarları, en az yetki
+1a5u7t3	Portlar ve güvenlik duvarları
+4ye1oh	Bir sunucu hizmetlerini portlar üzerinden sunar, örneğin HTTPS için 443 ya da SSH için 22. Güvenlik duvarı kurallara göre hangi bağlantılara izin verileceğine karar verir. İyi uygulama: Her şey yasaktır, yalnızca açıkça gerekenlere izin verilir.
+uxsj3h	Olabildiğince az yetki
+i7w8fi	En az yetki ilkesi şudur: Her kişi ve her program yalnızca gerçekten ihtiyaç duyduğu yetkileri alır. Bir hesap ele geçirilirse zarar küçük kalır.
+1rrkvdq	# web uygulaması: veri okuyup yazabilir\n# web uygulaması: tablo SİLEMEZ
+r0k87s	Her portu hizmetiyle eşleştir.
+11ci201	HTTP (şifresiz)
+1jz07pi	SSH (uzaktan erişim)
+30sinm	MySQL veritabanı
+u2tv9l	Veritabanı portları asla internete açık olmamalıdır.
+1pzjkdo	Kuralı olmayan reddedilir: varsayılan “deny”dır.
+ri6h7r	firewall(rules, port) yaz: rules dict’inden portun eylemini döndür; port yoksa "deny" döndür.
+purug2	rules.get(port, "deny"), port yoksa varsayılan değeri döndürür.
+1jwz7i6	“Varsayılan olarak yasakla” en önemli güvenlik duvarı kuralıdır.
+10y9ayl	Hangi güvenlik duvarı stratejisi daha güvenlidir?
+1gwo2hw	Her şeyi yasakla, yalnızca gerekene izin ver
+16vunc5	Her şeye izin ver, kötü olduğu bilineni yasakla
+46hggo	Hiç güvenlik duvarı olmasın
+aqbv14	Her gün farklı kurallar
+yewu97	Böylece yeni ve bilinmeyen saldırılar otomatik olarak engellenir.
+199f5vb	Bir web uygulamasının yalnızca veri okuması gerekiyor. Hangi veritabanı yetkilerini alır?
+1qz20t9	Tablo silme yetkileri
+ptyl2i	Yalnızca okuma yetkileri
+1ojepvk	Her ihtimale karşı bütün yetkiler
+dohcgf	Yönetici yetkileri
+1crqp4s	En az yetki bir sızmanın zararını sınırlar.
+1aaxgbp	En az yetki ilkesi zararı neden sınırlar?
+gsrszn	Çünkü yetkiler para tutar
+1dnmfdp	Hiçbir şeyi sınırlamaz
+ftq3ga	Ele geçirilen bir hesap yalnızca izin verileni yapabilir, bu da azdır
+1lthjmo	Çünkü saldırganlar o zaman pes eder
+hbyfx9	Bir gün bir şeylerin ters gideceğini varsayarak plan yapılır.
+1b2uwg3	Hiçbir girdiye güvenme
+1husovs	Dışarıdan gelen her şey şüphelidir
+11razi0	Formlar, URL’ler, dosyalar ve başka sistemlerden gelen veriler bilerek bozuk ya da kötü niyetli olabilir. Bu yüzden güvenli kod her girdiyi kontrol eder: Türü, uzunluğu doğru mu, izin verilen bir biçimde mi? En güvenlisi bir izin listesidir.
+n8g37t	Hataları temiz yakalamak
+5tzsld	İyi kod hatalı girdide çökmek yerine hatayı yakalar ve kibarca yanıt verir. Kullanıcılara gösterilen hata mesajları dosya yolları veya veritabanı adları gibi iç ayrıntıları açığa vurmaz; bunlar yalnızca log’a yazılır.
+1t59hks	Boşluk ne harf, ne rakam, ne de alt çizgidir.
+q4ct7m	parse_age(text) yaz: text 0 ile 130 arasında bir tam sayıysa yaşı int olarak döndür, değilse None. Geçersiz metin çökmeye yol açmamalı.
+1886ih4	int(text) try/except ValueError içinde, sonra 0–130 aralığını kontrol et.
+1e70u5j	Türü kontrol etmek ve aralığı kontrol etmek iki ayrı adımdır.
+1ryxutl	Bir kullanıcı adı için en güvenli kontrol hangisidir?
+125s2ht	Hiç kontrol etmemek
+10umlmw	Yalnızca uzunluğu kontrol etmek
+1aw6r4k	Yalnızca izin verilen karakterlere izin vermek (izin listesi)
+1rszga5	Yalnızca bilinen kötü karakterleri yasaklamak (yasak listesi)
+13ywtdt	Yasak listesi her zaman bir şeyi unutur.
+1dieljr	Kullanıcılar için en iyi hata mesajı hangisi?
+1qhud41	“ValueError in /srv/app/db/users.py satır 88”
+ulqnpa	“Hata.”
+nxke4h	Hiçbiri, sayfa boş kalır
+1rp5hzg	“Yaş 0 ile 130 arasında bir sayı olmalı.”
+zgn8sw	İnsanlar için faydalı, saldırganlar için işe yaramaz.
+15ojmzq	Geçersiz sayılar çökmeye yol açmasın diye boşluğu doldur.
+15qlbzg	Python’da catch değil, except yazılır.
+hkyp55	Form tarayıcıda zaten kontrol ediyorsa girdiler neden sunucuda da doğrulanır?
+17lqxm4	Sunucu işsiz kalınca sıkılır
+p46a0q	Saldırganlar tarayıcıyı atlayıp verileri doğrudan sunucuya gönderebilir
+4f883	Tarayıcıdaki kontroller yasaktır
+solee1	Ne olur ne olmaz, gerçek bir sebep olmadan
+1plb99r	Tarayıcı kontrolü kolaylık, sunucu kontrolü güvenliktir.
+6vj71q	Enjeksiyonu önlemek
+1nmrhpp	SQL enjeksiyonu ve XSS
+1g1bh3q	Veri koda dönüşünce
+vuzenf	Enjeksiyonda bir girdi komut olarak çalıştırılır. Bir program SQL’i metinlerden birleştirerek kuruyorsa, biri isim yerine SQL kodu girebilir. Çözüm yer tutuculardır (parametreli sorgular): Veritabanı girdiyi o zaman her zaman yalnızca değer olarak ele alır.
+i0wwtn	# TEHLİKELİ:\nsql = "SELECT * FROM users WHERE name = '" + name + "'"\n# GÜVENLİ (yer tutucu):\ncur.execute("SELECT * FROM users WHERE name = ?", (name,))
+5wxwih	Siteler arası betik çalıştırma (XSS)
+t5m3vf	XSS’te biri bir sayfaya, örneğin bir yorum aracılığıyla HTML ya da JavaScript sokar. Sayfa yorumu kontrol etmeden gösterirse betik bütün ziyaretçilerde çalışır. Koruma: çıktıyı kaçışlamak (escape), yani < ve > işaretlerini zararsız karakterlere çevirmek.
+2biyvz	Hangi sorgu SQL enjeksiyonuna karşı korunur?
+1rc1jem	Kodu ve veriyi yalnızca ? yer tutucusu temiz şekilde ayırır.
+1w7jgwv	Girdi kendi tırnaklarını getirir ve sorguyu değiştirir.
+1atxmyl	Bir yorumu güvenli biçimde HTML olarak döndüren render_comment(text) yaz: "<p>" + kaçışlanmış metin + "</p>". html.escape kullan.
+eqzxsi	return "<p>" + html.escape(text) + "</p>"
+hkss4l	Tarayıcı metni gösterir ama çalıştırmaz.
+ipz1zs	Saldırı ile korumayı eşleştir.
+1pa84my	SQL enjeksiyonu
+1jc4nbe	sorgularda yer tutucular
+1qjy6kz	çıktıyı kaçışlamak
+dhbplg	denemeleri sınırlamak, MFA
+1on5znf	alan adını kontrol etmek, kodları asla paylaşmamak
+wfxom9	Her saldırı türüne karşı kanıtlanmış önlemler vardır.
+1yco0d2	html.escape < karakterine ne yapar?
+14m66t	Silinir
+17h6a67	Değişmeden kalır
+1ikitu8	Bir betiğe dönüşür
+mm69ow	Tarayıcının yalnızca gösterdiği &lt; olur
+8p6hjv	Yine bir < görünür ama hiçbir etiket oluşmaz.
+w0rxmx	SQL enjeksiyonu ile XSS’in ortak noktası nedir?
+memxys	Girdi veri yerine kod olarak ele alınır
+i71f1v	İkisi de fiziksel erişim gerektirir
+19v7fqf	İkisi de yalnızca parolaları etkiler
+lrqwmc	Kural her zaman aynı: veriyi ve kodu kesin olarak ayır.
+z0946l	Hazırlıklı olmak
+1l3k6t5	Güncellemeler, yedekler, olay müdahalesi
+1m2eyan	Güncellemeler ve yedekler
+1n799o4	Sızmaların çoğu, çoktan kapatılmış bilinen açıkları kullanır. Bu yüzden güncellemeleri hemen yükle. Yedekler için 3-2-1 kuralı geçerlidir: 3 kopya, 2 farklı ortamda, 1’i başka bir yerde ya da çevrimdışı.
+1erwg6g	Yine de olursa
+13xoann	Bir güvenlik olayı için plan gerekir: fark et, sınırla (ör. etkilenen cihazları ağdan ayır), temizle, geri yükle ve ders çıkar. Sakinlik ve bir kontrol listesi telaştan daha çok işe yarar. Çalınan erişim bilgileri hemen değiştirilir.
+1ubnca5	# olay planı:\n# 1 fark et  2 sınırla  3 temizle\n# 4 geri yükle  5 ders çıkar
+1t0c87d	Demetler konum konum karşılaştırılır: 10, 9’dan büyüktür.
+s158nf	needs_update(installed, fixed_in) yaz: İkisi de "2.4.1" gibi metin halinde sürümlerdir. installed, fixed_in’den eskiyse True döndür.
+xs664d	split(".") ile böl, her parçayı int’e çevir, demet olarak karşılaştır.
+198d9yh	Metin olarak karşılaştırılsa "2.10.0", "2.9.9"dan küçük çıkardı – klasik bir hata.
+1hvebxc	Ekipteki bir dizüstü bilgisayarda ransomware çıktı. Adımları sıraya koy.
+vlenp2	Olayı fark et ve bildir
+17hxv93	Dizüstünü hemen ağdan ayır
+xtz8b6	Kötü amaçlı yazılımı kaldır, cihazı yeniden kur
+1sncukc	Verileri yedekten geri yükle
+1w94b8g	Nedeni bul ve ders çıkar
+1cov5hj	Hiçbir şey daha fazla yayılmasın diye sınırlama temizlikten önce gelir.
+ii8dst	3-2-1 yedekleme kuralı ne anlama gelir?
+xuwh17	2 hesap için 3 parola
+1pinky4	3 kopya, 2 farklı ortam, 1 kopya başka yerde ya da çevrimdışı
+1f00l9o	Günde 3 yedek
+1riypl3	Yedekleri 3, 2 ve 1 hafta sonra silmek
+4j85zu	Böylece en az bir kopya yangından, hırsızlıktan ya da ransomware’den kurtulur.
+1vjqxso	Bir güncelleme bilinen ve aktif olarak istismar edilen bir açığı kapatıyor. Ne zaman yüklersin?
+1haj0s3	Asla, güncellemeler sorun çıkarabilir
+1x5xe7a	Ancak bir şey olduktan sonra
+1i6ws57	Olabildiğince çabuk
+dswcmp	Seneye
+18q9tkn	Saldırganlar yayımlanan açıkları çoğu zaman birkaç gün içinde istismar eder.
+15cg6c3	Bir acil durum planı neden bir şey olmadan önce prova edilir?
+o171j4	Saldırganlar planı görsün diye
+1l0lppw	Çünkü yoksa planların süresi dolar
+1kqnnc7	Bir işe yaramaz
+yxicpd	Gerçek acil durumda zaman yoktur; prova yapan sakin ve doğru hareket eder
+1f7ygd7	Hazırlık, kaosa karşı en iyi korumadır.

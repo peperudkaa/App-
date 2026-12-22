@@ -6,7 +6,7 @@ const words=JSON.parse(cp.execSync(`python3 -I -c "import json,runpy;d=runpy.run
 const src=f=>fs.readFileSync(ROOT+f,'utf8');
 function ctx(packs){
  const win={};const c={window:win,JSON,Math,Object,Array,RegExp,String,Set,Promise};
- vm.runInNewContext(src('courses.js')+src('python.js')+src('py2.js')+src('launchpad.js')+src('digital.js')+src('css.js')+src('checks.js')+src('html.js')+src('js2.js')+src('sql2.js')+src('git.js')+src('algo.js')+src('game.js').replace(/^[\s\S]*?const DUEL=/m,'window.GAME={DUEL:').replace(/;\s*\nconst BOTS[\s\S]*$/,'};'),c);
+ vm.runInNewContext(src('courses.js')+src('python.js')+src('py2.js')+src('launchpad.js')+src('digital.js')+src('css.js')+src('checks.js')+src('html.js')+src('js2.js')+src('sql2.js')+src('git.js')+src('algo.js')+src('secfund.js')+src('game.js').replace(/^[\s\S]*?const DUEL=/m,'window.GAME={DUEL:').replace(/;\s*\nconst BOTS[\s\S]*$/,'};'),c);
  win.CT=packs;vm.runInNewContext(src('content/l10n.js'),c);return win;
 }
 const run=items=>JSON.parse(cp.spawnSync('python3',['-I',__dirname+'/batchrun.py'],{input:JSON.stringify(items),encoding:'utf8',maxBuffer:1<<28}).stdout);
@@ -24,7 +24,7 @@ function pack(lang){
  if(fin.length){const used=fin.filter(f=>!F.some(h=>T[h].includes(f)));if(used.length)console.log('  FINAL ohne Treffer:',used)}
  return{W,C,X,T,F};
 }
-const PYC=['py','algo'];
+const PYC=['py','algo','secfund'];
 function check(lang,P,autofix){
  const de=ctx({}),lo=ctx({[lang]:P});lo.ContentL10n.apply(lang);
  const jobs=[],meta=[];const add=(m,code,inputs)=>{meta.push(m);jobs.push({code,inputs:inputs||[]})};

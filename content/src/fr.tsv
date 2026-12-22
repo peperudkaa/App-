@@ -4415,3 +4415,419 @@ a544sl	Pour que la boucle aille plus vite
 tmympo	« Non atteignable » est un résultat normal que l’appelant peut facilement vérifier
 1ipimtf	-1 est la distance jusqu’à Mars
 oagy73	Comme pour la recherche linéaire : -1 signifie « introuvable ».
+1c8n60o	Bases de la cybersécurité
+1tczj0e	Protéger les données, les comptes et les programmes
+5ytkp4	Objectifs de sécurité, menaces, phishing
+17mohpk	Protéger les comptes
+1v8fj13	Mots de passe, hachage, MFA
+1tv3bkg	Réseau et chiffrement
+iqrlha	Chiffrement, HTTPS, pare-feu
+xfbbph	Développer de façon sûre
+o0tuwg	Valider les entrées, injection, incidents
+456y84	Que protégeons-nous ?
+1iruf23	Confidentialité, intégrité, disponibilité
+q2ic7y	Les trois objectifs de sécurité
+eei4bn	La sécurité, c’est protéger trois choses : la confidentialité (seules les personnes autorisées lisent les données), l’intégrité (personne ne les modifie sans qu’on le remarque) et la disponibilité (elles sont là quand on en a besoin). On parle de triade CIA.
+4j8plr	# Confidentialité : mot de passe, chiffrement\n# Intégrité : sommes de contrôle, signatures\n# Disponibilité : sauvegardes, serveurs de secours
+t52ybe	Risque = probabilité × impact
+1y1vrcp	On ne peut pas tout protéger parfaitement. On se demande donc : qu’est-ce qui a de la valeur, qui pourrait attaquer, quelle est la probabilité et quelle serait l’ampleur des dégâts ? Les plus grands risques sont traités en premier.
+1qygdz8	Associe chaque objectif de sécurité.
+1bi2g89	confidentialité
+c5kktc	seules les personnes autorisées peuvent lire
+vb1xh8	intégrité
+1a974in	rien n’est modifié sans qu’on le remarque
+o9h2qe	disponibilité
+1h83d7t	les données sont accessibles quand il le faut
+d67wkn	Ensemble, ils forment la triade CIA.
+195u3me	Un site web est inaccessible pendant des heures à cause d’une surcharge. Quel objectif est violé ?
+t3xhzw	Intégrité
+tv0wfq	Disponibilité
+1t828nd	Confidentialité
+higvsv	Les données sont à l’abri, mais personne n’y accède.
+170vg3q	Quelqu’un modifie en secret le solde dans une base de données. Quel objectif est violé ?
+1465uck	Les données ne sont plus exactes.
+tc8nek	Risque = probabilité × impact.
+13h7389	Que faut-il sécuriser en premier ?
+1g2hopw	Seulement ce qui est amusant
+71q5h4	Ce qui est probable et cause de gros dégâts
+120vkca	Ce qui coûte le moins cher
+1jocttp	Tout à la fois et parfaitement
+u7ya4e	Ainsi, chaque heure de travail apporte le plus de protection.
+1d5afyy	Pourquoi la sécurité à 100 % n’existe-t-elle pas ?
+1tejmfe	Parce que les ordinateurs sont trop lents
+9nykhy	Elle existe bel et bien
+12l0gy	Tout système a des bugs et des humains, et la protection coûte du temps et de l’argent
+1mj2lsg	Parce que les hackers font de la magie
+2zkpuv	Le but est de réduire consciemment les risques à un niveau acceptable.
+yx0i94	Connaître les menaces
+10h53gm	Malwares, attaquants, traces
+n8zqj4	Malware
+1d5h84k	Un malware est un logiciel aux intentions malveillantes. Les virus s’accrochent à des fichiers, les vers se propagent seuls sur les réseaux, les chevaux de Troie se font passer pour des programmes utiles et les rançongiciels chiffrent les données et exigent une rançon.
+1lekni3	# Protection : mises à jour, antivirus,\n# logiciels uniquement de sources sûres,\n# sauvegardes contre les rançongiciels
+17mylr6	Repérer les attaques dans les logs
+11mjxlp	Les défenseurs lisent les journaux (logs). Beaucoup de connexions échouées depuis la même adresse en peu de temps indiquent une attaque par force brute, où quelqu’un essaie des mots de passe l’un après l’autre. Ces adresses peuvent être bloquées.
+1m09ljb	Associe chaque type de malware.
+136zj9e	s’accroche à des fichiers
+1qn5kvm	Ver
+1no6u5q	se propage seul sur le réseau
+srd3h	Cheval de Troie
+1bikw6t	se fait passer pour un programme utile
+1ygrlkf	chiffre les données, exige une rançon
+bmi3yr	Les noms décrivent le comportement du malware.
+os9sqd	Qu’est-ce qui protège le mieux contre une perte totale due à un rançongiciel ?
+1st6gpq	Payer la rançon
+9gmmis	Des sauvegardes régulières qui ne sont pas connectées en permanence
+dswjw4	Un économiseur d’écran plus long
+1da5rgo	Plus de RAM
+1jh9cfw	Le rançongiciel ne peut pas chiffrer une sauvegarde déconnectée.
+8b41sx	count compte combien de fois une valeur apparaît.
+1k2ibla	Écris suspicious(log, limit) qui renvoie une liste triée de toutes les adresses ayant au moins limit connexions échouées. Chaque ligne a la forme "fail ADRESSE" ou "ok ADRESSE".
+13u5hya	Découpe chaque ligne avec split(), compte les tentatives échouées par adresse dans un dict, puis filtre et trie.
+l2xx5a	Les outils simples qui bloquent les attaques par force brute fonctionnent exactement ainsi.
+t946hv	Un log montre 500 connexions échouées depuis une adresse en 2 minutes. De quoi s’agit-il probablement ?
+1g9eudy	Une attaque par force brute
+1akw90x	Un membre de l’équipe distrait
+1nf5fjh	Une coupure de courant
+12kgzwy	Une mise à jour logicielle
+16k0raz	Aucun humain ne tape aussi vite.
+1u9j87e	Pourquoi les logs sont-ils si importants pour la défense ?
+1flfcey	Les attaquants ne lisent pas les logs
+149fkus	Sans traces, on ne remarque pas les attaques et on ne peut pas les reconstituer ensuite
+1hgf953	Les logs rendent le serveur plus rapide
+l8pmyk	Les logs remplacent les mots de passe
+jw8fjf	Détecter est la première étape de toute défense.
+n7s7wl	Ingénierie sociale
+553exz	Reconnaître le phishing
+ev45om	L’humain comme cible
+1ibo7im	Il est souvent plus facile de tromper les gens que de casser la technique. Avec le phishing arrive un message qui a l’air authentique et presse : « Ton compte va être bloqué, connecte-toi ici tout de suite ! » Le lien mène à une fausse page.
+14ucfdi	# Signaux d’alerte :\n# - urgence ou menace\n# - l’expéditeur ou le lien ne correspond pas\n# - demande de mot de passe ou de code
+1q3mwn0	Vérifier les liens
+1240jz1	Ce qui compte, c’est le vrai domaine : la partie juste avant la première barre oblique simple. Avec https://bank.example.com.login-check.net, la page appartient à login-check.net, pas à la banque. En cas de doute, tape l’adresse toi-même.
+1ldi84z	Un e-mail : « Ton colis est bloqué ! Paie 1,99 € de frais de douane via ce lien dans les 30 minutes. » Quel est le signal d’alerte le plus fort ?
+j282h9	Le petit montant
+4guqvx	Le mot colis
+1gyf2t	L’heure de l’e-mail
+1j23a6e	L’urgence plus une demande de paiement via un lien
+1tpjz5h	La pression sert à t’empêcher de réfléchir.
+9o48a7	À quel domaine ce lien appartient-il vraiment ?
+19jwq0e	Ce sont les dernières parties avant la première barre oblique qui comptent.
+n8dm7j	[-1] est la dernière partie.
+19qs4yg	Tu reçois un e-mail suspect de « ta banque ». Remets les étapes dans l’ordre.
+kz2e2q	Ne pas cliquer sur le lien
+1xhshku	Vérifier calmement l’expéditeur et le contenu
+11wxdox	Contacter soi-même la banque via l’adresse ou le numéro connus
+4u7qzh	Signaler l’e-mail comme phishing et le supprimer
+10q3xpp	Établis toujours le contact toi-même, jamais via l’e-mail.
+1ay48gp	Quelqu’un appelle, se dit du support informatique et demande le code reçu par SMS. Que fais-tu ?
+ag860q	Donner le code si la personne est aimable
+2hjt5d	Donner seulement la moitié du code
+9llult	Donner le mot de passe au lieu du code
+1fbfb42	Ne jamais donner le code et raccrocher
+1mxa8ro	Un vrai support ne demande jamais de mot de passe ni de code.
+svkwco	Pourquoi le phishing fonctionne-t-il si souvent ?
+apc9ck	Il joue sur des émotions comme la peur, la curiosité et l’urgence pour que les gens ne réfléchissent pas
+199ql6i	Parce que les ordinateurs ne peuvent pas afficher le phishing
+1tufq3v	Parce que seules les personnes âgées tombent dans le piège
+1rj8biq	Ça ne marche presque jamais
+v3zf6q	Connaître les ruses aide à moins s’y laisser prendre.
+fwca3k	Des mots de passe solides
+k5k39k	La longueur bat la complexité
+1j6i83b	Ce qui rend un mot de passe solide
+1selpvv	Les attaquants essaient des milliards de mots de passe par seconde, en commençant par les connus et ceux qui ont fuité. Un mot de passe solide est long et unique. Une phrase de passe de quatre mots aléatoires est plus facile à retenir et plus difficile à casser que « P@ssw0rd1 ».
+yvyeg8	Compter les combinaisons
+1xc16ba	Avec 26 minuscules et 8 caractères, il y a 26⁸ ≈ 209 milliards de possibilités, testées en quelques minutes à un milliard d’essais par seconde. Chaque caractère en plus multiplie l’effort. Et : chaque compte a besoin de son propre mot de passe.
+1mqihhd	Quel mot de passe est le plus solide ?
+1wf0dun	Long et aléatoire bat court avec des caractères spéciaux.
+usb4wn	Un code PIN à 4 chiffres n’a que 10 000 possibilités.
+1sxgqq1	Écris strong(pw) : True si le mot de passe a au moins 12 caractères, contient au moins un chiffre et ne figure pas dans la liste common. Sinon False.
+10x6el4	Vérifie l’un après l’autre len(pw) >= 12, pw not in common et any(ch.isdigit() for ch in pw).
+1o9aj82	Les vraies vérifications comparent avec des millions de mots de passe qui ont fuité.
+1hnqmoi	Tu utilises partout le même mot de passe solide. Une boutique est piratée. Quel est le problème ?
+1t4d4l0	Seule la boutique est touchée
+1nxhl1l	Les attaquants l’essaient aussitôt sur tes autres comptes
+1vd8ob7	Aucun problème, il est solide
+72e7i9	La boutique devient plus lente
+9dsrgx	On appelle cela le credential stuffing.
+1uarlqc	Combien de fois plus solide est un mot de passe en minuscules de 12 au lieu de 8 caractères ?
+hu7xfd	4 fois
+1hu1hef	aussi solide
+z902l5	26⁴ ≈ 457 000 fois
+9s8ak3	1,5 fois
+1i90ncw	Chaque caractère multiplie par 26.
+1u1tdfk	Pourquoi la longueur compte-t-elle plus que quelques caractères spéciaux ?
+5wgrr7	Les caractères spéciaux sont interdits
+11qe0w8	Les mots de passe longs sont plus faciles à deviner
+173528x	Parce que les claviers n’ont pas de caractères spéciaux
+10qp7vc	Chaque caractère en plus multiplie les possibilités, alors que @ au lieu de a est la première chose que les attaquants essaient
+na1gzt	Les substitutions typiques figurent dans toutes les listes d’attaque.
+1fmm29b	Hachage
+73gx6r	Stocker les mots de passe en sécurité
+wnjhwt	Une empreinte au lieu du mot de passe
+eukxjz	Un bon site ne stocke jamais ton mot de passe en clair, seulement son hash. Une fonction de hachage transforme n’importe quelles données en une empreinte fixe. C’est un sens unique : impossible de retrouver le mot de passe à partir du hash.
+zzthyc	Ajouter du sel
+yvxkcj	Des mots de passe identiques auraient des hashs identiques, et les attaquants ont d’énormes tables de hashs connus. C’est pourquoi on ajoute avant le hachage un sel (salt) aléatoire, différent pour chaque compte. Les vrais systèmes utilisent des méthodes lentes comme bcrypt ou Argon2.
+hkckti	Qu’arrive-t-il au hash si une seule lettre change ?
+chnm16	Il devient plus long
+di65op	Il est complètement différent
+emefuh	Un caractère change
+y6vfv1	Il reste identique
+muigfu	orbit et Orbit donnent des hashs complètement différents.
+x5nrcy	SHA-256 a toujours 256 bits = 64 caractères hexadécimaux, quelle que soit la longueur de l’entrée.
+j6o2tc	Écris check(password, salt, stored) : calcule le hash SHA-256 de salt + password (en texte hexadécimal) et renvoie True s’il est égal à stored.
+uu2u5z	Calcule hashlib.sha256((salt + password).encode()).hexdigest() et compare-le avec stored.
+18f0ir8	C’est ainsi qu’un serveur vérifie ton mot de passe sans jamais l’avoir stocké.
+uso1tq	empreinte fixe de données
+hxck9s	ajout aléatoire par compte
+dme5ha	texte en clair
+inwzvl	mot de passe stocké lisiblement
+1xu7jj	hachage de mots de passe volontairement lent
+9ptdxi	Les mots de passe en clair sont une grave erreur.
+14pn9sl	Pourquoi chaque compte a-t-il besoin de son propre sel ?
+jxe8y3	Le sel n’est que décoratif
+zu25l	Pour que des mots de passe identiques aient des hashs différents
+14jurrv	Pour que le mot de passe soit plus court
+83pefn	Pour pouvoir inverser le hash
+3rqswj	Les tables de hashs précalculées deviennent ainsi inutiles.
+p8qebm	Pourquoi les hashs de mots de passe doivent-ils être volontairement lents ?
+147tmgy	Les hashs rapides sont interdits
+1ht2o5w	Pour que les utilisateurs apprennent la patience
+1mvhpax	Un dixième de seconde ne te gêne pas, mais les attaquants font beaucoup moins d’essais
+7421es	Pour que le serveur économise de l’énergie
+ug37v7	Ici, la lenteur est une fonction de protection.
+1k8crf2	Plus d’un verrou
+rric3r	MFA et gestionnaires de mots de passe
+1sllpny	Authentification multifacteur
+1rgtmrz	Avec la MFA, il te faut deux preuves différentes : quelque chose que tu sais (mot de passe), que tu as (téléphone, clé de sécurité) ou que tu es (empreinte digitale). Un mot de passe volé ne suffit alors plus.
+qq7hod	# Connexion avec MFA :\n# 1. mot de passe  (savoir)\n# 2. code de l’appli  (avoir)
+j2wg0c	Gestionnaires de mots de passe
+wm7gc9	Personne ne peut retenir 80 mots de passe longs et uniques. Un gestionnaire de mots de passe les crée et les stocke chiffrés ; tu ne retiens qu’un mot de passe maître solide. Beaucoup de gestionnaires repèrent aussi les faux sites, car ils ne remplissent que sur le vrai domaine.
+i0pn5s	Associe chaque facteur.
+y5varn	quelque chose que tu sais
+1jwu8js	clé de sécurité
+k8wwra	quelque chose que tu as
+7d7cl7	empreinte digitale
+k34oki	quelque chose que tu es
+18jyynx	Une vraie MFA combine des types différents.
+vpiikt	« Mot de passe + question de sécurité », est-ce une vraie authentification à deux facteurs ?
+1rp3hj2	Seulement le week-end
+1fey1mj	Non, les deux sont quelque chose que tu sais
+uub535	Oui, il y a deux questions
+buxmcp	Oui, si la question est difficile
+wei96t	Les deux facteurs doivent venir de catégories différentes.
+1wvadz4	secrets génère des nombres aléatoires sûrs, par ex. pour des codes.
+1ra8vp9	Écris make_code() qui renvoie un code numérique à 6 chiffres sous forme de texte, avec les zéros au début (par ex. "004217"). Utilise le module secrets, pas random.
+10281t7	secrets.randbelow(1000000) donne 0 à 999999 ; complète avec str(…).zfill(6).
+hc3mzh	Aussi correct : f"{secrets.randbelow(10**6):06d}".
+170stdz	Pourquoi utiliser secrets plutôt que random pour des codes de sécurité ?
+6dy2si	random est prévisible, secrets utilise un hasard cryptographiquement sûr
+w6qijr	random ne sait pas faire de nombres
+eqcfq7	secrets est plus rapide
+1tmnvq9	random est fait pour les jeux, pas pour la sécurité.
+1frig4	Pourquoi un gestionnaire de mots de passe est-il plus sûr qu’un papier avec des mots de passe ?
+1tcal3v	Il ne stocke rien
+tl598e	Il chiffre tout, crée des mots de passe uniques et ne remplit que sur le vrai site
+1saq5ri	Parce que le papier est interdit
+16jlxr7	Il n’a pas besoin de mot de passe maître
+vfiyty	Le mot de passe maître et la MFA protègent le coffre-fort.
+1jjth6k	Chiffrement
+1rnmd2p	Symétrique et asymétrique
+xehtyr	Une clé partagée
+1joeezt	Le chiffrement rend les données illisibles sans la clé. Avec le chiffrement symétrique, les deux côtés utilisent la même clé. Un exemple très ancien est le décalage de César ; il est facile à casser aujourd’hui mais montre l’idée. Les méthodes modernes comme AES sont pratiquement incassables.
+a78g61	Clé publique et clé privée
+1rs0t0b	Avec le chiffrement asymétrique, chacun a deux clés. N'importe qui peut connaître la clé publique ; elle sert à chiffrer les messages qui te sont destinés. Seule ta clé privée peut les rouvrir. Ainsi, deux inconnus peuvent échanger en sécurité.
+8z2ewi	# clé publique : la fente de la boîte aux lettres\n# clé privée : la clé de la boîte aux lettres
+m3j1dk	y → z → a → b : à la fin, % 26 repart au début.
+1fo40mi	Écris caesar(text, shift) pour les minuscules : décale chaque lettre de shift places dans l’alphabet ; les autres caractères restent inchangés.
+1dhcz9y	Pour chaque caractère : s’il est dans abc, prends abc[(abc.index(c) + shift) % 26], sinon le caractère lui-même.
+ra0wka	Avec -shift, on déchiffre.
+1d5gmgz	Pourquoi le décalage de César n’est-il plus sûr aujourd’hui ?
+188cxr5	Il est sûr
+1h8bbob	Il n’y a que 25 clés possibles, testées en quelques secondes
+1q0jhp0	Parce qu’il prend trop de temps
+gp5fkw	Parce que Python ne sait pas le faire
+1whryzl	Les méthodes modernes ont plus de clés qu’il n’y a d’atomes dans l’univers.
+cnx00w	symétrique
+qshl5f	une clé partagée
+9b3vi7	clé publique
+jebpa7	pour chiffrer à ton intention
+l6zl0j	clé privée
+hobugl	toi seul l’as, pour déchiffrer
+7mkmce	chiffrement symétrique moderne
+xd5cfk	En pratique, on combine les deux types.
+1unq1o6	Quelle est la différence entre chiffrer et hacher ?
+1h12vo8	Le hachage a besoin de deux clés
+1eweuj4	Le chiffrement est à sens unique
+8tefct	Les données chiffrées peuvent être récupérées avec la clé, un hash non
+10ca84k	On utilise des hashs pour les mots de passe et le chiffrement pour les messages.
+1irgqmm	Pourquoi garder la clé secrète est-il plus important que garder la méthode secrète ?
+1tzqh9c	Les bonnes méthodes sont examinées publiquement ; la sécurité tient tant que seule la clé est secrète
+cybhmd	On ne peut pas garder une méthode secrète
+wxu94e	Les clés sont plus courtes
+gcomv2	C’est l’inverse
+12ftz73	C’est le principe de Kerckhoffs.
+5j53lw	En sécurité sur le web
+1hch3fs	HTTPS, certificats, Wi-Fi
+dd7pu5	Le S de HTTPS
+1m5i121	HTTPS chiffre la connexion entre le navigateur et le serveur avec TLS. Personne sur le trajet, par exemple sur un Wi-Fi public, ne peut lire ou modifier le contenu. Un certificat prouve que tu parles vraiment au serveur du domaine affiché.
+nasinu	Ce que HTTPS ne peut pas faire
+1uenso9	Les sites de phishing ont aussi HTTPS. Le cadenas dit seulement : la connexion à ce domaine est chiffrée. Si le domaine est digne de confiance, c’est à toi de le vérifier. Sur un Wi-Fi inconnu, HTTPS et un VPN protègent en plus tes données.
+vwnfs3	# cadenas dans le navigateur = chiffré\n# cadenas ≠ digne de confiance
+yqdeq4	Que garantit le symbole du cadenas dans le navigateur ?
+un93zd	Le site n’a pas de virus
+1u1ofy5	Le site appartient à une banque
+14w5xmz	La connexion à ce domaine est chiffrée
+sp5676	Le site est digne de confiance
+1lxj87n	Chiffré ne veut pas dire digne de confiance.
+tbkuv7	http sans s : non chiffré.
+14s33wi	Écris safe_login_url(url) : True seulement si l’URL commence par https:// et que l’hôte figure exactement dans la liste allowed.
+rkg97v	Vérifie d’abord startswith("https://"), puis host = url.split("/")[2] et host in allowed.
+ozi1ww	Une liste exacte est plus sûre que « contient orbitcode ».
+1xtfqp1	Tu es sur le Wi-Fi d’un café sans mot de passe. Qu’est-ce qui est le plus risqué ?
+ykal53	Regarder une photo stockée sur ton téléphone
+1be7evd	Se connecter sur un site sans HTTPS
+eh64oa	Lire les actualités sur un site en HTTPS
+1od31v7	Regarder l’heure
+1yc23v6	Sans chiffrement, d’autres personnes sur le réseau peuvent lire ce qui passe.
+1f7nfir	Que se passe-t-il lors de l’établissement d’une connexion HTTPS ? Remets dans l’ordre.
+p40jdy	Le navigateur se connecte au serveur
+cc72sc	Le serveur présente son certificat
+1qm2a8h	Le navigateur vérifie le certificat
+bmm73e	Les deux conviennent d’une clé partagée
+ig6m2w	Les données circulent chiffrées
+15i8cjk	Asymétrique pour faire connaissance, symétrique pour les données.
+1bvrr8u	Pourquoi safe_login_url vérifie-t-il le domaine exact et pas seulement « contient orbitcode » ?
+179cbtm	Parce que Python ne sait pas chercher
+1a0patm	Pour que la fonction soit plus courte
+11rc4hl	Ça ne changerait rien
+b60bov	Les attaquants peuvent mettre n’importe quel nom dans leur propre domaine
+p0b42r	orbitcode.example.evil.net contient « orbitcode » mais appartient à evil.net.
+nb1z6u	Sécuriser les réseaux
+vj9yhq	Ports, pare-feu, moindre privilège
+1a5u7t3	Ports et pare-feu
+4ye1oh	Un serveur propose des services sur des ports, comme 443 pour HTTPS ou 22 pour SSH. Un pare-feu décide selon des règles quelles connexions sont autorisées. Bonne pratique : tout est interdit, seul ce qui est explicitement nécessaire est autorisé.
+uxsj3h	Le moins de droits possible
+i7w8fi	Le principe du moindre privilège signifie : chaque personne et chaque programme ne reçoit que les droits dont il a vraiment besoin. Si un compte est piraté, les dégâts restent limités.
+1rrkvdq	# appli web : peut lire et écrire des données\n# appli web : ne peut PAS supprimer de tables
+r0k87s	Associe chaque port à son service.
+11ci201	HTTP (non chiffré)
+1jz07pi	SSH (accès à distance)
+30sinm	base de données MySQL
+u2tv9l	Les ports de bases de données ne devraient jamais être ouverts sur internet.
+1pzjkdo	Ce qui n’a pas de règle est refusé : par défaut, c’est « deny ».
+ri6h7r	Écris firewall(rules, port) : renvoie l’action pour le port depuis le dict rules ; si le port manque, renvoie "deny".
+purug2	rules.get(port, "deny") renvoie la valeur par défaut si le port manque.
+1jwz7i6	« Interdire par défaut » est la règle de pare-feu la plus importante.
+10y9ayl	Quelle stratégie de pare-feu est la plus sûre ?
+1gwo2hw	Tout interdire, n’autoriser que le nécessaire
+16vunc5	Tout autoriser, interdire ce qu’on sait mauvais
+46hggo	Pas de pare-feu du tout
+aqbv14	Des règles différentes chaque jour
+yewu97	Ainsi, les attaques nouvelles et inconnues sont bloquées automatiquement.
+199f5vb	Une appli web a seulement besoin de lire des données. Quels droits de base de données reçoit-elle ?
+1qz20t9	Des droits pour supprimer des tables
+ptyl2i	Uniquement des droits de lecture
+1ojepvk	Tous les droits, au cas où
+dohcgf	Des droits d’administration
+1crqp4s	Le moindre privilège limite les dégâts d’une intrusion.
+1aaxgbp	Pourquoi le principe du moindre privilège limite-t-il les dégâts ?
+gsrszn	Parce que les droits coûtent de l’argent
+1dnmfdp	Il ne limite rien
+ftq3ga	Un compte piraté ne peut faire que ce qu’il a le droit de faire, et c’est peu
+1lthjmo	Parce que les attaquants abandonnent alors
+hbyfx9	On planifie comme si quelque chose allait mal tourner un jour.
+1b2uwg3	Ne jamais faire confiance aux entrées
+1husovs	Tout ce qui vient de l’extérieur est suspect
+11razi0	Formulaires, URL, fichiers et données d’autres systèmes peuvent être volontairement cassés ou malveillants. C’est pourquoi un code sûr vérifie chaque entrée : a-t-elle le bon type, la bonne longueur, un format autorisé ? Le plus sûr est une liste d’autorisations.
+n8g37t	Intercepter proprement les erreurs
+5tzsld	Au lieu de planter sur une mauvaise entrée, un bon code intercepte l’erreur et répond poliment. Les messages d’erreur pour les utilisateurs ne révèlent rien d’interne comme des chemins de fichiers ou des noms de bases de données ; cela va seulement dans le log.
+1t59hks	L’espace n’est ni une lettre, ni un chiffre, ni un tiret bas.
+q4ct7m	Écris parse_age(text) : renvoie l’âge en int si text est un nombre entier de 0 à 130, sinon None. Un texte invalide ne doit pas provoquer de plantage.
+1886ih4	int(text) dans try/except ValueError, puis vérifier la plage de 0 à 130.
+1e70u5j	Vérifier le type et vérifier la plage sont deux étapes distinctes.
+1ryxutl	Quelle vérification est la plus sûre pour un nom d’utilisateur ?
+125s2ht	Ne rien vérifier
+10umlmw	Vérifier seulement la longueur
+1aw6r4k	N’accepter que les caractères permis (liste d’autorisations)
+1rszga5	Interdire seulement les caractères dangereux connus (liste d’interdictions)
+13ywtdt	Une liste d’interdictions oublie toujours quelque chose.
+1dieljr	Quel message d’erreur est le meilleur pour les utilisateurs ?
+1qhud41	« ValueError in /srv/app/db/users.py ligne 88 »
+ulqnpa	« Erreur. »
+nxke4h	Aucun, la page reste blanche
+1rp5hzg	« L’âge doit être un nombre de 0 à 130. »
+zgn8sw	Utile pour les gens, inutile pour les attaquants.
+15ojmzq	Complète pour que des nombres invalides ne provoquent pas de plantage.
+15qlbzg	En Python, on écrit except, pas catch.
+hkyp55	Pourquoi valider les entrées sur le serveur alors que le formulaire les vérifie déjà dans le navigateur ?
+17lqxm4	Le serveur s’ennuie sans travail
+p46a0q	Les attaquants peuvent contourner le navigateur et envoyer les données directement au serveur
+4f883	Les vérifications dans le navigateur sont interdites
+solee1	Deux précautions valent mieux qu’une, sans vraie raison
+1plb99r	La vérification dans le navigateur est un confort, celle du serveur est la sécurité.
+6vj71q	Empêcher l’injection
+1nmrhpp	Injection SQL et XSS
+1g1bh3q	Quand les données deviennent du code
+vuzenf	Lors d’une injection, une entrée est exécutée comme une commande. Si un programme assemble du SQL à partir de textes, quelqu’un peut saisir du code SQL au lieu d’un nom. La solution, ce sont les paramètres (requêtes paramétrées) : la base de données traite alors toujours l’entrée comme une simple valeur.
+i0wwtn	# DANGEREUX :\nsql = "SELECT * FROM users WHERE name = '" + name + "'"\n# SÛR (paramètre) :\ncur.execute("SELECT * FROM users WHERE name = ?", (name,))
+5wxwih	Cross-site scripting (XSS)
+t5m3vf	Avec le XSS, quelqu’un glisse du HTML ou du JavaScript dans une page, par exemple via un commentaire. Si la page affiche le commentaire sans le vérifier, le script s’exécute chez tous les visiteurs. Protection : échapper la sortie, c’est-à-dire transformer < et > en caractères inoffensifs.
+2biyvz	Quelle requête est protégée contre l’injection SQL ?
+1rc1jem	Seul le paramètre ? sépare proprement le code et les données.
+1w7jgwv	L’entrée apporte ses propres guillemets et modifie la requête.
+1atxmyl	Écris render_comment(text) qui renvoie un commentaire en HTML de façon sûre : "<p>" + texte échappé + "</p>". Utilise html.escape.
+eqzxsi	return "<p>" + html.escape(text) + "</p>"
+hkss4l	Le navigateur affiche le texte mais ne l’exécute pas.
+ipz1zs	Associe attaque et protection.
+1pa84my	Injection SQL
+1jc4nbe	paramètres dans les requêtes
+1qjy6kz	échapper la sortie
+dhbplg	limiter les tentatives, MFA
+1on5znf	vérifier le domaine, ne jamais donner de code
+wfxom9	Pour chaque type d’attaque, il existe des parades éprouvées.
+1yco0d2	Que fait html.escape avec le caractère < ?
+14m66t	Il est supprimé
+17h6a67	Il reste inchangé
+1ikitu8	Il devient un script
+mm69ow	Il devient &lt;, que le navigateur se contente d’afficher
+8p6hjv	On voit toujours un <, mais aucune balise n’est créée.
+w0rxmx	Qu’ont en commun l’injection SQL et le XSS ?
+memxys	Une entrée est traitée comme du code au lieu de données
+i71f1v	Les deux nécessitent un accès physique
+19v7fqf	Les deux ne concernent que les mots de passe
+lrqwmc	La règle est toujours : séparer strictement les données et le code.
+z0946l	Être prêt
+1l3k6t5	Mises à jour, sauvegardes, réponse aux incidents
+1m2eyan	Mises à jour et sauvegardes
+1n799o4	La plupart des intrusions exploitent des failles connues corrigées depuis longtemps. Donc : installer les mises à jour rapidement. Pour les sauvegardes, la règle 3-2-1 s’applique : 3 copies, sur 2 supports différents, dont 1 ailleurs ou hors ligne.
+1erwg6g	Quand ça arrive quand même
+13xoann	Un incident de sécurité demande un plan : détecter, contenir (par ex. débrancher du réseau les appareils touchés), éliminer, restaurer et en tirer des leçons. Le calme et une liste de contrôle aident plus que la précipitation. Les identifiants volés sont changés immédiatement.
+1ubnca5	# plan d’incident :\n# 1 détecter  2 contenir  3 éliminer\n# 4 restaurer  5 apprendre
+1t0c87d	Les tuples sont comparés position par position : 10 est plus grand que 9.
+s158nf	Écris needs_update(installed, fixed_in) : les deux sont des versions en texte comme "2.4.1". Renvoie True si installed est plus ancienne que fixed_in.
+xs664d	Découpe avec split("."), convertis chaque partie en int, compare comme des tuples.
+198d9yh	Comparé comme du texte, "2.10.0" serait plus petit que "2.9.9" – un bug classique.
+1hvebxc	Un portable de l’équipe affiche un rançongiciel. Remets les étapes dans l’ordre.
+vlenp2	Détecter et signaler l’incident
+17hxv93	Débrancher immédiatement le portable du réseau
+xtz8b6	Supprimer le malware, réinstaller l’appareil
+1sncukc	Restaurer les données depuis la sauvegarde
+1w94b8g	Trouver la cause et en tirer des leçons
+1cov5hj	Contenir passe avant nettoyer, pour que rien ne se propage davantage.
+ii8dst	Que signifie la règle de sauvegarde 3-2-1 ?
+xuwh17	3 mots de passe pour 2 comptes
+1pinky4	3 copies, 2 supports différents, 1 copie ailleurs ou hors ligne
+1f00l9o	3 sauvegardes par jour
+1riypl3	Supprimer les sauvegardes après 3, 2 et 1 semaines
+4j85zu	Ainsi, au moins une copie survit à un incendie, un vol ou un rançongiciel.
+1vjqxso	Une mise à jour corrige une faille connue et activement exploitée. Quand l’installes-tu ?
+1haj0s3	Jamais, les mises à jour peuvent poser problème
+1x5xe7a	Seulement quand quelque chose est arrivé
+1i6ws57	Le plus vite possible
+dswcmp	L’année prochaine
+18q9tkn	Les attaquants exploitent souvent les failles publiées en quelques jours.
+15cg6c3	Pourquoi s’entraîner à un plan d’urgence avant que quelque chose n’arrive ?
+o171j4	Pour que les attaquants voient le plan
+1l0lppw	Parce que sinon les plans expirent
+1kqnnc7	Ça ne sert à rien
+yxicpd	En cas d’urgence, le temps manque ; ceux qui se sont entraînés agissent calmement et correctement
+1f7ygd7	La préparation est la meilleure protection contre le chaos.
