@@ -773,6 +773,7 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 <script src="checks.js?v=2612220800"></script>
 <script src="html.js?v=2612220800"></script>
 <script src="js2.js?v=2612221400"></script>
+<script src="sql2.js?v=2612221600"></script>
 <script src="universe.js?v=2612220800"></script>
 <script src="planets.js?v=2612220800"></script>
 <script src="avatar.js?v=2612220800"></script>
@@ -873,7 +874,7 @@ try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 if(!T[S.lang])S.lang='de';
 /* IT-Grundlagen wurden von 3 auf 16 Lektionen erweitert: alten Fortschritt an die neuen Positionen umziehen */
 const mvCourse=(cid,MV,flag)=>{if(S[flag]||!MV)return;const mv=i=>MV[i]??i;if(S.done&&S.done[cid])S.done[cid]=S.done[cid].map(mv);if(S.ver&&S.ver[cid])S.ver[cid]=S.ver[cid].map(mv);if(S.kcWait)for(const k of Object.keys(S.kcWait)){const p=k.split(':');if(p[0]===cid&&p.length===2){const v=S.kcWait[k];delete S.kcWait[k];S.kcWait[cid+':'+mv(+p[1])]=v}}for(const o of [S.mem,S.miss])if(o){const mvd={};for(const k of Object.keys(o)){const p=k.split(':');if(p[0]===cid&&p.length===3){mvd[cid+':'+mv(+p[1])+':'+p[2]]=o[k];delete o[k]}}Object.assign(o,mvd)}S[flag]=1};
-mvCourse('html',window.HTML_MOVE,'html2');mvCourse('js',window.JS_MOVE,'js2');
+mvCourse('html',window.HTML_MOVE,'html2');mvCourse('js',window.JS_MOVE,'js2');mvCourse('sql',window.SQL_MOVE,'sql2');
 if(!S.hw2&&window.HW_MOVE){const mv=i=>window.HW_MOVE[i]??i;if(S.done&&S.done.hw)S.done.hw=S.done.hw.map(mv);for(const o of [S.mem,S.miss])if(o)for(const k of Object.keys(o)){const p=k.split(':');if(p[0]==='hw'&&p.length===3){const v=o[k];delete o[k];o['hw:'+mv(+p[1])+':'+p[2]]=v}}S.hw2=1}
 ContentL10n.apply(S.lang);
 if(!Array.isArray(S.courses)||!S.courses.length)S.courses=[...new Set([S.course,...Object.keys(S.done).filter(k=>(S.done[k]||[]).length)])];

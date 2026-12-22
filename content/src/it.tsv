@@ -3006,3 +3006,258 @@ hki9qd	Dati
 179ujsb	Array, oggetti, JSON
 62xf7r	Web e async
 1gq5t4c	DOM, eventi, promise
+2se1pg	Interrogare, analizzare, modificare e salvare bene i dati
+s4lei5	Solo Linus ha meno di 30 anni.
+ut57nd	Filtrare con precisione
+1nss6zi	AND, OR, IN, LIKE, NULL
+1z0uh37	Con AND devono valere entrambe le condizioni, con OR ne basta una. IN confronta con una lista, BETWEEN con un intervallo (entrambi i limiti sono inclusi).
+6f6c6s	Modelli e valori vuoti
+1scw839	LIKE cerca modelli: % sta per un numero qualsiasi di caratteri, _ per esattamente uno. NULL significa “sconosciuto”. Lo controlli con IS NULL o IS NOT NULL, mai con =.
+1rxrt8p	Grace e Alan hanno più di 30 anni, ma non sono su Marte.
+5felpi	Quante righe restituisce la query?
+b73erm	Alan non ha un pianeta (NULL), quindi resta fuori.
+2qx446	Ada (36) e Alan (41); il limite 41 è incluso.
+1387bxh	A% significa: inizia con A, il resto non importa.
+arzh68	Trova l’equipaggio senza pianeta.
+b8imm2	Per NULL c’è IS NULL.
+1sj8b0h	Perché WHERE planet = NULL non trova nessuna riga?
+1djxtzb	Le tabelle non contengono mai valori NULL
+wwpg32	= funziona solo con i numeri
+11iqf0n	La query è troppo lenta
+rcauco	NULL significa sconosciuto; un confronto con = non è mai vero
+r8nk79	Per questo esiste IS NULL.
+195k8iq	Ordinare e limitare
+msvg03	ORDER BY, LIMIT, DISTINCT, AS
+186ouh4	Stabilire l’ordine
+1bntslj	ORDER BY ordina in modo crescente (ASC), con DESC decrescente. Puoi ordinare per più colonne. LIMIT limita il numero di righe, per esempio ai primi tre.
+13vvvq6	Niente doppioni, nomi nuovi
+dykbgu	DISTINCT rimuove le righe duplicate dal risultato. Con AS dai a una colonna un altro nome nel risultato; la tabella in sé non cambia.
+11nrl7	In ordine decrescente, la più anziana viene per prima.
+xjblwz	DISTINCT mostra Marte una volta sola.
+yhtoka	Mostra prima i più anziani.
+8afb8v	DESC = descending = decrescente.
+oq9ka3	Mostra i due membri più giovani dell’equipaggio.
+1jtx2xr	Prima ordinare, poi limitare.
+bfek4k	In ordine alfabetico Ada viene prima di Alan; AS cambia solo il nome della colonna.
+cni8i7	Perché LIMIT ha quasi sempre bisogno di un ORDER BY?
+wguwe9	ORDER BY rende la query più veloce
+14akebm	È solo una questione di stile
+lm3z6n	Senza ORDER BY l’ordine non è definito, quindi LIMIT prende righe a caso
+1w7vkj3	Altrimenti LIMIT non funziona
+j3fd99	“I primi tre” richiede sempre un ordinamento.
+12nepk5	Contare e calcolare
+4hipwr	COUNT, SUM, AVG, MIN, MAX
+1j59wx5	Funzioni di aggregazione
+1g6nzbd	Le funzioni di aggregazione riassumono molte righe in un valore: COUNT conta, SUM somma, AVG fa la media, MIN e MAX trovano il valore più piccolo e quello più grande.
+zs477u	COUNT e NULL
+zet9sk	COUNT(*) conta tutte le righe. COUNT(colonna) conta solo le righe in cui la colonna non è NULL. Anche SUM e AVG saltano i valori NULL.
+1c0dsd5	Grace è la più anziana, con 45 anni.
+1go5l65	80 + 50 + 100 = 230.
+1qqonb	(36 + 28) / 2 = 32.
+15p3a00	Il pianeta di Alan è NULL e non viene contato.
+qotczh	Abbina ogni funzione.
+591d8y	numero di righe
+1c3cot	totale
+6hfodk	media
+n3b7dh	valore più piccolo
+1pn8zps	Tutte e cinque riassumono molte righe in un solo valore.
+1b2j06v	Perché qui COUNT(*) dà 4, ma COUNT(planet) dà 3?
+1wdjnyk	COUNT(planet) conta solo Marte
+1tji2jw	COUNT(colonna) conta solo i valori che non sono NULL
+3ethcv	COUNT(*) conta due volte
+2of6fu	Una riga è rotta
+1ykbbxw	Così puoi contare esattamente dove è presente un valore.
+3nd7t7	Ada e Grace volano sulla nave 1, la Nova.
+1s2j25c	LEFT JOIN
+1wr59ez	Tenere righe senza corrispondenza
+10v81u6	Chi manca?
+jkngdq	Un INNER JOIN mostra solo le righe che hanno un partner in entrambe le tabelle. Un LEFT JOIN tiene tutte le righe della tabella di sinistra; dove non c’è partner, i valori sono NULL.
+x97153	Trovare i buchi
+1fjuxvt	Con LEFT JOIN più WHERE … IS NULL trovi le righe senza partner, come navi senza equipaggio. I nomi brevi c e s sono alias, così non devi scrivere ogni volta il nome completo della tabella.
+h80ffp	Alan non ha una nave e resta fuori dall’INNER JOIN.
+1c18d0c	LEFT JOIN tiene Alan, con NULL come nave.
+n1b9f4	La nave 3 non compare in nessun ship_id.
+1f0u89i	Tieni anche l’equipaggio senza nave.
+7uawkc	LEFT JOIN tiene ogni riga della tabella di sinistra.
+1rqi5nn	Cosa significa c in “FROM crew c”?
+4pggd	La terza colonna
+rlqjei	Una nuova tabella
+1pbcua9	Un commento
+1h4a6lx	Un alias: un nome breve per la tabella crew
+lxzvw3	Gli alias rendono i JOIN più corti e non ambigui.
+1rv2m78	Perché serve un LEFT JOIN per trovare l’equipaggio senza nave?
+3lxrid	Un INNER JOIN scarta le righe senza partner, un LEFT JOIN le tiene con NULL
+1tqmkhd	LEFT JOIN è più veloce
+xsy4d3	INNER JOIN funziona solo con i numeri
+1617bbb	Altrimenti l’equipaggio senza nave viene cancellato
+1ajz6wr	Ciò che è stato scartato non si può più filtrare.
+ch2vtr	Creare tabelle
+1w4utam	CREATE TABLE, tipi di dati, chiavi primarie
+13zsisy	Costruire una tabella
+rx9k3u	CREATE TABLE crea una tabella. Ogni colonna riceve un nome e un tipo di dato: INTEGER per i numeri interi, REAL per i decimali, TEXT per il testo. La PRIMARY KEY rende ogni riga trovabile in modo univoco.
+c5imzo	Regole per le colonne
+5p82pl	NOT NULL vieta i valori vuoti, DEFAULT imposta un valore iniziale quando non viene indicato nulla. DROP TABLE elimina una tabella con tutti i suoi dati, quindi usalo con cautela.
+1l3sg34	DROP TABLE planets;  -- tutto cancellato
+1t9j9kp	Quale tipo di dato va bene per il nome di un pianeta?
+1q7yn36	I nomi sono testo.
+ko4nmh	Rendi id l’identificatore univoco.
+1goqyzu	PRIMARY KEY = chiave primaria.
+1ir0sst	numero intero
+adanat	numero decimale
+1gourem	testo
+1wgjoqr	identificatore univoco di ogni riga
+14n3pmm	Il tipo giusto evita dati sbagliati.
+t29np8	Cosa fa NOT NULL su name?
+1a9fhah	La colonna è invisibile
+193quhx	Ogni riga deve avere un nome
+n98sjq	Il nome non può essere “Null”
+1ar0ath	I nomi vengono cifrati
+1xpicsp	Un INSERT senza nome viene rifiutato.
+1a7jqbr	Crea la tabella moons con id e name.
+nrgckc	Le colonne vanno tra parentesi, separate da virgole.
+ak6bve	Perché ogni tabella ha bisogno di una chiave primaria?
+b7wpzk	Altrimenti non si possono creare colonne
+2b8a0w	Rende la tabella più piccola
+12la2r3	Ordina la tabella alfabeticamente
+1nxll5z	Per trovare ogni riga in modo univoco, anche se due nomi sono uguali
+8ae5sq	Due membri di nome Ada restano distinguibili grazie al loro id.
+15stxzm	Modificare i dati
+1lpoy92	INSERT, UPDATE, DELETE
+nkb0pj	Aggiungere, modificare, eliminare
+6vfznh	INSERT INTO aggiunge righe, UPDATE … SET modifica valori, DELETE FROM elimina righe. Con UPDATE e DELETE, WHERE decide quali righe sono coinvolte.
+1xzpmws	Attenzione senza WHERE
+i05ih8	UPDATE o DELETE senza WHERE colpisce ogni riga della tabella. Un buon trucco: scrivi prima un SELECT con lo stesso WHERE e guarda quali righe verrebbero coinvolte.
+nrxson	SELECT * FROM crew WHERE age < 30;  -- prima guarda\nDELETE FROM crew WHERE age < 30;
+1ruhvzl	Tre navi più Vega.
+uoo0rp	50 + 20 = 70.
+a2404w	Viene eliminato solo Linus (28).
+390or9	Aggiungi una nuova nave.
+1ybop57	INSERT INTO tabella (colonne) VALUES (valori).
+a740dy	Tutte le navi hanno poi 0 carburante
+yodn50	Solo la prima nave
+k9g3x5	Un errore, manca WHERE
+1pozqn9	Senza WHERE, UPDATE vale per ogni riga.
+1celj7h	Perché si prova un DELETE prima con un SELECT?
+ee4bp7	SELECT rende l’eliminazione più veloce
+16uhbp6	Lo impone la legge
+k4u2ml	Vedi quali righe sono coinvolte prima che spariscano
+eqz5yd	DELETE funziona solo dopo un SELECT
+dvincy	I dati eliminati non tornano senza un backup.
+1qs5hvw	Chiavi e relazioni
+wym6ef	Chiavi esterne, 1:n, n:m
+n4chnt	Chiavi esterne
+917icz	Una chiave esterna è una colonna che punta alla chiave primaria di un’altra tabella. crew.ship_id punta a ships.id. Con REFERENCES il database rifiuta collegamenti a navi che non esistono.
+sxi0cq	1:n e n:m
+txse40	1:n: una nave ha molti membri, ogni membro ha una nave. La chiave esterna sta dal lato “molti”. n:m: molti membri volano in molte missioni. Per questo serve una tabella di collegamento con due chiavi esterne.
+9bhjfb	Cos’è crew.ship_id?
+vp5vgi	Una chiave esterna che punta a ships.id
+1ss9nyj	La chiave primaria di crew
+1yvhrae	Una copia della tabella ships
+176u3z9	Collega ogni membro alla sua nave.
+1gcj2wj	Fai puntare ship_id a ships.
+1gn6gmo	REFERENCES tabella(colonna).
+gb26nu	identifica ogni riga
+bpc5g0	punta a un’altra tabella
+ij18sz	nessun valore doppio
+1lsozmn	il valore è obbligatorio
+kstqpb	Regole così si chiamano vincoli (constraints).
+gftr7h	Una nave ha molti membri, ogni membro esattamente una nave. Dove va la chiave esterna?
+ed9x8v	In ships (crew_id)
+nlvoki	In entrambe le tabelle
+9sqja5	In nessuna
+1knuyvq	In crew (ship_id)
+1mf7ii1	Il lato “molti” punta al lato “uno”.
+12wwjl6	Molti membri volano in molte missioni. Cosa ti serve?
+1q76vwo	Una tabella di collegamento con crew_id e mission_id
+7mlenr	Una colonna con tutte le missioni come testo
+133q3cx	Due chiavi primarie in crew
+1p71lva	Niente, è impossibile
+xtfqug	Ogni riga della tabella di collegamento è un collegamento.
+yyt8gr	Perché conviene una chiave esterna con REFERENCES?
+1p6jf1n	Sostituisce la chiave primaria
+3hlvt7	Il database impedisce collegamenti a righe che non esistono
+1tdzb96	Le query non hanno più bisogno di WHERE
+poqiw0	La tabella viene ordinata automaticamente
+1iq5rtx	Così i dati restano coerenti tra loro.
+z9vmqb	Sottoquery
+1bcwfk5	Query dentro le query
+1lqetnv	Prima dentro, poi fuori
+cnv6f7	Una sottoquery sta tra parentesi dentro un’altra query. Il database calcola prima la query interna e usa il risultato in quella esterna, per esempio come valore di confronto.
+1w3oesl	IN con una sottoquery
+csqtjp	Se la sottoquery restituisce più valori, combinala con IN: “tutte le navi il cui id compare in questa lista”. NOT IN fa il contrario.
+vriw5o	La media è 37,5; Grace e Alan sono sopra.
+1i9g6ya	Grace è su Venere e vola sulla nave 1.
+1b04e8h	Solo la Orion (3) non ha equipaggio.
+qwcdd1	Completa la sottoquery.
+lk3lq3	Anche la query interna inizia con SELECT.
+14yrd6c	Cosa restituisce qui la query interna?
+1pspp5b	Un’intera tabella
+170hcy9	Un solo numero: l’età più alta
+n4pd25	Con = la sottoquery deve restituire esattamente un valore.
+1fp99yi	Perché la query interna viene calcolata per prima?
+9go6zj	La query esterna ha bisogno del suo risultato per confrontare
+t12l7g	È sempre più corta
+17xaj03	Le parentesi vengono valutate a caso
+3801yj	Altrimenti c’è un errore di sintassi
+5zceks	Come in matematica: prima le parentesi.
+1tg5p22	Progettare bene le tabelle
+bqb8pi	Normalizzazione senza paroloni
+u9xaur	Un valore per cella
+yz06oo	Ogni cella contiene esattamente un valore. “Ada, Linus, Grace” in una cella non si può né filtrare né contare bene. Invece ogni membro ha la sua riga.
+1kwidhb	-- sbagliato: ship 'Nova', crew 'Ada, Grace'\n-- giusto:    crew(name, ship_id)
+z224c7	Non salvare nulla due volte
+1gb37rs	Se il nome del pianeta è in 500 righe, rinominarlo significa cambiare 500 righe, e le copie dimenticate si contraddicono. Meglio: una tabella planets e nelle altre tabelle solo il planet_id.
+177ry99	CREATE TABLE planets (id INTEGER PRIMARY KEY, name TEXT);\n-- crew salva solo planet_id
+gof2j1	La colonna crew contiene “Ada, Linus, Grace”. Qual è il problema?
+y7lm01	Le virgole sono vietate in SQL
+1a09fc1	Non c’è nessun problema
+12jb9tu	Più valori in una cella non si possono filtrare né contare bene
+12z00tq	I nomi sono troppo lunghi
+rwfv8m	Un valore per cella, una riga per membro.
+2br5ff	Il nome del pianeta è salvato in 500 righe della tabella crew. Qual è la soluzione migliore?
+1xzglho	Accorciare il nome
+1emurtc	Una seconda colonna con lo stesso nome
+1gqdch2	Eliminare la tabella crew
+26fdrq	Una tabella planets e in crew solo planet_id
+1x01jq1	Così cambi il nome in un solo punto.
+u39izs	Abbina i termini.
+1no2um7	Tabella
+46iv1x	un tipo di cosa, ad es. navi
+1a833mj	Riga
+1dkwdgx	una singola cosa
+9n5iyv	Colonna
+101dow0	una proprietà
+7fp6jf	Relazione
+19iclkb	collegamento tramite chiavi
+1eq4r05	Cose, proprietà, collegamenti: questo è un modello di dati.
+3j3mkq	Stai progettando un nuovo database. Metti i passi nell’ordine giusto.
+1q4sxeq	Trovare le cose da salvare (navi, equipaggio)
+1tsap92	Definire le loro proprietà come colonne
+8bl0nm	Scegliere una chiave primaria per ogni tabella
+1y3wslm	Collegare le relazioni con chiavi esterne
+fxk0h0	Prima pensare, poi CREATE TABLE.
+1bsfjo1	Qual è il modo migliore per salvare l’età di un membro?
+dd9pns	Come testo, tipo “circa 30”
+ns31bn	Come data di nascita; l’età si calcola da lì
+q0bpvg	Come numero da cambiare ogni anno
+4ywfun	La data di nascita resta giusta per sempre, l’età solo per un anno.
+153y1nn	Perché non salvare la stessa informazione più volte?
+43g4zv	Il database non lo permette
+f4p6b4	Rende impossibili le query
+4uqrw2	I dati doppi vengono eliminati automaticamente
+1l6x6w5	Le copie divergono e i dati si contraddicono
+1fj1sye	Un’unica fonte di verità per ogni informazione.
+1prstm3	Perché non mettere semplicemente un indice su ogni colonna?
+18n1lop	Ogni indice occupa spazio e rallenta INSERT e UPDATE
+1ej7rwk	Più di un indice è vietato
+hjvwz6	Gli indici cancellano dati
+16rxhtz	Gli indici rallentano le query
+1w4mmpq	Gli indici convengono per le colonne cercate spesso.
+dxmcpv	Query
+cp45aj	SELECT, filtrare, ordinare
+1tiu37d	Analizzare
+e9czgz	Contare, raggruppare, collegare
+ayr3gj	Tabelle e modifica dei dati
+1xvwc05	CREATE, INSERT, UPDATE, chiavi
+4aem4z	Strumenti da pro
+1541zv	Sottoquery, progettazione, sicurezza

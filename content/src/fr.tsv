@@ -3006,3 +3006,258 @@ hki9qd	Données
 179ujsb	Tableaux, objets, JSON
 62xf7r	Web et async
 1gq5t4c	DOM, événements, promesses
+2se1pg	Interroger, analyser, modifier et bien stocker les données
+s4lei5	Seul Linus a moins de 30 ans.
+ut57nd	Filtrer avec précision
+1nss6zi	AND, OR, IN, LIKE, NULL
+1z0uh37	Avec AND, les deux conditions doivent être vraies, avec OR une seule suffit. IN compare à une liste, BETWEEN à une plage (les deux bornes sont incluses).
+6f6c6s	Motifs et valeurs vides
+1scw839	LIKE cherche des motifs : % représente n’importe quel nombre de caractères, _ exactement un. NULL signifie « inconnu ». Tu le testes avec IS NULL ou IS NOT NULL, jamais avec =.
+1rxrt8p	Grace et Alan ont plus de 30 ans, mais ne sont pas sur Mars.
+5felpi	Combien de lignes la requête renvoie-t-elle ?
+b73erm	Alan n’a pas de planète (NULL), il est donc exclu.
+2qx446	Ada (36) et Alan (41) ; la borne 41 est incluse.
+1387bxh	A% veut dire : commence par A, peu importe la suite.
+arzh68	Trouve l’équipage sans planète.
+b8imm2	Pour NULL, il y a IS NULL.
+1sj8b0h	Pourquoi WHERE planet = NULL ne trouve-t-il aucune ligne ?
+1djxtzb	Les tables ne contiennent jamais de valeurs NULL
+wwpg32	= ne fonctionne qu’avec des nombres
+11iqf0n	La requête est trop lente
+rcauco	NULL signifie inconnu ; une comparaison avec = n’est jamais vraie
+r8nk79	C’est pour cela qu’IS NULL existe.
+195k8iq	Trier et limiter
+msvg03	ORDER BY, LIMIT, DISTINCT, AS
+186ouh4	Fixer l’ordre
+1bntslj	ORDER BY trie par ordre croissant (ASC), avec DESC par ordre décroissant. Tu peux trier sur plusieurs colonnes. LIMIT limite le nombre de lignes, par exemple aux trois meilleures.
+13vvvq6	Sans doublons, nouveaux noms
+dykbgu	DISTINCT supprime les lignes en double du résultat. Avec AS, tu donnes un autre nom à une colonne dans le résultat ; la table elle-même ne change pas.
+11nrl7	En ordre décroissant, la plus âgée vient en premier.
+xjblwz	DISTINCT n’affiche Mars qu’une fois.
+yhtoka	Affiche d’abord les plus âgés.
+8afb8v	DESC = descending = décroissant.
+oq9ka3	Affiche les deux plus jeunes membres de l’équipage.
+1jtx2xr	D’abord trier, puis limiter.
+bfek4k	Par ordre alphabétique, Ada vient avant Alan ; AS ne change que le nom de la colonne.
+cni8i7	Pourquoi LIMIT a-t-il presque toujours besoin d’un ORDER BY ?
+wguwe9	ORDER BY rend la requête plus rapide
+14akebm	C’est juste une question de style
+lm3z6n	Sans ORDER BY, l’ordre n’est pas défini, donc LIMIT prend des lignes quelconques
+1w7vkj3	Sinon LIMIT ne fonctionne pas
+j3fd99	« Les trois meilleurs » demande toujours un ordre de tri.
+12nepk5	Compter et calculer
+4hipwr	COUNT, SUM, AVG, MIN, MAX
+1j59wx5	Fonctions d’agrégation
+1g6nzbd	Les fonctions d’agrégation résument plusieurs lignes en une valeur : COUNT compte, SUM additionne, AVG fait la moyenne, MIN et MAX trouvent la plus petite et la plus grande valeur.
+zs477u	COUNT et NULL
+zet9sk	COUNT(*) compte toutes les lignes. COUNT(colonne) ne compte que les lignes où la colonne n’est pas NULL. SUM et AVG ignorent aussi les valeurs NULL.
+1c0dsd5	Grace est la plus âgée, avec 45 ans.
+1go5l65	80 + 50 + 100 = 230.
+1qqonb	(36 + 28) / 2 = 32.
+15p3a00	La planète d’Alan est NULL et n’est pas comptée.
+qotczh	Associe chaque fonction.
+591d8y	nombre de lignes
+1c3cot	total
+6hfodk	moyenne
+n3b7dh	plus petite valeur
+1pn8zps	Les cinq résument plusieurs lignes en une seule valeur.
+1b2j06v	Pourquoi COUNT(*) renvoie-t-il 4 ici, mais COUNT(planet) 3 ?
+1wdjnyk	COUNT(planet) ne compte que Mars
+1tji2jw	COUNT(colonne) ne compte que les valeurs qui ne sont pas NULL
+3ethcv	COUNT(*) compte deux fois
+2of6fu	Une ligne est cassée
+1ykbbxw	Tu peux ainsi compter précisément là où une valeur est renseignée.
+3nd7t7	Ada et Grace volent sur le vaisseau 1, la Nova.
+1s2j25c	LEFT JOIN
+1wr59ez	Garder les lignes sans correspondance
+10v81u6	Qui manque ?
+jkngdq	Un INNER JOIN n’affiche que les lignes qui ont un partenaire dans les deux tables. Un LEFT JOIN garde toutes les lignes de la table de gauche ; là où il n’y a pas de partenaire, les valeurs sont NULL.
+x97153	Trouver les trous
+1fjuxvt	Avec LEFT JOIN plus WHERE … IS NULL, tu trouves les lignes sans partenaire, comme les vaisseaux sans équipage. Les noms courts c et s sont des alias, pour ne pas écrire à chaque fois le nom complet de la table.
+h80ffp	Alan n’a pas de vaisseau et disparaît de l’INNER JOIN.
+1c18d0c	LEFT JOIN garde Alan, avec NULL comme vaisseau.
+n1b9f4	Le vaisseau 3 n’apparaît dans aucun ship_id.
+1f0u89i	Garde aussi l’équipage sans vaisseau.
+7uawkc	LEFT JOIN garde chaque ligne de la table de gauche.
+1rqi5nn	Que signifie c dans « FROM crew c » ?
+4pggd	La troisième colonne
+rlqjei	Une nouvelle table
+1pbcua9	Un commentaire
+1h4a6lx	Un alias : un nom court pour la table crew
+lxzvw3	Les alias rendent les JOIN plus courts et sans ambiguïté.
+1rv2m78	Pourquoi faut-il un LEFT JOIN pour trouver l’équipage sans vaisseau ?
+3lxrid	Un INNER JOIN jette les lignes sans partenaire, un LEFT JOIN les garde avec NULL
+1tqmkhd	LEFT JOIN est plus rapide
+xsy4d3	INNER JOIN ne fonctionne qu’avec des nombres
+1617bbb	Sinon l’équipage sans vaisseau est supprimé
+1ajz6wr	Ce qui a été jeté ne peut plus être filtré.
+ch2vtr	Créer des tables
+1w4utam	CREATE TABLE, types de données, clés primaires
+13zsisy	Construire une table
+rx9k3u	CREATE TABLE crée une table. Chaque colonne reçoit un nom et un type de données : INTEGER pour les nombres entiers, REAL pour les décimaux, TEXT pour le texte. La PRIMARY KEY permet de retrouver chaque ligne de façon unique.
+c5imzo	Règles pour les colonnes
+5p82pl	NOT NULL interdit les valeurs vides, DEFAULT fixe une valeur de départ quand rien n’est indiqué. DROP TABLE supprime une table avec toutes ses données, donc à utiliser avec prudence.
+1l3sg34	DROP TABLE planets;  -- tout est supprimé
+1t9j9kp	Quel type de données convient au nom d’une planète ?
+1q7yn36	Les noms sont du texte.
+ko4nmh	Fais de id l’identifiant unique.
+1goqyzu	PRIMARY KEY = clé primaire.
+1ir0sst	nombre entier
+adanat	nombre décimal
+1gourem	texte
+1wgjoqr	identifiant unique de chaque ligne
+14n3pmm	Le bon type évite les données erronées.
+t29np8	Que fait NOT NULL sur name ?
+1a9fhah	La colonne est invisible
+193quhx	Chaque ligne doit avoir un nom
+n98sjq	Le nom ne peut pas être « Null »
+1ar0ath	Les noms sont chiffrés
+1xpicsp	Un INSERT sans nom est refusé.
+1a7jqbr	Crée la table moons avec id et name.
+nrgckc	Les colonnes vont entre parenthèses, séparées par des virgules.
+ak6bve	Pourquoi chaque table a-t-elle besoin d’une clé primaire ?
+b7wpzk	Sinon on ne peut pas créer de colonnes
+2b8a0w	Elle rend la table plus petite
+12la2r3	Elle trie la table par ordre alphabétique
+1nxll5z	Pour retrouver chaque ligne de façon unique, même si deux noms sont identiques
+8ae5sq	Deux membres nommés Ada restent distincts grâce à leur id.
+15stxzm	Modifier les données
+1lpoy92	INSERT, UPDATE, DELETE
+nkb0pj	Ajouter, modifier, supprimer
+6vfznh	INSERT INTO ajoute des lignes, UPDATE … SET modifie des valeurs, DELETE FROM supprime des lignes. Avec UPDATE et DELETE, WHERE décide quelles lignes sont concernées.
+1xzpmws	Attention sans WHERE
+i05ih8	UPDATE ou DELETE sans WHERE touche toutes les lignes de la table. Une bonne astuce : écris d’abord un SELECT avec le même WHERE et regarde quelles lignes seraient concernées.
+nrxson	SELECT * FROM crew WHERE age < 30;  -- regarder d’abord\nDELETE FROM crew WHERE age < 30;
+1ruhvzl	Trois vaisseaux plus Vega.
+uoo0rp	50 + 20 = 70.
+a2404w	Seul Linus (28) est supprimé.
+390or9	Ajoute un nouveau vaisseau.
+1ybop57	INSERT INTO table (colonnes) VALUES (valeurs).
+a740dy	Tous les vaisseaux ont ensuite 0 carburant
+yodn50	Seulement le premier vaisseau
+k9g3x5	Une erreur, il manque WHERE
+1pozqn9	Sans WHERE, UPDATE s’applique à chaque ligne.
+1celj7h	Pourquoi teste-t-on un DELETE d’abord avec un SELECT ?
+ee4bp7	SELECT rend la suppression plus rapide
+16uhbp6	C’est obligatoire par la loi
+k4u2ml	Tu vois quelles lignes sont concernées avant qu’elles disparaissent
+eqz5yd	DELETE ne fonctionne qu’après un SELECT
+dvincy	Les données supprimées ne reviennent pas sans sauvegarde.
+1qs5hvw	Clés et relations
+wym6ef	Clés étrangères, 1:n, n:m
+n4chnt	Clés étrangères
+917icz	Une clé étrangère est une colonne qui pointe vers la clé primaire d’une autre table. crew.ship_id pointe vers ships.id. Avec REFERENCES, la base de données refuse les liens vers des vaisseaux qui n’existent pas.
+sxi0cq	1:n et n:m
+txse40	1:n : un vaisseau a plusieurs membres, chaque membre a un vaisseau. La clé étrangère se trouve du côté « plusieurs ». n:m : plusieurs membres volent sur plusieurs missions. Il te faut alors une table de liaison avec deux clés étrangères.
+9bhjfb	Qu’est-ce que crew.ship_id ?
+vp5vgi	Une clé étrangère qui pointe vers ships.id
+1ss9nyj	La clé primaire de crew
+1yvhrae	Une copie de la table ships
+176u3z9	Elle relie chaque membre à son vaisseau.
+1gcj2wj	Fais pointer ship_id vers ships.
+1gn6gmo	REFERENCES table(colonne).
+gb26nu	identifie chaque ligne
+bpc5g0	pointe vers une autre table
+ij18sz	aucune valeur en double
+1lsozmn	la valeur est obligatoire
+kstqpb	Ces règles s’appellent des contraintes (constraints).
+gftr7h	Un vaisseau a plusieurs membres, chaque membre exactement un vaisseau. Où va la clé étrangère ?
+ed9x8v	Dans ships (crew_id)
+nlvoki	Dans les deux tables
+9sqja5	Dans aucune
+1knuyvq	Dans crew (ship_id)
+1mf7ii1	Le côté « plusieurs » pointe vers le côté « un ».
+12wwjl6	Plusieurs membres volent sur plusieurs missions. De quoi as-tu besoin ?
+1q76vwo	Une table de liaison avec crew_id et mission_id
+7mlenr	Une colonne avec toutes les missions en texte
+133q3cx	Deux clés primaires dans crew
+1p71lva	Rien, c’est impossible
+xtfqug	Chaque ligne de la table de liaison est un lien.
+yyt8gr	Pourquoi une clé étrangère avec REFERENCES vaut-elle la peine ?
+1p6jf1n	Elle remplace la clé primaire
+3hlvt7	La base de données empêche les liens vers des lignes inexistantes
+1tdzb96	Les requêtes n’ont plus besoin de WHERE
+poqiw0	La table est triée automatiquement
+1iq5rtx	Les données restent ainsi cohérentes entre elles.
+z9vmqb	Sous-requêtes
+1bcwfk5	Des requêtes dans des requêtes
+1lqetnv	D’abord dedans, puis dehors
+cnv6f7	Une sous-requête se place entre parenthèses dans une autre requête. La base de données calcule d’abord la requête intérieure et utilise son résultat dans l’extérieure, par exemple comme valeur de comparaison.
+1w3oesl	IN avec une sous-requête
+csqtjp	Si la sous-requête renvoie plusieurs valeurs, combine-la avec IN : « tous les vaisseaux dont l’id figure dans cette liste ». NOT IN fait l’inverse.
+vriw5o	La moyenne est 37,5 ; Grace et Alan sont au-dessus.
+1i9g6ya	Grace est sur Vénus et vole sur le vaisseau 1.
+1b04e8h	Seul l’Orion (3) n’a pas d’équipage.
+qwcdd1	Complète la sous-requête.
+lk3lq3	La requête intérieure commence aussi par SELECT.
+14yrd6c	Que renvoie ici la requête intérieure ?
+1pspp5b	Une table entière
+170hcy9	Un seul nombre : l’âge le plus élevé
+n4pd25	Avec =, la sous-requête doit renvoyer exactement une valeur.
+1fp99yi	Pourquoi la requête intérieure est-elle calculée en premier ?
+9go6zj	La requête extérieure a besoin de son résultat pour comparer
+t12l7g	Elle est toujours plus courte
+17xaj03	Les parenthèses sont évaluées au hasard
+3801yj	Sinon il y a une erreur de syntaxe
+5zceks	Comme en maths : les parenthèses d’abord.
+1tg5p22	Bien concevoir ses tables
+bqb8pi	La normalisation sans jargon
+u9xaur	Une valeur par cellule
+yz06oo	Chaque cellule contient exactement une valeur. « Ada, Linus, Grace » dans une cellule ne peut être ni filtré ni compté proprement. À la place, chaque membre a sa propre ligne.
+1kwidhb	-- mauvais : ship 'Nova', crew 'Ada, Grace'\n-- bon :     crew(name, ship_id)
+z224c7	Ne rien stocker deux fois
+1gb37rs	Si le nom de la planète figure dans 500 lignes, le renommer oblige à modifier 500 lignes, et les copies oubliées se contredisent. Mieux : une table planets et seulement le planet_id dans les autres tables.
+177ry99	CREATE TABLE planets (id INTEGER PRIMARY KEY, name TEXT);\n-- crew ne stocke que planet_id
+gof2j1	La colonne crew contient « Ada, Linus, Grace ». Quel est le problème ?
+y7lm01	Les virgules sont interdites en SQL
+1a09fc1	Il n’y a aucun problème
+12jb9tu	Plusieurs valeurs dans une cellule ne peuvent pas être filtrées ni comptées proprement
+12z00tq	Les noms sont trop longs
+rwfv8m	Une valeur par cellule, une ligne par membre.
+2br5ff	Le nom de la planète est stocké dans 500 lignes de la table crew. Quelle est la meilleure solution ?
+1xzglho	Raccourcir le nom
+1emurtc	Une deuxième colonne avec le même nom
+1gqdch2	Supprimer la table crew
+26fdrq	Une table planets et seulement planet_id dans crew
+1x01jq1	Tu modifies alors le nom à un seul endroit.
+u39izs	Associe les termes.
+1no2um7	Table
+46iv1x	un type de chose, p. ex. des vaisseaux
+1a833mj	Ligne
+1dkwdgx	une seule chose
+9n5iyv	Colonne
+101dow0	une propriété
+7fp6jf	Relation
+19iclkb	lien par des clés
+1eq4r05	Des choses, des propriétés, des liens : voilà un modèle de données.
+3j3mkq	Tu prépares une nouvelle base de données. Mets les étapes dans le bon ordre.
+1q4sxeq	Trouver les choses à stocker (vaisseaux, équipage)
+1tsap92	Définir leurs propriétés comme colonnes
+8bl0nm	Choisir une clé primaire pour chaque table
+1y3wslm	Relier les relations avec des clés étrangères
+fxk0h0	D’abord réfléchir, puis CREATE TABLE.
+1bsfjo1	Quelle est la meilleure façon de stocker l’âge d’un membre ?
+dd9pns	En texte, comme « environ 30 »
+ns31bn	Comme date de naissance ; l’âge en est calculé
+q0bpvg	Comme un nombre qu’on modifie chaque année
+4ywfun	La date de naissance reste juste pour toujours, l’âge seulement un an.
+153y1nn	Pourquoi ne pas stocker la même information plusieurs fois ?
+43g4zv	La base de données ne le permet pas
+f4p6b4	Cela rend les requêtes impossibles
+4uqrw2	Les doublons sont supprimés automatiquement
+1l6x6w5	Les copies divergent et les données se contredisent
+1fj1sye	Une seule source de vérité par information.
+1prstm3	Pourquoi ne pas mettre simplement un index sur chaque colonne ?
+18n1lop	Chaque index prend de la place et ralentit INSERT et UPDATE
+1ej7rwk	Plus d’un index est interdit
+hjvwz6	Les index suppriment des données
+16rxhtz	Les index ralentissent les requêtes
+1w4mmpq	Les index sont utiles pour les colonnes souvent recherchées.
+dxmcpv	Requêtes
+cp45aj	SELECT, filtrer, trier
+1tiu37d	Analyser
+e9czgz	Compter, regrouper, joindre
+ayr3gj	Tables et modification des données
+1xvwc05	CREATE, INSERT, UPDATE, clés
+4aem4z	Outils de pro
+1541zv	Sous-requêtes, conception, sécurité

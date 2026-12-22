@@ -3006,3 +3006,258 @@ hki9qd	Veri
 179ujsb	Diziler, nesneler, JSON
 62xf7r	Web ve async
 1gq5t4c	DOM, olaylar, promise’ler
+2se1pg	Veriyi sorgula, analiz et, değiştir ve iyi sakla
+s4lei5	Sadece Linus 30 yaşından küçük.
+ut57nd	Hassas filtreleme
+1nss6zi	AND, OR, IN, LIKE, NULL
+1z0uh37	AND ile iki koşul da sağlanmalı, OR ile biri yeter. IN bir listeyle, BETWEEN bir aralıkla karşılaştırır (iki sınır da dahildir).
+6f6c6s	Kalıplar ve boş değerler
+1scw839	LIKE kalıp arar: % herhangi sayıda karakter, _ tam olarak bir karakter demektir. NULL “bilinmiyor” anlamına gelir. Bunu = ile değil, IS NULL veya IS NOT NULL ile kontrol edersin.
+1rxrt8p	Grace ve Alan 30’un üstünde ama Mars’ta değil.
+5felpi	Sorgu kaç satır döndürür?
+b73erm	Alan’ın gezegeni yok (NULL), bu yüzden dışarıda kalır.
+2qx446	Ada (36) ve Alan (41); 41 sınırı dahildir.
+1387bxh	A% şu demek: A ile başlar, sonrası önemsiz.
+arzh68	Gezegeni olmayan mürettebatı bul.
+b8imm2	NULL için IS NULL vardır.
+1sj8b0h	WHERE planet = NULL neden hiç satır bulmaz?
+1djxtzb	Tablolarda asla NULL değer olmaz
+wwpg32	= sadece sayılarla çalışır
+11iqf0n	Sorgu çok yavaş
+rcauco	NULL bilinmiyor demektir; = ile karşılaştırma asla doğru olmaz
+r8nk79	IS NULL bu yüzden vardır.
+195k8iq	Sıralama ve sınırlama
+msvg03	ORDER BY, LIMIT, DISTINCT, AS
+186ouh4	Sırayı belirlemek
+1bntslj	ORDER BY artan (ASC), DESC ile azalan sıralar. Birden fazla sütuna göre sıralayabilirsin. LIMIT satır sayısını sınırlar, örneğin en iyi üçle.
+13vvvq6	Tekrarsız, yeni adlar
+dykbgu	DISTINCT sonuçtaki tekrarlanan satırları kaldırır. AS ile sonuçta bir sütuna başka bir ad verirsin; tablonun kendisi değişmez.
+11nrl7	Azalan sıralamada en yaşlı en başta gelir.
+xjblwz	DISTINCT Mars’ı sadece bir kez gösterir.
+yhtoka	Önce en yaşlıları göster.
+8afb8v	DESC = descending = azalan.
+oq9ka3	Mürettebatın en genç iki üyesini göster.
+1jtx2xr	Önce sırala, sonra sınırla.
+bfek4k	Alfabetik olarak Ada, Alan’dan önce gelir; AS sadece sütun adını değiştirir.
+cni8i7	LIMIT neden neredeyse her zaman bir ORDER BY ister?
+wguwe9	ORDER BY sorguyu hızlandırır
+14akebm	Bu sadece bir üslup meselesi
+lm3z6n	ORDER BY olmadan sıra belirsizdir, LIMIT rastgele satırlar alır
+1w7vkj3	Yoksa LIMIT çalışmaz
+j3fd99	“En iyi üç” her zaman bir sıralama gerektirir.
+12nepk5	Sayma ve hesaplama
+4hipwr	COUNT, SUM, AVG, MIN, MAX
+1j59wx5	Toplama fonksiyonları
+1g6nzbd	Toplama fonksiyonları birçok satırı tek bir değere indirger: COUNT sayar, SUM toplar, AVG ortalama alır, MIN ve MAX en küçük ve en büyük değeri bulur.
+zs477u	COUNT ve NULL
+zet9sk	COUNT(*) tüm satırları sayar. COUNT(sütun) yalnızca sütunun NULL olmadığı satırları sayar. SUM ve AVG de NULL değerleri atlar.
+1c0dsd5	Grace 45 yaşıyla en yaşlı.
+1go5l65	80 + 50 + 100 = 230.
+1qqonb	(36 + 28) / 2 = 32.
+15p3a00	Alan’ın gezegeni NULL ve sayılmaz.
+qotczh	Her fonksiyonu eşleştir.
+591d8y	satır sayısı
+1c3cot	toplam
+6hfodk	ortalama
+n3b7dh	en küçük değer
+1pn8zps	Beşi de birçok satırı tek değere indirger.
+1b2j06v	Burada COUNT(*) neden 4, COUNT(planet) ise 3 döndürür?
+1wdjnyk	COUNT(planet) sadece Mars’ı sayar
+1tji2jw	COUNT(sütun) yalnızca NULL olmayan değerleri sayar
+3ethcv	COUNT(*) iki kez sayar
+2of6fu	Bir satır bozuk
+1ykbbxw	Böylece tam olarak değer girilmiş yerleri sayabilirsin.
+3nd7t7	Ada ve Grace 1 numaralı gemi Nova ile uçar.
+1s2j25c	LEFT JOIN
+1wr59ez	Eşleşmesi olmayan satırları korumak
+10v81u6	Kim eksik?
+jkngdq	INNER JOIN yalnızca iki tabloda da eşi olan satırları gösterir. LEFT JOIN sol tablonun tüm satırlarını korur; eşi olmayan yerlerde değerler NULL olur.
+x97153	Boşlukları bulmak
+1fjuxvt	LEFT JOIN ve WHERE … IS NULL ile eşi olmayan satırları, örneğin mürettebatsız gemileri bulursun. Kısa adlar c ve s takma adlardır (alias), böylece her seferinde tablonun tam adını yazmazsın.
+h80ffp	Alan’ın gemisi yok ve INNER JOIN’den düşer.
+1c18d0c	LEFT JOIN, Alan’ı gemi olarak NULL ile korur.
+n1b9f4	3 numaralı gemi hiçbir ship_id’de geçmiyor.
+1f0u89i	Gemisi olmayan mürettebatı da koru.
+7uawkc	LEFT JOIN sol tablonun her satırını korur.
+1rqi5nn	“FROM crew c” içindeki c ne demek?
+4pggd	Üçüncü sütun
+rlqjei	Yeni bir tablo
+1pbcua9	Bir yorum
+1h4a6lx	Bir alias: crew tablosu için kısa ad
+lxzvw3	Alias’lar JOIN’leri kısa ve net yapar.
+1rv2m78	Gemisi olmayan mürettebatı bulmak için neden LEFT JOIN gerekir?
+3lxrid	INNER JOIN eşi olmayan satırları atar, LEFT JOIN onları NULL ile korur
+1tqmkhd	LEFT JOIN daha hızlıdır
+xsy4d3	INNER JOIN sadece sayılarla çalışır
+1617bbb	Yoksa gemisiz mürettebat silinir
+1ajz6wr	Atılmış olan artık filtrelenemez.
+ch2vtr	Tablo oluşturmak
+1w4utam	CREATE TABLE, veri tipleri, birincil anahtarlar
+13zsisy	Bir tablo kurmak
+rx9k3u	CREATE TABLE bir tablo oluşturur. Her sütun bir ad ve veri tipi alır: tam sayılar için INTEGER, ondalıklı sayılar için REAL, metin için TEXT. PRIMARY KEY her satırı benzersiz şekilde bulunabilir yapar.
+c5imzo	Sütun kuralları
+5p82pl	NOT NULL boş değerleri yasaklar, DEFAULT hiçbir şey verilmediğinde başlangıç değeri koyar. DROP TABLE bir tabloyu tüm verileriyle siler, bu yüzden dikkatli kullan.
+1l3sg34	DROP TABLE planets;  -- her şey gitti
+1t9j9kp	Bir gezegenin adı için hangi veri tipi uygundur?
+1q7yn36	Adlar metindir.
+ko4nmh	id’yi benzersiz kimlik yap.
+1goqyzu	PRIMARY KEY = birincil anahtar.
+1ir0sst	tam sayı
+adanat	ondalıklı sayı
+1gourem	metin
+1wgjoqr	her satırın benzersiz kimliği
+14n3pmm	Doğru tip yanlış verileri önler.
+t29np8	name üzerindeki NOT NULL ne yapar?
+1a9fhah	Sütun görünmez olur
+193quhx	Her satırın bir adı olmalı
+n98sjq	Ad “Null” olamaz
+1ar0ath	Adlar şifrelenir
+1xpicsp	Adı olmayan bir INSERT reddedilir.
+1a7jqbr	id ve name ile moons tablosunu oluştur.
+nrgckc	Sütunlar parantez içinde, virgülle ayrılır.
+ak6bve	Her tablonun neden bir birincil anahtara ihtiyacı vardır?
+b7wpzk	Yoksa sütun oluşturulamaz
+2b8a0w	Tabloyu küçültür
+12la2r3	Tabloyu alfabetik sıralar
+1nxll5z	İki ad aynı olsa bile her satırı benzersiz bulmak için
+8ae5sq	Ada adlı iki üye id’leriyle ayırt edilebilir kalır.
+15stxzm	Veriyi değiştirmek
+1lpoy92	INSERT, UPDATE, DELETE
+nkb0pj	Eklemek, değiştirmek, silmek
+6vfznh	INSERT INTO satır ekler, UPDATE … SET değerleri değiştirir, DELETE FROM satırları siler. UPDATE ve DELETE’te hangi satırların etkileneceğine WHERE karar verir.
+1xzpmws	WHERE olmadan dikkat
+i05ih8	WHERE olmadan UPDATE veya DELETE tablodaki her satırı etkiler. İyi bir hile: önce aynı WHERE ile bir SELECT yaz ve hangi satırların etkileneceğine bak.
+nrxson	SELECT * FROM crew WHERE age < 30;  -- önce bak\nDELETE FROM crew WHERE age < 30;
+1ruhvzl	Üç gemi artı Vega.
+uoo0rp	50 + 20 = 70.
+a2404w	Sadece Linus (28) silinir.
+390or9	Yeni bir gemi ekle.
+1ybop57	INSERT INTO tablo (sütunlar) VALUES (değerler).
+a740dy	Sonrasında tüm gemilerin yakıtı 0 olur
+yodn50	Sadece ilk gemi
+k9g3x5	Bir hata, WHERE eksik
+1pozqn9	WHERE olmadan UPDATE her satıra uygulanır.
+1celj7h	Bir DELETE neden önce bir SELECT ile denenir?
+ee4bp7	SELECT silmeyi hızlandırır
+16uhbp6	Kanun bunu şart koşar
+k4u2ml	Satırlar gitmeden önce hangilerinin etkileneceğini görürsün
+eqz5yd	DELETE sadece SELECT’ten sonra çalışır
+dvincy	Silinen veriler yedek olmadan geri gelmez.
+1qs5hvw	Anahtarlar ve ilişkiler
+wym6ef	Yabancı anahtarlar, 1:n, n:m
+n4chnt	Yabancı anahtarlar
+917icz	Yabancı anahtar, başka bir tablonun birincil anahtarını gösteren bir sütundur. crew.ship_id, ships.id’yi gösterir. REFERENCES ile veritabanı var olmayan gemilere bağlantıları reddeder.
+sxi0cq	1:n ve n:m
+txse40	1:n: bir geminin birçok üyesi vardır, her üyenin bir gemisi vardır. Yabancı anahtar “çok” tarafında durur. n:m: birçok üye birçok görevde uçar. Bunun için iki yabancı anahtarlı bir ara tablo gerekir.
+9bhjfb	crew.ship_id nedir?
+vp5vgi	ships.id’yi gösteren bir yabancı anahtar
+1ss9nyj	crew tablosunun birincil anahtarı
+1yvhrae	ships tablosunun bir kopyası
+176u3z9	Her üyeyi kendi gemisine bağlar.
+1gcj2wj	ship_id’nin ships’i göstermesini sağla.
+1gn6gmo	REFERENCES tablo(sütun).
+gb26nu	her satırı tanımlar
+bpc5g0	başka bir tabloyu gösterir
+ij18sz	hiçbir değer tekrar etmez
+1lsozmn	değer zorunludur
+kstqpb	Bu tür kurallara kısıt (constraint) denir.
+gftr7h	Bir geminin birçok üyesi, her üyenin tam olarak bir gemisi var. Yabancı anahtar nereye konur?
+ed9x8v	ships içine (crew_id)
+nlvoki	İki tabloya da
+9sqja5	Hiçbirine
+1knuyvq	crew içine (ship_id)
+1mf7ii1	“Çok” tarafı “bir” tarafını gösterir.
+12wwjl6	Birçok üye birçok görevde uçuyor. Neye ihtiyacın var?
+1q76vwo	crew_id ve mission_id içeren bir ara tablo
+7mlenr	Tüm görevleri metin olarak tutan bir sütun
+133q3cx	crew içinde iki birincil anahtar
+1p71lva	Hiçbir şey, bu imkânsız
+xtfqug	Ara tablonun her satırı bir bağlantıdır.
+yyt8gr	REFERENCES içeren bir yabancı anahtar neden değerlidir?
+1p6jf1n	Birincil anahtarın yerini alır
+3hlvt7	Veritabanı var olmayan satırlara bağlantıları engeller
+1tdzb96	Sorguların artık WHERE’e ihtiyacı olmaz
+poqiw0	Tablo otomatik sıralanır
+1iq5rtx	Böylece veriler birbiriyle tutarlı kalır.
+z9vmqb	Alt sorgular
+1bcwfk5	Sorgu içinde sorgu
+1lqetnv	Önce içeride, sonra dışarıda
+cnv6f7	Alt sorgu başka bir sorgunun içinde parantez içinde durur. Veritabanı önce iç sorguyu hesaplar ve sonucunu dış sorguda, örneğin karşılaştırma değeri olarak kullanır.
+1w3oesl	Alt sorguyla IN
+csqtjp	Alt sorgu birden fazla değer döndürürse IN ile birleştir: “id’si bu listede geçen tüm gemiler”. NOT IN tersini yapar.
+vriw5o	Ortalama 37,5; Grace ve Alan bunun üstünde.
+1i9g6ya	Grace Venüs’te ve 1 numaralı gemiyle uçuyor.
+1b04e8h	Sadece Orion (3) mürettebatsız.
+qwcdd1	Alt sorguyu tamamla.
+lk3lq3	İç sorgu da SELECT ile başlar.
+14yrd6c	Buradaki iç sorgu ne döndürür?
+1pspp5b	Bütün bir tablo
+170hcy9	Tek bir sayı: en yüksek yaş
+n4pd25	= ile alt sorgu tam olarak bir değer döndürmelidir.
+1fp99yi	İç sorgu neden önce hesaplanır?
+9go6zj	Dış sorgu karşılaştırmak için onun sonucuna ihtiyaç duyar
+t12l7g	Her zaman daha kısadır
+17xaj03	Parantezler rastgele değerlendirilir
+3801yj	Yoksa sözdizimi hatası olur
+5zceks	Matematikteki gibi: önce parantezler.
+1tg5p22	İyi tablo tasarımı
+bqb8pi	Jargonsuz normalizasyon
+u9xaur	Hücre başına bir değer
+yz06oo	Her hücre tam olarak bir değer içerir. Bir hücredeki “Ada, Linus, Grace” düzgün filtrelenemez ve sayılamaz. Bunun yerine her üye kendi satırını alır.
+1kwidhb	-- kötü: ship 'Nova', crew 'Ada, Grace'\n-- iyi:  crew(name, ship_id)
+z224c7	Hiçbir şeyi iki kez saklama
+1gb37rs	Gezegen adı 500 satırda yazıyorsa, yeniden adlandırmak 500 satırı değiştirmek demektir ve unutulan kopyalar birbiriyle çelişir. Daha iyisi: bir planets tablosu ve diğer tablolarda sadece planet_id.
+177ry99	CREATE TABLE planets (id INTEGER PRIMARY KEY, name TEXT);\n-- crew sadece planet_id saklar
+gof2j1	crew sütunu “Ada, Linus, Grace” içeriyor. Sorun ne?
+y7lm01	SQL’de virgül yasaktır
+1a09fc1	Hiçbir sorun yok
+12jb9tu	Bir hücredeki birden çok değer düzgün filtrelenemez ve sayılamaz
+12z00tq	Adlar çok uzun
+rwfv8m	Hücre başına bir değer, üye başına bir satır.
+2br5ff	Gezegen adı crew tablosunun 500 satırında saklanıyor. Daha iyi çözüm nedir?
+1xzglho	Adı kısaltmak
+1emurtc	Aynı adda ikinci bir sütun
+1gqdch2	crew tablosunu silmek
+26fdrq	Bir planets tablosu ve crew tablosunda sadece planet_id
+1x01jq1	Böylece adı tek bir yerde değiştirirsin.
+u39izs	Terimleri eşleştir.
+1no2um7	Tablo
+46iv1x	bir tür şey, örn. gemiler
+1a833mj	Satır
+1dkwdgx	tek bir şey
+9n5iyv	Sütun
+101dow0	bir özellik
+7fp6jf	İlişki
+19iclkb	anahtarlarla bağlantı
+1eq4r05	Şeyler, özellikler, bağlantılar: işte bir veri modeli.
+3j3mkq	Yeni bir veritabanı planlıyorsun. Adımları doğru sıraya koy.
+1q4sxeq	Saklanacak şeyleri bul (gemiler, mürettebat)
+1tsap92	Özelliklerini sütun olarak belirle
+8bl0nm	Her tablo için bir birincil anahtar seç
+1y3wslm	İlişkileri yabancı anahtarlarla bağla
+fxk0h0	Önce düşün, sonra CREATE TABLE.
+1bsfjo1	Bir üyenin yaşını saklamanın en iyi yolu nedir?
+dd9pns	“Yaklaşık 30” gibi metin olarak
+ns31bn	Doğum tarihi olarak; yaş buradan hesaplanır
+q0bpvg	Her yıl değiştirilen bir sayı olarak
+4ywfun	Doğum tarihi sonsuza kadar doğru kalır, yaş sadece bir yıl.
+153y1nn	Aynı bilgiyi neden birden çok kez saklamamalısın?
+43g4zv	Veritabanı buna izin vermez
+f4p6b4	Sorguları imkânsız kılar
+4uqrw2	Tekrarlanan veriler otomatik silinir
+1l6x6w5	Kopyalar zamanla ayrışır ve veriler birbiriyle çelişir
+1fj1sye	Her bilgi için tek bir doğruluk kaynağı.
+1prstm3	Neden her sütuna basitçe bir indeks koymuyoruz?
+18n1lop	Her indeks yer kaplar ve INSERT ile UPDATE’i yavaşlatır
+1ej7rwk	Birden fazla indeks yasaktır
+hjvwz6	İndeksler veri siler
+16rxhtz	İndeksler sorguları yavaşlatır
+1w4mmpq	İndeksler sık aranan sütunlar için değerlidir.
+dxmcpv	Sorgular
+cp45aj	SELECT, filtreleme, sıralama
+1tiu37d	Analiz
+e9czgz	Sayma, gruplama, birleştirme
+ayr3gj	Tablolar ve veri değiştirme
+1xvwc05	CREATE, INSERT, UPDATE, anahtarlar
+4aem4z	Profesyonel araçlar
+1541zv	Alt sorgular, tasarım, güvenlik

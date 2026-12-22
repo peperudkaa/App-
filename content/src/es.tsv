@@ -3006,3 +3006,258 @@ hki9qd	Datos
 179ujsb	Arrays, objetos, JSON
 62xf7r	Web y async
 1gq5t4c	DOM, eventos, promesas
+2se1pg	Consultar, analizar, cambiar y guardar bien los datos
+s4lei5	Solo Linus tiene menos de 30 años.
+ut57nd	Filtrar con precisión
+1nss6zi	AND, OR, IN, LIKE, NULL
+1z0uh37	Con AND deben cumplirse las dos condiciones, con OR basta una. IN compara con una lista, BETWEEN con un rango (ambos límites cuentan).
+6f6c6s	Patrones y valores vacíos
+1scw839	LIKE busca patrones: % representa cualquier cantidad de caracteres, _ exactamente uno. NULL significa «desconocido». Lo compruebas con IS NULL o IS NOT NULL, nunca con =.
+1rxrt8p	Grace y Alan tienen más de 30, pero no están en Marte.
+5felpi	¿Cuántas filas devuelve la consulta?
+b73erm	Alan no tiene planeta (NULL), así que queda fuera.
+2qx446	Ada (36) y Alan (41); el límite 41 cuenta.
+1387bxh	A% significa: empieza por A, lo demás da igual.
+arzh68	Encuentra la tripulación sin planeta.
+b8imm2	Para NULL existe IS NULL.
+1sj8b0h	¿Por qué WHERE planet = NULL no encuentra ninguna fila?
+1djxtzb	Las tablas nunca contienen valores NULL
+wwpg32	= solo funciona con números
+11iqf0n	La consulta es demasiado lenta
+rcauco	NULL significa desconocido; una comparación con = nunca es verdadera
+r8nk79	Por eso existe IS NULL.
+195k8iq	Ordenar y limitar
+msvg03	ORDER BY, LIMIT, DISTINCT, AS
+186ouh4	Fijar el orden
+1bntslj	ORDER BY ordena de forma ascendente (ASC), con DESC descendente. Puedes ordenar por varias columnas. LIMIT limita el número de filas, por ejemplo a las tres mejores.
+13vvvq6	Sin duplicados, nombres nuevos
+dykbgu	DISTINCT elimina filas duplicadas del resultado. Con AS das otro nombre a una columna en el resultado; la tabla en sí no cambia.
+11nrl7	En orden descendente, la mayor va primero.
+xjblwz	DISTINCT muestra Marte solo una vez.
+yhtoka	Muestra primero a los mayores.
+8afb8v	DESC = descending = descendente.
+oq9ka3	Muestra a los dos miembros más jóvenes de la tripulación.
+1jtx2xr	Primero ordenar, luego limitar.
+bfek4k	Alfabéticamente Ada va antes que Alan; AS solo cambia el nombre de la columna.
+cni8i7	¿Por qué LIMIT casi siempre necesita un ORDER BY?
+wguwe9	ORDER BY hace la consulta más rápida
+14akebm	Es solo una cuestión de estilo
+lm3z6n	Sin ORDER BY el orden no está definido, así que LIMIT toma filas cualesquiera
+1w7vkj3	LIMIT no funciona de otro modo
+j3fd99	«Los tres mejores» siempre necesita un orden.
+12nepk5	Contar y calcular
+4hipwr	COUNT, SUM, AVG, MIN, MAX
+1j59wx5	Funciones de agregación
+1g6nzbd	Las funciones de agregación resumen muchas filas en un valor: COUNT cuenta, SUM suma, AVG calcula la media, MIN y MAX encuentran el valor más pequeño y el más grande.
+zs477u	COUNT y NULL
+zet9sk	COUNT(*) cuenta todas las filas. COUNT(columna) solo cuenta filas en las que la columna no es NULL. SUM y AVG también ignoran los valores NULL.
+1c0dsd5	Grace es la mayor, con 45.
+1go5l65	80 + 50 + 100 = 230.
+1qqonb	(36 + 28) / 2 = 32.
+15p3a00	El planeta de Alan es NULL y no se cuenta.
+qotczh	Relaciona cada función.
+591d8y	número de filas
+1c3cot	total
+6hfodk	media
+n3b7dh	valor más pequeño
+1pn8zps	Las cinco resumen muchas filas en un solo valor.
+1b2j06v	¿Por qué COUNT(*) da 4 aquí, pero COUNT(planet) da 3?
+1wdjnyk	COUNT(planet) solo cuenta Marte
+1tji2jw	COUNT(columna) solo cuenta valores que no son NULL
+3ethcv	COUNT(*) cuenta dos veces
+2of6fu	Una fila está rota
+1ykbbxw	Así puedes contar justo dónde hay un valor.
+3nd7t7	Ada y Grace vuelan en la nave 1, la Nova.
+1s2j25c	LEFT JOIN
+1wr59ez	Conservar filas sin coincidencia
+10v81u6	¿Quién falta?
+jkngdq	Un INNER JOIN solo muestra filas que tienen pareja en ambas tablas. Un LEFT JOIN conserva todas las filas de la tabla izquierda; donde no hay pareja, los valores son NULL.
+x97153	Encontrar huecos
+1fjuxvt	Con LEFT JOIN más WHERE … IS NULL encuentras filas sin pareja, como naves sin tripulación. Los nombres cortos c y s son alias, para no tener que escribir siempre el nombre completo de la tabla.
+h80ffp	Alan no tiene nave y queda fuera del INNER JOIN.
+1c18d0c	LEFT JOIN conserva a Alan, con NULL como nave.
+n1b9f4	La nave 3 no aparece en ningún ship_id.
+1f0u89i	Conserva también a la tripulación sin nave.
+7uawkc	LEFT JOIN conserva todas las filas de la tabla izquierda.
+1rqi5nn	¿Qué significa c en «FROM crew c»?
+4pggd	La tercera columna
+rlqjei	Una tabla nueva
+1pbcua9	Un comentario
+1h4a6lx	Un alias: un nombre corto para la tabla crew
+lxzvw3	Los alias hacen los JOIN más cortos y sin ambigüedad.
+1rv2m78	¿Por qué necesitas un LEFT JOIN para encontrar tripulación sin nave?
+3lxrid	Un INNER JOIN descarta las filas sin pareja; un LEFT JOIN las conserva con NULL
+1tqmkhd	LEFT JOIN es más rápido
+xsy4d3	INNER JOIN solo funciona con números
+1617bbb	Si no, la tripulación sin nave se borra
+1ajz6wr	Lo que ya se descartó no se puede filtrar.
+ch2vtr	Crear tablas
+1w4utam	CREATE TABLE, tipos de datos, claves primarias
+13zsisy	Construir una tabla
+rx9k3u	CREATE TABLE crea una tabla. Cada columna recibe un nombre y un tipo de dato: INTEGER para números enteros, REAL para decimales, TEXT para texto. La PRIMARY KEY hace que cada fila se pueda encontrar de forma única.
+c5imzo	Reglas para columnas
+5p82pl	NOT NULL prohíbe valores vacíos, DEFAULT pone un valor inicial cuando no se indica nada. DROP TABLE borra una tabla con todos sus datos, así que úsalo con cuidado.
+1l3sg34	DROP TABLE planets;  -- todo borrado
+1t9j9kp	¿Qué tipo de dato sirve para el nombre de un planeta?
+1q7yn36	Los nombres son texto.
+ko4nmh	Haz de id el identificador único.
+1goqyzu	PRIMARY KEY = clave primaria.
+1ir0sst	número entero
+adanat	número decimal
+1gourem	texto
+1wgjoqr	identificador único de cada fila
+14n3pmm	El tipo adecuado evita datos erróneos.
+t29np8	¿Qué hace NOT NULL en name?
+1a9fhah	La columna es invisible
+193quhx	Cada fila debe tener un nombre
+n98sjq	El nombre no puede ser «Null»
+1ar0ath	Los nombres se cifran
+1xpicsp	Un INSERT sin nombre se rechaza.
+1a7jqbr	Crea la tabla moons con id y name.
+nrgckc	Las columnas van entre paréntesis, separadas por comas.
+ak6bve	¿Por qué cada tabla necesita una clave primaria?
+b7wpzk	Si no, no se pueden crear columnas
+2b8a0w	Hace la tabla más pequeña
+12la2r3	Ordena la tabla alfabéticamente
+1nxll5z	Para encontrar cada fila de forma única, aunque dos nombres sean iguales
+8ae5sq	Dos miembros llamados Ada se siguen distinguiendo por su id.
+15stxzm	Cambiar datos
+1lpoy92	INSERT, UPDATE, DELETE
+nkb0pj	Añadir, cambiar, borrar
+6vfznh	INSERT INTO añade filas, UPDATE … SET cambia valores, DELETE FROM borra filas. En UPDATE y DELETE, WHERE decide qué filas se ven afectadas.
+1xzpmws	Cuidado sin WHERE
+i05ih8	UPDATE o DELETE sin WHERE afecta a todas las filas de la tabla. Un buen truco: escribe primero un SELECT con el mismo WHERE y mira qué filas se verían afectadas.
+nrxson	SELECT * FROM crew WHERE age < 30;  -- mirar primero\nDELETE FROM crew WHERE age < 30;
+1ruhvzl	Tres naves más Vega.
+uoo0rp	50 + 20 = 70.
+a2404w	Solo se borra a Linus (28).
+390or9	Añade una nave nueva.
+1ybop57	INSERT INTO tabla (columnas) VALUES (valores).
+a740dy	Todas las naves tienen 0 de combustible después
+yodn50	Solo la primera nave
+k9g3x5	Un error, falta WHERE
+1pozqn9	Sin WHERE, UPDATE se aplica a todas las filas.
+1celj7h	¿Por qué se prueba un DELETE primero con un SELECT?
+ee4bp7	SELECT hace el borrado más rápido
+16uhbp6	Lo exige la ley
+k4u2ml	Ves qué filas se verán afectadas antes de que desaparezcan
+eqz5yd	DELETE solo funciona después de un SELECT
+dvincy	Los datos borrados no vuelven sin una copia de seguridad.
+1qs5hvw	Claves y relaciones
+wym6ef	Claves foráneas, 1:n, n:m
+n4chnt	Claves foráneas
+917icz	Una clave foránea es una columna que apunta a la clave primaria de otra tabla. crew.ship_id apunta a ships.id. Con REFERENCES la base de datos rechaza enlaces a naves que no existen.
+sxi0cq	1:n y n:m
+txse40	1:n: una nave tiene muchos miembros, cada miembro tiene una nave. La clave foránea va en el lado de «muchos». n:m: muchos miembros vuelan muchas misiones. Para eso necesitas una tabla intermedia con dos claves foráneas.
+9bhjfb	¿Qué es crew.ship_id?
+vp5vgi	Una clave foránea que apunta a ships.id
+1ss9nyj	La clave primaria de crew
+1yvhrae	Una copia de la tabla ships
+176u3z9	Une a cada miembro con su nave.
+1gcj2wj	Haz que ship_id apunte a ships.
+1gn6gmo	REFERENCES tabla(columna).
+gb26nu	identifica cada fila
+bpc5g0	apunta a otra tabla
+ij18sz	ningún valor repetido
+1lsozmn	el valor es obligatorio
+kstqpb	Reglas así se llaman restricciones (constraints).
+gftr7h	Una nave tiene muchos miembros, cada miembro exactamente una nave. ¿Dónde va la clave foránea?
+ed9x8v	En ships (crew_id)
+nlvoki	En ambas tablas
+9sqja5	En ninguna
+1knuyvq	En crew (ship_id)
+1mf7ii1	El lado de «muchos» apunta al de «uno».
+12wwjl6	Muchos miembros vuelan muchas misiones. ¿Qué necesitas?
+1q76vwo	Una tabla intermedia con crew_id y mission_id
+7mlenr	Una columna con todas las misiones como texto
+133q3cx	Dos claves primarias en crew
+1p71lva	Nada, es imposible
+xtfqug	Cada fila de la tabla intermedia es un enlace.
+yyt8gr	¿Por qué vale la pena una clave foránea con REFERENCES?
+1p6jf1n	Sustituye a la clave primaria
+3hlvt7	La base de datos impide enlaces a filas que no existen
+1tdzb96	Las consultas ya no necesitan WHERE
+poqiw0	La tabla se ordena automáticamente
+1iq5rtx	Así los datos siguen siendo coherentes entre sí.
+z9vmqb	Subconsultas
+1bcwfk5	Consultas dentro de consultas
+1lqetnv	Primero dentro, luego fuera
+cnv6f7	Una subconsulta va entre paréntesis dentro de otra consulta. La base de datos calcula primero la consulta interior y usa su resultado en la exterior, por ejemplo como valor de comparación.
+1w3oesl	IN con una subconsulta
+csqtjp	Si la subconsulta devuelve varios valores, combínala con IN: «todas las naves cuyo id aparece en esta lista». NOT IN hace lo contrario.
+vriw5o	La media es 37,5; Grace y Alan están por encima.
+1i9g6ya	Grace está en Venus y vuela la nave 1.
+1b04e8h	Solo la Orion (3) no tiene tripulación.
+qwcdd1	Completa la subconsulta.
+lk3lq3	La consulta interior también empieza con SELECT.
+14yrd6c	¿Qué devuelve aquí la consulta interior?
+1pspp5b	Una tabla entera
+170hcy9	Un solo número: la edad más alta
+n4pd25	Con = la subconsulta debe devolver exactamente un valor.
+1fp99yi	¿Por qué se calcula primero la consulta interior?
+9go6zj	La consulta exterior necesita su resultado para comparar
+t12l7g	Siempre es más corta
+17xaj03	Los paréntesis se evalúan al azar
+3801yj	Si no, hay un error de sintaxis
+5zceks	Como en matemáticas: primero los paréntesis.
+1tg5p22	Buen diseño de tablas
+bqb8pi	Normalización sin tecnicismos
+u9xaur	Un valor por celda
+yz06oo	Cada celda contiene exactamente un valor. «Ada, Linus, Grace» en una celda no se puede filtrar ni contar bien. En su lugar, cada miembro tiene su propia fila.
+1kwidhb	-- mal:  ship 'Nova', crew 'Ada, Grace'\n-- bien: crew(name, ship_id)
+z224c7	No guardar nada dos veces
+1gb37rs	Si el nombre del planeta está en 500 filas, renombrarlo implica cambiar 500 filas, y las copias olvidadas se contradicen. Mejor: una tabla planets y en las demás tablas solo el planet_id.
+177ry99	CREATE TABLE planets (id INTEGER PRIMARY KEY, name TEXT);\n-- crew solo guarda planet_id
+gof2j1	La columna crew contiene «Ada, Linus, Grace». ¿Cuál es el problema?
+y7lm01	Las comas están prohibidas en SQL
+1a09fc1	No hay ningún problema
+12jb9tu	Varios valores en una celda no se pueden filtrar ni contar bien
+12z00tq	Los nombres son demasiado largos
+rwfv8m	Un valor por celda, una fila por miembro.
+2br5ff	El nombre del planeta está en 500 filas de la tabla crew. ¿Cuál es la mejor solución?
+1xzglho	Acortar el nombre
+1emurtc	Una segunda columna con el mismo nombre
+1gqdch2	Borrar la tabla crew
+26fdrq	Una tabla planets y en crew solo planet_id
+1x01jq1	Así cambias el nombre en un único sitio.
+u39izs	Relaciona los términos.
+1no2um7	Tabla
+46iv1x	un tipo de cosa, p. ej. naves
+1a833mj	Fila
+1dkwdgx	una sola cosa
+9n5iyv	Columna
+101dow0	una propiedad
+7fp6jf	Relación
+19iclkb	enlace mediante claves
+1eq4r05	Cosas, propiedades, enlaces: eso es un modelo de datos.
+3j3mkq	Estás planeando una nueva base de datos. Pon los pasos en el orden correcto.
+1q4sxeq	Encontrar las cosas que se guardarán (naves, tripulación)
+1tsap92	Definir sus propiedades como columnas
+8bl0nm	Elegir una clave primaria para cada tabla
+1y3wslm	Unir las relaciones con claves foráneas
+fxk0h0	Primero pensar, luego CREATE TABLE.
+1bsfjo1	¿Cuál es la mejor forma de guardar la edad de un miembro?
+dd9pns	Como texto, por ejemplo «unos 30»
+ns31bn	Como fecha de nacimiento; la edad se calcula a partir de ella
+q0bpvg	Como un número que se cambia cada año
+4ywfun	La fecha de nacimiento es correcta para siempre; la edad, solo un año.
+153y1nn	¿Por qué no se debe guardar la misma información varias veces?
+43g4zv	La base de datos no lo permite
+f4p6b4	Hace imposibles las consultas
+4uqrw2	Los datos duplicados se borran automáticamente
+1l6x6w5	Las copias se desincronizan y los datos se contradicen
+1fj1sye	Una única fuente de verdad por cada dato.
+1prstm3	¿Por qué no poner simplemente un índice en cada columna?
+18n1lop	Cada índice ocupa espacio y hace más lentos INSERT y UPDATE
+1ej7rwk	Más de un índice está prohibido
+hjvwz6	Los índices borran datos
+16rxhtz	Los índices hacen más lentas las consultas
+1w4mmpq	Los índices compensan en columnas por las que se busca a menudo.
+dxmcpv	Consultas
+cp45aj	SELECT, filtrar, ordenar
+1tiu37d	Analizar
+e9czgz	Contar, agrupar, unir
+ayr3gj	Tablas y cambiar datos
+1xvwc05	CREATE, INSERT, UPDATE, claves
+4aem4z	Herramientas pro
+1541zv	Subconsultas, diseño, seguridad
