@@ -186,6 +186,8 @@ main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:8px 16px
 
  <section class="view" id="v-notes"><div id="notesRoot"></div></section>
 
+ <section class="view" id="v-lib"><div id="libRoot"></div></section>
+
  <section class="view" id="v-rank">
   <h1 class="vh" data-i="arenaT"></h1>
   <p class="muted" style="margin:-4px 0 14px" data-i="arenaD"></p>
@@ -791,6 +793,9 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 <script src="account.js?v=2612220800"></script>
 <script src="social.js?v=2612220800"></script>
 <script src="notes.js?v=2612220800"></script>
+<script src="lib/cats.js?v=2612241400"></script>
+<script src="library.js?v=2612241400"></script>
+<script src="libintro.js?v=2612241400"></script>
 <script src="codecheck.js?v=2612220800"></script>
 <script>
 {
@@ -821,6 +826,7 @@ const SP={
  planet:['...XXX...','..XXXXX..','XXXXXXXXX','.........','XXXXXXXXX','..XXXXX..','...XXX...'],
  bolt:['....XX','...XX.','..XX..','.XXXXX','...XX.','..XX..','.XX...','XX....'],
  cup:['XXXXXXXXX','X.XXXXX.X','X.XXXXX.X','.XXXXXXX.','...XXX...','....X....','...XXX...','..XXXXX..'],
+ book:['XXX.XXX','X.XXX.X','XXXXXXX','XXX.XXX','XXX.XXX','XXX.XXX','XXXXXXX'],
  note:['XXXXXX.','X....XX','X.XX..X','X.....X','X.XXX.X','X.....X','X.XX..X','XXXXXXX'],
  astro:['..XXX..','.XXXXX.','.XYYYX.','.XXXXX.','..XXX..','XXXXXXX','XXXXXXX','XX...XX'],
  rocket:['....W....','...WWW...','...WWW...','..WWBWW..','..WBBBW..','..WWBWW..','..WWWWW..','.RWWWWWR.','RRWWWWWRR','R..OYO..R','...OYO...','....O....']
@@ -1021,7 +1027,7 @@ $('stFire').insertAdjacentHTML('afterbegin',spr('flame'));
 $('stXp').insertAdjacentHTML('afterbegin',spr('star'));
 $('stGem').insertAdjacentHTML('afterbegin',spr('gem'));
 $('hearts').insertAdjacentHTML('afterbegin',spr('heart'));
-$('dock').innerHTML=[['learn','planet'],['train','bolt'],['notes','note'],['rank','cup'],['me','astro']].map(([v,s])=>`<button class="dk" data-v="${v}">${spr(s,{Y:'rgba(0,0,0,.45)'})}<span data-i="${v}"></span></button>`).join('');
+$('dock').innerHTML=[['learn','planet'],['train','bolt'],['lib','book'],['notes','note'],['rank','cup'],['me','astro']].map(([v,s])=>`<button class="dk" data-v="${v}">${spr(s,{Y:'rgba(0,0,0,.45)'})}<span data-i="${v}"></span></button>`).join('');
 
 $('langSel').innerHTML=window.UI_LANGS.map(l=>`<option value="${l.code}">${l.code.toUpperCase()}</option>`).join('');
 function i18n(){document.documentElement.lang=S.lang;$('langSel').value=S.lang;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t(e.dataset.i))}
@@ -1495,13 +1501,16 @@ $('v-me').addEventListener('click',e=>{
  if(b.dataset.av&&!b.closest('#avm'))return avOpen(b.dataset.av);
  if(b.dataset.eq){const[k,id]=b.dataset.eq.split(':');S[k]=id;save();collection();burst(...center(b),['#ffd166','#ffffff','#5ddcff'],24);SND.card()}
 });
+let libEnter=false;
 function show(v){
+ if(v==='lib'&&S.view!=='lib')libEnter=true;
  S.view=v;save();
  document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  document.querySelectorAll('.dk').forEach(b=>b.dataset.v===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
  if(v!=='notes'&&window.Notes)Notes.leave();
+ if(v!=='lib'&&window.Lib)Lib.leave();
  document.body.classList.toggle('welcome',v==='home');
- stats();({home,learn,train,rank,me:profile,notes:()=>window.Notes&&Notes.render()})[v]();
+ stats();({home,learn,train,rank,me:profile,notes:()=>window.Notes&&Notes.render(),lib:()=>window.Lib&&(libEnter?(libEnter=false,Lib.enter()):Lib.render())})[v]();
 }
 
 /* ---------- Kurse (Fokus auf einen Kurs) ---------- */
@@ -1648,7 +1657,7 @@ function placement(cid,fromOb){
 const q=()=>getQ(L.keys[L.queue[0]]);
 function lessonKeys(c,l){const k=c.L[l].Q.map((_,i)=>c.id+':'+l+':'+i),x=(c.L[l].X||[]).map((_,j)=>'x:'+c.id+':'+l+':'+j);return x.length>1?[x[0],k[0],k[1],x[1],...k.slice(2)]:[...x,...k]}
 const getX=k=>{const[,c,l,j]=k.split(':');return byId(c).L[+l].X[+j]};
-const xHtml=x=>`<div class="learn px"><h4>${esc(tr(x.h))}</h4><p>${esc(tr(x.p))}</p>${x.code?`<pre class="code">${esc(tr(x.code))}</pre>`:''}${x.out?`<div class="out"><span>${esc(t('output'))}</span>${esc(x.out)}</div>`:''}</div>`;
+const xHtml=x=>`<div class="learn px"><h4>${esc(tr(x.h))}</h4><p>${window.Lib?Lib.link(esc(tr(x.p))):esc(tr(x.p))}</p>${x.code?`<pre class="code">${esc(tr(x.code))}</pre>`:''}${x.out?`<div class="out"><span>${esc(t('output'))}</span>${esc(x.out)}</div>`:''}</div>`;
 function tipBanner(){let h='';if(L.meta.adapt&&!L.tries)h+=`<div class="hello px">${spr('bolt')}<p>${esc(t(L.meta.adapt))}</p></div>`;if(!S.lessonTip&&!L.meta.place)h+=`<div class="hello px">${spr('heart')}<p>${esc(t('heartsTip'))}</p></div>`;return h}
 function card(){
  const x=getX(L.keys[L.queue[0]]);L.state='card';
@@ -2028,6 +2037,7 @@ function loop(tm){if(tm-lastT>70){lastT=tm;draw(tm)}requestAnimationFrame(loop)}
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{build();draw(performance.now());fxSize()},150)});
 build();fxSize();draw(0);requestAnimationFrame(loop);
 /* ---------- Konto ---------- */
+if(window.Lib)Lib.mount({getState:()=>S,save,lang:()=>S.lang,calm:()=>!!still,go:()=>show('lib'),inLesson:()=>$('lesson').classList.contains('open')});
 if(window.Notes)Notes.mount({getState:()=>S,onName:()=>{if(S.view==='me')profile();if(window.Social)Social.render()},lang:()=>S.lang,save,go:()=>show('notes')});
 if(window.Social)Social.mount({t,lang:()=>S.lang,lvl:xp=>lvl(xp||0).L,ava:(av,xp)=>`<span class="ava">${A.svg(av||A.random(7,true),stageOf(lvl(xp||0).L))}</span>`,challenge:f=>{if(L||D)return;duelStart('fsend',f)},play:(c,f)=>{if(L||D)return;duelStart('fans',{...f,ch:c})}});
 if(window.Acct)Acct.mount({avatar:()=>S.av?A.svg(S.av,myStage()).replace(/viewBox="[^"]*"/,'viewBox="7 2 24 21"'):'',goProfile:()=>{setOpen();const c=$('acctCard');c&&c.scrollIntoView({block:'start',behavior:'auto'})},getState:()=>S,lang:()=>S.lang,save,setState:o=>{try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}location.reload()},wipe:()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()}});
