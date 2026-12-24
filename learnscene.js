@@ -23,9 +23,9 @@ function build(BW,BH){
  for(let y=0;y<BH;y++)for(let x=0;x<BW;x++){const k=(y*BW+x)*4;d[k]=2;d[k+1]=3;d[k+2]=10;d[k+3]=255;
   const th=(BAYER[(x&3)+((y&3)<<2)]+.5)/16;
   const s=fbm(x/48+3,y/30)*1.15+.35*Math.sin((x*.6-y)*.018)-.62;
-  if(s>0){const dens=Math.min(1,s*2.2);if(nh(x,y)<dens*.55){const i=Math.min(DUST.length-1,Math.floor(s*6+th*1.2));put(x,y,DUST[i])}}}
+  if(s>0){const dens=Math.min(1,s*2.2);if(nh(x,y)<dens*.18){const i=Math.min(2,Math.floor(s*4+th));put(x,y,DUST[i])}}}
  // Hintergrundsterne
- for(let i=0;i<BW*BH/90;i++){const x=r()*BW,y=r()*BH,c=r()<.7?'#4a5aa8':r()<.6?'#a8b8ff':'#ffffff';put(x,y,c)}
+ for(let i=0;i<BW*BH/220;i++){const x=r()*BW,y=r()*BH,c=r()<.7?'#4a5aa8':r()<.6?'#a8b8ff':'#ffffff';put(x,y,c)}
  // Planetenrand unten links (warm leuchtender Bogen)
  const pr=wide?BH*1.05:BW*1.1,pcx=wide?-pr*.42:-pr*.35,pcy=BH+pr*(wide?.62:.78);
  const PL=['#0b0a14','#2a1e2a','#6a4a4a','#b0886a','#e8c890','#fff0c0'];
@@ -35,7 +35,7 @@ function build(BW,BH){
   const edge=(pr-dd);const lit=Math.max(0,1-edge/(pr*.12))*(.55+.45*((x-pcx)/pr+(pcy-y)/pr));
   const v=lit*5+th*.9;put(x,y,PL[Math.max(0,Math.min(5,Math.floor(v)))])}
  // Mond (Sichel) über dem Planetenrand
- {const mr=Math.max(9,Math.round(m*(wide?.07:.09))),mx=wide?BW*.2:BW*.24,my=wide?BH*.6:BH*.68;
+ {const mr=Math.max(9,Math.round(m*(wide?.045:.06))),mx=wide?BW*.2:BW*.24,my=wide?BH*.6:BH*.68;
   for(let y=-mr;y<=mr;y++)for(let x=-mr;x<=mr;x++){const q=x*x+y*y;if(q>mr*mr)continue;const th=(BAYER[((x+64)&3)+(((y+64)&3)<<2)]+.5)/16;
    const sh=Math.hypot(x+mr*.42,y+mr*.12)/mr;const l=Math.min(1,Math.max(0,(sh-.78)*3.2));const nz=Math.sqrt(1-q/(mr*mr));
    const c=l<=0?(nz<.25&&x>0&&th<.5?'#4a3a78':'#06060f'):(l*3+th>3.1?'#fffaf0':l*3+th>2?'#ffe6b8':l*3+th>1?'#c8a8f0':'#6a58b8');put(mx+x,my+y,c)}
@@ -43,26 +43,26 @@ function build(BW,BH){
  g.putImageData(im,0,0);
 
  /* Galaxie als Teilchen (wird jedes Bild leicht gedreht) */
- const GR=wide?Math.min(BW*.32,BH*.62):BW*.42,gx=wide?BW*.66:BW*.52,gy=wide?BH*.4:BH*.3,tilt=-.42,flat=.42;
- const parts=[];const N=Math.min(16000,Math.round(GR*GR*1.1));
+ const GR=wide?Math.min(BW*.2,BH*.4):BW*.32,gx=wide?BW*.86:BW*.78,gy=wide?BH*.72:BH*.86,tilt=-.42,flat=.42;
+ const parts=[];const N=Math.min(9000,Math.round(GR*GR*.7));
  for(let i=0;i<N;i++){const arm=i&1;let rr=Math.pow(r(),.62);const core=r()<.16;if(core)rr*=.28;
   const disk=!core&&r()<.22;const ang=arm*Math.PI+Math.log(rr+.05)*2.6+(r()-.5)*(core||disk?6.28:.8+rr*.7);
   const jr=rr*(1+(r()-.5)*.12);
   const ci=Math.min(GC.length-1,Math.max(0,Math.floor(jr*GC.length*1.05+(r()-.5)*2.2)));
   if(disk&&r()<.5)continue;parts.push([jr*GR,ang,disk?GC[Math.min(GC.length-1,ci+2)]:GC[ci],r()<.03&&rr>.4])}
  // dunkle Staubbahn (leicht versetzte Lücken)
- const glow=document.createElement('canvas');glow.width=BW;glow.height=BH;{const gg=glow.getContext('2d');const gr=gg.createRadialGradient(gx,gy,0,gx,gy,GR*.55);gr.addColorStop(0,'rgba(255,230,200,.55)');gr.addColorStop(.4,'rgba(200,130,210,.18)');gr.addColorStop(1,'rgba(0,0,0,0)');gg.fillStyle=gr;gg.fillRect(0,0,BW,BH)}
+ const glow=document.createElement('canvas');glow.width=BW;glow.height=BH;{const gg=glow.getContext('2d');const gr=gg.createRadialGradient(gx,gy,0,gx,gy,GR*.55);gr.addColorStop(0,'rgba(255,230,200,.3)');gr.addColorStop(.4,'rgba(200,130,210,.18)');gr.addColorStop(1,'rgba(0,0,0,0)');gg.fillStyle=gr;gg.fillRect(0,0,BW,BH)}
  // Funkelsterne
- const sparks=[];for(let i=0;i<Math.round(BW*BH/2600)+6;i++)sparks.push({x:r()*BW|0,y:r()*BH|0,c:SPK[r()*SPK.length|0],len:2+(r()*4|0),ph:r()*6.28,sp:.5+r()*1.2});
+ const sparks=[];for(let i=0;i<Math.round(BW*BH/9000)+3;i++)sparks.push({x:r()*BW|0,y:r()*BH|0,c:SPK[r()*SPK.length|0],len:1+(r()*2|0),ph:r()*6.28,sp:.5+r()*1.2});
  // ein heller Begleitstern bei der Galaxie
- sparks.push({x:Math.round(gx-GR*.55),y:Math.round(gy-GR*.42),c:'#cfe6ff',len:6,ph:0,sp:.4,big:1});
+ 
  return {cv,glow,parts,sparks,gx,gy,tilt,flat,BW,BH};
 }
 
 function frame(g,S,t){
  g.drawImage(S.cv,0,0);
  g.save();g.globalCompositeOperation='lighter';g.drawImage(S.glow,0,0);g.restore();
- const rot=t*.018,ct=Math.cos(S.tilt),st=Math.sin(S.tilt);
+ const rot=t*.01,ct=Math.cos(S.tilt),st=Math.sin(S.tilt);
  for(const [rr,a,c,tw] of S.parts){const A=a+rot,X=Math.cos(A)*rr,Y=Math.sin(A)*rr*S.flat;const x=Math.round(S.gx+X*ct-Y*st),y=Math.round(S.gy+X*st+Y*ct);
   g.fillStyle=c;g.fillRect(x,y,1,1);if(tw&&Math.sin(t*2+rr)>.6){g.fillRect(x-1,y,3,1);g.fillRect(x,y-1,1,3)}}
  for(const s of S.sparks){const a=(Math.sin(t*s.sp*1.5+s.ph)+1)/2,L=Math.round(a*s.len);
@@ -90,7 +90,7 @@ function bg(on){
  const g=BG.getContext('2d');g.imageSmoothingEnabled=false;frame(g,BG._S,performance.now()/1000);
  if(!raf)raf=requestAnimationFrame(loop);
 }
-const st=document.createElement('style');st.textContent=`#learnBg{position:fixed;left:0;top:0;z-index:0;image-rendering:pixelated;pointer-events:none;display:none}
+const st=document.createElement('style');st.textContent=`#learnBg{position:fixed;left:0;top:0;z-index:0;image-rendering:pixelated;pointer-events:none;display:none;filter:brightness(.6) saturate(.85)}
 body.inlearn #sky{visibility:hidden}`;
 document.head.appendChild(st);
 window.LearnScene={bg,calm:null,_build:build,_frame:frame};
