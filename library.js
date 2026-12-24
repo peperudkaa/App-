@@ -22,7 +22,7 @@ de:{dock:'Library',title:'Code Library',sub:'Das intergalaktische Wissensarchiv 
  st_new:'Neu',st_learn:'Unsicher',st_sure:'Sicher',st_due:'Fällig',st_fav:'Gespeichert',found:'{n} Begriffe gefunden',none:'Nichts gefunden. Versuch es mit einem anderen Wort oder einer Abkürzung.',
  learned:'Sicher gelernt',unsure:'Unsicher',dueL:'Fällig',disc:'Entdeckt',reviewT:'Wiederholung',reviewD:'{n} Begriffe sind heute dran.',reviewNone:'Heute ist nichts fällig. Du kannst trotzdem üben.',reviewGo:'Wiederholung starten',
  own:'Eigenes Training',stats:'Fortschritt & Verlauf',mission:'Passt zu deiner Mission',missionD:'Begriffe aus „{l}“',rec:'Empfohlen für dich',recent:'Zuletzt gelernt',favs:'Gespeicherte Begriffe',favNone:'Tippe auf ☆ bei einem Begriff, um ihn hier zu speichern.',
- cats:'Kategorien',terms:'{n} Begriffe',back:'Zurück',home:'Library',learnCat:'Karten lernen',quizCat:'Quiz starten',
+ cats:'Kategorien',shelf:'Bücherregal',shelfD:'Jedes Thema ist ein Buch. Wähle eins aus und blättere durch die Kapitel.',chap:'Kapitel',toc:'Inhalt',startRead:'Lesen beginnen',progress:'Fortschritt',terms:'{n} Begriffe',back:'Zurück',home:'Library',learnCat:'Karten lernen',quizCat:'Quiz starten',
  term:'Begriff (Englisch)',deL:'Deutsch',def:'Definition',exp:'Ausführliche Erklärung',ex:'Beispiel',app:'In der Praxis',vs:'Nicht verwechseln',rel:'Verwandte Begriffe',syn:'Auch genannt',diff:'Schwierigkeit',
  inLessons:'Kommt vor in',practice:'Diesen Begriff üben',fav:'Speichern',unfav:'Gespeichert',open:'In der Library öffnen',close:'Schließen',
  setupT:'Training zusammenstellen',scope:'Welche Begriffe?',sc_due:'Fällige zuerst',sc_all:'Alle',sc_fav:'Gespeicherte',sc_learn:'Unsichere',sc_new:'Neue',mode:'Lernmethode',
@@ -40,7 +40,7 @@ en:{dock:'Library',title:'Code Library',sub:'Orbitcode’s intergalactic knowled
  st_new:'New',st_learn:'Unsure',st_sure:'Mastered',st_due:'Due',st_fav:'Saved',found:'{n} terms found',none:'Nothing found. Try another word or an abbreviation.',
  learned:'Mastered',unsure:'Unsure',dueL:'Due',disc:'Discovered',reviewT:'Review',reviewD:'{n} terms are due today.',reviewNone:'Nothing is due today. You can still practise.',reviewGo:'Start review',
  own:'Custom practice',stats:'Progress & history',mission:'Fits your mission',missionD:'Terms from “{l}”',rec:'Recommended for you',recent:'Recently learned',favs:'Saved terms',favNone:'Tap ☆ on a term to save it here.',
- cats:'Categories',terms:'{n} terms',back:'Back',home:'Library',learnCat:'Learn cards',quizCat:'Start quiz',
+ cats:'Categories',shelf:'Bookshelf',shelfD:'Every topic is a book. Pick one and browse its chapters.',chap:'Chapter',toc:'Contents',startRead:'Start reading',progress:'Progress',terms:'{n} terms',back:'Back',home:'Library',learnCat:'Learn cards',quizCat:'Start quiz',
  term:'Term',deL:'German',def:'Definition',exp:'Detailed explanation',ex:'Example',app:'In practice',vs:'Don’t confuse',rel:'Related terms',syn:'Also called',diff:'Difficulty',
  inLessons:'Appears in',practice:'Practise this term',fav:'Save',unfav:'Saved',open:'Open in the library',close:'Close',
  setupT:'Build your practice',scope:'Which terms?',sc_due:'Due first',sc_all:'All',sc_fav:'Saved',sc_learn:'Unsure',sc_new:'New',mode:'Method',
@@ -188,7 +188,7 @@ function render(){
  const root=$('libRoot');if(!root||!A)return;
  if(!window.LIB||!T().length){root.innerHTML=`<p class="muted">${esc(u('loading'))}</p>`;load().then(()=>{if(T().length)render()});return}
  const p=V.p;
- root.innerHTML=p==='cat'?pCat(V.a):p==='term'?pTerm(V.a):p==='setup'?pSetup():p==='ses'?pSes():p==='stats'?pStats():pHome();
+ root.innerHTML=p==='cat'?pBook(V.a,V.t):p==='term'?(()=>{const t=byId(V.a);return t?pBook(t.cat,t.id):pHome()})():p==='setup'?pSetup():p==='ses'?pSes():p==='stats'?pStats():pHome();
  const sc=$('lScene');if(sc&&window.LibScene){LibScene.calm=A.calm;LibScene.mount(sc)}
  if(p==='home'){const i=$('lq');if(i&&Q.q&&document.activeElement!==i&&V.focus){i.focus();i.setSelectionRange(i.value.length,i.value.length)}}
  V.focus=false;
@@ -209,7 +209,7 @@ function pHome(){
  const recent=[];for(let i=l.h.length-1;i>=0&&recent.length<8;i--){const id=l.h[i].id;if(!recent.includes(id)&&byId(id))recent.push(id)}
  const recS=recommend(mt?mt.ids:[]);
  const sec=(k,list,empty)=>`<section class="lsec"><h2 class="sh">${esc(u(k))}</h2>${list.length?chips(list.map(byId)):`<p class="muted">${esc(empty||'')}</p>`}</section>`;
- const grid=`<section class="lsec"><h2 class="sh">${esc(u('cats'))}</h2><div class="lcats">${LIB.cats.map(catCard).join('')}</div></section>`;
+ const grid=shelfHtml();
  return head+tip+filt+tiles+rev+mis+sec('rec',recS)+(recent.length?sec('recent',recent):'')+sec('favs',l.fav.filter(byId),u('favNone'))+grid;
 }
 function resRow(t){return `<button class="lrow px" data-t="${t.id}" style="--c:${LIB.cat(t.cat).col}">${dot(t.id)}<span class="lrn"><b>${esc(t.en)}</b>${lang()!=='en'&&t.de!==t.en?` <small>· ${esc(t.de)}</small>`:''}<em>${esc(c(t.def))}</em></span><span class="lrm">${lvTag(t.lv)}<small>${esc(catName(t.cat))}</small></span></button>`}
@@ -232,6 +232,55 @@ function pCat(id){
  const pt=l.tips&&!tipOff?`<div class="lpoint">${bubble(cr,lang()==='de'?`Hier lagern ${list.length} Begriffe zu ${c(x.n)}. Fang mit den Beginner-Karten an!`:`This wing holds ${list.length} terms on ${c(x.n)}. Start with the beginner cards!`)}</div>`:'';
  const subs=x.sub.map(s=>{const ts=list.filter(t=>t.sub===s.id).sort((a,b)=>a.lv-b.lv);return ts.length?`<section class="lsec"><h2 class="sh">${esc(c(s.n))}</h2>${chips(ts)}</section>`:''}).join('');
  return crumb+head+pt+subs;
+}
+
+/* ---------- Bücher: jedes Thema ist ein Buch, jede Unterkategorie ein Kapitel ---------- */
+function shelfHtml(){
+ const books=LIB.cats.map((x,i)=>{const list=T().filter(t=>t.cat===x.id),cn=counts(list),pc=list.length?Math.round(cn.sure/list.length*100):0;
+  return `<button class="lbook" data-cat="${x.id}" style="--c:${x.col};--h:${[0,6,2,8,4,1,7,3,5][i]}" aria-label="${esc(c(x.n))}, ${esc(u('terms',{n:list.length}))}">
+   <span class="lbcov"><span class="lbic">${catIc(x)}</span><b lang="${lang()}">${esc(c(x.n))}</b><small>${esc(u('terms',{n:list.length}))}</small><i class="lbpc"><i style="width:${pc}%"></i></i></span></button>`}).join('');
+ return `<section class="lsec"><h2 class="sh">${esc(u('shelf'))}</h2><p class="muted">${esc(u('shelfD'))}</p><div class="lshelf">${books}</div></section>`;
+}
+function pBook(cid,tid){
+ const x=LIB.cat(cid);if(!x)return pHome();
+ const list=T().filter(t=>t.cat===cid),cn=counts(list),l=st();
+ const t=tid&&byId(tid);
+ const crumb=`<nav class="crumb"><button data-act="home">${esc(u('home'))}</button> › <button data-cat="${x.id}">${esc(c(x.n))}</button>${t?` › <span>${esc(t.en)}</span>`:''}</nav>`;
+ let n=0;
+ const chapters=x.sub.map(s=>{const ts=list.filter(q=>q.sub===s.id).sort((a,b)=>a.lv-b.lv||a.en.localeCompare(b.en));if(!ts.length)return '';n++;
+  return `<li class="lbch"><h3><span>${esc(u('chap'))} ${n}</span> ${esc(c(s.n))}</h3><ul>${ts.map(q=>`<li><button class="lbt${t&&q.id===t.id?' on':''}" data-t="${q.id}"${t&&q.id===t.id?' aria-current="true"':''}>${dot(q.id)}<span>${esc(q.en)}</span>${lang()!=='en'&&q.de!==q.en?`<small>${esc(q.de)}</small>`:''}</button></li>`).join('')}</ul></li>`}).join('');
+ const left=`<div class="lpg lpl"><header class="lpgh"><span class="lbic big">${catIc(x)}</span><div><h2>${esc(c(x.n))}</h2><p>${esc(u('terms',{n:list.length}))} · ${cn.sure} ${esc(u('st_sure'))} · ${cn.learn} ${esc(u('st_learn'))}</p></div></header>
+  <div class="lbbtn"><button class="btn" data-act="catfc">${esc(u('learnCat'))}</button><button class="ghost px" data-act="catq">${esc(u('quizCat'))}</button></div>
+  <h3 class="lbtoc">${esc(u('toc'))}</h3><ol class="lbchs">${chapters}</ol></div>`;
+ let right;
+ if(t){
+  let fresh=false;if(!l.seen.includes(t.id)){l.seen.push(t.id);A.save();fresh=true}
+  const all=x.sub.flatMap(s=>list.filter(q=>q.sub===s.id).sort((a,b)=>a.lv-b.lv||a.en.localeCompare(b.en)));const i=all.findIndex(q=>q.id===t.id);
+  const prev=all[i-1],next=all[i+1];
+  const sec=(k,v)=>v?`<section class="lpf"><h4>${esc(u(k))}</h4><p>${esc(v)}</p></section>`:'';
+  const alt=[...(t.ab||[]),...(t.syn||[])];const les=(lessonIndex().by[t.id]||[]).slice(0,4);const fav=isFav(t.id);
+  right=`<div class="lpg lpr${V.flip&&!A.calm()?' lflip':''}"><button class="lbback" data-cat="${x.id}">‹ ${esc(u('toc'))}</button>
+   <p class="lpk">${esc(subName(t))} ${lvTag(t.lv)}</p><h2 class="lpt">“${esc(t.en)}”</h2><p class="lpde">${esc(u('deL'))}: <b>${esc(t.de)}</b></p>
+   <div class="lpmeta"><span>${dot(t.id)} ${esc(u('st_'+status(t.id)))}</span><button class="lbfav" data-fav="${t.id}" aria-pressed="${fav}">${fav?'★ '+esc(u('unfav')):'☆ '+esc(u('fav'))}</button></div>
+   ${alt.length?`<p class="lpalt">${esc(u('syn'))}: ${esc(alt.join(', '))}</p>`:''}
+   <div class="lnote"><h4>${esc(u('def'))}</h4><p>${esc(c(t.def))}</p></div>
+   ${sec('exp',c(t.exp))}
+   <section class="lpf"><h4>${esc(u('ex'))}</h4><p>${esc(c(t.ex))}</p>${t.code?`<pre class="code">${esc(c(t.code))}</pre>`:''}</section>
+   ${sec('app',c(t.app))}${t.vs?`<section class="lpf lpvs"><h4>${esc(u('vs'))}</h4><p>${esc(c(t.vs))}</p></section>`:''}
+   ${(t.rel||[]).length?`<section class="lpf"><h4>${esc(u('rel'))}</h4><p class="lprel">${t.rel.map(byId).filter(Boolean).map(r=>`<button class="lbt" data-t="${r.id}">${dot(r.id)}<span>${esc(r.en)}</span></button>`).join('')}</p></section>`:''}
+   ${les.length?`<section class="lpf"><h4>${esc(u('inLessons'))}</h4><p>${les.map(o=>esc(c(o.co.name)+' · '+c(o.ls.t))).join('<br>')}</p></section>`:''}
+   <div class="lbbtn"><button class="btn" data-pr="${t.id}">${esc(u('practice'))}</button></div>
+   <nav class="lpnav">${prev?`<button class="lbt" data-t="${prev.id}" data-flip="1">‹ ${esc(prev.en)}</button>`:'<span></span>'}${next?`<button class="lbt" data-t="${next.id}" data-flip="1">${esc(next.en)} ›</button>`:'<span></span>'}</nav>
+   ${fresh?`<div class="ldisc" role="status"><span>✦</span> ${esc(u('newFound'))}: <b>${esc(t.en)}</b></div>`:''}</div>`;
+ }else{
+  const cr=crewOf(LIB.cats.indexOf(x));
+  const first=x.sub.map(s=>list.filter(q=>q.sub===s.id).sort((a,b)=>a.lv-b.lv)[0]).find(Boolean);
+  right=`<div class="lpg lpr lpintro">${l.tips&&!tipOff?bubble(cr,lang()==='de'?`Willkommen im Buch „${c(x.n)}“! ${list.length} Begriffe in ${n} Kapiteln. Tippe links auf einen Begriff.`:`Welcome to the book “${c(x.n)}”! ${list.length} terms in ${n} chapters. Tap a term on the left.`):''}
+   <div class="lnote"><h4>${esc(u('progress'))}</h4><p>${cn.sure} / ${list.length} ${esc(u('st_sure'))}</p>${bar(cn.sure,list.length,x.col)}<p>${cn.due} ${esc(u('dueL'))}</p></div>
+   ${first?`<div class="lbbtn"><button class="btn" data-t="${first.id}">${esc(u('startRead'))}: ${esc(first.en)}</button></div>`:''}</div>`;
+ }
+ const tabs=`<nav class="lbtabs" aria-label="${esc(u('shelf'))}">${LIB.cats.map(y=>`<button class="lbtab${y.id===cid?' on':''}" data-cat="${y.id}" style="--c:${y.col}" title="${esc(c(y.n))}" aria-label="${esc(c(y.n))}"${y.id===cid?' aria-current="true"':''}>${catIc(y)}</button>`).join('')}</nav>`;
+ return crumb+`<div class="lbkw"><div class="lbk${t?' has-t':''}" style="--c:${x.col}">${left}<div class="lbind" aria-hidden="true"></div>${right}</div>${tabs}</div>`;
 }
 
 function pTerm(id){
@@ -420,7 +469,7 @@ function onClick(e){
  if(b.dataset.lx){tipOff=true;render();return}
  if(b.dataset.peek){peek(b.dataset.t);return}
  if(b.dataset.cat){go('cat',b.dataset.cat);return}
- if(b.dataset.t){go('term',b.dataset.t);return}
+ if(b.dataset.t){const t=byId(b.dataset.t);if(t){V={p:'cat',a:t.cat,t:t.id,flip:!!b.dataset.flip};render();const pg=document.querySelector('.lbk .lpr');if(pg&&!b.closest('.lpr'))pg.scrollIntoView({block:'nearest'});else if(pg)window.scrollTo({top:Math.max(0,pg.getBoundingClientRect().top+scrollY-90)})}return}
  if(b.dataset.fav){toggleFav(b.dataset.fav);render();return}
  if(b.dataset.pr){const t=byId(b.dataset.pr);SES={items:[{id:t.id,md:'mc'},{id:t.id,md:'def'},...(t.pr?[{id:t.id,md:'pr'}]:[]),{id:t.id,md:'rec'}],i:0,ok:0,res:[],requeue:new Set(['__'+t.id]),md:'one',ans:null};SES.requeue.add(t.id);go('ses');return}
  if(b.dataset.set){SET[b.dataset.set]=b.dataset.v;render();return}
