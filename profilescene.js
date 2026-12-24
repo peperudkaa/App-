@@ -43,7 +43,7 @@ function build(W,TY,BOT){
 
  /* See */
  for(let y=horizon;y<H+BOT;y++){const t=Math.min(1,(y-horizon)/(46+BOT*.5));for(let x=0;x<W;x++){const v=t*(WAT.length-1)+bay(x,y)*.9;P(x,y,WAT[Math.min(WAT.length-1,v|0)])}}
- for(let i=0;i<W*1.2;i++){const y=horizon+2+(r()*(44+BOT))|0,x=r()*W|0,len=2+(r()*6|0);if(Math.abs(x-cx)<40&&y<WL+30&&y>WL-6)continue;R(x,y,len,1,y<horizon+20?C.rip:'#24397e')}
+ for(let i=0;i<W*1.2;i++){const y=horizon+2+(r()*(44+BOT))|0,x=r()*W|0,len=2+(r()*6|0);R(x,y,len,1,y<horizon+20?C.rip:'#24397e')}
  // Mondlicht-Pfad
  for(let y=horizon+1;y<H+BOT;y++){if(r()<.45)continue;const spread=4+(y-horizon)*.35,w=1+(r()*4|0);const x=Math.round(W*.74+(r()-.5)*spread*2-w/2);R(x,y,w,1,r()<.4?C.riph:C.rip);if(r()<.3)anim.sparkle.push([x,y,w])}
 
@@ -76,7 +76,7 @@ function build(W,TY,BOT){
 
  /* Zwei Schwäne, die Hälse bilden ein Herz */
  const SW=C.sw;
- function swan(dir,G,refl){
+ function swan(dir,G,refl,v){
   const bx=cx-dir*15,by=WL-6; // Körpermitte
   const px=(x,y,c)=>{if(refl)P(x,2*WL-y,c,G);else P(x,y,c,G)};
   // Körper + gewölbter Flügel + Schwanz
@@ -92,18 +92,17 @@ function build(W,TY,BOT){
    if(y>3)s+=.35;
    const i=Math.max(0,Math.min(SW.length-1,Math.round(1.2+s*2.6)));px(X,by+y,SW[i])}
   // Hals: Kurve vom Körper nach oben, zur Mitte geneigt (Herzform)
-  const b0={x:bx+dir*13,y:by-4},c1={x:bx+dir*4,y:by-34},e={x:cx-dir*4,y:by-30};
+  const b0={x:bx+dir*13,y:by-4};const PO=[[4,-34,11,-30],[8,-32,7,-32],[17,-24,24,2]];const f=v<=4?v/4:(v-4)/4,A=PO[v<=4?0:1],B=PO[v<=4?1:2],L=i=>A[i]+(B[i]-A[i])*f;
+  const c1={x:bx+dir*L(0),y:by+L(1)},e={x:Math.round(bx+dir*L(2)),y:Math.round(by+L(3))};
   for(let k=0;k<=1;k+=.012){const x=(1-k)*(1-k)*b0.x+2*(1-k)*k*c1.x+k*k*e.x,y=(1-k)*(1-k)*b0.y+2*(1-k)*k*c1.y+k*k*e.y;const th=k<.25?4:3;
    for(let j=0;j<th;j++)px(Math.round(x)+(dir>0?j:-j)-(dir>0?1:-1),Math.round(y),j===0?SW[2]:j===th-1?SW[4]:SW[1])}
   // Kopf
   const hx=e.x,hy=e.y;for(let y=-3;y<=2;y++)for(let x=-3;x<=3;x++)if(x*x+y*y<=9)px(hx+x,hy+y,y<-1?SW[0]:y<1?SW[1]:SW[3]);
   px(hx+dir*3,hy+1,C.eye);px(hx+dir*4,hy+1,C.eye);px(hx+dir*4,hy+2,C.beak);px(hx+dir*5,hy+2,C.beak);px(hx+dir*5,hy+3,C.beak);px(hx+dir*6,hy+4,C.beakd);px(hx+dir*4,hy+3,C.beakd);px(hx+dir*2,hy-1,C.eye);
  }
- swan(1,g,false);swan(-1,g,false);swan(1,gr,true);swan(-1,gr,true);
- // Seerosen-Spiegelung leicht
- lights.push({x:cx,y:WL-16,r:58,c:[150,165,255],k:.5});
- // Wasserkranz um die Schwäne
- for(let a=0;a<6.28;a+=.06){const x=Math.round(cx+Math.cos(a)*36),y=Math.round(WL+1+Math.sin(a)*3);if(Math.sin(a)>-.2)P(x,y,C.riph)}
+ // Schwäne als eigene Sprites (3 Halsstellungen), damit sie schwimmen können
+ const mk=()=>{const c=document.createElement('canvas');c.width=120;c.height=100;const x=c.getContext('2d');x.translate(60-cx,50-WL);return [c,x]};
+ const swans={};for(const dir of [1,-1])for(let v=0;v<=8;v++){const [a,ga]=mk(),[b,gb]=mk();swan(dir,ga,false,v);swan(dir,gb,true,v);swans[dir+'_'+v]=[a,b]}
 
  /* Licht + Raster */
  g.setTransform(1,0,0,1,0,0);const im=g.getImageData(0,0,W,HT),d=im.data;
@@ -114,16 +113,31 @@ function build(W,TY,BOT){
   d[i]=Math.min(255,d[i]*vig+q(lr));d[i+1]=Math.min(255,d[i+1]*vig+q(lg));d[i+2]=Math.min(255,d[i+2]*vig+q(lb))}
  g.putImageData(im,0,0);
  for(let i=0;i<Math.round(W/7);i++)anim.flies.push([r()*W,40+r()*55,r()*6.28,.5+r()]);
- return {cv,rf,anim,W,TY,HT};
+ return {cv,rf,swans,anim,W,TY,HT};
 }
 
 function frame(g,S,t){
  const {anim}=S;g.setTransform(1,0,0,1,0,0);g.drawImage(S.cv,0,0);
- // Spiegelung der Schwäne mit Wellen
- const y0=S.TY+WL+1,y1=Math.min(S.HT,S.TY+WL+40);g.globalAlpha=.4;
- for(let y=y0;y<y1;y++){const sh=Math.round(Math.sin(t*2.2+y*.9)*((y-y0)/8+.4));if((y-y0)%3===2)continue;g.drawImage(S.rf,0,y,S.W,1,sh,y,S.W,1)}
- g.globalAlpha=1;g.translate(0,S.TY);
  const P=(x,y,c)=>{g.fillStyle=c;g.fillRect(Math.round(x),Math.round(y),1,1)};
+ // Schwäne: gleiten gemeinsam über den See, trennen sich, tauchen den Kopf ein und finden wieder zum Herz zusammen
+ const cx=Math.round(S.W/2),A=Math.min(34,S.W*.09);
+ const drift=Math.round(Math.sin(t*.06)*A),sepR=Math.sin(t*.13+.6),sep=Math.round(Math.max(0,sepR)*12);
+ const sw=[1,-1].map(dir=>{const ph=t*.55+(dir>0?0:2.2);const cl=x=>Math.max(0,Math.min(1,x));const up=cl((Math.max(0,sepR)*12-1)/6),dp=cl((Math.sin(ph)-.55)/.3)*cl((sep-6)/3);
+  return {dir,ox:drift+(dir>0?-sep:sep),bob:Math.round(Math.sin(t*1.3+dir*1.7)*.7),v:dp>0?4+Math.round(dp*4):Math.round(up*4)}});
+ const wy=S.TY+WL;
+ // Mondschein-Glanz um die Schwäne
+ g.save();g.globalCompositeOperation='lighter';const gx=cx+drift,gr=g.createRadialGradient(gx,wy-16,2,gx,wy-16,60);gr.addColorStop(0,'rgba(70,80,140,.55)');gr.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gr;g.fillRect(gx-60,wy-76,120,120);g.restore();
+ // Wellenringe
+ sw.forEach(s=>{for(let n=0;n<2;n++){const a=((t*.45+n*.5+(s.dir>0?0:.25))%1);const rx=20+a*26,ry=2+a*3,x0=cx-s.dir*15+s.ox;g.fillStyle=`rgba(143,176,255,${((1-a)*.55).toFixed(2)})`;
+   for(let k=0;k<6.283;k+=1.6/rx){if(Math.sin(k)<-.15)continue;g.fillRect(Math.round(x0+Math.cos(k)*rx),Math.round(wy+1+Math.sin(k)*ry),1,1)}}
+  if(s.v===2){const bx=cx-s.dir*15+s.ox+s.dir*25,a=(t*1.5)%1;g.fillStyle=`rgba(200,220,255,${((1-a)*.8).toFixed(2)})`;for(let k=0;k<6.283;k+=.5)g.fillRect(Math.round(bx+Math.cos(k)*(2+a*6)),Math.round(wy+3+Math.sin(k)*(1+a)),1,1)}});
+ // Spiegelungen mit Wellen
+ g.globalAlpha=.4;const y0=wy+1,y1=Math.min(S.HT,wy+40);
+ sw.forEach(s=>{const im=S.swans[s.dir+'_'+s.v][1];for(let y=y0;y<y1;y++){const sh=Math.round(Math.sin(t*2.2+y*.9)*((y-y0)/8+.4));if((y-y0)%3===2)continue;g.drawImage(im,0,y-s.bob-wy+50,120,1,sh+s.ox+cx-60,y,120,1)}});
+ g.globalAlpha=1;
+ // Schwäne (Unterkante leicht im Wasser abgeschnitten)
+ sw.forEach(s=>{const im=S.swans[s.dir+'_'+s.v][0];g.drawImage(im,0,0,120,51,s.ox+cx-60,s.bob+wy-50,120,51)});
+ g.translate(0,S.TY);
  anim.stars.forEach(([x,y],i)=>{if(Math.sin(t*1.5+i*1.9)>.7){P(x,y,'#ffffff');P(x+1,y,'#8fa6e8');P(x-1,y,'#8fa6e8')}});
  anim.sparkle.forEach(([x,y,w],i)=>{if(Math.sin(t*3+i*1.3)>.4)P(x+((t*4+i)|0)%Math.max(1,w),y,'#ffffff')});
  anim.lamps.forEach(([x,y],i)=>{const f=Math.sin(t*4+i*2)+Math.sin(t*7+i);g.fillStyle=f>-.5?'#ffffff':'#cfe6ff';g.fillRect(x,y,1,1);if(f>.8){g.fillStyle='rgba(160,200,255,.35)';g.fillRect(x-2,y-2,5,5)}});
