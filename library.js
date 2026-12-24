@@ -196,7 +196,7 @@ function go(p,a){V={p,a};render();const r=$('libRoot');if(r&&r.scrollIntoView&&p
 
 function pHome(){
  const l=st(),cn=counts(),all=T().length,day=today();
- const head=`<div class="lhead"><div><h1 class="vh">${esc(u('title'))}</h1><p class="muted">${esc(u('sub'))}</p></div><button class="ghost px lset" data-act="set" aria-label="${esc(u('settings'))}">⚙</button></div>`;
+ const head=`<div class="lbanw">${window.LibArt?LibArt.banner(($('libRoot')||{}).clientWidth):''}${alien(crewOf(day+1),'lbal wave')}<div class="lhead"><div><h1 class="vh">${esc(u('title'))}</h1><p class="muted">${esc(u('sub'))}</p></div><button class="ghost px lset" data-act="set" aria-label="${esc(u('settings'))}">⚙</button></div></div>`;
  const tip=l.tips&&!tipOff?bubble(crewOf(day),c(TIPS[day%TIPS.length])):'';
  const sel=(k,opts,cur)=>`<select data-f="${k}" aria-label="${esc(opts[0][1])}">${opts.map(([v,n])=>`<option value="${v}"${String(cur)===String(v)?' selected':''}>${esc(n)}</option>`).join('')}</select>`;
  const filt=`<div class="lsearch"><input id="lq" type="search" autocomplete="off" placeholder="${esc(u('search'))}" value="${esc(Q.q)}" aria-label="${esc(u('search'))}"><div class="lfil">${sel('lv',[['',u('allLv')],[1,'Beginner'],[2,'Intermediate'],[3,'Advanced']],Q.lv)}${sel('cat',[['',u('allCat')],...LIB.cats.map(x=>[x.id,c(x.n)])],Q.cat)}${sel('st',[['',u('allSt')],['new',u('st_new')],['learn',u('st_learn')],['sure',u('st_sure')],['due',u('st_due')],['fav',u('st_fav')]],Q.st)}</div></div>`;
@@ -212,7 +212,8 @@ function pHome(){
  return head+tip+filt+tiles+rev+mis+sec('rec',recS)+(recent.length?sec('recent',recent):'')+sec('favs',l.fav.filter(byId),u('favNone'))+grid;
 }
 function resRow(t){return `<button class="lrow px" data-t="${t.id}" style="--c:${LIB.cat(t.cat).col}">${dot(t.id)}<span class="lrn"><b>${esc(t.en)}</b>${lang()!=='en'&&t.de!==t.en?` <small>· ${esc(t.de)}</small>`:''}<em>${esc(c(t.def))}</em></span><span class="lrm">${lvTag(t.lv)}<small>${esc(catName(t.cat))}</small></span></button>`}
-function catCard(x){const list=T().filter(t=>t.cat===x.id),cn=counts(list);return `<button class="lcat px" data-cat="${x.id}" style="--c:${x.col}"><span class="lci">${esc(x.ic)}</span><b>${esc(c(x.n))}</b><small>${esc(u('terms',{n:list.length}))}</small>${bar(cn.sure,list.length,x.col)}</button>`}
+const catIc=x=>window.LibArt&&LibArt.icon(x.id,x.col)||esc(x.ic);
+function catCard(x){const list=T().filter(t=>t.cat===x.id),cn=counts(list);return `<button class="lcat px" data-cat="${x.id}" style="--c:${x.col}"><span class="lci">${catIc(x)}</span><b>${esc(c(x.n))}</b><small>${esc(u('terms',{n:list.length}))}</small>${bar(cn.sure,list.length,x.col)}</button>`}
 function recommend(skip){
  const l=st(),out=[],add=id=>{if(id&&byId(id)&&!out.includes(id)&&!skip.includes(id)&&status(id)!=='sure')out.push(id)};
  for(let i=l.h.length-1;i>=0&&out.length<4;i--){const t=byId(l.h[i].id);if(t)for(const r of t.rel||[])if(!l.seen.includes(r))add(r)}
@@ -226,7 +227,7 @@ function pCat(id){
  const x=LIB.cat(id),list=T().filter(t=>t.cat===id),cn=counts(list),l=st();
  const crumb=`<nav class="crumb"><button data-act="home">${esc(u('home'))}</button> › <span>${esc(c(x.n))}</span></nav>`;
  const cr=crewOf(LIB.cats.indexOf(x));
- const head=`<div class="card px lchead" style="--c:${x.col}"><span class="lci big">${esc(x.ic)}</span><div><h1 class="vh">${esc(c(x.n))}</h1><p class="muted">${esc(u('terms',{n:list.length}))} · ${cn.sure} ${esc(u('st_sure'))} · ${cn.learn} ${esc(u('st_learn'))}</p>${bar(cn.sure,list.length,x.col)}</div><div class="btns"><button class="btn" data-act="catfc">${esc(u('learnCat'))}</button><button class="ghost px" data-act="catq">${esc(u('quizCat'))}</button></div></div>`;
+ const head=`<div class="card px lchead" style="--c:${x.col}"><span class="lci big">${catIc(x)}</span><div><h1 class="vh">${esc(c(x.n))}</h1><p class="muted">${esc(u('terms',{n:list.length}))} · ${cn.sure} ${esc(u('st_sure'))} · ${cn.learn} ${esc(u('st_learn'))}</p>${bar(cn.sure,list.length,x.col)}</div><div class="btns"><button class="btn" data-act="catfc">${esc(u('learnCat'))}</button><button class="ghost px" data-act="catq">${esc(u('quizCat'))}</button></div></div>`;
  const pt=l.tips&&!tipOff?`<div class="lpoint">${bubble(cr,lang()==='de'?`Hier lagern ${list.length} Begriffe zu ${c(x.n)}. Fang mit den Beginner-Karten an!`:`This wing holds ${list.length} terms on ${c(x.n)}. Start with the beginner cards!`)}</div>`:'';
  const subs=x.sub.map(s=>{const ts=list.filter(t=>t.sub===s.id).sort((a,b)=>a.lv-b.lv);return ts.length?`<section class="lsec"><h2 class="sh">${esc(c(s.n))}</h2>${chips(ts)}</section>`:''}).join('');
  return crumb+head+pt+subs;
@@ -502,8 +503,6 @@ const CSS=`
 .lcat{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px;border:0;text-align:left;--hl:var(--c);transition:transform .15s}
 .lcat:hover{transform:translateY(-3px)}
 .lcat small{color:var(--dim)}
-.lci{font:26px/1 "VT323",monospace;color:var(--c);text-shadow:0 0 10px var(--c)}
-.lci.big{font-size:44px}
 .lbar{width:100%;height:8px;background:#1a2350;margin-top:6px;display:flex}
 .lbar i{display:block;height:100%}
 .lres{display:flex;flex-direction:column;gap:8px}
