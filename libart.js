@@ -72,6 +72,48 @@ const css=`.lpx{width:100%;height:100%;display:block;image-rendering:pixelated}
 .lbScan{animation:lbS 4s steps(4) infinite}
 @keyframes lbS{50%{opacity:.5}}
 /*BOOK*/
+/* Papier-Look für Startseite und Lernkarten */
+#libRoot .lsec:not(.lnop){background:#f3dcaa;color:#3b2a1a;padding:14px 16px 16px;border:2px solid #5e3720;box-shadow:4px 4px 0 #000,inset 0 -4px 0 #dcbc84;margin-bottom:16px}
+#libRoot .lsec:not(.lnop) .sh{font-family:"VT323",monospace;font-size:26px;color:#7a3b2a;text-shadow:none;padding-bottom:4px;border-bottom:2px dashed #c9a56e;margin-bottom:6px}
+#libRoot .lsec:not(.lnop) .muted{color:#7a5a40}
+#libRoot .card.px,#libRoot .ltile,#libRoot .lrow{--panel:#f3dcaa;--line:#5e3720;--hl:#c98f2e;color:#3b2a1a;box-shadow:4px 4px 0 #000,inset 0 -4px 0 #dcbc84}
+#libRoot .card.px .muted,#libRoot .ltile span,#libRoot .lrow em,#libRoot .lrow small{color:#7a5a40}
+#libRoot .card.px h1,#libRoot .card.px h2,#libRoot .card.px h3{color:#7a3b2a;text-shadow:none}
+#libRoot .ltile b{color:#7a3b2a!important;font-family:"VT323",monospace;font-size:34px}
+#libRoot .lrow b{color:#3b2a1a}
+#libRoot .card.px .ghost,#libRoot .lsec .ghost{--panel:#ead0a0;--line:#7a3b2a;--hl:#7a3b2a;color:#4a2e1c;box-shadow:2px 2px 0 rgba(74,46,28,.4)}
+#libRoot .lchip{--panel:#fff8e8;--line:#c9a56e;--hl:#c9a56e;color:#3b2a1a;border-left:6px solid var(--c);box-shadow:2px 2px 0 rgba(74,46,28,.35)}
+#libRoot .lshelf .lchip{border-left:0}
+#libRoot .lchip small{color:#8a6a4a}
+#libRoot .lchip:hover{--panel:#ffefc9;transform:translateY(-2px)}
+#libRoot .lsearch input,#libRoot .lsearch select{background:#f3dcaa;color:#3b2a1a;border:2px solid #5e3720;box-shadow:3px 3px 0 #000}
+#libRoot .lsearch input::placeholder{color:#8a6a4a}
+#libRoot .card.px *,#libRoot .lsec:not(.lnop) *,#libRoot .ltile *,#libRoot .lrow *{text-shadow:none}
+#libRoot .card.px .llv,#libRoot .lpg .llv,#libRoot .lrow .llv{background:#fff8e8}
+#libRoot .card.px .llv.l1,#libRoot .lpg .llv.l1,#libRoot .lrow .llv.l1{color:#2f7f55}#libRoot .card.px .llv.l2,#libRoot .lpg .llv.l2,#libRoot .lrow .llv.l2{color:#9a6418}#libRoot .card.px .llv.l3,#libRoot .lpg .llv.l3,#libRoot .lrow .llv.l3{color:#b03c3c}
+/* Karteikarte im Training */
+#libRoot .lses{--panel:#fbf3df;padding:18px 22px 22px;color:#3b2a1a;transform:rotate(-.25deg);
+ background:linear-gradient(#e06c6c,#e06c6c) 0 52px/100% 2px no-repeat,repeating-linear-gradient(transparent 0 29px,#c6d8ee 29px 30px) 0 54px/100% calc(100% - 54px) no-repeat,#fbf3df;
+ box-shadow:0 0 0 2px #5e3720,6px 6px 0 2px #000}
+#libRoot .lses .kind{color:#7a3b2a;margin:0 0 14px}
+#libRoot .lses .lq,#libRoot .lses .lterm{color:#3b2a1a}
+#libRoot .lses .lterm{font-family:"VT323",monospace;font-size:44px;color:#7a3b2a}
+#libRoot .lses .note{color:#7a5a40}
+#libRoot .lface{--panel:#fffaf0;--line:#c9a56e;--hl:#e06c6c;color:#3b2a1a;box-shadow:3px 3px 0 rgba(74,46,28,.35)}
+#libRoot .lface .ldefb{font-size:19px;line-height:1.5}
+#libRoot .lopt{--panel:#fff8e8;--line:#c9a56e;--hl:#c9a56e;color:#3b2a1a;box-shadow:2px 2px 0 rgba(74,46,28,.35);transition:transform .1s}
+#libRoot .lopt:not(:disabled):hover{--panel:#ffefc9;transform:translateX(3px)}
+#libRoot .lopt.ok{--panel:#d9f5e3;--line:#2f8f5f;--hl:#2f8f5f;opacity:1}
+#libRoot .lopt.bad{--panel:#fbd9d9;--line:#b84a4a;--hl:#b84a4a;opacity:1}
+#libRoot .lbq{--panel:#fff1a8;--line:#d9b84a;--hl:#d9b84a;color:#3b2a1a;transform:rotate(-.6deg);box-shadow:3px 3px 0 rgba(74,46,28,.35)}
+#libRoot .lfb{background:#fffaf0;border-left-color:#2f8f5f;box-shadow:2px 2px 0 rgba(74,46,28,.3)}
+#libRoot .lfb.bad{border-left-color:#b84a4a}
+#libRoot .lfb>b{color:#2f8f5f;font-family:"VT323",monospace;font-size:28px;display:inline-block;transform:rotate(-3deg);border:2px solid currentColor;padding:0 8px}
+#libRoot .lfb.bad>b{color:#b84a4a}
+#libRoot .lkw{border-color:#8a6a4a;color:#5a4030}#libRoot .lkw.ok{border-color:#2f8f5f;color:#2f8f5f}
+#libRoot #lra,#libRoot #lti{background:#fffaf0;color:#3b2a1a;border:2px solid #c9a56e;box-shadow:inset 2px 2px 0 rgba(74,46,28,.15)}
+#libRoot .lprog{background:#2a160c;box-shadow:0 0 0 2px #5e3720}#libRoot .lprog i{background:#ffd166}
+
 /* Bücherregal */
 .lshelf{display:flex;flex-wrap:wrap;align-items:flex-end;gap:18px 10px;padding:8px 12px 0;margin-top:8px;border:2px solid #1a0f0a;box-shadow:4px 4px 0 #000;
  background:repeating-linear-gradient(#24130b 0 158px,#875531 158px 160px,#5e3720 160px 170px,#2e180d 170px 176px)}

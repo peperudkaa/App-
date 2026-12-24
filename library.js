@@ -174,7 +174,7 @@ function missionTerms(){
 }
 
 /* ---------- Bausteine ---------- */
-const dot=id=>{const s=status(id);return `<i class="lst ${s}${isDue(id)?' due':''}" title="${esc(u('st_'+s))}"></i>`};
+const dot=id=>{const s=status(id);return `<i class="lst st-${s}${isDue(id)?' due':''}" title="${esc(u('st_'+s))}"></i>`};
 const lvTag=lv=>`<span class="llv l${lv}">${LV[lv]}</span>`;
 const chip=t=>t?`<button class="lchip px" data-t="${t.id}" style="--c:${LIB.cat(t.cat).col}">${dot(t.id)}<span>${esc(t.en)}</span>${lang()!=='en'&&t.de!==t.en?`<small>${esc(t.de)}</small>`:''}</button>`:'';
 const chips=list=>`<div class="lchips">${list.map(chip).join('')}</div>`;
@@ -249,7 +249,8 @@ function bookSnd(kind){
   if(kind==='open'){
    const o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.setValueAtTime(110,n+.05);o.frequency.exponentialRampToValueAtTime(45,n+.25);g.gain.setValueAtTime(.0001,n+.05);g.gain.exponentialRampToValueAtTime(.35,n+.07);g.gain.exponentialRampToValueAtTime(.0001,n+.3);o.connect(g);g.connect(AC.destination);o.start(n+.05);o.stop(n+.32);
    swish(n+.2,.55,700,2600,.22);tap(n+.75,.3,500);
-  }else{swish(n,.32,2400,700,.25);swish(n+.05,.2,4200,1800,.08);tap(n+.3,.22)}
+  }else if(kind==='card'){swish(n,.18,3200,1200,.16);tap(n+.16,.14,1200)}
+  else{swish(n,.32,2400,700,.25);swish(n+.05,.2,4200,1800,.08);tap(n+.3,.22)}
  }catch(e){}
 }
 function openBook(cid,el){
@@ -289,7 +290,7 @@ function shelfHtml(){
   return `<button class="lbook" data-cat="${x.id}" style="--i:${i};--c:${x.col};--h:${[0,6,2,8,4,1,7,3,5][i]}" aria-label="${esc(c(x.n))}, ${esc(u('terms',{n:list.length}))}">
    <span class="lbcov"><span class="lbic">${catIc(x)}</span><b lang="${lang()}">${esc(c(x.n))}</b><small>${esc(u('terms',{n:list.length}))}</small><i class="lbpc"><i style="width:${pc}%"></i></i></span></button>`}).join('');
  const anim=!SHELF_IN&&!A.calm();SHELF_IN=true;
- return `<section class="lsec"><h2 class="sh">${esc(u('shelf'))}</h2><p class="muted">${esc(u('shelfD'))}</p><div class="lshelf${anim?' lin':''}">${books}</div></section>`;
+ return `<section class="lsec lnop"><h2 class="sh">${esc(u('shelf'))}</h2><p class="muted">${esc(u('shelfD'))}</p><div class="lshelf${anim?' lin':''}">${books}</div></section>`;
 }
 function pBook(cid,tid){
  const x=LIB.cat(cid);if(!x)return pHome();
@@ -537,8 +538,8 @@ function onClick(e){
  else if(a==='catq'){startSes(pickTerms('due',V.a,'',10),'mix','cat')}
  else if(a==='quit'||a==='again'&&!SES){V={p:'home'};SES=null;render()}
  else if(a==='again'){const md=SES.md==='one'?'mix':SES.md;startSes(pickTerms('due',V.a&&V.p==='cat'?V.a:'','',10),md,'again')}
- else if(a==='flip'&&SES){SES.ans={flip:1};render()}
- else if(a==='next')nextItem();
+ else if(a==='flip'&&SES){bookSnd('card');SES.ans={flip:1};render()}
+ else if(a==='next'){bookSnd('card');nextItem()}
  else if(a==='tcheck'){const v=($('lti')||{}).value||'';if(!v.trim())return;const it=SES.items[SES.i];answer(typedOk(byId(it.id),v),v)}
  else if(a==='rcheck'||a==='rdunno'){const v=a==='rdunno'?'':(($('lra')||{}).value||'');const it=SES.items[SES.i],r=recScore(byId(it.id),v);answer(r.ok,v,{r})}
  else if(a==='selfok'){const s=SES,it=s.items[s.i];s.ans.ok=true;s.ans.self=1;const m=st().m[it.id];if(m){m.b=Math.min(m.b+2,INT.length-1);m.c++;m.d=today()+INT[m.b];const h=st().h[st().h.length-1];if(h)h.ok=1}s.ok++;const r=s.res[s.res.length-1];if(r)r.ok=true;const k=s.items.findIndex((x,i)=>i>s.i&&x.id===it.id&&x.again);if(k>0)s.items.splice(k,1);A.save();render()}
@@ -599,7 +600,7 @@ const CSS=`
 .lchip small{color:var(--dim);font-size:13px}
 .lchip.miss span{text-decoration:underline wavy var(--bad)}
 .lst{width:10px;height:10px;flex:none;display:inline-block;background:#3a4677;box-shadow:0 0 0 2px #0a1030}
-.lst.learn{background:var(--gold)}.lst.sure{background:var(--ok)}.lst.due{box-shadow:0 0 0 2px #5ddcff}
+.lst.st-learn{background:var(--gold)}.lst.st-sure{background:var(--ok)}.lst.due{box-shadow:0 0 0 2px #5ddcff}
 .lcats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,145px),1fr));gap:10px;margin-top:8px}
 .lcat{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px;border:0;text-align:left;--hl:var(--c);transition:transform .15s}
 .lcat:hover{transform:translateY(-3px)}
