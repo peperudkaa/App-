@@ -123,8 +123,32 @@ body.calm .lbook{transition:none}
 .lpnav{display:flex;justify-content:space-between;gap:8px;margin-top:14px;padding-top:10px;border-top:2px dashed #c9a56e}.lpnav .lbt{width:auto;font-weight:700;color:#7a3b2a}
 .lbback{display:none}
 .lpintro .lbbtn{justify-content:center}
-.lflip{animation:lflip .4s steps(6);transform-origin:left center}
-@keyframes lflip{from{transform:perspective(900px) rotateY(-28deg);opacity:.3}}
+.lbk{position:relative}
+.lturn{position:absolute!important;z-index:4;margin:0;pointer-events:none;overflow:hidden!important;backface-visibility:hidden;transform-origin:left center;animation:lturn .6s cubic-bezier(.45,.05,.55,.95) forwards}
+.lturn.back{transform-origin:right center;animation-name:lturnB}
+.lturn::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(74,46,28,0),rgba(74,46,28,.45));animation:lshade .6s forwards}
+@keyframes lturn{0%{transform:perspective(1600px) rotateY(0)}100%{transform:perspective(1600px) rotateY(-178deg)}}
+@keyframes lturnB{0%{transform:perspective(1600px) rotateY(0)}100%{transform:perspective(1600px) rotateY(178deg)}}
+@keyframes lshade{0%{opacity:0}60%{opacity:1}100%{opacity:1}}
+.lcov{position:absolute;z-index:5;top:0;bottom:0;right:0;width:50%;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:min(120px,18vh);gap:10px;color:#fff1c4;pointer-events:none;
+ background:linear-gradient(90deg,rgba(0,0,0,.4) 0 8px,transparent 8px),color-mix(in srgb,var(--c) 52%,#1a0f0a);box-shadow:inset 0 0 0 4px rgba(255,209,102,.3),inset 0 0 0 10px color-mix(in srgb,var(--c) 52%,#1a0f0a),inset 0 0 0 12px rgba(255,209,102,.3);
+ transform-origin:left center;backface-visibility:hidden;animation:lcov .8s .15s cubic-bezier(.5,0,.4,1) forwards}
+.lcov .lbic{width:72px;height:72px;flex:none}.lcov b{font:34px/1 "VT323",monospace;text-shadow:2px 2px 0 #000;text-align:center;padding:0 12px}
+@keyframes lcov{to{transform:perspective(1800px) rotateY(-180deg)}}
+.lopen{animation:lopen .45s ease-out}
+@keyframes lopen{from{transform:scale(.9) translateY(14px);opacity:.2}}
+.lopen .lpl{animation:lfade .5s .45s both}
+@keyframes lfade{from{opacity:0}}
+.lbook.lpull{animation:lpull .28s ease-in forwards;z-index:2}
+@keyframes lpull{to{transform:translateY(-16px) scale(1.08)}}
+.lshelf.lin .lbook{animation:lbin .45s calc(var(--i)*60ms) both ease-out}
+@keyframes lbin{from{transform:translateY(-40px);opacity:0}70%{transform:translateY(3px)}}
+.lbook:hover .lbcov{animation:lwig .5s}
+@keyframes lwig{30%{transform:rotate(-2deg)}60%{transform:rotate(1.5deg)}}
+body.calm .lturn,body.calm .lcov,body.calm .lopen,body.calm .lbook,body.calm .lbcov{animation:none!important}
+body.calm .lcov,body.calm .lturn{display:none}
+@media(prefers-reduced-motion:reduce){.lturn,.lcov{display:none}.lopen,.lopen .lpl,.lbook,.lbcov{animation:none!important}}
+@media(max-width:719px){.lcov{width:100%}}
 .lbtabs{display:flex;flex-direction:column;gap:6px;padding-top:28px}
 .lbtab{width:46px;height:40px;padding:6px 8px 6px 10px;border:0;cursor:pointer;background:color-mix(in srgb,var(--c) 45%,#3a2214);box-shadow:0 0 0 2px #1a0f0a,3px 3px 0 2px #000;transition:transform .12s}
 .lbtab:hover,.lbtab.on{transform:translateX(4px)}.lbtab.on{background:color-mix(in srgb,var(--c) 70%,#3a2214)}

@@ -234,12 +234,62 @@ function pCat(id){
  return crumb+head+pt+subs;
 }
 
+/* ---------- Buch-Animationen und Geräusche ---------- */
+let AC=null;
+function bookSnd(kind){
+ const S=A.getState();if(!S||!S.sound)return;
+ try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();
+  const n=AC.currentTime,sr=AC.sampleRate;
+  const noise=(dur)=>{const b=AC.createBuffer(1,Math.ceil(sr*dur),sr),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;const s=AC.createBufferSource();s.buffer=b;return s};
+  // Papier-Rascheln: gefiltertes Rauschen mit Frequenz-Sweep
+  const swish=(t0,dur,f0,f1,vol)=>{const s=noise(dur),bp=AC.createBiquadFilter(),g=AC.createGain();bp.type='bandpass';bp.Q.value=.9;bp.frequency.setValueAtTime(f0,t0);bp.frequency.exponentialRampToValueAtTime(f1,t0+dur);
+   g.gain.setValueAtTime(.0001,t0);g.gain.exponentialRampToValueAtTime(vol,t0+dur*.25);g.gain.exponentialRampToValueAtTime(.0001,t0+dur);s.connect(bp);bp.connect(g);g.connect(AC.destination);s.start(t0);s.stop(t0+dur)};
+  // Seite legt sich ab: kurzer weicher Klaps
+  const tap=(t0,vol,f)=>{const s=noise(.07),lp=AC.createBiquadFilter(),g=AC.createGain();lp.type='lowpass';lp.frequency.value=f||900;g.gain.setValueAtTime(vol,t0);g.gain.exponentialRampToValueAtTime(.0001,t0+.07);s.connect(lp);lp.connect(g);g.connect(AC.destination);s.start(t0);s.stop(t0+.07)};
+  if(kind==='open'){
+   const o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.setValueAtTime(110,n+.05);o.frequency.exponentialRampToValueAtTime(45,n+.25);g.gain.setValueAtTime(.0001,n+.05);g.gain.exponentialRampToValueAtTime(.35,n+.07);g.gain.exponentialRampToValueAtTime(.0001,n+.3);o.connect(g);g.connect(AC.destination);o.start(n+.05);o.stop(n+.32);
+   swish(n+.2,.55,700,2600,.22);tap(n+.75,.3,500);
+  }else{swish(n,.32,2400,700,.25);swish(n+.05,.2,4200,1800,.08);tap(n+.3,.22)}
+ }catch(e){}
+}
+function openBook(cid,el){
+ const fromShelf=el&&el.classList.contains('lbook'),tab=el&&el.classList.contains('lbtab');
+ if(A.calm()){bookSnd(fromShelf||tab?'open':'page');go('cat',cid);return}
+ if(fromShelf){bookSnd('open');el.classList.add('lpull');setTimeout(()=>{V={p:'cat',a:cid,open:1};render();V.open=0;window.scrollTo({top:0})},260);return}
+ if(tab){bookSnd('open');V={p:'cat',a:cid,open:1};render();V.open=0;return}
+ const cur=V.p==='cat'&&V.a===cid&&V.t;
+ if(cur){turn(()=>{V={p:'cat',a:cid};render()},true);return}
+ go('cat',cid);
+}
+function visPage(){const all=[...document.querySelectorAll('.lbk .lpg')].filter(p=>p.offsetParent);return all.length>1?all[1]:all[0]}
+function turn(fn,back){
+ const bk=document.querySelector('.lbk'),pg=visPage();
+ if(!bk||!pg||A.calm()){bookSnd('page');fn();return}
+ const br=bk.getBoundingClientRect(),pr=pg.getBoundingClientRect(),st=pg.scrollTop;
+ const ov=pg.cloneNode(true);ov.removeAttribute('id');ov.classList.add('lturn');if(back)ov.classList.add('back');ov.setAttribute('aria-hidden','true');
+ Object.assign(ov.style,{left:(pr.left-br.left)+'px',top:(pr.top-br.top)+'px',width:pr.width+'px',height:pr.height+'px',maxHeight:'none'});
+ bookSnd('page');fn();
+ const nb=document.querySelector('.lbk');if(!nb)return;nb.appendChild(ov);ov.scrollTop=st;
+ ov.addEventListener('animationend',e=>{if(e.target===ov)ov.remove()});setTimeout(()=>ov.remove(),900);
+}
+function turnTo(t,el){
+ const inBook=V.p==='cat'&&V.a===t.cat&&!!document.querySelector('.lbk');
+ if(!inBook){V={p:'cat',a:t.cat,t:t.id,open:document.querySelector('.lbk')?1:0};if(V.open)bookSnd('open');render();V.open=0;window.scrollTo({top:0});return}
+ const all=[...document.querySelectorAll('.lbk .lpl [data-t]')].map(x=>x.dataset.t),from=all.indexOf(V.t),to=all.indexOf(t.id);
+ const back=from>=0&&to>=0&&to<from;
+ turn(()=>{V={p:'cat',a:t.cat,t:t.id};render()},back);
+ const pg=document.querySelector('.lbk .lpr');
+ if(pg&&el&&!el.closest('.lpr')&&pg.getBoundingClientRect().top<70)window.scrollTo({top:Math.max(0,pg.getBoundingClientRect().top+scrollY-90)});
+}
+
 /* ---------- Bücher: jedes Thema ist ein Buch, jede Unterkategorie ein Kapitel ---------- */
+let SHELF_IN=false;
 function shelfHtml(){
  const books=LIB.cats.map((x,i)=>{const list=T().filter(t=>t.cat===x.id),cn=counts(list),pc=list.length?Math.round(cn.sure/list.length*100):0;
-  return `<button class="lbook" data-cat="${x.id}" style="--c:${x.col};--h:${[0,6,2,8,4,1,7,3,5][i]}" aria-label="${esc(c(x.n))}, ${esc(u('terms',{n:list.length}))}">
+  return `<button class="lbook" data-cat="${x.id}" style="--i:${i};--c:${x.col};--h:${[0,6,2,8,4,1,7,3,5][i]}" aria-label="${esc(c(x.n))}, ${esc(u('terms',{n:list.length}))}">
    <span class="lbcov"><span class="lbic">${catIc(x)}</span><b lang="${lang()}">${esc(c(x.n))}</b><small>${esc(u('terms',{n:list.length}))}</small><i class="lbpc"><i style="width:${pc}%"></i></i></span></button>`}).join('');
- return `<section class="lsec"><h2 class="sh">${esc(u('shelf'))}</h2><p class="muted">${esc(u('shelfD'))}</p><div class="lshelf">${books}</div></section>`;
+ const anim=!SHELF_IN&&!A.calm();SHELF_IN=true;
+ return `<section class="lsec"><h2 class="sh">${esc(u('shelf'))}</h2><p class="muted">${esc(u('shelfD'))}</p><div class="lshelf${anim?' lin':''}">${books}</div></section>`;
 }
 function pBook(cid,tid){
  const x=LIB.cat(cid);if(!x)return pHome();
@@ -259,7 +309,7 @@ function pBook(cid,tid){
   const prev=all[i-1],next=all[i+1];
   const sec=(k,v)=>v?`<section class="lpf"><h4>${esc(u(k))}</h4><p>${esc(v)}</p></section>`:'';
   const alt=[...(t.ab||[]),...(t.syn||[])];const les=(lessonIndex().by[t.id]||[]).slice(0,4);const fav=isFav(t.id);
-  right=`<div class="lpg lpr${V.flip&&!A.calm()?' lflip':''}"><button class="lbback" data-cat="${x.id}">‹ ${esc(u('toc'))}</button>
+  right=`<div class="lpg lpr"><button class="lbback" data-cat="${x.id}">‹ ${esc(u('toc'))}</button>
    <p class="lpk">${esc(subName(t))} ${lvTag(t.lv)}</p><h2 class="lpt">“${esc(t.en)}”</h2><p class="lpde">${esc(u('deL'))}: <b>${esc(t.de)}</b></p>
    <div class="lpmeta"><span>${dot(t.id)} ${esc(u('st_'+status(t.id)))}</span><button class="lbfav" data-fav="${t.id}" aria-pressed="${fav}">${fav?'★ '+esc(u('unfav')):'☆ '+esc(u('fav'))}</button></div>
    ${alt.length?`<p class="lpalt">${esc(u('syn'))}: ${esc(alt.join(', '))}</p>`:''}
@@ -280,7 +330,8 @@ function pBook(cid,tid){
    ${first?`<div class="lbbtn"><button class="btn" data-t="${first.id}">${esc(u('startRead'))}: ${esc(first.en)}</button></div>`:''}</div>`;
  }
  const tabs=`<nav class="lbtabs" aria-label="${esc(u('shelf'))}">${LIB.cats.map(y=>`<button class="lbtab${y.id===cid?' on':''}" data-cat="${y.id}" style="--c:${y.col}" title="${esc(c(y.n))}" aria-label="${esc(c(y.n))}"${y.id===cid?' aria-current="true"':''}>${catIc(y)}</button>`).join('')}</nav>`;
- return crumb+`<div class="lbkw"><div class="lbk${t?' has-t':''}" style="--c:${x.col}">${left}<div class="lbind" aria-hidden="true"></div>${right}</div>${tabs}</div>`;
+ const cov=V.open&&!A.calm()?`<div class="lcov" aria-hidden="true"><span class="lbic">${catIc(x)}</span><b>${esc(c(x.n))}</b></div>`:'';
+ return crumb+`<div class="lbkw"><div class="lbk${t?' has-t':''}${cov?' lopen':''}" style="--c:${x.col}">${left}<div class="lbind" aria-hidden="true"></div>${right}${cov}</div>${tabs}</div>`;
 }
 
 function pTerm(id){
@@ -468,8 +519,8 @@ function onClick(e){
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.lx){tipOff=true;render();return}
  if(b.dataset.peek){peek(b.dataset.t);return}
- if(b.dataset.cat){go('cat',b.dataset.cat);return}
- if(b.dataset.t){const t=byId(b.dataset.t);if(t){V={p:'cat',a:t.cat,t:t.id,flip:!!b.dataset.flip};render();const pg=document.querySelector('.lbk .lpr');if(pg&&!b.closest('.lpr'))pg.scrollIntoView({block:'nearest'});else if(pg)window.scrollTo({top:Math.max(0,pg.getBoundingClientRect().top+scrollY-90)})}return}
+ if(b.dataset.cat){openBook(b.dataset.cat,b);return}
+ if(b.dataset.t){const t=byId(b.dataset.t);if(t)turnTo(t,b);return}
  if(b.dataset.fav){toggleFav(b.dataset.fav);render();return}
  if(b.dataset.pr){const t=byId(b.dataset.pr);SES={items:[{id:t.id,md:'mc'},{id:t.id,md:'def'},...(t.pr?[{id:t.id,md:'pr'}]:[]),{id:t.id,md:'rec'}],i:0,ok:0,res:[],requeue:new Set(['__'+t.id]),md:'one',ans:null};SES.requeue.add(t.id);go('ses');return}
  if(b.dataset.set){SET[b.dataset.set]=b.dataset.v;render();return}
@@ -506,7 +557,7 @@ function onKey(e){
 }
 
 /* ---------- Einstieg ---------- */
-function enter(){
+function enter(){SHELF_IN=false;
  if(!A)return;
  const l=st();load();
  const first=!l.visited,mode=l.intro;
