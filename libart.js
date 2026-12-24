@@ -56,8 +56,12 @@ const css=`.lpx{width:100%;height:100%;display:block;image-rendering:pixelated}
 .lci{display:inline-flex;width:30px;height:30px;filter:drop-shadow(0 0 6px var(--c))}
 .lci.big{width:56px;height:56px}
 .lbanw{position:relative;margin:-4px 0 14px;border:2px solid #2a3a7a;box-shadow:4px 4px 0 #000;overflow:hidden;background:linear-gradient(#120b33,#24124a 70%,#3a1d52);height:120px}
-.lbal{position:absolute;right:calc(50% - 74px);bottom:2px;width:44px!important;height:44px!important;z-index:1}
-@media(max-width:560px){.lbal{right:calc(50% - 64px)}}
+.lhall{margin:-4px 0 14px;border:2px solid #2a3a7a;box-shadow:4px 4px 0 #000;background:#0b0f2c;overflow:hidden}
+.lscw{position:relative;overflow:hidden;background:#1b1838;height:200px}
+.lscene{display:block;width:100%;image-rendering:pixelated;image-rendering:crisp-edges}
+.lbal{position:absolute;left:calc(50% - 46px);bottom:3px;width:36px!important;height:36px!important;z-index:1}
+@media(min-width:720px){.lbal{left:calc(50% - 70px);bottom:4px;width:48px!important;height:48px!important}}
+.lhall .lhead{margin:0;padding:12px 16px;border-top:2px solid #2a3a7a;background:linear-gradient(90deg,#141a45,#0b0f2c)}
 .lban{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .lbanw .lhead{position:relative;z-index:1;margin:0;padding:14px 16px;align-items:flex-start;background:linear-gradient(90deg,rgba(11,15,44,.85),rgba(11,15,44,.35) 60%,transparent)}
 .lbanw .lhead .muted{color:#cfe0ff}
