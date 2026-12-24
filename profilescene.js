@@ -8,10 +8,10 @@ const BAYER=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
 function rng(s){return()=>(s=(s*1664525+1013904223)>>>0)/4294967296}
 const hex=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];
 const mix=(a,b,t)=>{const A=hex(a),B=hex(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')};
-const C={sky:['#070720','#0e0b34','#1a1048','#28165a','#2c2470','#2a3c84'],mist:'#7a68c8',tree1:'#1b2a66',tree2:'#142057',tree3:'#0c1440',trunk:'#08102e',leaf:'#1a1650',leafh:'#2f6a8a',
+const C={sky:['#060a24','#0b1238','#121a4c','#1a2560','#243272','#2f4286'],mist:'#5a78c8',tree1:'#1b2a66',tree2:'#142057',tree3:'#0c1440',trunk:'#08102e',leaf:'#0f1a4a',leafh:'#1f3478',
  water:['#0a1236','#0d1844','#112052','#152862'],rip:'#3e5cb0',riph:'#8fb0ff',
- sw:['#ffffff','#e8f6ff','#c8e4ff','#a2c0f4','#8492e0','#6060b8'],beak:'#5ff5d8',beakd:'#2bb8a8',eye:'#0b0f2c',
- pad:'#1d4a6a',padh:'#2f6f8f',padd:'#123247',lotus:'#ffd2f4',lotus2:'#e08ad8',lotusc:'#7ff9e6',lamp:'#cfe6ff',lampg:'#7fb6ff',bell:'#f2f6ff',stem:'#2f6a7a',fly:'#e6ff9a'};
+ sw:['#ffffff','#eef0ff','#d4daff','#aeb8f2','#8792d8','#5f68b4'],beak:'#ff9a4d',beakd:'#c4602a',eye:'#0b0f2c',
+ pad:'#1d4a6a',padh:'#2f6f8f',padd:'#123247',lotus:'#f6e9ff',lotus2:'#d9b8f0',lotusc:'#ffd166',lamp:'#cfe6ff',lampg:'#7fb6ff',bell:'#f2f6ff',stem:'#2f6a7a',fly:'#e6ff9a'};
 
 function build(W,TY,BOT){
  TY=Math.max(0,TY|0);BOT=Math.max(0,BOT|0);const HT=TY+H+BOT;
@@ -31,26 +31,13 @@ function build(W,TY,BOT){
  for(let i=0;i<W*(horizon-top)/45;i++){const x=r()*W|0,y=top+(r()*(horizon-top)*.7)|0;P(x,y,r()<.25?'#ffffff':'#8fa6e8');if(r()<.3)anim.stars.push([x,y])}
  // Monde
  const moon=(mx,my,mr,c1,c2)=>{for(let y=-mr;y<=mr;y++)for(let x=-mr;x<=mr;x++){const d=x*x+y*y;if(d<=mr*mr)P(mx+x,my+y,(x+y)<-mr*.4||bay(x,y)>.75?c1:c2)}};
- moon(Math.round(W*.72),horizon-40,6,'#f4f1ff','#cfd6ff');moon(Math.round(W*.78),horizon-31,2,'#c3a6ff','#8f7ad8');
- lights.push({x:W*.72,y:horizon-40,r:30,c:[120,140,255],k:.25});
+ moon(Math.round(W*.74),top+Math.round((horizon-top)*.22),6,'#f4f1ff','#cfd6ff');moon(Math.round(W*.8),top+Math.round((horizon-top)*.32),2,'#c3a6ff','#8f7ad8');
+ lights.push({x:W*.74,y:top+(horizon-top)*.22,r:30,c:[120,140,255],k:.25});
 
- // Nebelband (violett/türkis)
- for(let y=top;y<horizon-6;y++)for(let x=0;x<W;x++){const n=Math.sin(x*.035+y*.06)+Math.sin(x*.011-y*.09+2)*1.2+Math.sin((x+y)*.05)*.5;const v=n-(Math.abs(y-(top+(horizon-top)*.45))/((horizon-top)*.35))*1.6;
-  if(v>.9&&bay(x,y)<.5)P(x,y,'#3a2a7e');if(v>1.5&&bay(x,y)<.35)P(x,y,'#5a3a96');if(v>2.1&&bay(x,y)<.25)P(x,y,'#2e7a9a')}
- // Ringplanet
- {const px0=Math.round(W*.3),py0=horizon-34,pr=8;
-  for(let y=-pr;y<=pr;y++)for(let x=-pr;x<=pr;x++){const d=x*x+y*y;if(d<=pr*pr){const l=(-x-y)/(pr*1.6)+bay(x,y)*.5;P(px0+x,py0+y,l>.55?'#ffb3c8':l>.15?'#e07aa6':l>-.3?'#a04a8a':'#5a2a6a');if(Math.abs(y+x*.15-2)<1)P(px0+x,py0+y,'#ffd0dc')}}
-  for(let a=0;a<6.283;a+=.02){const x=Math.round(px0+Math.cos(a)*17),y=Math.round(py0+Math.sin(a)*4-Math.cos(a)*2);if(Math.sin(a)>0||Math.hypot(x-px0,y-py0)>pr)P(x,y,Math.sin(a)>0?'#ffe1a8':'#c79a6a')}
-  lights.push({x:px0,y:py0,r:26,c:[200,110,190],k:.25})}
  /* Nebliger Wald im Hintergrund, drei Ebenen */
  const forest=(base,hgt,step,col,seed)=>{for(let x=-6;x<W+6;x+=step){const h=hgt*(.6+.4*Math.abs(Math.sin(x*.13+seed)));const w=3+Math.abs(Math.sin(x*.7+seed))*4;
   for(let y=0;y<h;y++){const ww=Math.round(w*(.4+.6*Math.min(1,y/h*1.6))+Math.sin(y*.8+x)*1.5);R(x-ww,base-h+y,ww*2+1,1,col)}}};
- const shroom=(x,base,h,cw,col,cap)=>{R(x-1,base-h,3,h,col);for(let y=0;y<cw*.5;y++){const w=Math.round(cw*Math.sqrt(1-(y/(cw*.5))**2));R(x-w,base-h-y,w*2+1,1,cap)}};
- const spire=(x,base,h,col,hi)=>{for(let y=0;y<h;y++){const w=Math.max(0,Math.round((1-y/h)*3));R(x-w,base-y,w*2+1,1,col);if(y%3===0)P(x-w,base-y,hi)}};
- for(let x=-4;x<W+8;x+=7){const k=Math.abs(Math.sin(x*.37));if(k>.55)shroom(x,horizon,10+k*14,6+k*6,'#2a2f7a','#363a8c');else spire(x,horizon,14+k*26,'#2a3a88','#4a5ab0')}
- forest(horizon,20,8,'#1f2a72',3);
- for(let x=3;x<W;x+=13){const k=Math.abs(Math.sin(x*.21+1));if(k>.4)shroom(x,horizon,6+k*10,4+k*5,'#161f5a','#1d2668');else spire(x,horizon,8+k*16,'#18205e','#2e3a86')}
- for(let x=5;x<W;x+=23){const k=Math.abs(Math.sin(x*.5));if(k>.5){P(x,horizon-8-k*14,'#7ff9e6');lights.push({x,y:horizon-8-k*14,r:7,c:[90,230,210],k:.35})}}
+ forest(horizon,30,6,'#2a3f8a',1);forest(horizon,24,8,'#1f3178',3);forest(horizon,16,11,'#16245e',5);
  // Nebel über dem Wasser
  g.save();for(let y=horizon-12;y<horizon+4;y++){const a=Math.max(0,.32-Math.abs(y-horizon+3)/40);for(let x=0;x<W;x++){const d=1-Math.min(1,Math.abs(x-cx)/(W*.55));g.globalAlpha=Math.round(a*d*8)/8;if(g.globalAlpha>0)P(x,y,C.mist)}}g.restore();
 
@@ -58,7 +45,7 @@ function build(W,TY,BOT){
  for(let y=horizon;y<H+BOT;y++){const t=Math.min(1,(y-horizon)/(46+BOT*.5));for(let x=0;x<W;x++){const v=t*(WAT.length-1)+bay(x,y)*.9;P(x,y,WAT[Math.min(WAT.length-1,v|0)])}}
  for(let i=0;i<W*1.2;i++){const y=horizon+2+(r()*(44+BOT))|0,x=r()*W|0,len=2+(r()*6|0);if(Math.abs(x-cx)<40&&y<WL+30&&y>WL-6)continue;R(x,y,len,1,y<horizon+20?C.rip:'#24397e')}
  // Mondlicht-Pfad
- for(let y=horizon+1;y<H+BOT;y++){if(r()<.45)continue;const spread=4+(y-horizon)*.35,w=1+(r()*4|0);const x=Math.round(W*.72+(r()-.5)*spread*2-w/2);R(x,y,w,1,r()<.4?C.riph:C.rip);if(r()<.3)anim.sparkle.push([x,y,w])}
+ for(let y=horizon+1;y<H+BOT;y++){if(r()<.45)continue;const spread=4+(y-horizon)*.35,w=1+(r()*4|0);const x=Math.round(W*.74+(r()-.5)*spread*2-w/2);R(x,y,w,1,r()<.4?C.riph:C.rip);if(r()<.3)anim.sparkle.push([x,y,w])}
 
  /* Bäume am Rand mit Laternen */
  const bigTree=(x0,dir)=>{
@@ -68,11 +55,9 @@ function build(W,TY,BOT){
   for(let k=0;k<4;k++){const by=top+10+k*((horizon-top-6)/4);const len=Math.round(W*.16+k*3);
    for(let i=0;i<len;i++){const x=x0+dir*(4+i),y=Math.round(by+Math.sin(i*.12)*2+i*.12);R(x,y,1,2,C.trunk)}
    for(let i=0;i<len*2;i++){const x=x0+dir*(4+r()*len),y=by-4+r()*8;R(x,y,2+(r()*3|0),1,r()<.3?C.leafh:C.leaf)}
-   for(let i=0;i<len/5;i++){const x=Math.round(x0+dir*(6+r()*len)),y=Math.round(by-3+r()*6);const c=r()<.5?'#ff8ad8':'#7ff9e6';P(x,y,c);P(x,y+1,c);lights.push({x,y,r:5,c:c==='#7ff9e6'?[90,230,210]:[230,110,200],k:.3})}
    if(k===1||k===3){const lx=Math.round(x0+dir*(len*.75)),ly=Math.round(by+len*.09+2),str=6+k*2;R(lx,ly,1,str,'#2a3a7a');
-    const L=ly+str;R(lx-1,L,3,1,'#7ff9e6');R(lx-2,L+1,5,1,'#bff8ff');R(lx-1,L+1,3,1,'#e8ffff');R(lx-5,L+2,11,1,'#8a94c8');R(lx-6,L+3,13,1,'#c4cbef');R(lx-5,L+4,11,1,'#5a62a0');P(lx-3,L+3,'#ffe066');P(lx,L+3,'#7ff9e6');P(lx+3,L+3,'#ffe066');
-    for(let k2=0;k2<5;k2++){const w=1+k2;for(let x=-w;x<=w;x++)if(bay(lx+x,L+5+k2)<.5-k2*.08)P(lx+x,L+5+k2,'#5ad8c8')}
-    anim.lamps.push([lx,L+1]);lights.push({x:lx,y:L+4,r:24,c:[90,220,210],k:.6})}}
+    const L=ly+str;R(lx-2,L,5,1,'#0b1238');R(lx-2,L+1,5,6,'#0b1238');R(lx-1,L+2,3,4,C.lampg);P(lx,L+3,'#ffffff');R(lx-1,L+7,3,1,'#0b1238');
+    anim.lamps.push([lx,L+3]);lights.push({x:lx,y:L+3,r:22,c:[110,170,255],k:.6})}}
   // Blätterdach
   for(let i=0;i<W*.6;i++){const x=x0+dir*(r()*W*.28)-dir*4,y=top+r()*12;R(x,y,3+(r()*4|0),1+(r()*2|0),r()<.25?C.leafh:C.leaf)}
  };
@@ -80,11 +65,11 @@ function build(W,TY,BOT){
  // Uferpflanzen: Maiglöckchen in den unteren Ecken
  const bells=(x0,dir)=>{for(let k=0;k<3;k++){const sx=x0+dir*k*6,sy=H-2-k*3;for(let y=0;y<14;y++)P(sx+Math.round(Math.sin(y*.2)*2)*dir,sy-y,C.stem);
   for(let b=0;b<4;b++){const bx=sx+dir*(2+b*2),by=sy-13+b*3;R(bx,by,1,1,C.stem);R(bx-1,by+1,3,2,C.bell);P(bx-1,by+3,C.bell);P(bx+1,by+3,C.bell);lights.push({x:bx,y:by+2,r:6,c:[200,220,255],k:.3})}}};
- const reeds=(x0,dir)=>{for(let k=0;k<9;k++){const x=x0+dir*k*2+((k*5)%3),h=10+((k*7)%9);for(let y=0;y<h;y++)P(x+Math.round(Math.sin(y*.15+k)*(y/h)*2)*dir,H-1-y,y>h-4&&k%3===0?'#3a5a9a':'#0f1d4f');if(k%3===0){const c=k%2?'#ff8ad8':'#7ff9e6';R(x-1,H-h-3,3,3,c);P(x,H-h-2,'#ffffff');lights.push({x,y:H-h-2,r:9,c:k%2?[230,110,200]:[90,230,210],k:.45})}}};reeds(Math.round(W*.03),1);reeds(Math.round(W*.97),-1);
+ const reeds=(x0,dir)=>{for(let k=0;k<9;k++){const x=x0+dir*k*2+((k*5)%3),h=10+((k*7)%9);for(let y=0;y<h;y++)P(x+Math.round(Math.sin(y*.15+k)*(y/h)*2)*dir,H-1-y,y>h-4&&k%3===0?'#3a5a9a':'#0f1d4f');if(k%3===0){R(x-1+0,H-h-3,2,4,'#24346e')}}};reeds(Math.round(W*.03),1);reeds(Math.round(W*.97),-1);
 
  /* Seerosen */
  const pad=(x,y,rx,G)=>{const ry=Math.max(2,Math.round(rx*.38));for(let yy=-ry;yy<=ry;yy++)for(let xx=-rx;xx<=rx;xx++){const d=(xx*xx)/(rx*rx)+(yy*yy)/(ry*ry);if(d<=1&&!(xx>0&&Math.abs(yy)<=Math.abs(xx)*.25&&xx>rx*.2))P(x+xx,y+yy,d>.7?C.padd:(yy<0&&xx<0?C.padh:C.pad),G)}};
- const lotus=(x,y)=>{R(x-3,y,7,1,C.lotus2);R(x-2,y-1,5,1,C.lotus);P(x-3,y-1,C.lotus2);P(x+3,y-1,C.lotus2);R(x-1,y-2,3,1,C.lotus);P(x-2,y-3,C.lotus);P(x,y-3,C.lotus);P(x+2,y-3,C.lotus);P(x,y-4,'#ffffff');P(x,y-1,C.lotusc);anim.lotus.push([x,y]);lights.push({x,y:y-2,r:13,c:[230,130,220],k:.5})};
+ const lotus=(x,y)=>{R(x-3,y,7,1,C.lotus2);R(x-2,y-1,5,1,C.lotus);P(x-3,y-1,C.lotus2);P(x+3,y-1,C.lotus2);R(x-1,y-2,3,1,C.lotus);P(x-2,y-3,C.lotus);P(x,y-3,C.lotus);P(x+2,y-3,C.lotus);P(x,y-4,'#ffffff');P(x,y-1,C.lotusc);anim.lotus.push([x,y]);lights.push({x,y:y-2,r:12,c:[200,170,255],k:.45})};
  const pads=[[.18,80,5],[.25,90,7],[.12,94,6],[.72,84,6],[.82,92,8],[.64,95,5],[.9,80,4],[.35,97,5]];
  for(const [fx,y,rx] of pads)pad(Math.round(W*fx),y,rx);
  lotus(Math.round(W*.25),88);lotus(Math.round(W*.82),90);lotus(Math.round(W*.18),78);
@@ -112,15 +97,11 @@ function build(W,TY,BOT){
    for(let j=0;j<th;j++)px(Math.round(x)+(dir>0?j:-j)-(dir>0?1:-1),Math.round(y),j===0?SW[2]:j===th-1?SW[4]:SW[1])}
   // Kopf
   const hx=e.x,hy=e.y;for(let y=-3;y<=2;y++)for(let x=-3;x<=3;x++)if(x*x+y*y<=9)px(hx+x,hy+y,y<-1?SW[0]:y<1?SW[1]:SW[3]);
-  // Leuchtfühler
-  for(let k=0;k<5;k++)px(hx-dir*(1+(k>2?1:0)),hy-3-k,SW[3]);px(hx-dir*2,hy-8,'#7ff9e6');px(hx-dir*3,hy-8,'#7ff9e6');px(hx-dir*2,hy-9,'#7ff9e6');px(hx-dir*3,hy-9,'#bff8ff');
-  // Sternpunkte auf dem Flügel
-  for(const [sx,sy] of [[3,-7],[7,-5],[-1,-4],[10,-2],[5,-1]]){px(bx+dir*sx,by+sy,'#7ff9e6')}
   px(hx+dir*3,hy+1,C.eye);px(hx+dir*4,hy+1,C.eye);px(hx+dir*4,hy+2,C.beak);px(hx+dir*5,hy+2,C.beak);px(hx+dir*5,hy+3,C.beak);px(hx+dir*6,hy+4,C.beakd);px(hx+dir*4,hy+3,C.beakd);px(hx+dir*2,hy-1,C.eye);
  }
  swan(1,g,false);swan(-1,g,false);swan(1,gr,true);swan(-1,gr,true);
  // Seerosen-Spiegelung leicht
- lights.push({x:cx,y:WL-16,r:58,c:[150,165,255],k:.5});for(const dd of [1,-1])lights.push({x:cx-dd*2,y:WL-38,r:10,c:[90,230,210],k:.55});
+ lights.push({x:cx,y:WL-16,r:58,c:[150,165,255],k:.5});
  // Wasserkranz um die Schwäne
  for(let a=0;a<6.28;a+=.06){const x=Math.round(cx+Math.cos(a)*36),y=Math.round(WL+1+Math.sin(a)*3);if(Math.sin(a)>-.2)P(x,y,C.riph)}
 
@@ -145,9 +126,9 @@ function frame(g,S,t){
  const P=(x,y,c)=>{g.fillStyle=c;g.fillRect(Math.round(x),Math.round(y),1,1)};
  anim.stars.forEach(([x,y],i)=>{if(Math.sin(t*1.5+i*1.9)>.7){P(x,y,'#ffffff');P(x+1,y,'#8fa6e8');P(x-1,y,'#8fa6e8')}});
  anim.sparkle.forEach(([x,y,w],i)=>{if(Math.sin(t*3+i*1.3)>.4)P(x+((t*4+i)|0)%Math.max(1,w),y,'#ffffff')});
- anim.lamps.forEach(([x,y],i)=>{const f=Math.sin(t*4+i*2)+Math.sin(t*7+i);g.fillStyle=f>-.5?'#ffffff':'#7ff9e6';g.fillRect(x-1,y,3,1);if(f>.8){g.fillStyle='rgba(127,249,230,.3)';g.fillRect(x-3,y-1,7,3)}});
- anim.lotus.forEach(([x,y],i)=>{const pu=.5+.5*Math.sin(t*1.6+i);g.fillStyle=`rgba(255,160,230,${(.1+pu*.25).toFixed(3)})`;g.fillRect(x-4,y-5,9,6)});
- anim.flies.forEach(([x,y,p,s],i)=>{const fc=i%3===0?'#ff9ae0':'#9ffcef';const X=(x+Math.sin(t*.6*s+p)*10+t*.8*s)%S.W,Y=y+Math.sin(t*.9*s+p*2)*5;const on=Math.sin(t*2*s+p*4);if(on>0){P(X,Y,fc);if(on>.85){g.fillStyle=i%3===0?'rgba(255,154,224,.3)':'rgba(159,252,239,.3)';g.fillRect(Math.round(X)-1,Math.round(Y)-1,3,3)}}});
+ anim.lamps.forEach(([x,y],i)=>{const f=Math.sin(t*4+i*2)+Math.sin(t*7+i);g.fillStyle=f>-.5?'#ffffff':'#cfe6ff';g.fillRect(x,y,1,1);if(f>.8){g.fillStyle='rgba(160,200,255,.35)';g.fillRect(x-2,y-2,5,5)}});
+ anim.lotus.forEach(([x,y],i)=>{const pu=.5+.5*Math.sin(t*1.6+i);g.fillStyle=`rgba(230,200,255,${(.1+pu*.25).toFixed(3)})`;g.fillRect(x-4,y-5,9,6)});
+ anim.flies.forEach(([x,y,p,s],i)=>{const X=(x+Math.sin(t*.6*s+p)*10+t*.8*s)%S.W,Y=y+Math.sin(t*.9*s+p*2)*5;const on=Math.sin(t*2*s+p*4);if(on>0){P(X,Y,'#e6ff9a');if(on>.85){g.fillStyle='rgba(230,255,154,.3)';g.fillRect(Math.round(X)-1,Math.round(Y)-1,3,3)}}});
  g.setTransform(1,0,0,1,0,0);
 }
 
