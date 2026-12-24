@@ -17,8 +17,9 @@ function rng(s){return()=>(s=(s*1664525+1013904223)>>>0)/4294967296}
 const hex=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];
 function shade(h,f){const c=hex(h).map(v=>Math.max(0,Math.min(255,Math.round(v*f))));return '#'+c.map(v=>v.toString(16).padStart(2,'0')).join('')}
 
-function build(W){
- const cv=document.createElement('canvas');cv.width=W;cv.height=H;const g=cv.getContext('2d');
+function build(W,TY,BOT){
+ TY=Math.max(0,TY|0);BOT=Math.max(0,BOT|0);const HT=TY+H+BOT;
+ const cv=document.createElement('canvas');cv.width=W;cv.height=HT;const g=cv.getContext('2d');g.translate(0,TY);
  const r=rng(11);
  const R=(x,y,w,h,c)=>{if(w<=0||h<=0)return;g.fillStyle=c;g.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))};
  const P=(x,y,c)=>R(x,y,1,1,c);
@@ -28,8 +29,8 @@ function build(W){
  const lights=[];const anim={stars:[],flames:[],hang:[],orr:null,float:[],motes:[]};
 
  /* Wand + Täfelung */
- R(0,0,W,H,C.wall);
- for(let x=0;x<W;x+=6)R(x,0,1,H,C.wall2);
+ R(0,-TY,W,H+TY,C.wall);
+ for(let x=0;x<W;x+=6)R(x,-TY,1,H+TY,C.wall2);
  R(0,60,W,26,C.wmd);for(let x=2;x<W;x+=14){R(x,63,11,20,C.wcv);R(x+1,64,9,18,C.wlt);R(x+1,64,9,1,C.whl)}
  R(0,60,W,2,C.whl);R(0,62,W,1,C.wdk);
 
@@ -107,11 +108,32 @@ function build(W){
 
  /* Hängende Sterne und Monde */
  const hangX=[win.x+6,win.x+20,win.x+win.w-8,cx+4];
- for(const [i,hx] of hangX.entries()){const len=6+(i*5)%10;R(hx,0,1,len,'#6c6a9a');anim.hang.push([hx,len+1,i%2])}
+ for(const [i,hx] of hangX.entries()){const len=6+(i*5)%10;R(hx,-TY,1,len+TY,'#6c6a9a');anim.hang.push([hx,len+1,i%2])}
+ /* Hohe Bildschirme: weitere Galerien, Rosettenfenster und Deckenbalken über der Szene */
+ if(TY>0){
+  for(let k=1;6-44*k+34>-TY+6;k++){const y0=6-44*k;
+   for(const x of [...casesL,...casesR])bookcase(x,caseW,y0,y0+34,3);
+   gal(0,sideL+2);gal(sideR-2,W);
+   const off=-44*k;R(0,40+off,sideL+2,4,C.wmd);R(0,40+off,sideL+2,1,C.whl);R(sideR-2,40+off,W-sideR+2,4,C.wmd);R(sideR-2,40+off,W-sideR+2,1,C.whl);
+   R(0,32+off,sideL+2,1,C.wlt);R(sideR-2,32+off,W-sideR+2,1,C.wlt);for(let x=1;x<sideL+2;x+=3)R(x,33+off,1,7,C.wmd);for(let x=sideR-1;x<W;x+=3)R(x,33+off,1,7,C.wmd);
+   for(const lx of [sideL-3,sideR+2]){R(lx,44+off,1,3,C.wdk);R(lx-1,47+off,3,4,C.gold2);P(lx,48+off,C.cream);anim.flames.push([lx,48+off,C.cream,0]);lights.push({x:lx,y:49+off,r:18,c:[255,180,90],k:.45})}
+  }
+  // Rosettenfenster über dem großen Fenster
+  if(TY>34){const ry=-20,rr=14;
+   for(let y=-rr-2;y<=rr+2;y++)for(let x=-rr-2;x<=rr+2;x++){const d=x*x+y*y;if(d<=rr*rr){const b=BAYER[((x+64)&3)+(((y+64)&3)<<2)]/16;P(cx+x,ry+y,(y+rr)/(2*rr)+b*.3<.5?C.sky0:C.sky1)}else if(d<=(rr+2)*(rr+2))P(cx+x,ry+y,((x+y)&1)?'#4b4670':'#5d5888')}
+   for(let a=0;a<6.28;a+=.785)for(let r2=3;r2<rr;r2++)P(Math.round(cx+Math.cos(a)*r2),Math.round(ry+Math.sin(a)*r2),C.gold2);
+   for(let a=0;a<6.28;a+=.05)P(Math.round(cx+Math.cos(a)*rr),Math.round(ry+Math.sin(a)*rr),C.gold2);
+   for(let y=-2;y<=2;y++)for(let x=-2;x<=2;x++)if(x*x+y*y<=5)P(cx+x,ry+y,C.gold);
+   for(let i=0;i<10;i++){const a=r()*6.28,d=4+r()*(rr-5);const x=Math.round(cx+Math.cos(a)*d),y=Math.round(ry+Math.sin(a)*d);P(x,y,C.ice);anim.stars.push([x,y])}
+   lights.push({x:cx,y:ry,r:30,c:[90,120,255],k:.25})}
+  // Deckenbalken mit Laternen
+  R(0,-TY,W,4,C.wdk);R(0,-TY+4,W,1,C.wlt);for(let x=0;x<W;x+=20)R(x,-TY,3,6,C.wmd);
+  for(let x=14;x<W;x+=46){if(Math.abs(x-cx)<18)continue;const len=8+((x*7)%9);R(x,-TY+5,1,len,'#6c6a9a');const ly=-TY+5+len;R(x-1,ly,3,4,C.gold2);R(x-2,ly,5,1,C.wdk);P(x,ly+2,C.cream);anim.flames.push([x,ly+2,C.cream,0]);lights.push({x,y:ly+2,r:20,c:[255,180,90],k:.45})}
+ }
 
  /* Boden */
- for(let y=86;y<H;y++)R(0,y,W,1,y%3?C.floor:C.floor2);
- for(let y=86;y<H;y+=3){const off=(y*7)%11;for(let x=off;x<W;x+=11)P(x,y+1,C.wdk)}
+ for(let y=86;y<H+BOT;y++)R(0,y,W,1,y%3?C.floor:C.floor2);
+ for(let y=86;y<H+BOT;y+=3){const off=(y*7)%11;for(let x=off;x<W;x+=11)P(x,y+1,C.wdk)}
  R(0,86,W,1,C.floorhl);
  // Teppich
  const rw=Math.min(70,W*.5|0),rx=cx-rw/2|0;R(rx,90,rw,9,C.rug);R(rx,90,rw,1,C.rugG);R(rx,98,rw,1,C.rugG);
@@ -149,27 +171,27 @@ function build(W){
   anim.orr={x:ox,y:oy-9};lights.push({x:ox,y:oy-9,r:26,c:[255,200,90],k:.7})}
 
  /* Licht: Bayer-gerasterte Aufhellung */
- const im=g.getImageData(0,0,W,H),d=im.data;
- for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+ g.setTransform(1,0,0,1,0,0);const im=g.getImageData(0,0,W,HT),d=im.data;
+ for(let yy=0;yy<HT;yy++)for(let x=0;x<W;x++){const y=yy-TY;
   let lr=0,lg=0,lb=0;
   for(const L of lights){const dx=x-L.x,dy=(y-L.y)*1.2,q=1-Math.sqrt(dx*dx+dy*dy)/L.r;if(q>0){const k=q*q*L.k;lr+=L.c[0]*k;lg+=L.c[1]*k;lb+=L.c[2]*k}}
   // Mondlicht-Strahlen vom Fenster schräg auf den Boden
   if(y>win.bot-6&&!inWin(x,y)){const u=x-(cx-26)-(y-50)*.55;if(u>0&&u<26&&((u|0)%9)<5){const k=.14*(1-(y-50)/60);lr+=60*k;lg+=80*k;lb+=170*k}}
   const th=(BAYER[(x&3)+((y&3)<<2)]+.5)/16;
   const q=v=>{const s=v/14,f=Math.floor(s),fr2=s-f;return (f+(fr2>th?1:0))*14};
-  const i=(y*W+x)*4;
+  const i=(yy*W+x)*4;
   // Ränder leicht abdunkeln (Vignette)
-  const vx=Math.abs(x-cx)/(W/2),vy=y/H,vig=1-Math.max(0,vx-.6)*.5-(vy<.08?.15:0);
+  const vx=Math.abs(x-cx)/(W/2),vy=y/H,vig=(1-Math.max(0,vx-.6)*.5-(vy<.08&&!TY?.15:0))*(TY&&yy<TY*.6?.6+.4*yy/(TY*.6):1)*(y>H?Math.max(.45,1-(y-H)/90):1);
   d[i]=Math.min(255,d[i]*vig+q(lr));d[i+1]=Math.min(255,d[i+1]*vig+q(lg));d[i+2]=Math.min(255,d[i+2]*vig+q(lb));
  }
  g.putImageData(im,0,0);
  for(let i=0;i<14;i++)anim.motes.push([cx-20+r()*40,52+r()*30,r()*6.28]);
  anim.float=[[win.x-2,50,'#a8423c',0],[win.x+win.w-3,54,'#2f5d73',2]];
- return {cv,anim,W};
+ return {cv,anim,W,TY,HT};
 }
 
 function frame(g,S,t){
- const {anim}=S;g.drawImage(S.cv,0,0);
+ const {anim}=S;g.setTransform(1,0,0,1,0,0);g.drawImage(S.cv,0,0);g.translate(0,S.TY||0);
  const P=(x,y,c)=>{g.fillStyle=c;g.fillRect(Math.round(x),Math.round(y),1,1)};
  // Sterne funkeln
  anim.stars.forEach(([x,y],i)=>{const v=Math.sin(t*2+i*1.7);if(v>.6){P(x,y,'#ffffff');P(x-1,y,'#8fa6e8');P(x+1,y,'#8fa6e8')}else if(v<-.5)P(x,y,'#3a3f80')});
@@ -191,6 +213,7 @@ function frame(g,S,t){
  anim.float.forEach(([x,y,c,ph])=>{const Y=y+Math.round(Math.sin(t*1.5+ph)*1.5);g.fillStyle=c;g.fillRect(x,Y,4,3);P(x+2,Y,'#0b0f2c');g.fillStyle='#fff1c4';g.fillRect(x,Y,4,1);P(x+2,Y,'#0b0f2c')});
  // Staub im Mondlicht
  anim.motes.forEach(([x,y,p],i)=>{const X=x+Math.sin(t*.4+p)*3,Y=y+Math.sin(t*.3+p*2)*2;if(Math.sin(t+p*3)>.2)P(X,Y,'rgba(207,230,255,.6)')});
+ g.setTransform(1,0,0,1,0,0);
 }
 
 let live=[];const CACHE={};
@@ -209,12 +232,31 @@ let raf=0,last=0;
 function loop(ts){
  raf=requestAnimationFrame(loop);
  if(ts-last<125)return;last=ts; // ~8 fps wirkt pixelig und spart Akku
- live=live.filter(cv=>cv.isConnected);if(!live.length){cancelAnimationFrame(raf);raf=0;return}
+ live=live.filter(cv=>cv.isConnected&&cv.style.display!=='none');if(!live.length){cancelAnimationFrame(raf);raf=0;return}
  if(document.hidden||(window.LibScene.calm&&window.LibScene.calm()))return;
  for(const cv of live){const r=cv.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)continue;frame(cv.getContext('2d'),cv._S,ts/1000)}
 }
 function mount(el,opt){const cv=draw(el,opt);if(!raf)raf=requestAnimationFrame(loop);return cv}
 // Für den Einstieg: Szene als Bild in passender Größe
 function image(W){return build(Math.max(150,Math.min(520,W))).cv}
-window.LibScene={mount,image,H,calm:null,_frame:frame,_build:build};
+// Ganzer Seitenhintergrund für den Library-Tab
+let BG=null,bgT=0;
+function bg(on){
+ if(!on){if(BG)BG.style.display='none';return}
+ if(!BG){BG=document.createElement('canvas');BG.id='libBg';BG.setAttribute('aria-hidden','true');const sky=document.getElementById('sky');(sky&&sky.parentNode?sky.parentNode.insertBefore(BG,sky.nextSibling):document.body.prepend(BG));
+  addEventListener('resize',()=>{clearTimeout(bgT);bgT=setTimeout(()=>{if(BG.style.display!=='none'){BG._k='';bg(true)}},200)})}
+ BG.style.display='block';
+ const sc=Math.min(innerWidth,innerHeight)<600?3:4,W=Math.max(150,Math.min(700,Math.ceil(innerWidth/sc)));
+ // Das große Fenster soll im freien Bereich oben auf der Startseite stehen
+ const hero=Math.round(Math.max(200,Math.min(340,innerHeight*.38))),top0=(document.querySelector('header')||{offsetHeight:80}).offsetHeight||80;
+ document.body.style.setProperty('--libhero',hero+'px');
+ let TY=Math.round((top0+hero/2)/sc)-30,off=0;if(TY<0){off=TY*sc;TY=0}
+ const BOT=Math.max(0,Math.ceil(innerHeight/sc)-(TY+H)+Math.ceil(-off/sc));
+ const k=W+'x'+TY+'x'+BOT;if(BG._k!==k){BG._k=k;BG._S=CACHE[k]||(CACHE[k]=build(W,TY,BOT));BG.width=W;BG.height=BG._S.HT}
+ BG.style.top=off+'px';const HT=BG._S.HT;
+ BG.style.width=(W*sc)+'px';BG.style.height=(HT*sc)+'px';
+ const g=BG.getContext('2d');g.imageSmoothingEnabled=false;frame(g,BG._S,performance.now()/1000);
+ if(!live.includes(BG))live.push(BG);if(!raf)raf=requestAnimationFrame(loop);
+}
+window.LibScene={mount,image,bg,H,calm:null,_frame:frame,_build:build};
 })();

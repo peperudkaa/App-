@@ -189,7 +189,7 @@ function render(){
  if(!window.LIB||!T().length){root.innerHTML=`<p class="muted">${esc(u('loading'))}</p>`;load().then(()=>{if(T().length)render()});return}
  const p=V.p;
  root.innerHTML=p==='cat'?pBook(V.a,V.t):p==='term'?(()=>{const t=byId(V.a);return t?pBook(t.cat,t.id):pHome()})():p==='setup'?pSetup():p==='ses'?pSes():p==='stats'?pStats():pHome();
- const sc=$('lScene');if(sc&&window.LibScene){LibScene.calm=A.calm;LibScene.mount(sc)}
+ if(window.LibScene){LibScene.calm=A.calm;LibScene.bg(true)}document.body.classList.add('inlib');
  if(p==='home'){const i=$('lq');if(i&&Q.q&&document.activeElement!==i&&V.focus){i.focus();i.setSelectionRange(i.value.length,i.value.length)}}
  V.focus=false;
 }
@@ -197,7 +197,7 @@ function go(p,a){V={p,a};render();const r=$('libRoot');if(r&&r.scrollIntoView&&p
 
 function pHome(){
  const l=st(),cn=counts(),all=T().length,day=today();
- const head=`<div class="lhall px"><div class="lscw" id="lScene">${alien(crewOf(day+1),'lbal wave')}</div><div class="lhead"><div><h1 class="vh">${esc(u('title'))}</h1><p class="muted">${esc(u('sub'))}</p></div><button class="ghost px lset" data-act="set" aria-label="${esc(u('settings'))}">⚙</button></div></div>`;
+ const head=`<div class="lhall px"><div class="lhead"><div><h1 class="vh">${esc(u('title'))}</h1><p class="muted">${esc(u('sub'))}</p></div><button class="ghost px lset" data-act="set" aria-label="${esc(u('settings'))}">⚙</button></div></div>`;
  const tip=l.tips&&!tipOff?bubble(crewOf(day),c(TIPS[day%TIPS.length])):'';
  const sel=(k,opts,cur)=>`<select data-f="${k}" aria-label="${esc(opts[0][1])}">${opts.map(([v,n])=>`<option value="${v}"${String(cur)===String(v)?' selected':''}>${esc(n)}</option>`).join('')}</select>`;
  const filt=`<div class="lsearch"><input id="lq" type="search" autocomplete="off" placeholder="${esc(u('search'))}" value="${esc(Q.q)}" aria-label="${esc(u('search'))}"><div class="lfil">${sel('lv',[['',u('allLv')],[1,'Beginner'],[2,'Intermediate'],[3,'Advanced']],Q.lv)}${sel('cat',[['',u('allCat')],...LIB.cats.map(x=>[x.id,c(x.n)])],Q.cat)}${sel('st',[['',u('allSt')],['new',u('st_new')],['learn',u('st_learn')],['sure',u('st_sure')],['due',u('st_due')],['fav',u('st_fav')]],Q.st)}</div></div>`;
@@ -706,5 +706,5 @@ function mount(api){
  if(A.getState().view==='lib')render();
 }
 for(const k in L)if(window.T&&window.T[k])window.T[k].lib=L[k].dock;
-window.Lib={mount,render:()=>render(),enter,leave:()=>{closeModal()},link,peek,load,ready:()=>!!(window.LIB&&LIB.terms.length),_:{search,recScore,typedOk,termsIn,grade,st,status,pickTerms,counts}};
+window.Lib={mount,render:()=>render(),enter,leave:()=>{closeModal();document.body.classList.remove('inlib');if(window.LibScene)LibScene.bg(false)},link,peek,load,ready:()=>!!(window.LIB&&LIB.terms.length),_:{search,recScore,typedOk,termsIn,grade,st,status,pickTerms,counts}};
 })();

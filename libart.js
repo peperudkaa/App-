@@ -71,7 +71,13 @@ const css=`.lpx{width:100%;height:100%;display:block;image-rendering:pixelated}
 @keyframes lbC{50%{opacity:.45}}
 .lbScan{animation:lbS 4s steps(4) infinite}
 @keyframes lbS{50%{opacity:.5}}
-/*BOOK*/
+/*BOOK*/#libBg{position:fixed;left:50%;top:0;transform:translateX(-50%);z-index:0;image-rendering:pixelated;pointer-events:none;filter:brightness(.72) saturate(.95);display:none}
+body.inlib #sky{visibility:hidden}
+body.inlib .crumb,body.inlib .lnop .sh,body.inlib .lnop .muted{text-shadow:0 2px 0 #000,0 0 6px #000}
+.lhall{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;height:var(--libhero,240px);display:flex;align-items:flex-end;margin:-4px 0 14px}
+.lhall .lhead{flex:1;border-top:0;background:linear-gradient(0deg,rgba(11,15,44,.85),rgba(11,15,44,0))!important;padding:40px 16px 12px}
+.lhall .lhead h1{text-shadow:0 3px 0 #000,0 0 18px rgba(0,0,0,.8)}.lhall .lhead .muted{color:#e6dcff;text-shadow:0 2px 0 #000}
+
 /* Papier-Look für Startseite und Lernkarten */
 #libRoot .lsec:not(.lnop){background:#f3dcaa;color:#3b2a1a;padding:14px 16px 16px;border:2px solid #5e3720;box-shadow:4px 4px 0 #000,inset 0 -4px 0 #dcbc84;margin-bottom:16px}
 #libRoot .lsec:not(.lnop) .sh{font-family:"VT323",monospace;font-size:26px;color:#7a3b2a;text-shadow:none;padding-bottom:4px;border-bottom:2px dashed #c9a56e;margin-bottom:6px}
