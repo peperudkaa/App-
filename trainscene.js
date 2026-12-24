@@ -1,5 +1,5 @@
 /* Orbitcode – Pixel-Art-Hintergrund des Trainings: Abenddämmerung auf einem fremden Ödland.
-   Auf einem Felsen ruht der Trainingswächter, ein goldenes Tentakelwesen mit vielen Augen.
+   Eine verwitterte Engelsstatue, Trainingspuppen, ein Waffenständer und ein Lagerfeuer.
    Selbst gezeichnet (prozedural, Retro-Raster). TrainScene.bg(true/false) schaltet die Szene. */
 (function(){
 'use strict';
@@ -53,32 +53,55 @@ function build(W,TY,BOT){
  boulder(cx,GL+6,30,8);
  /* Verstreute Überreste: alte Roboterhelme und Kristalle */
  const helm=(x,y)=>{for(let yy=-3;yy<=0;yy++)for(let xx=-4;xx<=4;xx++){if(xx*xx/16+yy*yy/9>1)continue;P(x+xx,y+yy,xx<0?'#5a5a66':'#3a3a44')}R(x-2,y-2,4,1,'#1a6a6a');P(x-2,y-2,'#5ad8c8');P(x-3,y-3,'#8a8a96')};
- helm(Math.round(W*.3),GL+22);helm(Math.round(W*.68),GL+26);
- const crystal=(x,y,h,c1,c2)=>{for(let j=0;j<h;j++){const w=Math.max(0,Math.round((1-j/h)*2));R(x-w,y-j,w+1,1,c1);R(x+1,y-j,w,1,c2)}};
- const crys=[];for(const [fx,dy] of [[.36,14],[.62,12],[.15,10],[.86,20]]){const x=Math.round(W*fx),y=GL+dy;crystal(x,y,6,'#e86a3a','#8a2a1a');crystal(x+3,y+1,4,'#f49a5a','#a43a1a');crys.push([x,y-5])}
- /* Wächter: Körper als eigenes Sprite, Tentakel und Augen jedes Bild */
- const bx=cx,by=GL-8,BRx=22,BRy=17;
- const body=document.createElement('canvas');body.width=W;body.height=HT;const gb=body.getContext('2d');gb.translate(0,TY);
- for(let y=-BRy;y<=4;y++)for(let x=-BRx;x<=BRx;x++){const q=(x*x)/(BRx*BRx)+(y*y)/(BRy*BRy);if(q>1)continue;
-  const nz=Math.sqrt(1-Math.min(1,q));let lit=.25+nz*.45+(-x/BRx)*.18+(-y/BRy)*.12;
-  // Segmente wie bei einer Kürbisschale
-  const ang=Math.atan2(y*1.2,x),seg=Math.abs(Math.sin(ang*5+.3));if(seg<.1&&y<-1)lit-=.4;else if(seg>.92&&y<-1)lit+=.15;if(q>.86)lit-=.3;
-  if(y>1)lit-=.25;P(bx+x,by+y,pick(GOLD,lit,bx+x,by+y),gb)}
- // Rillen von oben
  
- // Glanzlicht
- R(bx-10,by-13,5,1,GOLD[6],gb);R(bx-13,by-11,4,1,GOLD[5],gb);R(bx-14,by-9,2,1,GOLD[5],gb);
- // Augenhöhlen
- const eyes=[[-13,-2,2],[-6,0,3],[6,0,3],[13,-2,2],[0,-7,3],[-8,-8,1],[8,-8,1]];
- eyes.forEach(([ex,ey,er])=>{for(let y=-er-1;y<=er+1;y++)for(let x=-er-1;x<=er+1;x++)if(x*x+y*y<=(er+1)*(er+1))P(bx+ex+x,by+ey+y,GOLD[0],gb)});
- // Tentakel-Definition: Wurzel, Länge, Grundwinkel, Krümmung
- const tents=[[-18,3,34,3.0,-.5],[-10,4,26,2.6,-.8],[10,4,26,.54,.8],[18,3,34,.14,.5],[-19,-5,30,3.5,1.5],[19,-5,30,-.36,-1.5]];
- // Scheiben-Sprites für Tentakelsegmente
- const disc=[];for(let rr=1;rr<=4;rr++){const c=document.createElement('canvas');c.width=c.height=rr*2+1;const gd=c.getContext('2d');
-  for(let y=-rr;y<=rr;y++)for(let x=-rr;x<=rr;x++){const q=(x*x+y*y)/(rr*rr);if(q>1.05)continue;const lit=q>.7&&rr>1?.05:.8-q*.4+(-x-y)/(rr*3);P(x+rr,y+rr,pick(GOLD,lit,x,y),gd)}disc.push(c)}
- const lightC=document.createElement('canvas');lightC.width=W;lightC.height=HT;{const gl=lightC.getContext('2d');const gg=gl.createRadialGradient(cx,TY+GL-14,4,cx,TY+GL-14,Math.max(70,W*.35));gg.addColorStop(0,'rgba(255,170,80,.35)');gg.addColorStop(.5,'rgba(200,80,30,.12)');gg.addColorStop(1,'rgba(0,0,0,0)');gl.fillStyle=gg;gl.fillRect(0,0,W,HT)}
+ const crystal=(x,y,h,c1,c2)=>{for(let j=0;j<h;j++){const w=Math.max(0,Math.round((1-j/h)*2));R(x-w,y-j,w+1,1,c1);R(x+1,y-j,w,1,c2)}};
+ const crys=[];for(const [fx2,dy] of [[.4,16],[.15,12],[.88,22],[.55,30]]){const x=Math.round(W*fx2),y=GL+dy;R(x-2,y-2,5,2,'#3a2a20');R(x-1,y-3,3,1,'#5a4434');P(x-1,y-3,'#8a6a50')}
+ /* Verwitterte Engelsstatue auf dem Felsen (Mitte) */
+ const STN=['#140e0c','#2a201a','#463628','#665040','#8a7058','#b09070','#d4b48c'];
+ const sp=(x,y,v)=>P(x,y,pick(STN,Math.max(0,Math.min(1,v)),x,y));
+ const sx=cx,base=GL+2,sTop=GL-46;
+ // Sockel
+ for(let y=base-8;y<base;y++)for(let x=-12;x<=12;x++){let v=.35+(x/12)*.2+(y===base-8?.35:0);if(x===-12)v-=.15;sp(sx+x,y,v)}
+ for(let x=-14;x<=14;x++){sp(sx+x,base-9,.7);sp(sx+x,base-10,.45)}
+ // Flügel: Knochenbogen + hängende Federn in drei Lagen (Licht kommt von hinten/unten: Ränder glühen)
+ const wing=dir=>{const shx=sx+dir*3,shy=sTop+9;const tipx=sx+dir*38,tipy=sTop-4;
+  const bone=[];for(let k=0;k<=1;k+=.02){const x=(1-k)*(1-k)*shx+2*(1-k)*k*(sx+dir*16)+k*k*tipx,y=(1-k)*(1-k)*shy+2*(1-k)*k*(sTop-10)+k*k*tipy;bone.push([x,y,k])}
+  for(const [lay,lenM,v0] of [[0,1,.32],[1,.68,.44],[2,.4,.56]]){
+   for(let i=0;i<bone.length;i+=2){const [bx,by,k]=bone[i];const L=(10+k*20)*lenM+(lay===0?4:0);const ang=Math.PI/2-dir*(0.08+k*.42);
+    for(let j=0;j<L;j++){const f=j/L,x=Math.round(bx+Math.cos(ang)*j*-1*dir*0+Math.cos(ang)*j),y=Math.round(by+Math.sin(ang)*j+lay*1.5);
+     let v=v0+(1-f)*.12-(((i>>1)+lay)%2)*.08;if(f>.85)v+=.25;sp(x,y,v)}}}
+  bone.forEach(([x,y])=>{sp(Math.round(x),Math.round(y),.7);sp(Math.round(x),Math.round(y)-1,.5)})};
+ wing(-1);wing(1);
+ // Körper: Robe mit Falten
+ for(let y=sTop+8;y<base-10;y++){const t=(y-sTop-8)/(base-10-sTop-8);const hw=Math.round(4+t*6);
+  for(let x=-hw;x<=hw;x++){let v=.3+Math.sin(x*1.3+y*.05)*.1+(x/hw)*.12;if(Math.abs(x)===hw)v+=.22;sp(sx+x,y,v)}}
+ // Arme vor der Brust gefaltet, Kopf gesenkt mit Kapuze
+ for(let x=-5;x<=5;x++){sp(sx+x,sTop+15,.55);sp(sx+x,sTop+16,.4)}
+ for(let y=sTop+1;y<sTop+9;y++){const hw=y<sTop+3?2:y<sTop+5?3:4;for(let x=-hw;x<=hw;x++){let v=.35+(x/hw)*.1;if(Math.abs(x)===hw)v+=.25;sp(sx+x,y,v)}}
+ R(sx-1,sTop+5,3,3,'#120c0a');sp(sx,sTop+1,.6);
+ // Risse und Moos
+ for(let k=0;k<5;k++){let x=sx-4+((k*5)%9),y=sTop+12+k*3;for(let s2=0;s2<4;s2++)P(x+(s2&1),y+s2,'#120c0a')}
+ for(let k=0;k<10;k++)P(sx-7+((k*7)%15),base-9-((k*3)%5),'#4a4a22');
+ /* Trainingspuppen aus Holz und Stroh */
+ const dummy=(x,y,s,arms)=>{const W2=Math.round(3*s),Hh=Math.round(18*s);R(x,y-Hh,1,Hh,'#2a1a0e');R(x+1,y-Hh,1,Hh,'#4a3018');
+  for(let yy=0;yy<Math.round(9*s);yy++){const yy2=y-Hh+Math.round(4*s)+yy;for(let xx=-W2;xx<=W2;xx++){const v=.45+(xx/W2)*.2+((yy+xx)%3===0?-.12:0);P(x+xx,yy2,pick(['#2a1c0c','#4a3416','#6e5022','#94703a','#b8904c'],v,x+xx,yy2))}}
+  R(x-W2,y-Hh+Math.round(6*s),W2*2+1,1,'#2a1a0e');R(x-W2,y-Hh+Math.round(10*s),W2*2+1,1,'#2a1a0e');
+  const hr=Math.max(2,Math.round(2*s));for(let yy=-hr;yy<=hr;yy++)for(let xx=-hr;xx<=hr;xx++)if(xx*xx+yy*yy<=hr*hr)P(x+xx,y-Hh+yy,xx<0?'#6e5022':'#94703a');
+  if(arms){R(x-Math.round(7*s),y-Hh+Math.round(5*s),Math.round(14*s)+1,1,'#3a2412');P(x-Math.round(7*s),y-Hh+Math.round(5*s)-1,'#3a2412');P(x+Math.round(7*s),y-Hh+Math.round(5*s)+1,'#3a2412')}
+  R(x-2,y,5,1,'#120a06')};
+ dummy(Math.round(W*.25),GL+16,1.4,1);dummy(Math.round(W*.34),GL+8,1,0);dummy(Math.round(W*.73),GL+12,1.2,1);
+ // Waffenständer mit Stäben
+ {const x0=Math.round(W*.8),y0=GL+16;R(x0,y0-12,12,1,'#3a2412');R(x0,y0-4,12,1,'#3a2412');R(x0,y0-13,1,13,'#2a1a0e');R(x0+11,y0-13,1,13,'#2a1a0e');
+  for(let k=0;k<4;k++){const x=x0+2+k*3;for(let j=0;j<17;j++)P(x+(j>12?0:Math.round(j*.06)),y0-16+j,j<2?'#8a8a90':'#7a5a30')}}
+ /* Lagerfeuer vorne rechts */
+ const fx=Math.round(W*.62),fy=GL+24;
+ for(let a=0;a<6.283;a+=.5){const x=Math.round(fx+Math.cos(a)*6),y=Math.round(fy+Math.sin(a)*2);R(x-1,y,3,2,a<3?'#4a3a30':'#2a2018')}
+ R(fx-5,fy-1,10,1,'#3a2210');R(fx-4,fy,8,1,'#5a3418');
+ const fire=[fx,fy-2];
+ const lightC=document.createElement('canvas');lightC.width=W;lightC.height=HT;{const gl=lightC.getContext('2d');const gg=gl.createRadialGradient(fx,TY+fy-3,2,fx,TY+fy-3,40);gg.addColorStop(0,'rgba(255,170,80,.4)');gg.addColorStop(.5,'rgba(200,80,30,.12)');gg.addColorStop(1,'rgba(0,0,0,0)');gl.fillStyle=gg;gl.fillRect(0,0,W,HT)}
  const embers=[];for(let i=0;i<Math.round(W/6);i++)embers.push([r()*W,GL-r()*50,r()*6.28,.4+r()*.8]);
- return {cv,cl,body,disc,lightC,tents,eyes,crys,embers,W,TY,HT,bx,by,cx};
+ for(const e of embers){e[0]=fx+(r()-.5)*6}
+ return {cv,cl,lightC,crys,embers,fire,W,TY,HT,cx};
 }
 
 function frame(g,S,t){
@@ -87,24 +110,14 @@ function frame(g,S,t){
  const off=Math.round(t*1.2)%S.W;g.globalAlpha=.95;g.drawImage(S.cl,off,0);g.drawImage(S.cl,off-S.W,0);g.globalAlpha=1;
  g.save();g.globalCompositeOperation='lighter';g.drawImage(S.lightC,0,0);g.restore();
  g.translate(0,S.TY);
- const breath=Math.round(Math.sin(t*1.1)*.8);
- // hintere Tentakel (nach oben gerollt) zuerst, dann Körper, dann vordere
- const drawT=(T,i)=>{const [rx,ry,len,a0,curl]=T;let x=S.bx+rx,y=S.by+ry+breath,a=a0;const sw=Math.sin(t*1.3+i*1.7)*.35;
-  const pts=[];for(let k=0;k<len;k++){const f=k/len;a+=(curl*.07+sw*.05)*(1+f);x+=Math.cos(a)*1.6;y+=Math.sin(a)*1.6;if(ry>=0&&y>S.by+16)y=S.by+16;pts.push([x,y,Math.max(1,Math.round(4-f*3.3))])}
-   for(let k=pts.length-1;k>=0;k--){const [px,py,rr]=pts[k];const d=S.disc[rr-1];g.drawImage(d,Math.round(px)-rr,Math.round(py)-rr)}
-  if(ry<0){const d=S.disc[0];g.drawImage(d,Math.round(x)-1,Math.round(y)-1)}};
- S.tents.forEach((T,i)=>{if(T[1]<0)drawT(T,i)});
- g.drawImage(S.body,0,S.TY,S.W,S.HT-S.TY,0,breath,S.W,S.HT-S.TY);
- // Augen: glühen, blinzeln einzeln, schauen langsam hin und her
- const look=Math.round(Math.sin(t*.4)*1);
- S.eyes.forEach(([ex,ey,er],i)=>{const blink=Math.sin(t*.7+i*2.3)>.97;const x=S.bx+ex,y=S.by+ey+breath;
-  if(blink){g.fillStyle='#8a6214';g.fillRect(x-er,y,er*2+1,1);return}
-  for(let yy=-er;yy<=er;yy++)for(let xx=-er;xx<=er;xx++){if(xx*xx+yy*yy>er*er)continue;const q=(xx*xx+yy*yy)/(er*er||1);g.fillStyle=EYE[Math.max(0,Math.min(4,Math.round(3.4-q*2.4)))];g.fillRect(x+xx,y+yy,1,1)}
-  g.fillStyle='#ffe8c0';g.fillRect(x+look-(er>1?1:0),y-(er>1?1:0),1,1)});
- S.tents.forEach((T,i)=>{if(T[1]>=0)drawT(T,i)});
+ // Lagerfeuer flackert, Rauch steigt
+ {const [x,y]=S.fire;const f=Math.sin(t*9)+Math.sin(t*13.7);const h=6+Math.round((f+2)*1.1);
+  for(let j=0;j<h;j++){const w=Math.max(0,Math.round((1-j/h)*4+Math.sin(t*11+j)*.6));g.fillStyle=j<h*.35?'#ffe08a':j<h*.7?'#ff9a3a':'#d0441a';g.fillRect(x-w+Math.round(Math.sin(t*8+j*.7)*.6),y-j,w*2+1,1)}
+  for(let k=0;k<6;k++){const a=((t*.25+k/6)%1),sy=y-8-a*30,sx2=x+Math.sin(t*.6+k*2)*2+a*8;g.fillStyle=`rgba(90,70,70,${((1-a)*.35).toFixed(2)})`;g.fillRect(Math.round(sx2)-1,Math.round(sy),2+Math.round(a*3),1)}}
+ // Vögel ziehen weit oben vorbei
+ for(let k=0;k<3;k++){const x=((t*6+k*37)%(S.W+60))-30,y=GL-34-k*5+Math.sin(t*.7+k)*2;const up=Math.sin(t*6+k*2)>0;g.fillStyle='#1a0c0a';g.fillRect(Math.round(x),Math.round(y),1,1);g.fillRect(Math.round(x)-1,Math.round(y)-(up?1:0),1,1);g.fillRect(Math.round(x)+1,Math.round(y)-(up?1:0),1,1);g.fillRect(Math.round(x)-2,Math.round(y)-(up?2:-1)*0-(up?1:0),1,1)}
  // Kristalle pulsieren, Glut schwebt nach oben
- S.crys.forEach(([x,y],i)=>{const p=.5+.5*Math.sin(t*2+i*1.7);g.fillStyle=`rgba(255,140,80,${(.1+p*.25).toFixed(3)})`;g.fillRect(x-2,y-1,6,5)});
- S.embers.forEach(([x,y,p,s])=>{const Y=((y-t*3*s)%60+60)%60,X=x+Math.sin(t*.8+p)*3;const yy=GL-Y;if(Math.sin(t*1.5+p*3)>-.3){g.fillStyle=Y>40?'rgba(255,190,110,.45)':'rgba(255,150,70,.85)';g.fillRect(Math.round(X),Math.round(yy),1,1)}});
+ S.embers.forEach(([x,y,p,s])=>{const Y=((y-t*3*s)%40+40)%40,X=x+Math.sin(t*.8+p)*3+Y*.15;const yy=S.fire[1]-2-Y;if(Math.sin(t*1.5+p*3)>-.3){g.fillStyle=Y>25?'rgba(255,190,110,.45)':'rgba(255,150,70,.85)';g.fillRect(Math.round(X),Math.round(yy),1,1)}});
  g.setTransform(1,0,0,1,0,0);
 }
 
