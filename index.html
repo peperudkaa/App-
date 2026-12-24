@@ -797,6 +797,7 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 <script src="libart.js?v=2612242400"></script>
 <script src="libscene.js?v=2612242400"></script>
 <script src="arenascene.js?v=2612242700"></script>
+<script src="profilescene.js?v=2612242900"></script>
 <script src="library.js?v=2612242300"></script>
 <script src="libintro.js?v=2612241800"></script>
 <script src="codecheck.js?v=2612220800"></script>
@@ -1513,6 +1514,7 @@ function show(v){
  if(v!=='notes'&&window.Notes)Notes.leave();
  if(v!=='lib'&&window.Lib)Lib.leave();
  if(window.ArenaScene){ArenaScene.calm=()=>!!still;ArenaScene.bg(v==='rank')}
+ if(window.ProfileScene){ProfileScene.calm=()=>!!still;ProfileScene.bg(v==='me')}
  document.body.classList.toggle('welcome',v==='home');
  stats();({home,learn,train,rank,me:profile,notes:()=>window.Notes&&Notes.render(),lib:()=>window.Lib&&(libEnter?(libEnter=false,Lib.enter()):Lib.render())})[v]();
 }
