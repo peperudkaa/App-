@@ -10,8 +10,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b0f2c">
 <meta name="claude:search" content="Ein spielbarer Prototyp einer Lern-App im Stil von Duolingo für Entwickler, ganz in Pixel-Art: Man konzentriert sich auf einen Kurs und fliegt dessen Lernpfad aus Pixel-Planeten vor einem animierten Pixel-Weltall ab. Jede Lektion wechselt zwischen Erklärungskarten und Übungen, mit Pixel-Explosionen, Combos und Chiptune-Tönen bei richtigen Antworten und Glitch-Effekten bei Fehlern. XP lassen einen Level und Ränge vom Kadett bis zur Sternenlegende aufsteigen. Kurse: Python, JavaScript, TypeScript, Java, Go, Rust, C, SQL und wie Computer funktionieren, in Deutsch, Englisch, Spanisch und Französisch.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Pixelify+Sans:wght@400;500;700&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css?v=2612250900">
 <style>
 :root{color-scheme:dark;--bg:#060818;--panel:rgba(10,16,46,.74);--line:rgba(127,182,255,.55);--hl:#cfe6ff;--ink:#eaf3ff;--dim:#9db1dc;--ice:#8fc2ff;--ok:#5ef2c1;--bad:#ff5c8a;--gold:#ffd166;--sun:#ff9a4d}
 *{box-sizing:border-box;min-width:0}
@@ -177,9 +176,10 @@ main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:8px 16px
 
  <section class="view" id="v-train">
   <h1 class="vh" id="trainH"></h1>
-  <div class="grid">
+  <div class="card px trnew" id="trNew" hidden><h2 data-i="trNewT"></h2><p class="muted" data-i="trNewD"></p><p style="margin:14px 0 0"><button class="btn" id="trNewB" data-i="trNewB"></button></p></div>
+  <div class="grid" id="trGrid">
    <div class="card px"><h2 data-i="fixT"></h2><p class="num" id="tMiss" style="color:var(--bad)">0</p><p class="muted" data-i="fixD"></p><p style="margin:16px 0 0"><button class="btn" id="bMiss" data-i="fixB"></button></p></div>
-   <div class="card px"><h2 data-i="mixT"></h2><p class="num" style="color:var(--ice)">6</p><p class="muted" data-i="mixD"></p><p style="margin:16px 0 0"><button class="btn" id="bMix" data-i="mixB"></button></p></div>
+   <div class="card px"><h2 data-i="mixT"></h2><p class="num" id="tMix" style="color:var(--ice)">0</p><p class="muted" data-i="mixD"></p><p style="margin:16px 0 0"><button class="btn" id="bMix" data-i="mixB"></button></p></div>
    <div class="card px"><h2 data-i="revT"></h2><p class="num" id="tRev" style="color:#5ddcff">0</p><p class="muted" data-i="revD"></p><p style="margin:16px 0 0"><button class="btn" id="bRev" data-i="revB"></button></p></div>
   </div>
  </section>
@@ -276,7 +276,21 @@ body.calm *,body.calm *::before,body.calm *::after{animation:none!important;tran
 .spx{display:block;width:100%;height:auto;image-rendering:pixelated}
 .subtabs{display:flex;gap:8px;margin:4px 0 16px;flex-wrap:wrap}
 .subtabs button{min-height:46px;padding:6px 18px;font-weight:700;display:flex;gap:6px;align-items:center}
-.subtabs button[aria-pressed=true],.tabs button[aria-pressed=true]{--hl:var(--gold);border-color:var(--gold);color:var(--gold);--panel:rgba(255,209,102,.1)}
+.subtabs button[aria-pressed=true],.tabs button[aria-pressed=true]{--hl:var(--gold);border-color:var(--gold);color:var(--gold);--panel:color-mix(in srgb,#ffd166 12%,rgba(10,16,46,.88))}
+/* Schnupperkurs, Computergegner, Rechtliches, Training-Hinweis */
+.taster{display:inline-block;font-style:normal;font-size:12px;font-weight:700;line-height:1.3;padding:1px 6px;margin:4px 0 0;border:2px solid #c3a6ff;color:#e2d6ff;background:rgba(40,24,80,.7);white-space:nowrap}
+.st.taster{margin:0;font-size:13px;padding:3px 10px;color:#e2d6ff;border-color:#c3a6ff}
+.chipb .tdot{font-style:normal;color:#e2d6ff;font-size:.85em;margin-left:2px}
+.cpu{display:inline-block;vertical-align:middle;font-style:normal;font-size:11px;font-weight:700;line-height:1.3;letter-spacing:.02em;padding:1px 5px;margin-left:6px;border:1.5px solid #9db1dc;color:#cfdcf6;background:rgba(10,16,46,.7);white-space:nowrap;text-shadow:none}
+h2 .cpu{font-size:12px;vertical-align:4px}.tslot .cpu{display:block;margin:2px 0 0;width:fit-content}.rank .nm .cpu,.flist .nm .cpu{margin-left:6px}
+.legal{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:22px 0 0;font-size:15px}.legal a{color:#a9d0ff}
+.acleg{font-size:13px;color:var(--dim);margin:10px 0 0;text-align:center}.acleg a{color:#a9d0ff}
+.hlang button[aria-pressed=true]{--hl:var(--gold);border-color:var(--gold);color:var(--gold);font-weight:700;--panel:color-mix(in srgb,#ffd166 14%,rgba(10,16,46,.9))}
+#trGrid[hidden],#trNew[hidden]{display:none}
+.trnew{max-width:620px;border-color:var(--gold);--hl:var(--gold)}
+/* Lesbarkeit: dezenter dunkler Verlauf hinter Text, der direkt auf dem Weltall steht */
+.crumb,.nbh>div,.scrim{width:fit-content;max-width:100%;box-sizing:border-box;padding:4px 30px 6px 12px;margin-left:-12px;background:linear-gradient(90deg,rgba(6,8,24,.86) 0,rgba(6,8,24,.8) calc(100% - 28px),rgba(6,8,24,0) 100%)}
+.nbh>div{padding-top:6px}.crumb .lnk{color:#a9d0ff}
 .lnk{border:0;background:none;color:var(--ice);font-weight:700;padding:4px 0;min-height:36px;display:inline-flex;gap:6px;align-items:center;cursor:pointer}.lnk .sp{height:14px}.lnk:hover{text-decoration:underline}
 .crumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--dim);font-size:15px;margin:0 0 10px}.crumb b{color:var(--ink)}
 .hero{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;padding:20px 24px;margin-bottom:14px;--hl:var(--c);border-color:color-mix(in srgb,var(--c) 75%,transparent);--panel:linear-gradient(110deg,color-mix(in srgb,var(--c) 22%,rgba(10,16,46,.88)),rgba(10,16,46,.86) 60%)}
@@ -568,7 +582,15 @@ body.welcome nav.dock,body.welcome .hbar .stat,body.welcome #curBtn,body.welcome
 .htile{padding:18px;margin:0}.htile h3{margin:10px 0 6px;font-size:19px}.htile p{margin:0;color:var(--dim);line-height:1.45}.hti svg{width:28px;height:28px;color:var(--gold)}
 .wend{text-align:center;margin:30px 0 10px}.wend .note{margin-top:10px}
 .invl{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:8px}.invl li{display:flex;gap:10px;align-items:center;font-size:17px}.invl span{color:var(--ok);font-weight:800}
-@media(max-width:640px){#stXp{display:none}.hbar .acct{max-width:96px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+@media(max-width:640px){#stXp{display:none}}
+/* Kopfzeile am Handy: alles passt ab 360 px, Anmelden als Icon */
+.acct .aci{display:none;width:20px;height:20px}
+@media(max-width:640px){header{padding:8px 8px}.hbar{gap:5px;padding:6px 6px}.logo{gap:0;flex:none}.logoimg{width:32px;height:32px}
+ .cur{flex:none;gap:2px;min-height:40px;padding:2px 5px 2px 3px}.cur .pxi{width:28px;height:28px}.cur i{font-size:16px}
+ .stat{flex:none;gap:3px;padding:4px 5px;min-width:0}.help{min-width:38px;min-height:38px;flex:none}
+ body:not(.welcome) .acct:not(.in){flex:none;width:38px;min-width:38px;min-height:38px;padding:0;display:flex;align-items:center;justify-content:center}body:not(.welcome) .acct:not(.in) .act{display:none}body:not(.welcome) .acct:not(.in) .aci{display:block}}
+@media(max-width:400px){.hbar{gap:4px;padding:5px 5px}.stat{padding:4px 3px;gap:2px}.cur i{display:none}.cur{padding:2px 3px}}
+@media(max-width:374px){.hbar{gap:4px;padding:5px 4px}.help,body:not(.welcome) .acct:not(.in){min-width:36px;min-height:36px}body:not(.welcome) .acct:not(.in){width:36px}.logoimg{width:28px;height:28px}}
 .setwin{width:min(760px,100%)}.setwin .card h2{font-size:22px;margin:0 0 8px}.setwin .card h2[style]{margin-top:24px!important}.setwin .seg{margin-bottom:14px}
 .btn .soon{background:rgba(7,16,48,.18);padding:2px 6px;color:inherit;opacity:1}.setwin .card{margin:0 0 16px}.seth{margin:0 0 16px}
 .perf .rowh{display:flex;align-items:center;justify-content:space-between;gap:10px}
@@ -662,6 +684,7 @@ body.welcome nav.dock,body.welcome .hbar .stat,body.welcome #curBtn,body.welcome
    <p class="muted" data-i="resetD"></p>
    <p style="margin:12px 0 0"><button class="btn red" id="bReset" data-i="reset"></button></p>
    </div>
+   <div class="card px"><h2 data-i="legalT"></h2><p class="legal" style="justify-content:flex-start"><a href="impressum.html" data-i="imp"></a><span aria-hidden="true"> · </span><a href="datenschutz.html" data-i="priv"></a></p></div>
 </div></div></div>
 <div class="modal" id="qconf" role="alertdialog" aria-modal="true" aria-labelledby="qT"><div class="win px" style="width:min(460px,100%)"><div class="tbar"><span>orbitcode://pause</span><i></i><i></i><i></i></div><div class="obin"><h2 id="qT" data-i="quitT"></h2><p class="sub" data-i="quitD"></p><div class="obf" style="justify-content:flex-end"><div class="btns"><button class="ghost px" id="qGo" data-i="quitGo"></button><button class="btn" id="qStay" data-i="quitStay"></button></div></div></div></div></div>
 <div id="tour" role="dialog" aria-modal="true" aria-live="polite"><div class="spot" id="spot"></div><div class="ttip px" id="ttip"></div></div>
@@ -763,11 +786,11 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
  </div>
 </div>
 
-<script src="i18n.js?v=2612220800"></script>
-<script src="lang/pt.js?v=2612220800"></script>
-<script src="lang/it.js?v=2612220800"></script>
-<script src="lang/tr.js?v=2612220800"></script>
-<script src="courses.js?v=2612220800"></script>
+<script src="i18n.js?v=2612251000"></script>
+<script src="lang/pt.js?v=2612251000"></script>
+<script src="lang/it.js?v=2612251000"></script>
+<script src="lang/tr.js?v=2612251000"></script>
+<script src="courses.js?v=2612251000"></script>
 <script src="python.js?v=2612220800"></script>
 <script src="py2.js?v=2612221800"></script>
 <script src="launchpad.js?v=2612220800"></script>
@@ -790,7 +813,7 @@ pre.code .gap{display:inline-block;min-width:60px;border-bottom:3px solid var(--
 <script src="skills.js?v=2612220800"></script>
 <script src="config.js?v=2612220800"></script>
 <script src="vendor/supabase.js?v=2612220800"></script>
-<script src="account.js?v=2612220800"></script>
+<script src="account.js?v=2612251000"></script>
 <script src="social.js?v=2612220800"></script>
 <script src="notes.js?v=2612220800"></script>
 <script src="lib/cats.js?v=2612241400"></script>
@@ -965,6 +988,9 @@ const friendlyErr=err=>{const m=String(err||'').match(/\b([A-Z][a-zA-Z]*Error)\b
 /* ---------- Stufen & Vorwissen ---------- */
 const TIERS=window.TIERS,EXTRA=window.EXTRA;
 const tierOf=id=>{const i=TIERS.findIndex(x=>x.includes(id));if(i>=0)return i+1;const e=EXTRA.find(e=>e[0]===id);return e?e[2]:1};
+const taster=c=>!!c&&c.L.length<=3;
+const tasterTag=c=>taster(c)?`<em class="taster" title="${esc(t('tasterD'))}">${esc(t('taster'))}</em>`:'';
+const cpuTag=()=>`<em class="cpu" title="${esc(t('cpuD'))}">${esc(t('cpu'))}</em>`;
 const KNOWN=()=>[...TIERS.flat().filter(id=>!['hw','digfund','git','algo','secfund'].includes(id)).map(id=>[id,tr(byId(id).name)]),...EXTRA.map(e=>[e[0],e[1]])];
 const knownName=id=>C.find(c=>c.id===id)?tr(byId(id).name):(EXTRA.find(e=>e[0]===id)||[0,id])[1];
 const complete=id=>(S.done[id]||[]).length>=byId(id).L.length;
@@ -979,7 +1005,7 @@ const tierName=n=>t('tier',{n})+' · '+t('tierN')[n-1];
 function coursePicker(sel,attr,exclude=[]){
  const m=maxTier(),rec=recommend();
  return TIERS.map((ids,i)=>{const n=i+1,lock=n>m,list=ids.filter(id=>!exclude.includes(id));if(!list.length)return '';
-  return `<div class="tier ${lock?'lock':''}"><p class="tierH"><span>${esc(tierName(n))}</span>${lock?`<small>${spr('lock')} ${esc(t('tierLock',{n:n-1}))}</small>`:''}</p><div class="pick">${list.map(id=>{const c=byId(id),o=isOpen(id);return `<button class="px" style="--c:${c.c}" data-${attr}="${id}" aria-pressed="${id===sel}" ${o?'':'disabled'}>${img(cPlanet(c,!o))}<span><b>${esc(tr(c.name))}</b><small>${esc(tr(c.sub))}</small>${id===rec&&o?`<em class="rec">${esc(t('rec'))}</em>`:''}${S.known[id]?`<em class="kn">${esc(t('kLv'+S.known[id]))}</em>`:''}</span></button>`}).join('')}</div></div>`}).join('');
+  return `<div class="tier ${lock?'lock':''}"><p class="tierH"><span>${esc(tierName(n))}</span>${lock?`<small>${spr('lock')} ${esc(t('tierLock',{n:n-1}))}</small>`:''}</p><div class="pick">${list.map(id=>{const c=byId(id),o=isOpen(id);return `<button class="px" style="--c:${c.c}" data-${attr}="${id}" aria-pressed="${id===sel}" ${o?'':'disabled'}>${img(cPlanet(c,!o))}<span><b>${esc(tr(c.name))}</b><small>${esc(tr(c.sub))}</small>${tasterTag(c)}${id===rec&&o?`<em class="rec">${esc(t('rec'))}</em>`:''}${S.known[id]?`<em class="kn">${esc(t('kLv'+S.known[id]))}</em>`:''}</span></button>`}).join('')}</div></div>`}).join('');
 }
 
 /* ---------- Level & Ränge ---------- */
@@ -1040,7 +1066,7 @@ function setLang(l){S.lang=l;save();ContentL10n.load(l).then(()=>{if(S.lang!==l)
 function head(){
  const c=course();$('curBtn').innerHTML=`${img(cPlanet(c))}<span>${esc(tr(c.name))}</span><i>▾</i>`;$('curBtn').setAttribute('aria-label',t('myCourses')+': '+tr(c.name));
  $('sStreak').textContent=S.streak;const v=lvl(S.xp);$('sLv').textContent='Lv '+v.L;$('sLvBar').style.width=(v.into/v.need*100)+'%';
- $('stXp').title=t('toNext',{a:v.into,b:v.need,n:v.L+1});$('stFire').title=t('streakTip')+': '+S.streak;$('sGem').textContent=S.stones;$('stGem').title=t('stones');$('setBtn').innerHTML=spr('gear');$('setBtn').title=t('settings');$('setBtn').setAttribute('aria-label',t('settings'));$('helpBtn').title=t('help');$('helpBtn').setAttribute('aria-label',t('help'));$('hearts').title=t('hearts');
+ $('stXp').title=t('toNext',{a:v.into,b:v.need,n:v.L+1});$('stFire').title=t('streakTip')+': '+S.streak;$('sGem').textContent=S.stones>=10000&&innerWidth<=640?Math.floor(S.stones/1000)+'k':S.stones;$('stGem').title=t('stones');$('setBtn').innerHTML=spr('gear');$('setBtn').title=t('settings');$('setBtn').setAttribute('aria-label',t('settings'));$('helpBtn').title=t('help');$('helpBtn').setAttribute('aria-label',t('help'));$('hearts').title=t('hearts');
 }
 /* ---------- Fortschritt, Sammlung & Belohnungen ---------- */
 const G=window.GAME;
@@ -1141,7 +1167,7 @@ function phases(){
  const P=window.PHASES||[],li=LN(),nm=a=>a[li]||a[1]||a[0],now=P.findIndex(p=>p.c.includes(S.course));
  $('phCard').innerHTML=`<div class="rowh"><h2>${esc(t('phT'))}</h2></div><p class="muted">${esc(t('phD'))}</p><ol class="phases">${P.map((p,i)=>{
   const ls=p.c.flatMap(id=>byId(id).L.map((_,k)=>(S.done[id]||[]).includes(k))),dn=ls.filter(Boolean).length;
-  return `<li class="ph px ${i===now?'now':''}"><p class="phn"><b>${String(i+1).padStart(2,'0')}</b> ${esc(p.n)}</p><p class="phd">${esc(nm(p.d))}</p>${i===now?`<p class="phhere">${spr('rocket')} ${esc(t('phNow'))}</p>`:''}${ls.length?`<div class="thin"><b style="width:${dn/ls.length*100}%"></b></div><p class="note">${dn}/${ls.length}</p>`:''}<div class="phc">${p.c.map(id=>`<button class="chipb" data-gsel="${id}" style="--c:${byId(id).c}">${esc(tr(byId(id).name))}</button>`).join('')}</div>${p.soon?`<p class="phsoon"><b>${esc(t('phSoon'))}:</b> ${p.soon.map(x=>esc(nm(x))).join(', ')}</p>`:''}</li>`}).join('')}</ol>`;
+  return `<li class="ph px ${i===now?'now':''}"><p class="phn"><b>${String(i+1).padStart(2,'0')}</b> ${esc(p.n)}</p><p class="phd">${esc(nm(p.d))}</p>${i===now?`<p class="phhere">${spr('rocket')} ${esc(t('phNow'))}</p>`:''}${ls.length?`<div class="thin"><b style="width:${dn/ls.length*100}%"></b></div><p class="note">${dn}/${ls.length}</p>`:''}<div class="phc">${p.c.map(id=>`<button class="chipb" data-gsel="${id}" style="--c:${byId(id).c}"${taster(byId(id))?` title="${esc(t('taster'))}"`:''}>${esc(tr(byId(id).name))}${taster(byId(id))?'<i class="tdot" aria-hidden="true">·S</i>':''}</button>`).join('')}</div>${p.soon?`<p class="phsoon"><b>${esc(t('phSoon'))}:</b> ${p.soon.map(x=>esc(nm(x))).join(', ')}</p>`:''}</li>`}).join('')}</ol>`;
 }
 function drawPath(c,done,cur,rwIt,vch=null){
  const all=c.L.map((l,i)=>({...l,i})),items=vch==null?[...all,{mastery:1}]:[...all.filter(x=>x.ch===vch),...(vch===c.CH.length-1?[{mastery:1}]:[])],H=170,W=320,pts=items.map((_,i)=>[W/2+Math.sin(i*1.25)*90,70+i*H]);
@@ -1213,7 +1239,7 @@ function planetPanel(pl,mt,hid){
  const home=pl.link?UV.gal(UV.byCourse(pl.link).g):null;
  let p=`<div class="gph" style="--c:${sel.c}">${img(cPlanet(sel,!o))}<div><p class="kind">&gt; ${esc(tierName(tn))}</p><h2>${esc(tr(sel.name))}</h2><p class="muted">${esc(tr(sel.sub))}</p></div></div>
   ${home?`<p class="note" style="margin:0 0 10px">${esc(t('linkD',{g:un(home.n)}))}</p>`:''}
-  <div class="gmeta"><span class="st ${status[0]}">${esc(status[1])}</span><span class="diff" title="${esc(t('diffL'))}">${esc(t('diffL'))} ${[1,2,3,4].map(k=>`<i class="${k<=tn?'on':''}"></i>`).join('')}</span></div>
+  <div class="gmeta"><span class="st ${status[0]}">${esc(status[1])}</span>${taster(sel)?`<span class="st taster" title="${esc(t('tasterD'))}">${esc(t('taster'))}</span>`:''}<span class="diff" title="${esc(t('diffL'))}">${esc(t('diffL'))} ${[1,2,3,4].map(k=>`<i class="${k<=tn?'on':''}"></i>`).join('')}</span></div>
   <div class="thin" style="--c:${sel.c}"><b style="width:${dn.length/n*100}%"></b></div><p class="note" style="margin:4px 0 12px">${esc(t('progressOf',{d:dn.length,n}))}</p>
   <ol class="mlist">${sel.CH?sel.CH.map((ch,k)=>{const ls=chLessons(sel,k),d2=ls.filter(x=>dn.includes(x.i)).length,ok=d2===ls.length;return `<li class="${ok?'ok':''}">${spr(ok?'check':o?'star':'lock')}<span><b>${esc(t('chapter',{n:k+1}))}: ${esc(tr(ch.t))}</b><small>${esc(tr(ch.d))} · ${d2}/${ls.length}</small></span><em class="lvtag">${esc(t('lv'+ls[0].l.lv))}</em></li>`}).join(''):sel.L.map((l,i)=>`<li class="${dn.includes(i)?'ok':''}">${spr(dn.includes(i)?'check':o?'star':'lock')}<span><b>${esc(tr(l.t))}</b><small>${esc(tr(l.d))}</small></span><em class="lvtag">${esc(t('lv'+l.lv))}</em></li>`).join('')}<li class="mrow ${ms?'ok':''}"><span class="mart k-${rwIt?rwIt.kind:'badge'}">${rwIt?itemArt(rwIt,!ms):badgeSvg('master',!ms)}</span><span><b>${esc(t('masteryT'))}</b><small>${esc(rwIt?nm(rwIt):t('masteryD'))}</small></span></li></ol>`;
  if(!o)p+=`<p class="lockmsg">${spr('lock')} ${esc(t('tierLock',{n:tn-1}))}</p>`;
@@ -1272,7 +1298,7 @@ function skillTree(){
 /* ---------- Training ---------- */
 const myMiss=()=>Object.keys(S.miss).filter(k=>k.startsWith(S.course+':'));
 function doneKeys(){const c=course(),r=[];(S.done[c.id]||[]).forEach(l=>c.L[l].Q.forEach((_,i)=>r.push(c.id+':'+l+':'+i)));return r}
-function train(){$('trainH').textContent=t('train')+' · '+tr(course().name);const m=myMiss().length;$('tMiss').textContent=m;$('bMiss').disabled=!m;$('bMix').disabled=!doneKeys().length;const dk=dueKeys().length;$('tRev').textContent=dk;$('bRev').disabled=!dk}
+function train(){$('trainH').textContent=t('train')+' · '+tr(course().name);const m=myMiss().length;$('tMiss').textContent=m;$('bMiss').disabled=!m;$('bMix').disabled=!doneKeys().length;const dk=dueKeys().length;$('tRev').textContent=dk;$('bRev').disabled=!dk;const dn=doneKeys().length;$('tMix').textContent=Math.min(6,dn);const fresh=!m&&!dn&&!dk;$('trNew').hidden=!fresh;$('trGrid').hidden=fresh}
 
 /* ---------- Arena ---------- */
 function myRating(){const kn=Math.max(0,...Object.values(S.known||{}));return Math.max(800,800+missionsDone()*20+masteredN()*40+kn*60+(S.eloAdj||0))}
@@ -1286,7 +1312,7 @@ const myCode=()=>'ORB-'+(hashStr(S.name||'pilot').toString(36).toUpperCase()+'XX
 const cmpRow=(l,a,b)=>`<div class="cr"><span class="${a>=b?'win':''}">${a}</span><small>${esc(l)}</small><span class="${b>a?'win':''}">${b}</span></div>`;
 function rank(){
  const at=S.at||'quick',rv=rival(),rxp=botWeekXp(rv.n),me=wk().xp,rmiss=Math.max(0,missionsDone()+(hashStr(rv.n+day())%5)-2);
- $('rivalCard').innerHTML=`<div class="vs">${myAva('ava md')}<b>VS</b>${botAva(rv.n,lvl(S.xp).L,'ava md')}</div><div class="rvm"><p class="kind">&gt; ${esc(t('rivalT'))}</p><h2>${esc(rv.n)}</h2><div class="cmp"><div class="cr hd"><span>${esc(t('you'))}</span><small></small><span>${esc(rv.n)}</span></div>${cmpRow(t('weekXp'),me,rxp)}${cmpRow(t('missions'),missionsDone(),rmiss)}${cmpRow(t('h2h'),S.rivalWins||0,S.rivalLoss||0)}</div><p class="rvmsg">${esc(rxp>me?t('rivalAhead',{n:rv.n,x:rxp-me}):t('rivalBehind',{n:rv.n}))}</p></div><div class="rvr"><button class="btn" data-duel="rival">${spr('bolt')}${esc(t('challenge'))}</button><p class="note">${esc(t('rivalD'))}</p></div>`;
+ $('rivalCard').innerHTML=`<div class="vs">${myAva('ava md')}<b>VS</b>${botAva(rv.n,lvl(S.xp).L,'ava md')}</div><div class="rvm"><p class="kind">&gt; ${esc(t('rivalT'))}</p><h2>${esc(rv.n)} ${cpuTag()}</h2><div class="cmp"><div class="cr hd"><span>${esc(t('you'))}</span><small></small><span>${esc(rv.n)}</span></div>${cmpRow(t('weekXp'),me,rxp)}${cmpRow(t('missions'),missionsDone(),rmiss)}${cmpRow(t('h2h'),S.rivalWins||0,S.rivalLoss||0)}</div><p class="rvmsg">${esc(rxp>me?t('rivalAhead',{n:rv.n,x:rxp-me}):t('rivalBehind',{n:rv.n}))}</p></div><div class="rvr"><button class="btn" data-duel="rival">${spr('bolt')}${esc(t('challenge'))}</button><p class="note">${esc(t('rivalD'))}</p></div>`;
  $('modes').innerHTML=[['quick','bolt','mQuick'],['friend','astro','mFriend'],['tour','cup','mTour'],['board','star','mBoard']].map(([k,ic,l])=>`<button class="mode px" data-at="${k}" aria-pressed="${at===k}">${spr(ic)}<b>${esc(t(l))}</b><small>${esc(t(l+'D'))}</small></button>`).join('');
  ({quick:arQuick,friend:arFriend,tour:arTour,board:arBoard})[at]();
 }
@@ -1294,11 +1320,11 @@ function arQuick(){const r=myRating(),lg=leagueOf(r);
  $('arenaBody').innerHTML=`<div class="card px"><div class="qrow"><div><p class="kind">&gt; ${esc(t('skillLvl'))}</p><h2>${esc(t('leagues')[lg])} · ${r}</h2>${protect()?`<p class="shield">${spr('check')}${esc(t('protectOn'))}</p>`:''}<p class="muted">${esc(t('matchD'))}</p></div><button class="btn big" data-duel="quick">${spr('bolt')}${esc(t('findOpp'))}</button></div><h3 class="rh">${esc(t('rulesT'))}</h3><ul class="rules">${t('rules').map(x=>`<li>${spr('star')}<span>${esc(x)}</span></li>`).join('')}</ul></div>`}
 function arFriend(){
  if(window.Acct&&Acct.enabled){$('arenaBody').innerHTML=`<div class="card px frcard"><h2>${esc(t('frT'))}</h2><div data-social></div></div>`;if(window.Social)Social.render();return}
- $('arenaBody').innerHTML=`<div class="grid2"><div class="card px"><h2>${esc(t('inviteT'))}</h2><p class="muted">${esc(t('inviteD'))}</p><div class="code"><b>${myCode()}</b><button class="ghost px" data-copy="1">${esc(t('copy'))}</button></div><p class="muted" style="margin:16px 0 8px">${esc(t('joinD'))}</p><form class="join" id="joinF"><input id="joinIn" maxlength="12" placeholder="ORB-XXXXX" aria-label="${esc(t('joinD'))}"><button class="btn">${esc(t('join'))}</button></form><p class="note">${esc(t('friendNote'))}</p></div><div class="card px"><h2>${esc(t('friendsT'))}</h2><ul class="flist">${friends().map((f,i)=>`<li>${botAva(f.n,f.lv)}<span class="nm">${esc(f.n)}<small>Lv ${f.lv} · ${esc(t('ranks')[rankOf(f.lv)])}</small></span><button class="btn" data-duel="friend" data-fr="${i}">${esc(t('challenge'))}</button></li>`).join('')}</ul></div></div>`}
+ $('arenaBody').innerHTML=`<div class="grid2"><div class="card px"><h2>${esc(t('inviteT'))}</h2><p class="muted">${esc(t('inviteD'))}</p><div class="code"><b>${myCode()}</b><button class="ghost px" data-copy="1">${esc(t('copy'))}</button></div><p class="muted" style="margin:16px 0 8px">${esc(t('joinD'))}</p><form class="join" id="joinF"><input id="joinIn" maxlength="12" placeholder="ORB-XXXXX" aria-label="${esc(t('joinD'))}"><button class="btn">${esc(t('join'))}</button></form><p class="note">${esc(t('friendNote'))}</p></div><div class="card px"><h2>${esc(t('friendsT'))}</h2><ul class="flist">${friends().map((f,i)=>`<li>${botAva(f.n,f.lv)}<span class="nm">${esc(f.n)}${cpuTag()}<small>Lv ${f.lv} · ${esc(t('ranks')[rankOf(f.lv)])}</small></span><button class="btn" data-duel="friend" data-fr="${i}">${esc(t('challenge'))}</button></li>`).join('')}</ul></div></div>`}
 function tourState(){if(!S.tour||S.tour.wk!==weekId()){const pool=shuf(G.BOTS.filter(n=>n!==S.name&&n!==rival().n));S.tour={wk:weekId(),st:'new',q:[],semi:pool[0],fin:pool[1],o:[pool[2],pool[3]]};save()}return S.tour}
 function arTour(){
  const TR=tourState(),st=TR.st,me=S.name||t('you'),w=TR.q.filter(Boolean).length;
- const slot=(n,mine,cls='')=>`<div class="tslot px ${cls} ${mine?'me':''}">${n?(mine?myAva():botAva(n)):'<span class="qm">?</span>'}<span>${esc(n||'???')}</span></div>`;
+ const slot=(n,mine,cls='')=>`<div class="tslot px ${cls} ${mine?'me':''}">${n?(mine?myAva():botAva(n)):'<span class="qm">?</span>'}<span>${esc(n||'???')}${n&&!mine?cpuTag():''}</span></div>`;
  const inSemi=st!=='new'&&st!=='qual'&&st!=='outQ',toFinal=['final','won','finalist'].includes(st);
  const br=`<div class="bracket"><div class="bcol"><p class="note">${esc(t('semiT'))}</p>${slot(inSemi?me:null,inSemi)}${slot(inSemi?TR.semi:null)}<div class="gap"></div>${slot(TR.o[0])}${slot(TR.o[1])}</div><div class="bcol"><p class="note">${esc(t('finalT'))}</p>${slot(toFinal?me:st==='outSemi'?TR.semi:null,toFinal)}${slot(inSemi?TR.fin:null)}</div><div class="bcol"><p class="note">${esc(t('champT'))}</p>${slot(st==='won'?me:st==='finalist'?TR.fin:null,st==='won','gold')}</div></div>`;
  const msg={new:t('tNew'),qual:t('tQual',{n:TR.q.length+1,w}),semi:t('tSemi',{n:TR.semi}),final:t('tFinal',{n:TR.fin}),won:t('tWon'),finalist:t('tFinalist'),outQ:t('tOutQ'),outSemi:t('tOutSemi')}[st];
@@ -1312,7 +1338,7 @@ function arBoard(){
  if(bt==='trophy'){rows=[...G.BOTS.slice(0,9).map(n=>({n,v:hashStr(n+'tr')%40})),{...my,v:S.trophies||0}];unit='🏆'}
  if(bt==='friends'){rows=[...friends().map(f=>({n:f.n,Lv:f.lv,v:[0,0,50,120,210,320,450,600,770,960][Math.min(9,f.lv)]})),{...my,v:S.xp}];unit='XP'}
  rows.sort((a,b)=>b.v-a.v);
- $('arenaBody').innerHTML=`<div class="card px"><div class="tabs">${[['league','bLeague'],['trophy','bTrophy'],['friends','bFriends']].map(([k,l])=>`<button class="px" data-bt="${k}" aria-pressed="${bt===k}">${esc(t(l))}</button>`).join('')}</div><p class="muted" style="margin:0 0 12px">${esc(t(bt==='league'?'leagueD':bt==='trophy'?'trophyD':'friendsD'))}</p><ol class="rank">${rows.map((r,i)=>{const Lv=r.Lv||botLv(r.n);return `<li class="${r.me?'me':''}"><span class="pos">${i+1}</span>${r.me?myAva():botAva(r.n,Lv)}<span class="nm">${esc(r.n)}<small>Lv ${Lv} · ${esc(t('ranks')[rankOf(Lv)])}</small></span><span class="pt">${r.v} ${unit}</span></li>${bt==='league'&&i===2?`<li class="zone">^ ${esc(t('promo'))} ^</li>`:''}`}).join('')}</ol></div>`}
+ $('arenaBody').innerHTML=`<div class="card px"><div class="tabs">${[['league','bLeague'],['trophy','bTrophy'],['friends','bFriends']].map(([k,l])=>`<button class="px" data-bt="${k}" aria-pressed="${bt===k}">${esc(t(l))}</button>`).join('')}</div><p class="muted" style="margin:0 0 12px">${esc(t(bt==='league'?'leagueD':bt==='trophy'?'trophyD':'friendsD'))}</p><ol class="rank">${rows.map((r,i)=>{const Lv=r.Lv||botLv(r.n);return `<li class="${r.me?'me':''}"><span class="pos">${i+1}</span>${r.me?myAva():botAva(r.n,Lv)}<span class="nm">${esc(r.n)}${r.me?'':cpuTag()}<small>Lv ${Lv} · ${esc(t('ranks')[rankOf(Lv)])}</small></span><span class="pt">${r.v} ${unit}</span></li>${bt==='league'&&i===2?`<li class="zone">^ ${esc(t('promo'))} ^</li>`:''}`}).join('')}</ol></div>`}
 $('v-rank').addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.at){S.at=b.dataset.at;save();return rank()}
@@ -1344,10 +1370,10 @@ function duelStart(kind,ex={}){
 const dq=()=>G.DUEL[D.qs[D.r]];
 function dDraw(){
  const q=D.qs.length?dq():null,n=D.qs.length;
- $('dtop').innerHTML=`<div class="dp">${myAva()}<span><b>${esc(S.name||t('you'))}</b><em id="dMy">${D.my}</em></span></div><div class="dmid">${D.ph==='search'||D.ph==='intro'?'VS':D.ph==='end'?esc(t('dEnd')):esc(t('roundN',{i:D.r+1,n}))}</div><div class="dp op"><span><b>${esc(D.ph==='search'?'???':D.op.n)}</b><em id="dOp">${D.opp}</em></span>${D.ph==='search'?'<span class="ava qm">?</span>':opAva()}</div><button class="x" id="dQuit" aria-label="×">×</button>`;
+ $('dtop').innerHTML=`<div class="dp">${myAva()}<span><b>${esc(S.name||t('you'))}</b><em id="dMy">${D.my}</em></span></div><div class="dmid">${D.ph==='search'||D.ph==='intro'?'VS':D.ph==='end'?esc(t('dEnd')):esc(t('roundN',{i:D.r+1,n}))}</div><div class="dp op"><span><b>${esc(D.ph==='search'?'???':D.op.n)}</b>${D.ph!=='search'&&!D.op.real?cpuTag():''}<em id="dOp">${D.opp}</em></span>${D.ph==='search'?'<span class="ava qm">?</span>':opAva()}</div><button class="x" id="dQuit" aria-label="×">×</button>`;
  let b='',foot='';
  if(D.ph==='search'){b=`<div class="search"><div class="radar"><i></i></div><h3>${esc(t('searching'))}</h3><p class="muted">${esc(t('searchD',{r:myRating()}))}</p>${protect()?`<p class="shield">${spr('check')}${esc(t('protectOn'))}</p>`:''}</div>`}
- if(D.ph==='intro'){b=`<div class="intro"><div class="vsbig"><div>${myAva('ava xl')}<span class="dship">${shipSvg(S.ship)}</span><b>${esc(S.name||t('you'))}</b><small>Lv ${lvl(S.xp).L} · ${myRating()}</small></div><span class="vsx">VS</span><div>${opAva('ava xl')}<span class="dship flip">${shipSvg(['comet','arrow','duelist','hauler'][hashStr(D.op.n)%4])}</span><b>${esc(D.op.n)}</b><small>Lv ${D.op.Lv} · ${D.op.rating}</small></div></div><p class="fair">${spr('check')}${esc(t('fairD',{n}))}</p><ul class="rules sm">${t('rules').slice(0,3).map(x=>`<li>${spr('star')}<span>${esc(x)}</span></li>`).join('')}</ul></div>`;foot=`<button class="btn big" id="dGo">${spr('bolt')}${esc(t('dStart'))}</button>`}
+ if(D.ph==='intro'){b=`<div class="intro"><div class="vsbig"><div>${myAva('ava xl')}<span class="dship">${shipSvg(S.ship)}</span><b>${esc(S.name||t('you'))}</b><small>Lv ${lvl(S.xp).L} · ${myRating()}</small></div><span class="vsx">VS</span><div>${opAva('ava xl')}<span class="dship flip">${shipSvg(['comet','arrow','duelist','hauler'][hashStr(D.op.n)%4])}</span><b>${esc(D.op.n)}</b>${D.op.real?'':cpuTag()}<small>Lv ${D.op.Lv} · ${D.op.rating}</small></div></div><p class="fair">${spr('check')}${esc(t('fairD',{n}))}</p><ul class="rules sm">${t('rules').slice(0,3).map(x=>`<li>${spr('star')}<span>${esc(x)}</span></li>`).join('')}</ul></div>`;foot=`<button class="btn big" id="dGo">${spr('bolt')}${esc(t('dStart'))}</button>`}
  if(D.ph==='ask'){b=`<p class="kind">&gt; ${esc(t('ty_'+q.ty))} <span class="pips">${[1,2,3].map(k=>`<i class="${k<=q.lv?'on':''}"></i>`).join('')}</span></p><h3>${esc(tr(q.q))}</h3>${q.code?`<pre class="code">${esc(q.code)}</pre>`:''}<div class="opts">${q.o.map((o,i)=>`<button class="opt px" data-do="${i}" aria-pressed="${D.pick===i}"><kbd>${i+1}</kbd><code>${esc(tr(o))}</code></button>`).join('')}</div><p class="note">${esc(t('noTimer'))}</p>`;foot=`<button class="btn" id="dGo" ${D.pick==null?'disabled':''}>${esc(t('lockIn'))}</button>`}
  if(D.ph==='why'){b=`<p class="kind" style="--c:var(--gold)">&gt; ${esc(t('whyT'))} · +50</p><h3>${esc(tr(q.w.q))}</h3><div class="opts">${D.wo.map((k,i)=>`<button class="opt px" data-dw="${k}" aria-pressed="${D.pick===k}"><kbd>${i+1}</kbd><code>${esc(tr(q.w.o[k]))}</code></button>`).join('')}</div><p class="note">${esc(t('whyD'))}</p>`;foot=`<button class="btn" id="dGo" ${D.pick==null?'disabled':''}>${esc(t('lockIn'))}</button>`}
  if(D.ph==='round'){const lg=D.log[D.log.length-1],row=(who,ok,pts,parts)=>`<div class="rres ${ok?'ok':'bad'}">${spr(ok?'check':'cross')}<b>${esc(who)}</b><span class="parts">${parts}</span><em>+${pts}</em></div>`;
@@ -1404,10 +1430,12 @@ $('duel').addEventListener('click',e=>{
 });
 
 /* ---------- Startseite (erster Besuch) ---------- */
+const legalLinks=()=>`<p class="legal"><a href="impressum.html">${esc(t('imp'))}</a><span aria-hidden="true"> · </span><a href="datenschutz.html">${esc(t('priv'))}</a></p>`;
 function home(){
  const ids=['py','html','comp','js','sql','go','ts','rust'].filter(byId);
- const tile=(ic,h,p)=>`<div class="htile px"><span class="hti">${spr(ic)}</span><h3>${esc(t(h))}</h3><p>${esc(t(p))}</p></div>`;
- $('homeRoot').innerHTML=`<div class="hhero"><div class="hlang" role="group" aria-label="${esc(t('uiLang'))}">${LANGS.map(([k,v])=>`<button class="px" data-hl="${k}" aria-pressed="${k===S.lang}">${v}</button>`).join('')}</div>
+ const nF=C.filter(c=>!taster(c)).length,nS=C.filter(taster).length;
+ const tile=(ic,h,p)=>`<div class="htile px"><span class="hti">${spr(ic)}</span><h3>${esc(t(h))}</h3><p>${esc(t(p,{f:nF,s:nS}))}</p></div>`;
+ $('homeRoot').innerHTML=`<div class="hhero"><div class="hlang" role="group" aria-label="${esc(t('uiLang'))}">${LANGS.map(([k,v])=>`<button class="px" data-hl="${k}" aria-pressed="${k===S.lang}">${k===S.lang?'✓ ':''}${v}</button>`).join('')}</div>
  <p class="kind">&gt; ${esc(t('wKick'))}</p><h1>${esc(t('wH'))}</h1><p class="wsub">${esc(t('wSub'))}</p>
  <div class="wbtns"><button class="btn big" id="wStart">▶ ${esc(t('wStart'))}</button><button class="ghost px" id="wPick">${esc(t('wPick'))}</button></div>
  <p class="wmeta"><button class="lnk" id="wLook">${esc(t('wLook'))}</button>${window.Acct&&Acct.enabled?` · ${esc(t('haveAcc'))} <button class="lnk" data-acct="login">${esc(t('loginL'))}</button>`:''}</p>
@@ -1415,7 +1443,7 @@ function home(){
  <h2 class="wh2">${esc(t('wHowT'))}</h2>
  <div class="htiles">${tile('astro','w1T','w1D')}${tile('flag','w2T','w2D')}${tile('bolt','w3T','w3D')}${tile('star','w4T','w4D')}</div>
  <div class="wdiff card px"><h2>${esc(t('wDiffT'))}</h2><ul>${['wD1','wD2','wD3','wD4'].map(k=>`<li>${spr('check')}<span>${esc(t(k))}</span></li>`).join('')}</ul></div>
- <div class="wend"><button class="btn big" id="wStart2">▶ ${esc(t('wStart'))}</button><p class="note">${esc(t('wFree'))}</p></div>`;
+ <div class="wend"><button class="btn big" id="wStart2">▶ ${esc(t('wStart'))}</button><p class="note">${esc(t('wFree'))}</p></div>${legalLinks()}`;
 }
 function setupDefaults(cid){if(!S.av)S.av=A.random((Math.random()*1e9)|0);S.course=cid;if(!S.courses.includes(cid))S.courses.push(cid);if(!S.done[cid])S.done[cid]=[];S.onboarded=true;S.toured=true;S.lt='mission';save()}
 $('v-home').addEventListener('click',e=>{
@@ -1528,7 +1556,7 @@ function sheetClose(){$('sheet').classList.remove('open')}
 function sheetDraw(){
  let h;
  if(sheetMode==='list'){
-  h=`<h2>${esc(t('myCourses'))}</h2><p class="sub">${esc(t('focusHint'))}</p><div class="pick list">${S.courses.map(id=>{const c=byId(id),d=(S.done[id]||[]).length;return `<button class="px" style="--c:${c.c}" data-sw="${id}" aria-pressed="${id===S.course}">${img(cPlanet(c))}<span><b>${esc(tr(c.name))}</b><small>${esc(t('progressOf',{d,n:c.L.length}))}</small></span>${id===S.course?`<span class="chk">${spr('check')}</span>`:''}</button>`}).join('')}</div>`;
+  h=`<h2>${esc(t('myCourses'))}</h2><p class="sub">${esc(t('focusHint'))}</p><div class="pick list">${S.courses.map(id=>{const c=byId(id),d=(S.done[id]||[]).length;return `<button class="px" style="--c:${c.c}" data-sw="${id}" aria-pressed="${id===S.course}">${img(cPlanet(c))}<span><b>${esc(tr(c.name))}</b><small>${esc(t('progressOf',{d,n:c.L.length}))}</small>${tasterTag(c)}</span>${id===S.course?`<span class="chk">${spr('check')}</span>`:''}</button>`}).join('')}</div>`;
   h+=`<div class="obf"><span></span><div class="btns"><button class="ghost px" id="sheetAdd">${esc(t('addCourse'))}</button></div></div>`;
  }else{
   const rest=C.filter(c=>!S.courses.includes(c.id));
@@ -1860,6 +1888,7 @@ $('path').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(b
 $('hero').addEventListener('click',e=>{const b=e.target.closest('#startBtn');if(!b||b.dataset.gal)return;startLesson(+b.dataset.l,b)});
 $('bMiss').addEventListener('click',()=>start(shuf(myMiss()).slice(0,8),'#ff8fc8',{title:t('fixTitle')}));
 $('bRev').addEventListener('click',startReview);
+$('trNewB').addEventListener('click',()=>{S.lt='mission';show('learn');const b=$('startBtn');if(b)b.click()});
 $('bMix').addEventListener('click',()=>start(shuf(doneKeys()).slice(0,6),'#9fb0ff',{title:t('mixTitle')}));
 $('bKnown').addEventListener('click',obEdit);
 ['font','size','motion'].forEach(k=>$(k+'Seg').addEventListener('click',e=>{const b=e.target.closest('[data-'+k+']');if(!b)return;const v=b.dataset[k];if(k==='font')S.font=v;if(k==='size')S.big=v==='b';if(k==='motion')S.calm=v==='less';save();applyUi();profile()}));
